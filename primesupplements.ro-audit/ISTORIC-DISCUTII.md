@@ -754,3 +754,5 @@ Cererea proprietarului: un instrument gratuit pentru sportivii care au fost deja
 
 - **28.11.2026 – Certificări pe site (Marius):** după certificatele Urban Body (FSSC 22000 nr. 136, ISO 9001 nr. 13009, valabile până în 07.2027) și Pro Nutrition (ISO 22000 nr. 595, până în 06.2028), Marius a aprobat formularea comună: „toate produsele sunt fabricate în unități cu sistem de siguranță alimentară certificat ISO 22000 / FSSC 22000” („de acord, fă așa”). Fără numele fabricilor și fără numere de certificat pe site.
 - 28.11: **Recenzii Judge.me:** se răspunde doar la recenziile noi, de acum încolo (Marius: „sunt prea vechi, raspundem doar de acum incolo”). Cele 12 recenzii vechi fără răspuns rămân așa. Pentru 28.11 sunt pregătite răspunsurile la 3 recenzii (Bergamot 3★, caramel sărat 4★, Bergamot 5★ „LDL”).
+
+- **28.11.2026 – Shot-uri (Magneziu, Collagen):** Marius: flaconul de 25 ml se vinde **și la bucată** → pe flacon toate mențiunile obligatorii + EAN propriu, scrise scurt; mențiunile de sănătate doar pe cutie. Codurile EAN pentru shot-uri trebuie să fie GS1 (cerute de la Perfect Care pe 28.11); codurile interne 4002026… nu se folosesc pe etichete.

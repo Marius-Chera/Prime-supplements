@@ -23,3 +23,20 @@ intra-workout-dozaj-optim-carbohidrati-combatere-stres (handle cu „combatere-s
 
 ## Completare: titlul și descrierea din Google (SEO)
 După schimbarea titlurilor, titlul SEO (`global.title_tag`) rămăsese pe varianta veche la 18 articole. Acum titlul SEO e egal cu titlul nou al articolului. Am rescris și 9 meta description-uri care promiteau energie, refacere, recuperare sau cortizol (inclusiv la ovăz instant). Titlul articolului despre aminoacizi a devenit „Cum combini aminoacizii esențiali cu BCAA”, fără „pentru recuperare”. Valorile vechi sunt în `backups/SEO-VECHI-titlu-descriere-21-articole.json`. Au rămas cum erau, fiind mențiuni UE autorizate: „Vitamina D și imunitatea: ce spune UE” și „Crom și glicemie: ce spune mențiunea aprobată de UE”.
+
+## 29.11: cele 9 articole, ascunse + redirect 301 (Marius: „Da, ascunde-le”)
+Articolele au fost ascunse (`isPublished: false`), nu șterse. Rămân în admin cu tot conținutul, iar o copie a textului publicat e în `backups/ascunse/`. Toate redirecturile sunt verificate pe site și întorc 301.
+
+| Articol ascuns | Redirect 301 spre |
+|---|---|
+| combinatii-arzatoare-de-grasimi | /blogs/news/arzatoare-de-grasimi-efecte-secundare |
+| arzatoarele-de-grasimi-functioneaza | /blogs/news/arzatoare-de-grasimi-efecte-secundare |
+| cum-alegi-un-arzator-de-grasimi | /blogs/news/thermo-core-ghid |
+| l-carnitina-pentru-slabit-pareri | /blogs/news/l-carnitina-pentru-cine-este-potrivita |
+| l-carnitina-rezultate | /blogs/news/l-carnitina-pentru-cine-este-potrivita |
+| ashwagandha-in-cat-timp-face-efect | /blogs/news/ashwagandha-ksm-66-beneficii |
+| aminoacizi-rezultate-in-cat-timp | /blogs/news/aminoacizi-esentiali-ce-sunt |
+| glutamina-dieta-slabit-are-sens | /blogs/news/cand-se-ia-glutamina |
+| proteina-whey-satietatea-te-ajuta-controlul-foamei | /blogs/news/proteina-cum-alegi-pudra-proteica-calitate |
+
+Revenire: în admin, articolul → Vizibil, apoi ștergi redirectul din Navigare → Redirecționări URL.

@@ -42,3 +42,5 @@ Păducel (activitate cardiacă, circulație, somn, calm), coada-șoricelului (fu
 1. **Doza la Water Out tinctură:** site-ul, pagina vizuală și articolele spun „5 ml o dată pe zi, dimineața”; macheta avizată spune „o linguriță diluată în 100 ml apă, de 3–4 ori pe zi, pe stomacul gol, cure de 3 luni + 30 de zile pauză”. Ce scrie pe sticla reală?
 2. Macheta pentru Testo Revive și Liver Protect (pagina 2 a avizelor): arhiva din mailul Adelinei sau de la fabrică.
 3. Fața etichetei tincturii („Tinctură din plante pentru eliminarea retenției de apă”) nu apare în macheta avizată, dar e acoperită de mențiunile urzicii/brusturelui („eliminarea renală a apei”). Rămâne așa.
+
+Notificările CRSP ale produselor de la Pro Nutrition (pulberi, capsule): `NOTIFICARI-PRODUSE-PRONUTRITION-2026-11-29.md`.

@@ -1,0 +1,91 @@
+# Notificările produselor făcute la Pro Nutrition – stadiu + verificare în registrul MS (29.11.2026)
+
+Cerut de Marius pe 29.11 („cauta in mailul petronelei un raport cu ce produse … sunt notificate si care nu, … numerele de notificare … si daca le cauti in vreo baza de date apar detalii despre ProNutrition sau nu”).
+
+**Sursa 1:** Yahoo, mailul Petronelei Roșca „Stadiu NOTIFICARI - PRIME SPORT”, 7.09.2026 13:30 (lista „stadiu la data de 07.09.2026”, 97 de rânduri). Doar citit.
+**Sursa 2:** registrul public al Ministerului Sănătății, „Lista suplimente alimentare notificate la CRSP” (https://ms.ro/ro/informatii-de-interes-public/registre/lista-suplimente-alimentare-notificate-la-crsp/), fișierele Excel 2021-2022, 2023, 2024, 2025, ian.–iul. 2026, aug. 2026, sept. 2026 + lista certificatelor anulate. Citite direct în browser, nimic descărcat pe PC.
+
+## Răspunsul scurt
+- **În registrul public, la produsele Prime, deținătorul notificării este PRIME SPORT SUPPLEMENTS S.R.L.** (în 2024 cu adresa din Cisnădie). **Pro Nutrition nu apare** pe niciun rând al produselor Prime. Pro Nutrition apare doar la produsele mărcilor ei (Pro Whey, Complete Workout, Daily Health, Protiva etc.).
+- Registrul are doar 4 coloane: număr, dată, denumire, deținător. Nu are producător, fabrică sau rețetă. Cine caută un număr AC al nostru vede doar „Prime Sport Supplements”.
+- Legătura indirectă: prefixul AC înseamnă CRSP Cluj, iar unele produse Pro Nutrition au numere vecine din aceeași zi. Cineva foarte atent poate face legătura, dar numele fabricii nu apare.
+
+## Stadiul de la Petronela (7.09.2026), grupat
+
+### Notificate ca suplimente (cu număr, verificate în registru, deținător Prime Sport Supplements)
+| Produs | Nr. notificare | În registru |
+|---|---|---|
+| Creatine Creapure 500 g / 300 g | AC 4334 (anexă eliberată 2026 pentru 300 g) | da, 19.02.2024 |
+| Creatine Monohydrate 300 g | AC 5990/2026 | da („Creatine Monohydrate Pro”) |
+| Creatine Ready to Go Blue Moon 25×10 g | AC 5991/2026 | da |
+| Creatine Ready to Go Pink Madness 25×10 g | AC 5992/2026 | da |
+| EAA Peach Ice Tea | AC 4332 | da |
+| EAA Strawberry-Kiwi | AC 4870 | da |
+| EAA Tropical | AC 4973 | da |
+| EAA Blueberry | AC 4974 | da |
+| Energy Pump 20×25 ml Wild Berries | AC 4623 | da |
+| Fat Burning Booster 20×25 ml Forest Fruits | AC 4624 | da |
+| Nitrox No Stim Ice Blueberry | AC 5933/2026 | da |
+| L-Carnitine 1000 | AC 6205/05.06.2026 | da |
+| Turmeric Extract | AC 6203/05.06.2026 | da |
+| Taurine | AC 6204/05.06.2026 | da |
+| Spirulina | AC 6206/05.06.2026 | da |
+| NAC (300 mg/caps.) | AC 6394/09.07.2026 | da |
+| Water Out 120 capsule | AC 6395/09.07.2026 | da |
+| Thermo Core | AC 6396/09.07.2026 | da |
+| Omega 3 | AC 4548 | da |
+| Prime Whey Salted Caramel (1 kg, 2 kg, 15×30 g) | AC 4966 | da |
+| Prime Whey White Chocolate Raspberry | AC 4967 | da |
+| Prime Whey Strawberry Cheesecake | AC 4971 | da |
+| Prime Whey Bourbon Vanilla | AC 4972 | da |
+| Prime Whey Toffee Chocolate | AC 4975 | da |
+| Prime Whey Blueberry-Vanilla | AC 5931/2026 | da |
+| Prime Whey Chocolate-Coconut | AC 5932/2026 | da |
+| Recovery BCAA Pear | AC 4357/2024 | da |
+| Recovery BCAA Cherry | AC 4622/2024 | da |
+| Recovery Glutamin (natur) | AC 4336 | da |
+| Recovery Glutamin Raspberry | AC 4335 | da |
+| Recovery Glutamin Pineapple-Mango | AC 4969 | da |
+| Recovery Glutamin Cherry-Lime | AC 4970 | da |
+| Recovery Glutamin Blueberry | **AC 4698 în lista Petronelei → corect AC 4968** | da (AC 4698 e al altei firme) |
+
+### Notificate ca „alimente cu adaos” (alt registru, nu apar în lista CRSP)
+| Produs | Nr. |
+|---|---|
+| Emperor Mass 3000 g Chocolate / Strawberry | 4878 / 4879 |
+| Pure Isolate 2000 g Caffe Latte / Chocolate / Salted Caramel / Strawberry | 4880 / 4881 / 4882 / 4883 |
+| Pure Isolate 2000 g Bourbon Vanilla | 6507/20.05.2026 |
+| Fiber 500 g Blood Orange | 6604/19.06.2026 |
+
+În registrul CRSP, numerele AC 4878–4883, 6507 și 6604 sunt ale altor firme. Numerele noastre (fără „AC”) sunt din registrul de alimente cu adaos, care nu e pe aceeași pagină. Nu le-am putut verifica acolo.
+
+### Alimente (nu se notifică)
+Creamy Rice 1000 g (toate cele 7 arome), Instant Oats 800 g (Cookie Cream, Cream Chocolate), Prime Delicious Bar 55 g (toate cele 7 arome).
+
+### În lucru sau „DA, se poate” (fără număr încă)
+- Cluster Insulin Bomb 1000 g (Pineapple, Raspberry, Strawberry-Kiwi): DA, cu schimbarea denumirii.
+- Chromium Picolinate 80 caps., Potassium Complex 90 caps.: DA, trimise la Craiova 16.06.2026 (încă nu apar în registru până în sept. 2026).
+- Daily Vitamin Formula 30 pachete: DA, cu mici modificări de etichetă (fără kelp, cătină deshidratată → pulbere de măceșe); dosar în lucru.
+- Silymarin 80 caps.: da, la Cluj, rețetă modificată; dosar în lucru.
+
+### NU se pot notifica în forma actuală
+- **Combat Pro 500 g** (Forest Fruits, Mango, Mojito, Orange): conține teanină și sinefrină sintetică; trebuie schimbată rețeta.
+- **Combat Pro 2.0 660 g** (Mango, Forest Fruits): „se așteaptă până în 06.2026”, oricum trebuie modificată formula.
+- **Nitrox 3D 500 g** (Pineapple-Mango, Cherry, Passion Fruit, Strawberry-Lime): conține teanină; rețetă nouă fără teanină.
+- **Glycerol Max Pump 500 g**: monostearatul de glicerol (E471) e aditiv, nu ingredient activ; rețetă nouă.
+- **Nattokinase 60 caps.**: NU, din cauza materiei prime.
+- **Zinc Citrate 80 caps.**: 40 mg/porție; MS acceptă doar 15 mg; trebuie redusă doza (sau trecut pe bisglicinat).
+- **Magnesium Citrate 80 caps.**: întrebare deschisă: trecut pe bisglicinat pentru Craiova?
+- **Vitamin C 1000 80 caps.**: întrebare deschisă: trecut pe lipozomală pentru Craiova?
+- **Pure Isolate Strawberry-Cheesecake**: decizia noastră din 18.08.2025, nu notificăm aroma.
+- **Pure Isolate White Chocolate-Raspberry**: întrebare deschisă („cum procedăm?”).
+
+## Ce am găsit în plus în registru (de lămurit)
+1. **Nitrox 3D Ice Blueberry, Pineapple-Mango, Cherry au notificări valabile: AC 4354, 4355, 4356 din 22.02.2024**, deținător Prime Sport Supplements, și **nu sunt în lista celor anulate**. Petronela scrie „NU, conține teanină” la Pineapple-Mango și Cherry. Probabil rețeta actuală diferă de cea notificată în 2024; de întrebat Petronela.
+2. **GFX-8 chocolate-raspberry, AC 5930 (2026), deținător Prime Sport Supplements**. Nu e în lista Petronelei și nu e un produs Prime cunoscut (GFX-8 e numele unui produs Pro Nutrition, AC 3348 din 2022). Pare o greșeală de deținător în registru sau un dosar depus pe numele nostru; de întrebat.
+3. Alte notificări pe numele Prime, de la alți producători (nu Pro Nutrition): D3+K2 AC 4637 (2024) și CRSP-C nr. 698 (22.09.2026, Craiova), Coenzima Q10 AC 4821, Complete Collagen AD 5343, Colagen bovin 12000 mg + glucozamină nr. 5971 (2026).
+4. Tincturile Prime Health au avize IBA separate (Water Out 17093, Cardio Calm 17091, Testo Revive 17092, Liver Protect 17636), vezi `AVIZE-IBA-TINCTURI-2026-11-29.md`.
+
+## Ce se poate face cu ele
+- Numerele AC pot fi puse în pagina produsului, la fel ca la tincturi („Notificat la Ministerul Sănătății, nr. AC …”), fără numele fabricii. Cine caută numărul în registru găsește doar Prime Sport Supplements. Doar cu „da”-ul lui Marius.
+- Lista Petronelei trebuie corectată la Glutamin Blueberry (4968, nu 4698).

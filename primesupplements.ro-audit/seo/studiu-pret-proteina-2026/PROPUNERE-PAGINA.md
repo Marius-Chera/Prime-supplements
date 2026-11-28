@@ -20,6 +20,17 @@ Un articol pe blog, în șablonul obișnuit (fără design nou): `/blogs/news/pr
 - Comparația trebuie să fie obiectivă și verificabilă (Directiva 2006/114/CE): aceeași formulă pentru toți, data și sursa la fiecare cifră, fără adjective despre concurenți. În ziua publicării refacem prețurile.
 - Autor: Marius Chera, cu pagina de autor existentă, și „Actualizat la” vizibil.
 
+## Numele altor firme: e voie? (întrebarea lui Marius, 28.11)
+Da, publicitatea comparativă e permisă în UE și în România (Directiva 2006/114/CE, Legea 158/2008), dar numai cu condiții. Pentru că articolul e pe site-ul unui magazin, e considerat publicitate și legea se aplică integral:
+1. **Să nu înșele:** prețuri corecte la data afișată, refăcute în ziua publicării, apoi trimestrial. Un preț vechi rămas pe pagină devine înșelător.
+2. **Produse comparabile:** doar proteine din zer cu proteine din zer, aceeași formulă pentru toți.
+3. **Date verificabile:** link spre sursă și dată la fiecare cifră (le avem).
+4. **Fără denigrare:** doar cifre, fără adjective despre concurenți („slab”, „scump”, „înșelător”).
+5. **Fără să profităm de imaginea lor:** numele mărcilor doar în text și tabel, fără logouri sau poze cu produsele lor.
+6. **Corecturi:** un rând de tipul „Ai găsit un preț schimbat? Scrie-ne la contact@ și corectăm în 48 de ore.”
+
+Riscul: o marcă nemulțumită poate reclama la ANPC sau în instanță. Cu regulile de mai sus, riscul e mic. Recomandare: înainte de publicare, un avocat se uită 15–30 de minute pe text. Claude nu e avocat.
+
 ## După publicare (ideile 2 și 8 din lista celor 12)
 - Linkul merge în textele pentru presă și pentru topurile citate de AI (HyperFit, gym-stack, BigProtein, SupliScout). Studiul cu date proprii e motivul pentru care ar pune un link spre noi.
 - Pagina se poate lega din colecția Proteine, cu un rând „Cât costă de fapt proteina? Vezi studiul”. Ține de planul de după 1.12 și cere aprobare.

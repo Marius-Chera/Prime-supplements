@@ -71,3 +71,9 @@ Fiecare are un ghid de ~330 de cuvinte (`custom.seo_text`), 5 articole în `cust
 ## 7. Completări (28.11, după „da, adaugă-l”)
 - Blocul e pus și pe șablonul `product.creatina2` (creatina micronizată), în aceeași copie de temă; verificat în previzualizare.
 - Textul pentru extensia Chrome (Merchant Center, contul Adelinei) e cel din mesajul din sesiune: reexaminare pentru Citrat de magneziu, adăugarea produselor „găsite de Google” și un raport înapoi. Cheia de acces (passkey) o creează doar titularul contului.
+
+## 8. Raportul extensiei Chrome din Merchant Center (contul Adelinei, 28–29.11)
+1. **Citrat de magneziu – 80 capsule:** examinarea e cerută din „Nu sunt de acord cu această problemă” (doar pentru acest produs), cu motivul „Produsul meu îndeplinește cerințele politicii”. Formularul nu avea câmp de text. Starea: „Examinare solicitată… poate dura câteva zile”.
+2. **Cele 45 de produse „găsite de Google”:** NU au fost adăugate. Lista nu se vede înainte de adăugare, iar adăugarea creează o a doua sursă automată lângă Simprosys, cu risc de produse dublate. Decizie (Claude, 29.11): nu adăugăm. Dacă lipsesc produse din feed, le rezolvăm în Simprosys, ca feed-ul să rămână singura sursă.
+3. **Listările gratuite:** active („Înregistrările gratuite sunt activate”); pe produs apar ca metode listări gratuite + anunțuri Shopping, România.
+4. **Cheia de acces (passkey):** banner-ul apare. Nu a fost creată; o face titularul contului.

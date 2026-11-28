@@ -61,3 +61,5 @@ Distribuție: 464 × 5★, 13 × 4★, 7 × 3★, 3 × 2★, 6 × 1★. Doar 9 r
 | 12 | 14.07.2025 | 1 | Prime Whey 2 kg | balonare, disconfort |
 
 Răspunsurile propuse sunt în chat (28.11). Le postează Marius sau extensia, doar după „da”.
+
+**Decizia lui Marius (28.11):** „sunt prea vechi, răspundem doar de acum încolo”. Recenziile vechi de pe lista de mai sus rămân fără răspuns. Se răspunde doar la recenziile noi (de la 28.11), în primul rând la cele de 1–4★.

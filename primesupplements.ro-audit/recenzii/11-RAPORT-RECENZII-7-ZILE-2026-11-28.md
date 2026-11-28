@@ -28,3 +28,6 @@ Niciuna dintre cele 15 nu are răspuns de la magazin.
 
 ## Ritm
 Judge.me: 15 recenzii pe săptămână, față de 6 cu o săptămână înainte. Fără cele 5 neverificate de la „Elis” rămân 10 recenzii reale, deci tot o creștere. Cauza e fluxul de cerere a recenziei (Judge.me E1/E2), pornit pe 24.11. Recenzii cu poză: una singură. Pentru recenzia cu poză, Prime Puncte dă +100 de puncte, așa că după pornirea live a punctelor ar trebui să crească.
+
+## Completare 28.11: cine e „Elis”
+Marius nu știa cine e. În Shopify există o clientă cu același prenume și aceeași inițială: 15 comenzi online din mai 2025, ultima pe 30.10.2026 (mai ales Prime Whey, plus EAA, creatină, unt de arahide, batoane). Judge.me i-a creat pe 28.11, la 17:25, un cont nou fără comenzi, deci a scris recenziile de pe un alt e-mail decât cel de la comenzi. De aici apare „neverificată”. Din cele 5 produse evaluate, numai EAA apare în comenzile ei online. Celelalte 4 (Water Out, Bergamot, Vitamina C, cremă de orez) puteau fi cumpărate din magazinul PrimeStore, unde bonurile nu au numele clientului. Concluzie: cel mai probabil e o clientă fidelă reală, nu cineva din firmă. Recomandarea se schimbă: recenziile rămân. La Bergamot, răspunsul ne delimitează public de afirmația despre colesterol.

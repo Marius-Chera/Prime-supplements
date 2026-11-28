@@ -94,3 +94,9 @@ Marius: „fă curățenie la tot ce ține din 2023, 2024, 2025 necitite, șterg
 | conturi vechi: Coupon Affiliates (înlocuit de Prime Afiliați), WordPress.com, Zoom, Instagram, LinkedIn | ~25 |
 
 Conversațiile în care apar și Adelina sau un partener (de ex. „Cargus, Adelina”) **nu** intră la ștergere.
+
+## 28.11 (seara) – FĂCUT: lotul 2 de ștergere
+- Marius: „Da, șterge-le” (mailurile citite propuse) + „mailurile mai vechi de 2023: șterge absolut tot”.
+- **470 de conversații mutate în Coșul de gunoi:** 303 citite din 2023–2025 (doar expeditorii din lista de mai sus, fără conversațiile cu Adelina sau parteneri) + 167 din 2021–2022 (toate, citite și necitite: 143 din 2022, 24 din 2021).
+- Verificare după ștergere: Inbox-ul are 3.054 de conversații și **niciuna din 2022 sau mai veche**. Contorul de necitite: 1.119.
+- Atins doar Inbox-ul; folderele separate (dacă există) nu au fost atinse.

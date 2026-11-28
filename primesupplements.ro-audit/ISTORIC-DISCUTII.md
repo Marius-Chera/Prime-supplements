@@ -790,3 +790,9 @@ Marius a trimis un brief complet pentru o aplicație GEO/AEO (Radar AI, audit te
   - Regulă aplicată: tabelele de doză nu trec de maximul de pe etichetă.
 - 28.11 (noaptea): Marius: „fă absolut tot, ai acordul meu”. Articolul publicat cu „detoxifiere” în titlu (spirulină) a fost ascuns cu redirect 301 spre ghidul rescris (nu șters). Întrebarea lui despre mai multe articole pe retenția de apă: da, ca grup separat, cu listă aprobată înainte de publicare și fără promisiuni de „eliminare a apei”.
 - **29.11.2026 – decizie nouă (înlocuiește „articol cu numele concurenților”).** Marius, după analiza juridică (`seo/studiu-pret-proteina-2026/AVIZ-JURIDIC.md`): „nu publicăm, prea complicate lucrurile, doar dacă publicăm fără să numim alte mărci”. Deci **nu se publică nimic cu nume de mărci sau magazine concurente**. Singura variantă acceptată e una anonimă: fără nume, linkuri, poze sau indicii care să identifice un concurent. Datele rămân interne (argumente de vânzare, prețuri).
+
+## 29.11.2026 – Grupul „retenția de apă” (articole în jurul ceaiului diuretic)
+- Marius: „Da, varianta strictă”. Plantele din Water Out nu primesc efecte, pentru că mențiunile lor sunt „în așteptare” în UE. Regula din `CLAUDE.md` („doar mențiuni autorizate”) rămâne și pentru plante. Mențiuni se folosesc doar pentru potasiu, magneziu și vitamina C, la doza care trece de 15% VNR.
+- Marius: Water Out capsule și tinctura „foarte mult în față pentru SEO”. Decis: ambele casete de produs apar în fiecare articol din grup. La subiectele medicale (picioare umflate), casetele nu stau la început și nu se leagă de umflare.
+- Studiile pe plante (păpădie, coada-calului) se citează doar ca informație despre plantă, cu limitele lor, nu ca efect al produsului.
+- Pagina centrală rămâne neatinsă până la măsurătoarea din 26.12. După ea, primește linkuri spre cele 3 articole noi.

@@ -1,4 +1,4 @@
-# Grupul de articole despre retenția de apă (29.11.2026) – PROPUNERE, așteaptă „da”
+# Grupul de articole despre retenția de apă (29.11.2026) – propunere aprobată („Da, varianta strictă”), publicat și verificat (rezultatul e la final)
 
 Cerut de Marius pe 28.11 (mai multe articole pe direcția ceaiului diuretic). Pagina centrală: `ceai-diuretic-sfatul-medicului-cauze-retentie-apa`. Primește doar linkuri, **nu se modifică** până la măsurătoarea din 26.12.
 
@@ -34,3 +34,36 @@ La toate: linkul spre ceaiul diuretic e în primul ecran. Water Out apare ca pro
 - Pentru plante (păpădie, mesteacăn, coada-calului, ortosifon, ienupăr, urzică…) UE **n-a aprobat nicio mențiune**: sunt pe lista „în așteptare” (on hold). Art. 28 din Reg. 1924/2006 permite folosirea lor, pe răspunderea firmei, cu formularea depusă (de tipul „contribuie la funcția de eliminare a rinichilor” / „susține drenajul”), legată de planta respectivă și de doza ei.
 - „Elimină retenția de apă” sună ca tratarea unei probleme de sănătate (retenția/edemul e un simptom). Reg. 1169/2011 art. 7(3) interzice asta pentru alimente, deci și pentru suplimente, oricum ar fi formulată mențiunea.
 - Regula permanentă din `CLAUDE.md` („doar mențiuni de sănătate autorizate în UE”) e a lui Marius. Doar el o poate schimba pentru plante.
+
+---
+
+# REZULTAT (29.11.2026): publicat și verificat live
+
+Marius: „Da, varianta strictă” (29.11). Apoi: „Water Out capsule și Water Out tinctura din plante vreau să le scoatem foarte mult în față pentru SEO”. Fișierele (build, HTML, meta, verificare) sunt în `blog-automation/retentie-apa-2026-11-29/` (`build-retentie.mjs`, `verifica-live.mjs`). Backup-ul articolului extins: `backups/blog-retentie-apa-2026-11-29/potasiu-si-retentia-de-apa.inainte.html`.
+
+| Articol | Ce | Căutări țintă | Scor | Live (`verifica-live.mjs`) |
+|---|---|---|---|---|
+| [`diuretice-naturale-alimente-bauturi`](https://primesupplements.ro/blogs/news/diuretice-naturale-alimente-bauturi) | NOU, ~1.890 de cuvinte, 6 surse PubMed + Reg. 432/2012 | diuretice naturale (56), diuretice naturale puternice (19), diuretic natural (14), produse diuretice (11), alimente diuretice (9)… | 100 / 100 | 200, title + meta, FAQPage 5, Breadcrumb, **text identic**, 10 linkuri interne 200 |
+| [`picioare-umflate-seara-cauze-cand-mergi-la-medic`](https://primesupplements.ro/blogs/news/picioare-umflate-seara-cauze-cand-mergi-la-medic) | NOU, ~1.565 de cuvinte, 4 surse PubMed | picioare umflate / retenție picioare umflate | 100 / 100 | 200, FAQPage 5, **text identic**, 7 linkuri 200 |
+| [`sarea-si-retentia-de-apa-cat-sodiu`](https://primesupplements.ro/blogs/news/sarea-si-retentia-de-apa-cat-sodiu) | NOU, ~1.675 de cuvinte, 4 surse PubMed + OMS + EFSA | sare / sodiu și retenția de apă | 100 / 100 | 200, FAQPage 5, **text identic**, 8 linkuri 200 |
+| [`potasiu-si-retentia-de-apa`](https://primesupplements.ro/blogs/news/potasiu-si-retentia-de-apa) | EXTINS (adresă, titlu, SEO neschimbate): H2 „Supliment cu potasiu și magneziu: când are sens” cu tabel Potassium Complex vs Water Out capsule, linkuri spre sare și picioare umflate | suplimente cu potasiu (68), magneziu și potasiu capsule (21), potasiu și magneziu (16)… | 100 / 100 (1.889 de cuvinte; scurtat ca să rămână sub 1.900) | 200, FAQPage 4, **text identic**, 11 linkuri 200 |
+
+**Pagina centrală** `ceai-diuretic-sfatul-medicului-cauze-retentie-apa`: neatinsă. Primește linkuri din toate cele 3 articole noi (în primul paragraf și la „Articole Similare”).
+
+**Water Out „în față”:** fiecare articol nou are ambele casete (capsule + tinctură) și linkuri cu ancora „Water Out capsule” / „Water Out tinctură din plante”. La „diuretice naturale” prima casetă e imediat după primele 4 secțiuni. La picioare umflate casetele stau după secțiunea „Suplimentele și picioarele umflate”, nu sus, ca să nu pară că produsul e pentru umflare (ar fi o mențiune medicală interzisă). Potasiul apare și el, cu tabelul comparativ.
+
+**Mențiuni folosite (doar Reg. 432/2012):** potasiu (sistem muscular, sistem nervos, tensiune arterială normală) și magneziu (echilibru electrolitic). Sunt legate de Water Out capsule (375 mg K = 18,8% VNR, 75 mg Mg = 20% VNR) și de Potassium Complex. Plantele nu primesc niciun efect, iar tinctura nu primește nicio mențiune. Cuvintele „elimină apa”, „dezumflă” și „slăbire” nu apar nicăieri.
+
+**Studii pe plante (întrebarea lui Marius, 29.11):** există, dar sunt puține și mici: păpădie, Clare 2009 (PubMed 19678785), studiu pilot cu 17 voluntari, fără grup de control; coada-calului, Carneiro 2014 (PubMed 24723963), dublu-orb, 36 de bărbați, 900 mg/zi extract standardizat, 4 zile, efect diuretic peste placebo, apropiat de hidroclorotiazidă 25 mg. Am trecut ambele studii în articolul „diuretice naturale”, ca informație despre plantă, nu ca efect al produsului. Nu se pot transfera la Water Out: doza și extractul diferă (Water Out capsule are 200 mg coada-calului la 3 capsule), iar UE nu a autorizat mențiuni pentru plante.
+
+**Poze (din biblioteca existentă, nimic generat):** `sedinta-foto-sala-shaker-prime-prosop-4`, `thermo-core-water-out-1/2` și `sportiva-instant-oats-prime-health-1` (ședința Ana Savici), `produse-potassium-complex-l-carnitina-1` (fără persoane).
+
+**Etichete:** `Sănătate`, `hub:prime-health`, `intent:ce-este:diuretice-naturale` / `intent:cauze:picioare-umflate` / `intent:cauze:sare-retentie-apa` (nu „Arzătoare de grăsimi”).
+
+**Coordonare:** `potasiu-si-retentia-de-apa` fusese rescris tot azi de sesiunea „rescrieri mențiuni” (`blog-automation/rescrieri-mentiuni-2026-11-29/`). Extinderea s-a făcut peste versiunea ei live, nimic nu s-a pierdut. Fișierul ei local nu mai e identic cu site-ul, așa că versiunea curentă e `blog-automation/retentie-apa-2026-11-29/potasiu-si-retentia-de-apa.html`.
+
+**Ce rămâne:**
+- Pinterest: cele 3 articole intră la lotul lunar (`make-pins.ps1 -Only <handle>`).
+- Măsurarea: Prime Vizibilitate (raportul de luni) și 26.12, împreună cu ceaiul diuretic.
+- Rezerva „retenția de apă înainte de menstruație” n-a fost scrisă. Potasiul acoperă deja ciclul menstrual cu White 2011.
+- După măsurătoarea din 26.12: în articolul central, linkuri spre cele 3 articole noi (acum nu se atinge).

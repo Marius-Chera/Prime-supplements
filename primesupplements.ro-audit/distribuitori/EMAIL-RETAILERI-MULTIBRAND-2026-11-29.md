@@ -32,7 +32,7 @@ contact@primesupplements.ro · 0775 286 584 · primesupplements.ro
 
 Cercetare 29.11 (paginile publice Contact / Termeni / B2B ale fiecărui site; nimic trimis):
 
-### A. Trimitem pe e-mail (11 magazine românești, adresă publică găsită)
+### A. Trimitem pe e-mail (9 magazine românești; Muscle Shop și Vitabolic scoase de Marius pe 29.11: Muscle Shop are deja produsele noastre, Vitabolic e concurent)
 | Magazin | E-mail | Telefon | Firmă / oraș | De ce |
 |---|---|---|---|---|
 | hyperfit.ro | hello@hyperfit.ro | 0250 816 270 | Hyperfit Nutrition SRL, București | vinde și Genius; blog citat de Gemini |
@@ -44,8 +44,6 @@ Cercetare 29.11 (paginile publice Contact / Termeni / B2B ale fiecărui site; ni
 | iproteine.ro | contact@iproteine.ro | – | Supplements Labs SRL, Maramureș | multi-brand, blog |
 | proteinemag.ro | comenzi@proteinemag.ro | 0748 520 434 | Madaco Mobili SRL, Suceava | multi-brand |
 | muscleline.ro | office@muscleline.ro | 0766 230 666 | Fit Active Nutrition SRL, București | multi-brand |
-| muscle-shop.ro | sales@muscle-shop.ro | 0770 583 963 | Muscle Shop SRL | are pagina „Devino Partener” și termeni B2B |
-| suplimente-vitabolic.ro | comenzi@vitabolic.ro | 0723 430 670 | Vitabolic SRL | revinde Scitec, BioTech, ON; are și marcă proprie (concurent parțial) – de decis |
 
 ### B. Doar prin formular sau telefon (fără e-mail public)
 - megaproteine.ro – formular megaproteine.ro/contact, 0359 889 413 (distribuitor ON / BSN).
@@ -55,3 +53,20 @@ Cercetare 29.11 (paginile publice Contact / Termeni / B2B ale fiecărui site; ni
 - Firme străine: allnutrition.ro (Polonia, doar adresă GDPR), bodyworld.eu (Slovacia).
 - Concurenți cu marcă proprie: dynutrition.ro, redis.ro, GymBeam, MyProtein, Genius, Pro Nutrition, Prozis.
 - Comparatoare (alt tip de cerere, „listați magazinul nostru”): nutrishop.ro (admin@nutrishop.ro), pricy.ro (seller.pricy.ro), skroutz.ro.
+
+## Trimis – 29.11.2026, 00:51–01:00 (Marius: „ok trimite fără prețuri; cataloage noi cu prețuri doar după ce ne solicită ei”)
+De pe contact@primesupplements.ro, cu marius.chera@yahoo.com în CC, textul de mai sus (Gmail adaugă semnătura contului: „Echipa Prime Supplements, Contact: +40 756 192 481”):
+1. hyperfit.ro – hello@hyperfit.ro
+2. bigprotein.ro – contact@bigprotein.ro
+3. suplimax.ro – contact@suplimax.ro
+4. supplementsworld.ro – contact@supplementsworld.ro
+5. nutriland.ro – irina@nutriland.ro
+6. fit1.ro – info@fit1.ro
+7. iproteine.ro – contact@iproteine.ro
+8. proteinemag.ro – comenzi@proteinemag.ro
+9. muscleline.ro – office@muscleline.ro
+10. suplimente-culturism.ro – contact@suplimente-culturism.ro (adresa e o imagine pe pagina lor de contact)
+11. megaproteine.ro – prin formularul de contact (confirmat pe site: „Mesajul a fost trimis”), cu răspuns cerut pe contact@.
+
+Verificat: toate 10 e-mailuri apar în Sent; niciun mesaj de eroare (mailer-daemon) la 01:00.
+Următorul pas: la cine răspunde, facem un catalog nou cu prețuri pentru revânzători (prețurile le decide Marius). Muscle Shop și Vitabolic scoase de Marius.

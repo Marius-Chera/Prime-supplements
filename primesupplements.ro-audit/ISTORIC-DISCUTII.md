@@ -767,3 +767,8 @@ Cererea proprietarului: un instrument gratuit pentru sportivii care au fost deja
 
 ## 28.11.2026 – „Vizibilitate Prime AI”
 Marius a trimis un brief complet pentru o aplicație GEO/AEO (Radar AI, audit tehnic, optimizarea produselor, motor de conținut, semnale externe, atribuire), în 4 faze, cu aprobarea lui după fiecare fază. Reguli: nimic publicat automat, temă doar pe copie, fără spam sau cloaking, chei în .env, permisiuni Shopify minime. Propunerea (fără cod) e în `seo/VIZIBILITATE-PRIME-AI-PROPUNERE-2026-11-28.md`. Se așteaptă OK-ul lui.
+
+## 28.11.2026 (seara) – Rescrierile de pe pozițiile 5–10 (aplicarea aprobării generale)
+- Coada din `seo/OPORTUNITATI-POZITII-8-20-2026-11-16.md` §A era deja terminată pe 16.11. S-au făcut cele 7 articole din tabelul de la punctul 1 al `CRESTERE-ORGANICA-2026-11-28.md`: 4 rescrise, Creapure retușat. Ceai diuretic și taurina au rămas neschimbate, fiind rescrise pe 16.11; ele se măsoară întâi.
+- Decis: a doua rescriere a unui articol se face abia după măsurătoarea de 4 săptămâni, nu mai devreme. Titlul articolului Creapure rămâne neschimbat, ca să nu concureze cu produsul (decizia din 16.11).
+- Măsurătorile se fac pe 26.12.2026 și pe 23.01.2027. Raportul: `seo/RESCRIERI-POZITII-5-10-2026-11-28.md`.

@@ -251,6 +251,20 @@ Verificate prin eutils (esummary + rezumat citit) pe 16.11.2026.
 | 16011981 | Spohr C și colab. No effect of taurine on platelet aggregation in men with a predisposition to type 2 diabetes mellitus. Platelets. 2005;16(5):301-5. | 10.1080/09537100400020575 | taurină: 20 bărbați, 1,5 g/zi 8 săpt.; taurina din sânge crescută, agregarea plachetară neschimbată (nu sportivi) |
 | 31112702 | Ehlers A și colab. Risk assessment of energy drinks with focus on cardiovascular parameters and energy drink consumption in Europe. Food Chem Toxicol. 2019;130:109-121. | 10.1016/j.fct.2019.05.028 | băuturi energizante: până la 200 mg cafeină fără modificări cardiovasculare relevante la tineri sănătoși; ~1 L asociat cu efecte adverse la unii; privește băutura/cafeina, nu taurina separat |
 
+## Adăugate pe 28.11.2026 (rescrierile de pe pozițiile 5–10: magneziu seara, scorțișoară Ceylon, câtă proteină)
+
+| PMID | Lucrare | DOI | Ce susține |
+|---|---|---|---|
+| 24092765 | Helms ER și colab. A systematic review of dietary protein during caloric restriction in resistance trained lean athletes: a case for higher intakes. Int J Sport Nutr Exerc Metab. 2014;24(2):127-38. | 10.1123/ijsnem.2013-0054 | proteină în deficit caloric, sportivi slabi: probabil 2,3–3,1 g/kg de masă fără grăsime, mai mult cu cât deficitul e mai mare (13 studii, loturi mici) |
+| 33865376 | Mah J, Pitre T. Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis. BMC Complement Med Ther. 2021;21(1):125. | 10.1186/s12906-021-03297-z | magneziu și somn: 3 RCT, 151 vârstnici, risc moderat–mare de erori, dovezi de calitate scăzută; autorii: insuficient pentru recomandări ferme. Fără mențiune UE pentru somn |
+| 35184264 | Arab A și colab. The Role of Magnesium in Sleep Health: a Systematic Review of Available Literature. Biol Trace Elem Res. 2023;201(1):121-128. | 10.1007/s12011-022-03162-1 | magneziu și somn: 9 studii, 7.582 de persoane; asociere în studiile observaționale, rezultate contradictorii în RCT |
+| 7815675 | Schuette SA, Lashner BA, Janghorbani M. Bioavailability of magnesium diglycinate vs magnesium oxide in patients with ileal resection. JPEN. 1994;18(5):430-5. | 10.1177/0148607194018005430 | bisglicinat vs oxid: 12 pacienți cu rezecție ileală; absorbție similară în grup (23,5% vs 22,8%), mai bună la cei 4 care absorbeau slab oxidul; mai bine tolerat |
+| 23627682 | Wang YH și colab. Cassia cinnamon as a source of coumarin in cinnamon-flavored food and food supplements in the United States. J Agric Food Chem. 2013;61(18):4470-6. | 10.1021/jf4005862 | scorțișoară: C. verum (Ceylon) doar urme de cumarină; cele trei specii de cassia, cantități mari; cumarină în toate probele din magazine |
+| 22761548 | Blahová J, Svobodová Z. Assessment of coumarin levels in ground cinnamon available in the Czech retail market. ScientificWorldJournal. 2012;2012:263851. | 10.1100/2012/263851 | 60 de probe de scorțișoară măcinată (12 mărci), medii de 2.650–7.017 mg/kg cumarină; proba de Ceylon din Sri Lanka fără cumarină |
+| 24148965 | Ranasinghe P și colab. Medicinal properties of „true” cinnamon (Cinnamomum zeylanicum): a systematic review. BMC Complement Altern Med. 2013;13:275. | 10.1186/1472-6882-13-275 | 70 de lucrări, aproape toate in vitro/animale; date pe oameni puține, trebuie RCT. NU se folosește pentru efecte (scorțișoara nu are mențiuni UE) |
+
+Folosite din bibliotecă: Dawson-Hughes 2015, Mulligan 2010, Schurgers 2007 (D3+K2); Morton 2018, Jäger 2017, Schoenfeld & Aragon 2018 (proteină); Abraham 2010 (cumarina, TDI 0,1 mg/kg). În plus: EFSA 2012, valorile de referință pentru proteine (doi:10.2903/j.efsa.2012.2557), și Reg. (CE) 1334/2008, anexa III (limitele de cumarină).
+
 ## De adăugat (verificate înainte de folosire)
 
 Teme încă fără surse în bibliotecă (după 13.11.2026): beta-alanină, citrulină, NAC, ashwagandha, ovăz (zinc, EAA și taurină au surse din 16.11). Prima rulare care scrie despre una dintre ele verifică 3–6 studii prin eutils și le trece aici (prin sesiunea de pe calculator, care are acces la repo).

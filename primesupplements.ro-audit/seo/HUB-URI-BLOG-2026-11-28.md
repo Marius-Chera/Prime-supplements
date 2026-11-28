@@ -35,3 +35,6 @@ Tema activă era tot „Despre noi ISO 22000” (`194498101623`), deci schimbăr
 - **Marius:** previzualizează și publică tema „Prime – Citește și + Pentru cine (28.11)”. Pe lângă blocul de produs, aduce acum și paginarea, rândul de ghiduri pe blog și filtrul de etichete.
 - **Opțional:** linkuri din colecții spre hub (de exemplu colecția Creatină → `/pages/ghid-creatina`). Cer o mică schimbare în șablonul de colecție sau în `seo_text`; nu le-am făcut azi.
 - **Sesiunile de blog:** articolele noi primesc din nou etichete `hub:` și `intent:`. Filtrul din temă le ascunde, dar ar fi bine ca rutina să nu le mai adauge sau să le adauge ca metafield, nu ca etichetă.
+
+## 4. Completare 29.11: colecții → hub
+Marius a publicat tema pe 29.11; am verificat live blocul de produs, rândul de ghiduri de pe blog și bara de etichete fără `hub:` / `intent:`. Linkurile din colecții spre hub-uri sunt făcute: câmpul `custom.ghid_hub` pe 15 colecții și un rând sub ghidurile colecției, în copia „Prime – ghid din colecții (29.11)” (`194500002167`). Așteaptă publicarea de către Marius.

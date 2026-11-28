@@ -47,13 +47,25 @@ La proteina din zer obișnuită, 8 produse au costat sub 6 lei per 25 g de prote
 
 **4. Izolatul costă mai mult.** Valoarea din mijloc la izolate a fost cu aproximativ 12 % mai mare decât la concentrate și amestecuri. Izolatul are mai multe proteine și mai puține grăsimi și carbohidrați la 100 g. Merită dacă ai nevoie de asta, nu în mod automat.
 
+## Unde ies în evidență produsele Prime: mai multă proteină în fiecare lingură
+
+> **Prime Whey: 77–81,5 g de proteine la 100 g**, în funcție de aromă (81,5 g la Bourbon Vanilla, conform tabelului nutrițional).
+> La celelalte 19 proteine din zer comparate, valoarea din mijloc a fost **74 g**. Doar 3 dintre ele au trecut de 80 g.
+>
+> **Pure Isolate: 87 g de proteine la 100 g.**
+> La celelalte 6 izolate comparate, valoarea din mijloc a fost **83 g**. Doar unul dintre ele a avut mai mult.
+
+**Ce înseamnă asta concret:** un tub Prime Whey de 2 kg are între 1.540 și 1.630 g de proteine, în funcție de aromă. Un tub de 2 kg cu 74 % proteine, valoarea din mijloc a comparației, are 1.480 g. Diferența e de 60–150 g de proteine în plus, adică până la 6 porții. Un tub Pure Isolate de 2 kg are 1.740 g de proteine, cu 80 g mai mult decât un izolat cu 83 %.
+
+**Pure Isolate are în plus complexul enzimatic Digezyme®**: 40,5 mg într-o porție de 27 g, trecut pe etichetă. Digezyme® e un amestec de enzime digestive.
+
 ## Unde se află produsele Prime Supplements
 
 | Produs | Preț (28.11.2026) | Proteine la 100 g | Lei per 25 g proteină | Mai ieftin decât |
 |---|---|---|---|---|
-| Prime Whey 2 kg | 390 lei | 81,5 g* | **5,98** | 28 din 36 de proteine din zer comparate |
-| Prime Whey 1 kg | 215 lei | 81,3 g* | 6,61 | 23 din 36 |
-| Pure Isolate 2 kg | 510 lei | 87,0 g | **7,33** | 9 din 12 izolate comparate |
+| Prime Whey 2 kg | 390 lei | **81,5 g*** | **5,98** | 28 din 36 de proteine din zer comparate |
+| Prime Whey 1 kg | 215 lei | **81,3 g*** | 6,61 | 23 din 36 |
+| Pure Isolate 2 kg (cu Digezyme®) | 510 lei | **87,0 g** | **7,33** | 9 din 12 izolate comparate |
 | Prime Whey Go, 15 plicuri × 30 g | 150 lei | 82 g | 10,16 | plicurile costă mai mult pe gram: plătești pentru porția gata făcută |
 
 \* Valoarea din tabelul nutrițional al unei arome (Bourbon Vanilla la 2 kg, Blueberry Vanilla la 1 kg). La celelalte arome, Prime Whey are 23–24 g de proteine într-o porție de 30 g, adică 77–80 g la 100 g.

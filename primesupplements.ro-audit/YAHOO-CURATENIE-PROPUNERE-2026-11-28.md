@@ -63,3 +63,34 @@ Filtrele se pot schimba oricând. Le scriu exact (expeditor + cuvinte din subiec
 
 ## Rezultatul așteptat
 Inbox-ul ar rămâne cu ~2–3 mailuri pe zi, doar de la oameni și parteneri. Restul ar fi sortat automat în foldere.
+
+---
+
+## 28.11 (seara) – FĂCUT: șterse mailurile necitite din 2023–2025
+Marius: „fă curățenie la tot ce ține din 2023, 2024, 2025 necitite, șterge absolut tot”. Am confirmat înainte cu el lista care includea Inspecția Muncii (04.09 și 12.12.2025), poprirea BT (26.09.2025), extrase BT, facturi Eurotax și Adelina. Răspunsul lui: „Șterge tot (573)”.
+- **573 de conversații necitite** (13 din 2023, 166 din 2024, 394 din 2025) au fost mutate în **Coșul de gunoi**, în 2 loturi (123 + 450). Contorul de necitite a scăzut de la 1.754 la 1.150.
+- Yahoo lucrează pe conversații: dacă o conversație necitită conținea și mesaje citite din aceeași perioadă, au plecat și ele. Mesajele din 2026 nu au fost atinse.
+- Se pot recupera din Coșul de gunoi până când Yahoo îl golește.
+
+## Mailurile CITITE din 2023–2025 (1.686) – ce e important și ce nu (propunere, nimic șters)
+
+**De păstrat** (contabilitate, legal, bani, sănătate, parteneri – documentele contabile se țin 5–10 ani):
+- contabilitatea și facturile: Eurotax (~130 de facturi), Adelina (~130, administrativ și contracte), contabilitate furnizori (~31), facturi furnizori (~15), Trans Sped (certificat digital, 16);
+- băncile și plățile: BT, Revolut, Wise, ING, Alpha, Monese, Netopia; utilitățile DIGI, E.ON, Electrica;
+- furnizorii și partenerii: Pro Nutrition, Urban Body, Romarg, agenții (WebsitExpo, Digital Strategy), Royal Stamp, colaboratori, notificări de produse;
+- conturile: Shopify, theMarketer (facturi), Google, Facebook;
+- **medicale** (Bioclinica ~66, ICUTR 13): personale, se păstrează (sau se mută într-un folder separat).
+
+**Propuse pentru ștergere (~300 de mailuri, fără nicio valoare acum):**
+| Ce | Câte |
+|---|---|
+| copii vechi de comenzi „My Store” / „My Store (Shopify)” (comenzile sunt în Shopify) | 34 |
+| testele noastre (Prime Supplements / Primesupplements.ro) | 51 |
+| curieri: „coletul e pe drum / livrat” (Sameday, Cargus) | 37 |
+| WeTransfer (coduri și linkuri expirate) | 22 |
+| zboruri vechi: Lufthansa / Austrian Flight Service, Airbnb (cereri de recenzie) | 33 |
+| reclame: Versace, Philipp Plein / Plein, Nike, Decathlon, BMW, TP-Link, Bogas, Vola, Netflix, ChatOn | ~50 |
+| sport și jocuri: Yahoo Fantasy, NBA, NBA 2K, Sportlive, Sport-Mag | ~33 |
+| conturi vechi: Coupon Affiliates (înlocuit de Prime Afiliați), WordPress.com, Zoom, Instagram, LinkedIn | ~25 |
+
+Conversațiile în care apar și Adelina sau un partener (de ex. „Cargus, Adelina”) **nu** intră la ștergere.

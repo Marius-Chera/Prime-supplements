@@ -5,10 +5,11 @@ Ideea 1 din `seo/VIZIBILITATE-AI-SITUATIE-SI-12-IDEI-2026-11-28.md`, aleasă de 
 Fișiere:
 - `date.csv`: datele brute, câte un rând pe produs și gramaj, cu sursa cifrei de proteine și linkul.
 - `clasament.csv`: calculul, sortat după lei per 25 g de proteină (separator `;`, se deschide direct în Excel).
+- `PREVIZUALIZARE-PAGINA.html`: cum ar arăta articolul (local, nepublicat), generat cu `node scripts/build-previzualizare.mjs`.
 - `scripts/`: colectarea (`get.sh`, `ex.js`, `prot.js`) și calculul (`node calc.mjs date.csv clasament.csv calc.json`). Studiul se poate reface în fiecare trimestru cu aceleași reguli.
 
 ## Metoda
-- **50 de produse** (gramaje) de pudră proteică din zer, de la **13 mărci**, vândute în **7 magazine** din România: Prime Supplements, Genius Nutrition, Pro Nutrition, Vitabolic și Myprotein pe site-ul propriu, plus GymBeam (marca proprie și Optimum Nutrition, PVL, Activlab, Amix) și Nutriland (Optimum Nutrition, Genius, Pro Nutrition, Myprotein, Weider, Ostrovit).
+- **50 de produse** (gramaje) de pudră proteică din zer, de la **12 mărci**, vândute în **7 magazine** din România: Prime Supplements, Genius Nutrition, Pro Nutrition, Vitabolic și Myprotein pe site-ul propriu, plus GymBeam (marca proprie și Optimum Nutrition, PVL, Activlab, Amix) și Nutriland (Optimum Nutrition, Genius, Pro Nutrition, Myprotein, Weider, Ostrovit).
 - **Prețul:** cel afișat pe 28.11.2026, prețul întreg. Unde exista o reducere temporară (preț tăiat), am trecut prețul întreg în calcul și prețul redus separat (coloana „reducere_temporara”).
 - **Proteina la 100 g:** din tabelul nutrițional publicat pe pagina produsului (prima aromă din tabel). Unde pagina dă doar „X g de proteine într-o porție de Y g”, am calculat X/Y. Unde dă un interval (24,7–26,4 g), am luat mijlocul. Fiecare rând are sursa în coloana „sursa_proteina”.
 - **Calcul:** proteina totală din cutie = gramaj × proteina la 100 g; **lei per 25 g de proteină** (aproximativ o porție) = preț / proteina totală × 25; lei per kg de proteină în `clasament.csv`.

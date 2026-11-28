@@ -280,6 +280,23 @@ Folosite din bibliotecă: Dawson-Hughes 2015, Mulligan 2010, Schurgers 2007 (D3+
 
 Verificate pe 28.11 cu esummary + efetch. Atenție: PMID-urile 33741747 și 28974018 NU sunt despre BCAA (verificate, respinse).
 
+## Adăugate pe 28.11.2026, lotul 2 al rescrierilor de pe pozițiile 5–10 (proteina, creatina)
+
+Verificate cu eutils (esummary + rezumat citit) pe 28.11.2026.
+
+| PMID | Lucrare | DOI | Ce susține |
+|---|---|---|---|
+| 24299050 | Schoenfeld BJ și colab. The effect of protein timing on muscle strength and hypertrophy: a meta-analysis. J Int Soc Sports Nutr. 2013;10(1):53. | 10.1186/1550-2783-10-53 | momentul proteinei: după ajustarea pentru totalul de proteine, momentul nu a contat; totalul a fost cel mai puternic predictor |
+| 28070459 | Schoenfeld BJ și colab. Pre- versus post-exercise protein intake has similar effects on muscular adaptations. PeerJ. 2017;5:e2825. | 10.7717/peerj.2825 | 25 g proteină imediat înainte vs imediat după antrenament, 10 săptămâni, 21 bărbați antrenați: rezultate similare |
+| 10956365 | Steenge GR și colab. Protein- and carbohydrate-induced augmentation of whole body creatine retention in humans. J Appl Physiol (1985). 2000;89(3):1165-71. | 10.1152/jappl.2000.89.3.1165 | creatină 4×5 g cu 50 g proteină + 47 g carbohidrați: insulina a crescut ca la 96 g carbohidrați, retenția creatinei +25% vs placebo |
+| 17277594 | Cribb PJ și colab. Effects of whey isolate, creatine, and resistance training on muscle hypertrophy. Med Sci Sports Exerc. 2007;39(2):298-307. | 10.1249/01.mss.0000247002.32589.ef | 11 săptămâni, creatină+carbohidrați / creatină+whey / whey / carbohidrați: primele trei grupuri au câștigat mai mult decât doar carbohidrați (nu dovedește superioritatea combinației) |
+| 12937471 | Powers ME și colab. Creatine Supplementation Increases Total Body Water Without Altering Fluid Distribution. J Athl Train. 2003;38(1):44-50. |  | 25 g/zi 7 zile, apoi 5 g/zi: cresc creatina din mușchi, greutatea și apa totală; raportul apă intra/extracelulară neschimbat |
+| 32916658 | Ribeiro AS și colab. Creatine Supplementation Does Not Influence the Ratio Between Intracellular Water and Skeletal Muscle Mass in Resistance-Trained Men. Int J Sport Nutr Exerc Metab. 2020;30(6):405-411. | 10.1123/ijsnem.2020-0080 | 8 săptămâni, 27 bărbați antrenați: apa intracelulară și masa musculară cresc mai mult cu creatină; raportul apă/mușchi neschimbat |
+| 26509366 | Deminice R și colab. Creatine Supplementation Increases Total Body Water in Soccer Players: a Deuterium Oxide Dilution Study. Int J Sports Med. 2016;37(2):149-53. | 10.1055/s-0035-1559690 | 0,3 g/kg/zi 7 zile, 13 fotbaliști tineri: apa totală +2,3 L, greutatea +1,0 kg vs placebo |
+| 14636103 | Kutz MR și colab. Creatine monohydrate supplementation on body weight and percent body fat. J Strength Cond Res. 2003;17(4):817-21. | 10.1519/1533-4287(2003)017<0817:cmsobw>2.0.co;2 | 4 săptămâni (30 g, apoi 15 g/zi), 17 bărbați activi: greutatea 90,4 → 92,1 kg, procentul de grăsime neschimbat, apa crescută |
+| 19295968 | Lopez RM și colab. Does creatine supplementation hinder exercise heat tolerance or hydration status? A systematic review with meta-analyses. J Athl Train. 2009;44(2):215-23. | 10.4085/1062-6050-44.2.215 | recenzie sistematică, 10 studii controlate: fără dovezi că la dozele recomandate creatina afectează termoreglarea sau echilibrul de lichide |
+| 18184753 | Dalbo VJ și colab. Putting to rest the myth of creatine supplementation leading to muscle cramps and dehydration. Br J Sports Med. 2008;42(7):567-73. | 10.1136/bjsm.2007.042473 | recenzie: ideea de „crampe și deshidratare” vine din presă și relatări; studiile publicate nu au confirmat-o |
+
 ## De adăugat (verificate înainte de folosire)
 
 Teme încă fără surse în bibliotecă (după 13.11.2026): beta-alanină, citrulină, NAC, ashwagandha, ovăz (zinc, EAA și taurină au surse din 16.11). Prima rulare care scrie despre una dintre ele verifică 3–6 studii prin eutils și le trece aici (prin sesiunea de pe calculator, care are acces la repo).

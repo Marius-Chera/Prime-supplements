@@ -123,3 +123,59 @@ Cele trei despre creatină (când se ia, cum se ia, retenția de apă) au CTR fo
 ## Notate pentru după măsurătoarea din 26.12
 - **Ceai diuretic:** sesiunea lotului 4 a propus un H2 pentru căutarea „cele mai bune pastile pentru eliminarea apei” (161 de afișări, poziția 35,6), cu mesajul „diureticele sunt medicamente, doar cu medicul”. Îl adăugăm după 26.12, ca să nu stricăm măsurătoarea rescrierii din 16.11.
 - **Creatina:** comasarea `ce-este-creatina` / `la-ce-ajuta-creatina-mentiunea-autorizata` / `creatina-sau-creatinina-diferenta` nu e făcută de nicio sesiune. Se verifică împreună cu cele 3 articole de creatină din tabelul de mai sus.
+
+---
+
+# Lotul 2 (28.11.2026, noaptea)
+
+Marius a zis „Da, pornește” pentru lotul următor, cu aceeași aprobare generală și aceleași reguli. Sursele sunt în `blog-automation/rescrieri-pozitii-5-10-lot2-2026-11-28/` (`BRIEF.md`, `build-*.mjs`, `.html`, `.meta.json`, `sync-titluri.mjs`, `fix-card-la-ce-ajuta.mjs`). Backup-ul înainte de scriere e în `backups/blog-pozitii-5-10-lot2-2026-11-28/`.
+
+Textele le-au scris agenți după un brief comun. Eu le-am verificat și am corectat trei lucruri:
+- am scos mențiunea „proteinele contribuie la menținerea unor oase normale”, pentru că formularea exactă din versiunea română a Reg. 432/2012 nu s-a putut confirma;
+- am scos din tabelul de creatină coloana de 0,1 g/kg, pentru că dădea doze peste etichetă (la 100 kg rămâne maximul de pe etichetă, 30 g);
+- am verificat cifra de 2.200 mg de creatină din Nitrox No-Stim în descrierea produsului din Admin.
+
+Toate cele 8 articole au 100 SEO / 100 AI.
+
+## Analiza de canibalizare la creatină (Search Console, 28 de zile)
+| Pagina | Afișări | Poziție | Intenția reală | Decizie |
+|---|---|---|---|---|
+| `cand-se-ia-creatina-inainte-sau-dupa-antrenament` | 1.406 | 6,8 | momentul („înainte sau după”, 8–12; „dimineața sau seara”, 3,3) | retuș: titlu SEO, primul paragraf, H2 „dimineața sau seara” |
+| `cum-se-ia-creatina` | 1.109 | 7,2 | doza („câte grame pe kg”, 6,9; „câte grame pe zi”, 32) | rescris pe doză; momentul doar cu link |
+| `creatina-si-retentia-de-apa` | 1.292 | 6,4 | „creatina reține apă în corp” (7,1) | rescris |
+| `ce-este-creatina` | 635 | **32,6** | „ce este / la ce ajută / beneficii” (35–50) | comasat (vezi mai jos) |
+| `la-ce-ajuta-creatina-mentiunea-autorizata` | 34 | 7,4 | aceeași intenție | **301 → `ce-este-creatina`** |
+| `creatina-sau-creatinina-diferenta` | – | 3–4,5 | „creatina vs creatinină” | rămâne separat, e deja în top 5 |
+
+**Comasarea:** sesiunea lotului 4 apucase să publice o versiune nouă a `ce-este-creatina` (21:06 UTC), cu scorul 100/100. Are H2-ul „La ce ajută creatina: beneficiile autorizate în UE” și întrebările frecvente „La ce ajută creatina?” și „Care sunt beneficiile creatinei?”. Am păstrat versiunea ei și n-am mai rescris-o a doua oară.
+
+Am făcut apoi redirectul 301 `/blogs/news/la-ce-ajuta-creatina-mentiunea-autorizata` → `/blogs/news/ce-este-creatina` (UrlRedirect 1760605700471). Articolul vechi e ascuns (nepublicat, nu șters), iar backup-ul lui e în același folder. Verificat cu curl: **301 → ce-este-creatina**. Cardul spre articolul vechi din `cand-se-ia-creatina-…` trimite acum direct la `ce-este-creatina`.
+
+## Referința (29.10–25.11.2026) și ce s-a schimbat
+| Articol | Afișări | Poziție | Clicuri | Ce s-a făcut |
+|---|---|---|---|---|
+| `epa-dha-explicate-cat-omega-3-trebuie-zi` | 1.937 | 6,4 | 51 | retuș; H2 nou „Câte capsule de Omega-3 pe zi” (căutarea era pe 33) |
+| `leucina-aminoacidul-cheie-muschi` | 1.870 | 7,0 | 29 | retuș; titlul SEO scos de la „\| Prime” (regula de marcă); întrebare frecventă nouă „L-leucină / formula” |
+| `cand-se-ia-proteina` | 1.392 | 5,8 | 14 | rescris complet (era fără FAQ și fără surse) |
+| `vitamina-c-fierul-iei-impreuna` | 1.373 | 6,9 | 10 | retuș; titlul începe cu căutarea „fierul se ia cu vitamina C”; întrebare frecventă nouă despre pastila de fier (doar cu medicul) |
+| `creatina-si-proteina-impreuna` | 1.228 | 5,0 | 29 | rescris complet; tabel „proteina vs creatina” |
+| `cand-se-ia-creatina-inainte-sau-dupa-antrenament` | 1.406 | 6,8 | 4 | retuș (vezi analiza) |
+| `cum-se-ia-creatina` | 1.109 | 7,2 | 2 | rescris complet, pe doză |
+| `creatina-si-retentia-de-apa` | 1.292 | 6,4 | 9 | rescris complet; 6 surse PubMed, fără promisiuni despre „eliminarea apei” |
+
+Titlurile, înainte → după (titlul articolului | titlul SEO):
+- `cand-se-ia-creatina-inainte-sau-dupa-antrenament`: „Când se ia creatina: înainte sau după antrenament?” → „Când se ia creatina: înainte sau după antrenament?” | „Când se ia creatina: înainte sau după antrenament?” → „Creatina înainte sau după antrenament? Dimineața sau seara”
+- `cand-se-ia-proteina`: „Când se ia proteina: înainte sau după antrenament?” → „Când se ia proteina: înainte sau după antrenament? Ce contează” | „Când se ia proteina: înainte sau după antrenament?” → „Proteina înainte sau după antrenament? Când se ia proteina”
+- `creatina-si-proteina-impreuna`: „Creatină și proteină împreună: cum le combini corect” → „Creatina și proteina în același timp: se pot amesteca?” | „Creatină și proteină împreună: cum le combini corect” → „Creatina și proteina în același timp: cum le iei”
+- `creatina-si-retentia-de-apa`: „Creatina și retenția de apă: cum te hidratezi corect” → „Creatina reține apă în corp? Cât, unde și dacă te deshidratează” | „Creatina și retenția de apă: cum te hidratezi corect” → „Creatina reține apă? Cât, unde și dacă deshidratează”
+- `cum-se-ia-creatina`: „Cum se ia creatina: doza de pe etichetă” → „Câte grame de creatină pe zi și pe kg: cum se ia creatina” | „Cum se ia creatina: doza pe zi și momentul optim” → „Câte grame de creatină pe zi și pe kg: tabel și mod de luat”
+- `epa-dha-explicate-cat-omega-3-trebuie-zi`: „EPA și DHA explicate: cât Omega-3 îți trebuie pe zi” → „EPA și DHA pe zi: cât Omega-3 îți trebuie și câte capsule iei” | „EPA și DHA: cât Omega-3 îți trebuie pe zi” → „EPA și DHA pe zi: 250 mg și câte capsule de Omega-3 iei”
+- `leucina-aminoacidul-cheie-muschi`: „Leucina: ce este, unde se găsește și cum o iei” → „Leucina: ce este, în ce alimente se găsește și cum o iei” | „Leucina: ce este, în ce alimente se găsește | Prime” → „Leucina: ce este și în ce alimente se găsește (tabel)”
+- `vitamina-c-fierul-iei-impreuna`: „Vitamina C și fierul: de ce le iei împreună” → „Fierul se ia cu vitamina C? Da, în aceeași masă: de ce și cum” | „Vitamina C și fierul: cum le combini la masă” → „Fierul se ia cu vitamina C? Cum le combini la masă”
+
+Măsurăm la fel ca la lotul 1: pe 26.12.2026 și pe 23.01.2027.
+
+## De verificat de Marius (nu e blocant)
+- Imaginea principală de la `creatina-si-retentia-de-apa` are un text alternativ vechi, fără legătură cu articolul („În sfârșit: O metodă de hidratare…”). Nu l-am schimbat, pentru că imaginile nu s-au atins.
+- La `epa-dha-…`, „Articole Similare” are doar 2 carduri, iar unul dintre ele duce la o colecție. Așa era și înainte.
+- Articolele din lotul 2 n-au primit linkuri interne noi dinspre alte articole, pentru că se leagă deja între ele: creatina ↔ creatina, proteina ↔ proteina.

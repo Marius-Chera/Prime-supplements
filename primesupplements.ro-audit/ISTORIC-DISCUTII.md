@@ -783,3 +783,8 @@ Marius a trimis un brief complet pentru o aplicație GEO/AEO (Radar AI, audit te
 - Marius a ales ideea 1 din lista de vizibilitate AI. Datele sunt gata: `seo/studiu-pret-proteina-2026/` (50 de produse, 12 mărci, 7 magazine).
 - **Decizie (Marius: „Da, articol pe blog”):** studiul se publică ca **articol pe blog**, nu ca pagină, cu numele tuturor concurenților (Marius: „pai si nu are nimic daca apar si numele altor firme?”; i s-au explicat condițiile publicității comparative).
 - Condiții: după 1.12; prețurile se refac în ziua publicării; fără logouri sau poze ale concurenților; avocatul citește textul înainte; actualizare trimestrială pe aceeași adresă (`/blogs/news/pretul-real-al-proteinei-romania-2026`). Structura: `PROPUNERE-PAGINA.md`, previzualizarea: `PREVIZUALIZARE-PAGINA.html`.
+- 28.11 (noaptea): Marius a aprobat lotul 2 al rescrierilor („Da, pornește”). La creatină s-a decis așa:
+  - `la-ce-ajuta-creatina-mentiunea-autorizata` → 301 spre `ce-este-creatina`;
+  - `creatina-sau-creatinina-diferenta` rămâne separat (e în top 5);
+  - `cum-se-ia-creatina` acoperă doza, iar `cand-se-ia-creatina-…` momentul, cu linkuri între ele.
+  - Regulă aplicată: tabelele de doză nu trec de maximul de pe etichetă.

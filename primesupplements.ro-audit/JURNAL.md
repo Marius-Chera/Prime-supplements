@@ -2733,3 +2733,19 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
 - 28.11 (noaptea), **Pasul 14: 11 pagini-hub „Ghid complet: …” LIVE și paginarea blogului** (Marius: „Da, pornește”; raport: `seo/HUB-URI-BLOG-2026-11-28.md`). Pagini noi: `/pages/ghid-creatina`, `ghid-proteine`, `ghid-aminoacizi`, `ghid-vitamine-si-minerale`, `ghid-pre-workout`, `ghid-arzatoare-de-grasimi`, `ghid-crema-de-orez`, `ghid-sanatate`, `ghid-gainer`, `ghid-alimente`, `ghid-batoane-proteice`. Fiecare are introducere, toate articolele publicate ale temei, produsele temei și colecția, plus titlu și meta SEO (verificat: 200, 1 H1, 341–610 cuvinte). Corpul articolelor nu e atins.
   - În aceeași copie de temă `194499117431`: blogul are 13 articole pe pagină (în loc de 7) și un rând „Ghiduri complete” cu cele 11 hub-uri; bara de filtre ascunde etichetele interne `hub:` / `intent:` (au reapărut ~80 pe blogul live, aduse de articolele noi); „Citește și” sare peste articolele depublicate.
   - `la-ce-ajuta-creatina-mentiunea-autorizata` a fost depublicat la 21:10 de o sesiune de blog; l-am scos din hub-ul de creatină și din „Citește și” la Ready To Go (acum `cum-se-ia-creatina`).
+- 28.11 (noaptea): **Rescrierile de pe pozițiile 5–10, lotul 2: 8 articole publicate și un redirect 301** (Marius: „Da, pornește”, aceeași aprobare generală). Toate sunt la 100 SEO / 100 AI și verificate live: răspuns 200, titlul nou, FAQPage, text identic cu fișierul, `publishedAt` neschimbat. Detaliile, cu referința pentru măsurarea din 26.12, sunt în `seo/RESCRIERI-POZITII-5-10-2026-11-28.md`, secțiunea „Lotul 2”. Sursele sunt în `blog-automation/rescrieri-pozitii-5-10-lot2-2026-11-28/`, iar backup-ul în `backups/blog-pozitii-5-10-lot2-2026-11-28/`.
+  - **Rescrise complet:**
+    - `cand-se-ia-proteina`;
+    - `creatina-si-proteina-impreuna`;
+    - `cum-se-ia-creatina` (acum pe doză: „câte grame pe zi / pe kg”, cu tabelul limitat la maximul de pe etichetă);
+    - `creatina-si-retentia-de-apa`.
+  - **Retușate** (titlu SEO, meta, primul paragraf, plus un H2 sau o întrebare frecventă nouă):
+    - `epa-dha-…` (H2 nou „Câte capsule de Omega-3 pe zi”);
+    - `leucina-…` (titlul SEO nu mai folosește „| Prime”);
+    - `vitamina-c-fierul-…`;
+    - `cand-se-ia-creatina-…` (H2 nou „dimineața sau seara”).
+  - **Canibalizarea la creatină:** `la-ce-ajuta-creatina-mentiunea-autorizata` are acum **redirect 301 → `ce-este-creatina`** (articolul vechi e ascuns, nu șters; redirectul e verificat cu curl). `ce-este-creatina` rămâne versiunea publicată de sesiunea lotului 4 (100/100). `creatina-sau-creatinina-diferenta` rămâne separat: e deja pe pozițiile 3–4.
+  - **Corecturi la verificare:**
+    - am scos mențiunea „proteinele… oase normale”, pentru că formularea RO exactă nu s-a putut confirma;
+    - am scos coloana de 0,1 g/kg din tabelul creatinei, pentru că dădea doze peste etichetă.
+  - **Surse:** 10 surse PubMed noi, trecute în `blog-automation/SURSE-PUBMED.md`.

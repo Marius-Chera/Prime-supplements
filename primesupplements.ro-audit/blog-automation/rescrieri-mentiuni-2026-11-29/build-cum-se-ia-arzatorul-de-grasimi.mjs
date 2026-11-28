@@ -135,8 +135,8 @@ const SOURCES = [
 ];
 
 const RELATED = [
-  { handle: 'thermo-core-ghid', title: 'Thermo Core: ghid de ingrediente, dozaj și administrare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-acetyl-l-carnitine-thermo-core-120-caps-sleep-1786638768364.png?v=1786725012', summary: 'Ce conține o porție de 3 capsule Thermo Core, ingredient cu ingredient, după etichetă.' },
-  { handle: 'arzatoare-de-grasimi-efecte-secundare', title: 'Suplimente cu cafeină și sinefrină: efecte secundare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-l-carnitine-fat-burning-booster-meal-replacement-1778478141240.png?v=1778564411', summary: 'Ce reacții pot apărea la cafeină și sinefrină și când oprești produsul.' },
+  { handle: 'thermo-core-ghid', title: 'Thermo Core: ce conține și cum citești eticheta', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-thermo-core-eticheta-16x9.jpg?v=1795907015', summary: 'Ce conține o porție de 3 capsule Thermo Core, ingredient cu ingredient, după etichetă.' },
+  { handle: 'arzatoare-de-grasimi-efecte-secundare', title: 'Suplimente cu cafeină și sinefrină: efecte secundare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-pre-workout-cafeina-produse-sala-16x9.jpg?v=1795907015', summary: 'Ce reacții pot apărea la cafeină și sinefrină și când oprești produsul.' },
 ];
 
 build(dir, META, SHORT, BODY, SOURCES, RELATED, ['termogen', 'metabolism', 'grăsim', 'greutat', 'energie', 'somn', 'performan', 'refacere']);

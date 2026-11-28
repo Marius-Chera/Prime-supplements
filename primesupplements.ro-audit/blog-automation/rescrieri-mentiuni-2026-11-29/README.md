@@ -60,3 +60,18 @@ Am ales întâi articolele spre care duc redirecturile din 29.11 (efecte secunda
 - Ashwagandha: Shopify spune „cu sau fără alimente”, iar articolul urmează Shopify.
 
 Rămân de rescris 7 articole: intra-workout-dozaj-optim-carbohidrati-combatere-stres (handle nou + redirect), cum-combini-aminoacizii-esentiali, vitamine-b12-90-zile-vitamina-d3-k2, ovaz-instant-secrete-nutritie-crema-ovaz-energie (handle cu „energie”), alpinia-galanga-beneficii, fibre-dieta-antiinflamatoare, oboseala-post-antrenament-batoane-proteice.
+
+## 29.11: încă 4 poze înlocuite (Marius: „Da, înlocuiește-le”)
+| Articol | Poza nouă | Sursa |
+|---|---|---|
+| arzatoare-de-grasimi-efecte-secundare | `blog-pre-workout-cafeina-produse-sala-16x9.jpg` | `sedinta-foto-produse-nitrox-3d-nitrox-no-stim-glycerol-shaker.jpg` (ședință reală, doar produse), decupată |
+| thermo-core-ghid | `blog-thermo-core-eticheta-16x9.jpg` | poza de produs Thermo Core, decupată deasupra rândurilor „FAT BURNER / Energy / Appetite control / Fat metabolism” |
+| magneziu-bisglicinat-rezultate-30-de-zile | `blog-magneziu-bisglicinat-bucatarie-16x9.jpg` | `prime-magneziu-bisglicinat-80-capsule-bucatarie-1.jpg`, întreagă, pe fundal estompat |
+| ashwagandha-ksm-66-beneficii | `blog-ashwagandha-ksm-66-bucatarie-16x9.jpg` | `prime-ashwagandha-ksm-66-80-capsule-bucatarie-1.jpg`, întreagă, pe fundal estompat |
+
+Neutilizat: `sedinta-foto-sala-nitrox-3d-2.jpg` (sportivul tatuat de la Evo Gym, neidentificat; regula din 26.11) și cadrele Thermo Core + Water Out (împreună sugerează un „pachet de slăbit”). Cardurile „Articole similare” scrise în corpul a 3 articole (`arzatoare-…`, `cum-se-ia-…`, `thermo-core-ghid`) aveau încă pozele vechi și titlul vechi al ghidului; le-am corectat și republicat. Pozele vechi, pentru revenire: `articles/blog-l-carnitine-fat-burning-booster-meal-replacement-1778478141240.png`, `articles/blog-acetyl-l-carnitine-thermo-core-120-caps-sleep-1786638768364.png`, `articles/blog-magneziu-bisglicinat-80-caps-natural-vs-synthetic-supplemen-1778477618508.png`, `articles/blog-omega-3-beneficii-ashwagandha-ksm-66-age-specific-1781343075339.png`.
+
+### Problemă găsită pe ETICHETELE REALE (decizia lui Marius)
+- **Thermo Core:** pe flacon scrie „FAT BURNER · Energy · Appetite control · Fat metabolism”. Sunt promisiuni de efect fără mențiune autorizată în Reg. 432/2012 (slăbire, apetit, metabolismul grăsimilor), tipărite pe ambalaj și vizibile în toate pozele de produs de pe site.
+- **Ashwagandha KSM-66:** pe flacon scrie „Promovează calitatea somnului · Sprijină sănătatea cognitivă”. Ashwagandha nu are mențiuni autorizate.
+- De discutat la următorul tiraj de etichete, cu producătorul (aceeași discuție ca la eticheta creatinei, în SYSTEM.md).

@@ -137,7 +137,7 @@ const SOURCES = [
 
 const RELATED = [
   { handle: 'cum-se-ia-arzatorul-de-grasimi', title: 'Supliment cu cafeină și sinefrină: doză, moment și durată', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-thermo-core-sedinta-foto-sala-16x9.jpg?v=1795905166', summary: 'Câte capsule iei, la ce oră, cât timp și când faci pauză.' },
-  { handle: 'arzatoare-de-grasimi-efecte-secundare', title: 'Suplimente cu cafeină și sinefrină: efecte secundare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-l-carnitine-fat-burning-booster-meal-replacement-1778478141240.png?v=1778564411', summary: 'Ce reacții pot apărea la cafeină și sinefrină și când oprești produsul.' },
+  { handle: 'arzatoare-de-grasimi-efecte-secundare', title: 'Suplimente cu cafeină și sinefrină: efecte secundare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-pre-workout-cafeina-produse-sala-16x9.jpg?v=1795907015', summary: 'Ce reacții pot apărea la cafeină și sinefrină și când oprești produsul.' },
   { handle: 'cromul-glicemia-spune-mentiunea-aprobata-ue', title: 'Crom și glicemie: ce spune mențiunea aprobată în UE', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-cromul-glicemia-spune-mentiunea-aprobata-ue-din-sedinta-foto-sala-produse-potassium-complex-l-carnitina-1.jpg?v=1794373523', summary: 'Ce înseamnă mențiunea autorizată pentru crom și ce nu promite.' },
 ];
 

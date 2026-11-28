@@ -147,7 +147,7 @@ const SOURCES = [
 
 const RELATED = [
   { handle: 'cum-se-ia-arzatorul-de-grasimi', title: 'Supliment cu cafeină și sinefrină: doză, moment și durată', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-thermo-core-sedinta-foto-sala-16x9.jpg?v=1795905166', summary: 'Câte capsule iei, la ce oră, cât timp și când faci pauză, după eticheta Thermo Core.' },
-  { handle: 'thermo-core-ghid', title: 'Thermo Core: ghid de ingrediente, dozaj și administrare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-acetyl-l-carnitine-thermo-core-120-caps-sleep-1786638768364.png?v=1786725012', summary: 'Ce conține o porție de 3 capsule Thermo Core, ingredient cu ingredient, după etichetă.' },
+  { handle: 'thermo-core-ghid', title: 'Thermo Core: ce conține și cum citești eticheta', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-thermo-core-eticheta-16x9.jpg?v=1795907015', summary: 'Ce conține o porție de 3 capsule Thermo Core, ingredient cu ingredient, după etichetă.' },
 ];
 
 build(dir, META, SHORT, BODY, SOURCES, RELATED, ['termogen', 'metabolism', 'grăsim', 'greutat', 'energie', 'performan', 'refacere', 'arzător', 'slab']);

@@ -1,0 +1,5 @@
+Add-Type -AssemblyName System.Drawing
+function Save-Jpg($bmp,$path){ $enc=[System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders()|?{$_.MimeType -eq 'image/jpeg'}; $p=New-Object System.Drawing.Imaging.EncoderParameters 1; $p.Param[0]=New-Object System.Drawing.Imaging.EncoderParameter([System.Drawing.Imaging.Encoder]::Quality,[long]86); $bmp.Save($path,$enc,$p) }
+function Crop($src,$dst,$x,$y,$w,$h,$outW){ $i=[System.Drawing.Image]::FromFile($src); $outH=[int]($outW*9/16); $b=New-Object System.Drawing.Bitmap($outW,$outH); $g=[System.Drawing.Graphics]::FromImage($b); $g.InterpolationMode='HighQualityBicubic'; $r1=New-Object System.Drawing.Rectangle(0,0,$outW,$outH); $r2=New-Object System.Drawing.Rectangle($x,$y,$w,$h); $g.DrawImage($i,$r1,$r2,[System.Drawing.GraphicsUnit]::Pixel); Save-Jpg $b $dst; $g.Dispose();$b.Dispose();$i.Dispose() }
+$d=(Get-Location).Path
+Crop (Join-Path $d 'full-produse-nitrox.jpg') (Join-Path $d 'blog-pre-workout-cafeina-produse-sala-16x9.jpg') 0 170 2000 1125 1600

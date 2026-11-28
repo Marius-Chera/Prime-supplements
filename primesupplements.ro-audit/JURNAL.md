@@ -2632,3 +2632,7 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
 
 ## 2026-11-28 – Pinterest: prima verificare a rezultatelor
 - 36 de pinuri publicate, 79 programate, 0 urmăritori; statisticile Pinterest nu au încă date (cont nou); în Shopify 0 sesiuni din Pinterest între 20 și 28.11. Încă prea devreme; următoarea verificare ~15.12. Detalii: `social/pinterest/PINTEREST-2026-11-24.md` (secțiunea „Verificare 28.11”).
+
+## 2026-11-28 – Yahoo: răspunsuri Urban Body (certificate) și Headmade (etichete shot)
+- **Urban Body (Beatrice Pristavu, director fabrică) a răspuns la cererea de certificate din 25.11.** Rezumat: `furnizori/RASPUNS-CERTIFICATE-URBANBODY-2026-11-28.md`. COA magneziu bisglicinat citit: raport IBA București nr. 4361/03.09.2026, laborator acreditat RENAR (LI 1210), lot 0707, microbiologie conformă (toate < 10 ufc/g, Salmonella nedetectat) – captură în `furnizori/`. Nu au HALAL/TÜV/alte audituri; CoA D3+K2 nu există încă. PDF-ul „Certificate fabrica” (14 MB, „valabile până în 2027”) blochează previzualizarea Yahoo → necitit, se descarcă doar cu OK-ul lui Marius.
+- **Headmade (Raluca): 3 mesaje fără răspuns (23.11 seara, 24.11, 27.11).** Rezumat + răspunsuri tehnice (x-height 0,9 mm la 30 cm², elementele obligatorii pe shot, EAN-13 minim 80% = 29,8 mm, variante EAN-8 / EAN doar pe cutie, căsuța lot/dată de la Perfect Care): `brand/HEADMADE-RALUCA-RASPUNSURI-23-27-11-2026.md`; poza de referință Fiterman în `brand/`. Nimic trimis.

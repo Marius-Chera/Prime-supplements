@@ -2654,3 +2654,17 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
 - 28.11 (Marius: „fixează să fie totul maxim pentru Pinterest”): panourile Pinterest redenumite și rescrise după căutările reale în română (rețete sănătoase, mic dejun sănătos, masă musculară, suplimente alimentare, haine de sală); cuvintele-cheie ale celor 217 pinuri din coadă refăcute (`social/pinterest/optimizeaza-cuvinte.mjs`); 19 pinuri urcate pe locurile libere (29.11–02.12); alt text pe 32 de pinuri; 3 pinuri venite din Instagram legate de site; sarcina de luni face de acum și întreținerea; reverificare programată pe 15.12 (`pinterest-verificare-15-12`). Rich Pins verificate: active. Detalii: `social/pinterest/PINTEREST-2026-11-24.md` („Optimizare 28.11”).
 - 28.11: pinul Pinterest „Late Black Friday” (venit din Instagram, oferta încheiată) șters cu „da” de la Marius.
 - 28.11 (seara): **certificatele Urban Body descărcate și citite** (Marius: „Da, descarcă-l”; PDF pe `OneDrive\Desktop`, copii în `furnizori/urbanbody/`). Trei certificate SRAC CERT (acreditat RENAR): **FSSC 22000 nr. 136** (COID ROU-1-5640-045320, suplimente solide și lichide, valabil până la 03.07.2027), **ISO 9001:2015 nr. 13009** (până la 08.07.2027) și ISO 22716 nr. 15 (doar cosmetice, nu ne folosește). Formularea propusă pentru site, fără numele fabricii, e în `furnizori/RASPUNS-CERTIFICATE-URBANBODY-2026-11-28.md`. Înainte de publicare: verificare FSSC pe fssc.com (pe copie se vede doar vizarea 07-2025). Nimic publicat pe site.
+- 28.11 (seara), **corecturile mici de SEO, făcute înainte de 1.12** (Marius: „Fă-le acum”). Marius a publicat tema cu FAQ (`194497053047`); FAQPage e verificat live.
+  - **Direct pe site (Admin API):**
+    - 6 produse MNX au primit titlu și meta proprii, înainte goale (Shopify folosea primele 320 de caractere din descriere, identice între culori): hanorac Original negru/roșu, Hammer 3.0 light negru/alb, Hammer 2.0 negru/alb.
+    - Meta „Termeni și condiții”: 171 → 167 de caractere („societății” → „firmei”).
+    - Titluri SEO: autor (71 → 65, „Marius Chera: antrenor culturism, lector FRCF | Prime Supplements”), pentru-asistenti-ai (71 → 51, fără marca dublată), budinca proteică (70, tăiat → „Budincă proteică din cremă de orez cu ciocolată”).
+    - Toate au fost verificate live.
+    - Valorile vechi: termeni „…datele societății Prime Sport Supplements SRL.”; autor „Marius Chera – antrenor de culturism și lector FRCF | Prime Supplements”; AI „Prime Supplements pe scurt: firmă, produse, livrare | Prime Supplements”; budinca fără title_tag; MNX fără SEO.
+  - **Copie de temă „Prime – H1 + alt (28.11)” (`194498068855`)**, făcută din tema activă (detalii în `theme-fixes/h1-alt-meta-2026-11-28/README.md`):
+    - H1 vizibil pe homepage și contact; logo-ul cu alt;
+    - alt la cardurile „Merge perfect cu”;
+    - meta pe homepage de 168 de caractere.
+    - Previzualizare: un H1 pe fiecare pagină testată, 0 imagini fără alt, aspect identic (font, mărime, poziție).
+    - **Așteaptă publicarea de către Marius.**
+  - Rămas: BreadcrumbList pe `/blogs/news` (0,03 puncte). Textele de produs (FAQ, ghid, administrare) și recenziile rămân în planul de la 1.12.

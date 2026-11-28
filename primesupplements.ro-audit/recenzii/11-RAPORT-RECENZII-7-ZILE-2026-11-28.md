@@ -41,3 +41,23 @@ Marius nu știa cine e. În Shopify există o clientă cu același prenume și a
 
 **Citrus Bergamot, 5★ (răspuns de delimitare):**
 > Mulțumim mult pentru feedback și că ești alături de noi de atâta timp! Precizăm doar că suplimentele alimentare nu sunt medicamente și nu înlocuiesc tratamentul; pentru valorile colesterolului, recomandăm discuția cu medicul. Ne bucurăm că Citrus Bergamot a devenit parte din rutina ta! Echipa Prime Supplements
+
+## Alte recenzii Judge.me care merită răspuns (verificat 28.11, toate cele 493)
+Distribuție: 464 × 5★, 13 × 4★, 7 × 3★, 3 × 2★, 6 × 1★. Doar 9 recenzii au răspuns. Pe lista de mai jos sunt recenziile fără răspuns, de pe pagini de produs, din ultimele ~16 luni, care au o plângere sau o întrebare. Nu am trecut aici: recenziile de 3–4★ fără text („Bun”, „Este OK”) și recenziile de magazin din 2023.
+
+| # | Data | ★ | Produs | Ce spune |
+|---|---|---|---|---|
+| 1 | 20.11.2026 | 2 | Cremă de orez tort de ciocolată | „Nu este foarte bună aroma” |
+| 2 | 15.11.2026 | 3 | Creatină Creapure (lăsată greșit aici) | ciocolată albă cu zmeură nu merge cu ovăzul; ON/Biotech mai bune la gust |
+| 3 | 11.10.2026 | 5 | Cremă de orez | „Păcat că stocul e mereu epuizat” |
+| 4 | 12.10.2026 | 4 | Prime Whey 2 kg | în whey drip are un gust ușor grețos |
+| 5 | 24.09.2026 | 3 | Cremă de orez caramel sărat | arome „spălăcite” față de altele |
+| 6 | 01.08.2026 | 4 | Prime Whey 2 kg | nu se mixează foarte bine |
+| 7 | 30.05.2026 | 4 | Tricou MNX Extra HC 2.0 alb | „puțin cam subțire” |
+| 8 | 04.03.2026 | 5 | Vitamina D3 + K2 | o problemă la comandă, rezolvată „cu bun-simț” |
+| 9 | 19.11.2025 | 4 | Prime Whey 2 kg | prețul (270 de lei „redus” de la 330) |
+| 10 | 13.09.2025 | 1 | Baton proteic căpșuni | n-a primit batoanele promise după reclamație |
+| 11 | 08.08.2025 | 1 | Shaker Prime cu compartimente | vopseaua se ia, sistemul de amestecare e fragil |
+| 12 | 14.07.2025 | 1 | Prime Whey 2 kg | balonare, disconfort |
+
+Răspunsurile propuse sunt în chat (28.11). Le postează Marius sau extensia, doar după „da”.

@@ -2668,3 +2668,4 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
     - Previzualizare: un H1 pe fiecare pagină testată, 0 imagini fără alt, aspect identic (font, mărime, poziție).
     - **Așteaptă publicarea de către Marius.**
   - Rămas: BreadcrumbList pe `/blogs/news` (0,03 puncte). Textele de produs (FAQ, ghid, administrare) și recenziile rămân în planul de la 1.12.
+- 28.11 (seara): **Marius a publicat tema „Prime – H1 + alt (28.11)” (`194498068855`)**. Verificat live: homepage-ul are un singur H1 („Hardcore sports nutrition”), 0 din 121 de imagini fără alt și meta de 168 de caractere; contact are H1 „Ai întrebări?”; Omega-3 are 0 din 28 de imagini fără alt; FAQPage e prezent pe articole.

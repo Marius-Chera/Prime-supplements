@@ -23,3 +23,14 @@ Imaginea principală e o imagine AI veche, făcută de BlogGenAuto, și nu se po
 Alte observații: descrierea produsului `recovery-glutamin` spune „unitate certificată ISO și HACCP”, iar ghidul cere „ISO 22000 (include HACCP)”. Rezumatul articolului `thermo-core-ghid` încă vorbește de „perioadele de definire” (articolul e pe lista de rescrieri).
 
 Rămân de rescris 12 articole, din lista din `../curatare-mentiuni-2026-11-28/README.md`.
+
+## 29.11: cele 3 poze înlocuite (Marius: „Da, înlocuiește-le”)
+Am refolosit poze existente, fără să generez altele noi (regula din 25.11). Le-am adus la 16:9 (1600×900) cu `poze/crop.ps1` și le-am urcat în Shopify Files. Fiecare are text alternativ în română.
+
+| Articol | Poza nouă | Sursa |
+|---|---|---|
+| ce-este-intra-workout | `blog-cluster-bomb-intra-workout-sala-16x9.jpg` | `prime-cluster-bomb-1kg-strawberry-kiwi-sala-1.jpg` (făcută pe ambalajul real), decupată |
+| cum-se-ia-arzatorul-de-grasimi | `blog-thermo-core-sedinta-foto-sala-16x9.jpg` | `sedinta-foto-sala-thermo-core-1.jpg` (ședință foto reală, Ana Savici), decupată |
+| crema-de-orez-dimineata | `blog-crema-de-orez-mic-dejun-16x9.jpg` | `prime-crema-de-orez-tort-de-ciocolata-1kg-mic-dejun-2.jpg`, întreagă, pe fundal estompat din aceeași poză |
+
+Verificat pe site: poza nouă apare în pagină și în og:image, iar pozele vechi nu mai apar. Pozele vechi, pentru revenire: `articles/blog-omega-3-beneficii-cluster-insulin-bomb-1000g-signs-1779084682999.png`, `articles/blog-fat-burner-x10-thermo-core-120-caps-weight-1779866613528.png`, `articles/blog-omega-9-6-3-crema-de-orez-tort-de-1786725669726.png` (cdn.shopify.com/s/files/1/0917/5138/3415/).

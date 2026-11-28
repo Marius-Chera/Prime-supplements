@@ -1,0 +1,30 @@
+# Recenziile din ultimele 7 zile (21–28.11.2026)
+
+Marius: „care este raportul recenziilor ce s-a intamplat in ultimele 7 zile?”. Surse citite pe 28.11, seara: Judge.me (fluxul public al widgetului), Trustpilot (pagina publică), Google Maps (profilul public). Numele clienților nu sunt trecute aici.
+
+## Total
+
+| Sursă | Noi în 7 zile | Media lor | Totalul de acum |
+|---|---|---|---|
+| Judge.me (site) | **15** (în 14–20.11: 6) | 4,8★ (13 × 5★, 1 × 4★, 1 × 3★) | 368 de recenzii de produs + 125 de magazin |
+| Trustpilot | **2**, ambele de 5★, pe 24.11 (clienți verificați) | 5★ | 3 recenzii, TrustScore 4,0 |
+| Google (PrimeStore Sibiu) | **0**: cea mai nouă e de acum o lună | – | 4,8 din **25** (pe 24.11 erau 26) |
+
+## Judge.me, pe zile
+- 21.11: baton proteic cocos și caramel, 5★, cu 2 poze (cumpărător verificat).
+- 23.11: cremă de orez (biscuiți), 5★, verificat.
+- 26.11: un client verificat a lăsat 4 recenzii de 5★ în 2 minute (cremă de orez sirop de arțar, unt de arahide, Creapure, Prime Whey 2 kg). Tot pe 26.11: Omega-3, 5★, verificat; **Citrus Bergamot, 3★**, anonim, verificat: „nu pot spune că se simte un efect după doar câteva zile”.
+- 28.11: cremă de orez tort de ciocolată, 5★, verificat; **cremă de orez caramel sărat, 4★**, verificat (consistență cremoasă, ușor dulce).
+- **28.11, 17:22–17:26: 5 recenzii de 5★ în 4 minute, de la aceeași persoană („Elis” / „Elis B”), toate NEVERIFICATE** (nu e cumpărător confirmat): EAA, Water Out, Citrus Bergamot, Vitamina C, cremă de orez biscuiți.
+
+Niciuna dintre cele 15 nu are răspuns de la magazin.
+
+## De rezolvat
+1. **Recenzia Citrus Bergamot din 28.11 („colesterolul LDL … a scăzut … cu 20 %”)** e o afirmație de sănătate neautorizată în UE, afișată pe pagina de produs. Regula Prime e să nu avem pe site mențiuni de sănătate neautorizate. Recomandare: o ascunzi din Judge.me (Reviews → recenzia → Unpublish/Hide). Acțiunea o face Marius.
+2. **Cele 5 recenzii neverificate de la „Elis”**, date în 4 minute, arată a recenzii scrise de cineva apropiat de firmă sau a test. Dacă sunt de la cineva din echipă sau din familie, e mai sigur să le ascunzi. Recenziile false sau nedeclarate de la angajați sunt interzise (Legea 363/2007 și regulile Google/Judge.me), iar Prime Puncte nu dă bonus pe recenziile neverificate.
+3. **Răspunsuri:** recenziile de 3★ (Bergamot, „timp prea scurt”) și 4★ (caramel sărat) merită un răspuns scurt. Ciorna o pot pregăti eu.
+4. **Google:** totalul a scăzut de la 26 la 25 de recenzii. Distribuția e acum 24 × 5★ și 1 × 1★, deci a dispărut o recenzie de 5★. Cel mai probabil e una dintre cele 3 cu conflict de interese (Marius, Adelina, Trif), ștearsă de autor, cum se ceruse pe 24.11. În ultimele 7 zile nu au venit recenzii noi pe Google.
+5. **Trustpilot:** 3 recenzii, toate din 24.11; de atunci, nimic. Verificarea identității (memento din 27.11) e tot de făcut de pe telefon.
+
+## Ritm
+Judge.me: 15 recenzii pe săptămână, față de 6 cu o săptămână înainte. Fără cele 5 neverificate de la „Elis” rămân 10 recenzii reale, deci tot o creștere. Cauza e fluxul de cerere a recenziei (Judge.me E1/E2), pornit pe 24.11. Recenzii cu poză: una singură. Pentru recenzia cu poză, Prime Puncte dă +100 de puncte, așa că după pornirea live a punctelor ar trebui să crească.

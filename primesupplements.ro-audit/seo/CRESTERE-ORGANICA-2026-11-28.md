@@ -34,3 +34,23 @@ Marius: „ok cum stam cu scorul SEO si ce putem imbunatatii ca sa primim real ,
 2. Titlurile colecțiilor (pasul 11), aplicate din prima săptămână.
 3. Apoi textele de produs (pașii 6–9), cum era planificat.
 Măsurătoarea se face săptămânal în Prime Vizibilitate (clicuri fără marcă, top 10, top 3).
+
+## Stadiul la 28.11, noaptea (după cele 3 sesiuni)
+**Făcut:**
+- 4 articole rescrise (D3+K2, proteină pe zi, magneziu seara, scorțișoară) și Creapure retușat; linkuri noi în 6 articole (`RESCRIERI-POZITII-5-10-2026-11-28.md`).
+- Lotul 4: colagen hidrolizat (nou), suplimente pentru sală (nou), BCAA (rescris), Coenzima Q10 (titlu și SEO) (`LOT4-ARTICOLE-NOI-2026-11-28.md`).
+- Produse: ghiduri pe 80 de produse, „pentru cine” pe 41, FAQ pe 27, 2 colecții noi, verificarea Merchant Center (`PRODUSE-COLECTII-2026-11-28.md`).
+- Titlurile celor 7 colecții. Tema activă (ISO 22000) păstrează corecturile H1, alt și FAQ (MD5 identic).
+
+**Pașii lui Marius:**
+1. Publică tema „Prime – Citește și + Pentru cine (28.11)” (`194499117431`). Fără ea, câmpurile de pe produse nu se văd.
+2. Merchant Center: cheia de acces (passkey), reexaminarea pentru Citrat de magneziu, cele 45 de produse găsite de Google.
+3. Meniul: unde intră cele 2 colecții noi.
+4. Judge.me: „continuă” în extensie pentru cele 3 răspunsuri.
+5. Recenzii externe: poza fațadei pe GBP, verificarea identității pe Trustpilot.
+
+**Lucrul următor (Claude):**
+1. Lotul următor de rescrieri: omega-3 EPA/DHA, leucină, când se ia proteina, vitamina C + fier, creatină + proteină. Apoi cele 3 articole de creatină cu CTR mic (când se ia, cum se ia, retenția de apă) și comasarea `ce-este-creatina` / `la-ce-ajuta-creatina-…` / `creatina-sau-creatinina-…`.
+2. Ce a rămas din lotul 4: linkuri spre colagen și ghidul de sală; spirulina cu „detoxifiere” în titlu → redirect 301; pinii Pinterest.
+3. Pasul 14: paginile-hub pe temele blogului.
+4. După 26.12: H2-ul „pastile pentru eliminarea apei” la ceai diuretic și prima măsurătoare a rescrierilor.

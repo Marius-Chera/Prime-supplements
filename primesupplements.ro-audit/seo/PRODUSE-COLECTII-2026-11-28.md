@@ -67,3 +67,7 @@ Fiecare are un ghid de ~330 de cuvinte (`custom.seo_text`), 5 articole în `cust
 1. **Previzualizează și publică** tema „Prime – Citește și + Pentru cine (28.11)”: Online Store → Teme → … → Previzualizare, apoi Publicare. Exemple de verificat: `/products/prime-whey-go`, `/products/instant-drink-frutilu-cola-10g`, `/products/taurine-80-caps`.
 2. **Merchant Center:** creează cheia de acces, cere reexaminarea pentru Citrat de magneziu și decide dacă adaugi cele 45 de produse „găsite de Google”.
 3. **Decide** dacă cele 2 colecții noi intră în meniu (și unde) și dacă renunțăm la cele 4 colecții cu un singur produs.
+
+## 7. Completări (28.11, după „da, adaugă-l”)
+- Blocul e pus și pe șablonul `product.creatina2` (creatina micronizată), în aceeași copie de temă; verificat în previzualizare.
+- Textul pentru extensia Chrome (Merchant Center, contul Adelinei) e cel din mesajul din sesiune: reexaminare pentru Citrat de magneziu, adăugarea produselor „găsite de Google” și un raport înapoi. Cheia de acces (passkey) o creează doar titularul contului.

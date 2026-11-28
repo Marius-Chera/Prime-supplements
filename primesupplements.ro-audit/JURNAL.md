@@ -2787,3 +2787,4 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
   - **Măsurătorile sunt programate** pentru 26.12.2026 și 23.01.2027 (sarcinile `prime-masurare-rescrieri-pozitii-5-10-*`).
   - **Surse:** 30 de surse PubMed noi, în `blog-automation/SURSE-PUBMED.md`.
   - **Neatinse:** articolele altor sesiuni (lista „mențiuni”, grupul despre retenția de apă, lotul 4).
+- 29.11: **cont Reddit creat de Marius: u/PrimeSupplementsRO** (Google, contact@). Reddit e blocat pentru Claude (browserul aplicației și extensia Chrome); Claude pregătește textele, Marius le postează. Primele 2–3 săptămâni doar răspunsuri utile, fără linkuri.

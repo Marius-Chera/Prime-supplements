@@ -49,6 +49,21 @@ Acum aplicația **nu are niciun scope** (citește doar sitemap-ul public).
 | Cloudflare (Workers Paid, deja plătit; D1 inclus în cotă) | 0 în plus | 0 în plus |
 | **Total** | **~210–360 USD** | **~42–57 USD** → încape în 50 USD cu plafonul de oprire |
 
+**Recalculat pe 28.11, cu prețurile publice citite azi** (tabelul de mai sus e prima estimare, prea mare):
+- OpenAI: 10 USD / 1.000 de căutări web + tokenii modelului. Un răspuns poate face 1–3 căutări.
+- Gemini 3+: **5.000 de căutări pe lună gratuite**, apoi 14 USD / 1.000. Varianta propusă (~750 de întrebări pe lună, ~1.500–2.250 de căutări) încape în gratuit, deci se plătesc doar tokenii.
+- Perplexity Sonar: ~5–14 USD / 1.000 de cereri (după context) + tokeni.
+
+| Pe lună | Varianta propusă (~750 de întrebări × 3 motoare) | Varianta completă (~3.900 × 3) |
+|---|---|---|
+| ChatGPT | ~11–26 USD | ~50–100 USD |
+| Gemini | ~2–5 USD | ~45–60 USD |
+| Perplexity | ~5–10 USD | ~25–45 USD |
+| Analiza răspunsurilor (Gemini Flash) | ~1–4 USD | ~5–10 USD |
+| **Total** | **~20–45 USD (~90–200 lei)** | **~125–215 USD** |
+
+Cei 50 USD sunt plafonul, nu suma cheltuită. Prețurile se reverifică înainte de cod.
+
 Recomand varianta propusă: întrebările importante se repetă săptămânal, iar restul se rotesc lunar. Varianta completă nu aduce de 5 ori mai multă informație.
 
 ## 4. Ce din brief e deja lămurit sau nu se poate (ca să nu construim degeaba)

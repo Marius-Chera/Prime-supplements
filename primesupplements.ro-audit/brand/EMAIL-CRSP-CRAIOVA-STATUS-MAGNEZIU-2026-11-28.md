@@ -1,32 +1,30 @@
-# CRSP Craiova – status notificare Magneziu bisglicinat (dosar 1086/12.06.2026) – ciornă 28.11.2026, NETRIMISĂ
+# CRSP Craiova – status notificări (dosarele 1086, 1116, 1117 / 2026) – ciornă 28.11.2026, NETRIMISĂ
 
-## Unde s-a blocat (din Yahoo, citit 28.11)
-| Data | Ce s-a întâmplat |
-|---|---|
-| 10–12.06.2026 | Dosarul depus prin Perfect Care (Mariana Radu) → nr. **1086/12.06.2026** |
-| 15.06 | Secretariatul CRSP Craiova trimite „Adresa de completare” (atașament) |
-| 21.07 | Adresa de completare retrimisă |
-| 22.07 | Marius trimite CUI-ul firmei „conform discuției cu colega dumneavoastră” |
-| 23.07 | Dr. Ramona Dinulescu (ramona.dinulescu@insp.gov.ro) trimite **devizul** pentru bisglicinat de magneziu (PDF, nedeschis – previzualizarea Yahoo se blochează) |
-| după 23.07 | **Nu există în Yahoo nicio dovadă de plată trimisă** pentru acest deviz (pentru D3+K2, dosarul 1420, plata a fost trimisă pe 27.07 și notificarea a venit pe 23.09). |
-| 09.09 | Marius cere secretariatului statusul dosarelor; răspuns: „vă pot ajuta doar colegii care au în lucru dosarele” |
+## Dosarele noastre la CRSP Craiova (din Yahoo, citit 28.11)
+| Dosar | Produs | Cine îl are | Istoric | Ultimul pas |
+|---|---|---|---|---|
+| **1086/12.06.2026** | Bisglicinat de magneziu (200 mg Mg), soluție orală (shot, Perfect Care) | dr. Ramona Dinulescu (ramona.dinulescu@insp.gov.ro) | depus 12.06 prin Perfect Care; adresă de completare 15.06, retrimisă 21.07; CUI trimis de Marius 22.07; **deviz 23.07** | **nicio dovadă de plată a devizului în Yahoo** (la D3+K2, dosarul 1420, plata s-a trimis pe 27.07 și notificarea a venit pe 23.09) |
+| **1116/16.06.2026** și **1117/16.06.2026** | PRIME POTASSIUM COMPLEX 90 capsule și PRIME CHROMIUM PICOLINATE 80 capsule (Pro Nutrition) | dr. Iuliana Manea (iuliana.manea@insp.gov.ro) | depuse 16.06; documente completate de Marius 15.07; observații pe 16.07 (Potassium: VNR magneziu 64%, nu 63,9%; ambele: specificația tehnică fără compoziția cantitativă și calitativă completă, neasumată de producător); **modificările trimise de Pro Nutrition (Petronela) pe 17.07** | de atunci niciun răspuns; în lista Petronelei din 07.09 ambele apar „trimis la Craiova 16.06.2026”, fără număr de notificare |
+| 1420/20.07.2026 | Vitamina D3 + K2 4000 UI + 100 mcg | dr. Ramona Ghelase | – | **emisă** 23.09, certificatul ridicat |
 
-**Concluzie:** dosarul pare blocat la **plata devizului din 23.07** (posibil și la completările cerute pe 15.06, dacă nu era doar CUI-ul). De verificat de Marius în extrasul BT din iulie–august dacă a plătit vreo sumă către CRSP Craiova / INSP.
+Pe 09.09 Marius a cerut statusul la secretariat; răspuns: „vă pot ajuta doar colegii care au în lucru dosarele”. De aceea mailul merge direct la cele două doamne doctor, cu secretariatul în CC.
+
+De verificat de Marius în extrasele BT din iulie–august: dacă a plătit devizul pentru 1086 (și dacă a primit vreun deviz pentru 1116/1117).
 
 ## Mailul (Yahoo, mesaj nou)
-**Către:** ramona.dinulescu@insp.gov.ro
-**Subiect:** Status dosar notificare nr. 1086/12.06.2026 – Bisglicinat de magneziu (200 mg Mg), soluție orală – PRIME SPORT SUPPLEMENTS SRL
+**Către:** ramona.dinulescu@insp.gov.ro, iuliana.manea@insp.gov.ro
+**CC:** secretariat.craiova@insp.gov.ro
+**Subiect:** Status dosare de notificare nr. 1086/12.06.2026, 1116/16.06.2026 și 1117/16.06.2026 – PRIME SPORT SUPPLEMENTS SRL
 
-Bună ziua, doamna doctor Dinulescu,
+Bună ziua, doamna doctor Dinulescu, doamna doctor Manea,
 
-Vă scriu în legătură cu dosarul de notificare nr. 1086/12.06.2026, pentru produsul „Bisglicinat de magneziu (200 mg Mg), soluție orală – supliment alimentar cu îndulcitor”, deținător PRIME SPORT SUPPLEMENTS SRL (CUI 46260823).
+Vă scriu din partea PRIME SPORT SUPPLEMENTS SRL (CUI 46260823) în legătură cu dosarele noastre de notificare aflate la CRSP Craiova, la care nu am mai primit nicio informație din iulie:
 
-Pe 22.07 am trimis CUI-ul firmei, la adresa de completare, iar pe 23.07 am primit de la dumneavoastră devizul pentru analiza dosarului. De atunci nu am mai primit nicio informație despre dosar.
+1. **Dosarul nr. 1086/12.06.2026** – Bisglicinat de magneziu (200 mg Mg), soluție orală, supliment alimentar cu îndulcitor (doamna doctor Dinulescu). Pe 22.07 am trimis CUI-ul firmei, la adresa de completare, iar pe 23.07 am primit devizul pentru analiza dosarului. Vă rog să ne spuneți dacă plata devizului figurează ca primită; dacă nu, vă rog să ne confirmați că devizul este încă valabil (sau să ne trimiteți unul actualizat) și îl achităm imediat.
 
-Vă rog să ne spuneți:
-1. în ce stadiu este dosarul;
-2. dacă plata devizului din 23.07 figurează ca primită; dacă nu, vă rog să ne confirmați că devizul este încă valabil (sau să ne trimiteți unul actualizat) și o achităm imediat;
-3. dacă mai lipsește vreun document din partea noastră.
+2. **Dosarele nr. 1116/16.06.2026 și 1117/16.06.2026** – Potassium Complex și Chromium Picolinate, capsule (doamna doctor Manea). La observațiile din 16.07 (valoarea VNR pentru magneziu și specificațiile tehnice cu compoziția cantitativă și calitativă, asumate de producător), producătorul v-a trimis modificările pe 17.07. Vă rog să ne spuneți dacă documentele au fost în regulă și în ce stadiu sunt dosarele.
+
+Pentru toate trei, vă rog să ne spuneți și dacă mai lipsește vreun document sau vreo plată din partea noastră.
 
 Vă mulțumesc,
 

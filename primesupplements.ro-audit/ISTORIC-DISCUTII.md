@@ -751,3 +751,5 @@ Cererea proprietarului: un instrument gratuit pentru sportivii care au fost deja
 ## 28.11.2026 – Pinterest: optimizare maximă și reverificare pe 15.12
 - Marius: „fixează să fie totul maxim din punct de vedere Pinterest… reverificăm pe 15 decembrie”. Decis: panourile se numesc după expresiile căutate în română; sarcina de luni face și alt text + legarea pinurilor din Instagram de site; verificarea rezultatelor pe 15.12. Pinul „Late Black Friday” șters la cererea lui Marius (28.11).
 - 28.11 (seara): Marius a ales „Fă-le acum” pentru corecturile mici de SEO (meta, titluri, H1, alt), ca excepție de la „SEO după 1.12”. Textele de produs rămân pentru 1.12.
+
+- **28.11.2026 – Certificări pe site (Marius):** după certificatele Urban Body (FSSC 22000 nr. 136, ISO 9001 nr. 13009, valabile până în 07.2027) și Pro Nutrition (ISO 22000 nr. 595, până în 06.2028), Marius a aprobat formularea comună: „toate produsele sunt fabricate în unități cu sistem de siguranță alimentară certificat ISO 22000 / FSSC 22000” („de acord, fă așa”). Fără numele fabricilor și fără numere de certificat pe site.

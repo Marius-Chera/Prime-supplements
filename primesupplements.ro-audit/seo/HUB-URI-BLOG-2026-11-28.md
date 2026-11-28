@@ -38,3 +38,11 @@ Tema activă era tot „Despre noi ISO 22000” (`194498101623`), deci schimbăr
 
 ## 4. Completare 29.11: colecții → hub
 Marius a publicat tema pe 29.11; am verificat live blocul de produs, rândul de ghiduri de pe blog și bara de etichete fără `hub:` / `intent:`. Linkurile din colecții spre hub-uri sunt făcute: câmpul `custom.ghid_hub` pe 15 colecții și un rând sub ghidurile colecției, în copia „Prime – ghid din colecții (29.11)” (`194500002167`). Așteaptă publicarea de către Marius.
+
+## 5. Completări 29.11 (Marius: „da la toate, fă-le pe rând”)
+1. **Meniu:** „Suplimente pentru începători” și „Vitamine pentru iarnă” sunt în meniul „Shop”, imediat după „Toate produsele”, pe mobil (`main-menu`) și pe desktop (`main-menu-desktop`). Restul meniului e neschimbat. Verificat pe homepage.
+2. **Cele 4 colecții cu un singur produs** (Creapure, monohidrată, izolat, whey 2 kg): nu se creează (decis 29.11).
+3. **Bing Shopping:** nicio schimbare. Conversația cazului Microsoft 7111834858 are ultimul mesaj de la noi (24.11), Microsoft n-a mai răspuns. Bing rămâne blocat de verificarea identității (AIV) a contului G145RDYP, pe care doar Marius o poate face (`PASII-LUI-MARIUS-2026-11-24.md`).
+4. **Feed-ul Google:** toate cele 433 de variante publicate care au SKU/EAN sunt în Merchant Center (431 de articole, toate aprobate; 110 marcate fără stoc). Lipsesc doar cele **97 de variante fără SKU**: 15 pachete din „Reduceri”, 7 variante Prime Whey Go și tricoul `mnx-cotton-t-shirt-basix-pastel-rose`. Simprosys le sare pentru că nu au cod. Ca să intre și ele, trebuie coduri EAN (sau coduri interne pentru pachete, cu `identifier_exists = false` în Simprosys). **Decizia și codurile sunt la Marius;** regula: SKU = EAN-13, fără coduri text.
+5. **Etichetele `hub:` / `intent:`:** rămân. Le cere ghidul redacțional (`blog-automation/GHID-REDACTIONAL.md`), iar rutina le folosește ca să nu scrie de două ori același subiect. Pe blog nu mai apar ca butoane, datorită filtrului din temă.
+6. **Actualizare lunară a paginilor-hub:** sarcină programată locală `prime-pagini-hub-lunar`, pe data de 3 a fiecărei luni la 10:00. Adaugă articolele noi publicate pe fiecare temă și scoate articolele depublicate (doar listele, prin Admin API), scrie în JURNAL și face commit. Nu atinge tema și nu publică nimic altceva. Prima rulare: 3.12.2026.

@@ -179,3 +179,64 @@ Măsurăm la fel ca la lotul 1: pe 26.12.2026 și pe 23.01.2027.
 - Imaginea principală de la `creatina-si-retentia-de-apa` are un text alternativ vechi, fără legătură cu articolul („În sfârșit: O metodă de hidratare…”). Nu l-am schimbat, pentru că imaginile nu s-au atins.
 - La `epa-dha-…`, „Articole Similare” are doar 2 carduri, iar unul dintre ele duce la o colecție. Așa era și înainte.
 - Articolele din lotul 2 n-au primit linkuri interne noi dinspre alte articole, pentru că se leagă deja între ele: creatina ↔ creatina, proteina ↔ proteina.
+
+---
+
+# Lotul 3 (29.11.2026)
+
+Marius: „fă tot ce trebuie să faci să faci îmbunătățiri masive”. Am făcut 15 articole: 8 rescrise complet (erau în formatul vechi, fără întrebări frecvente sau fără surse) și 7 retușate (titlu, titlu SEO, meta, primul paragraf, plus cel mult un H2 și o întrebare frecventă nouă). Le-am ales din Search Console: articole pe pozițiile 4–9, cu 450–900 de afișări.
+
+- **Sursele** sunt în `blog-automation/rescrieri-pozitii-5-10-lot3-2026-11-29/` (`BRIEF.md`, `build-*.mjs`, `.html`, `.meta.json`, `linkuri/`).
+- **Backup-ul** e în `backups/blog-pozitii-5-10-lot3-2026-11-29/`.
+- **Scor:** toate cele 15 au 100 SEO / 100 AI și au fost verificate live, la fel ca la loturile 1 și 2.
+
+**Nu am atins articolele altor sesiuni:**
+- cele 18 din lista de rescrieri „mențiuni” (`curatare-mentiuni-2026-11-28`);
+- grupul despre retenția de apă;
+- lotul 4.
+
+Două articole din coada inițială, `cand-se-ia-nac-dimineata-sau-seara` și `pre-workout-ce-este-cum-se-ia`, sunt deja ascunse, cu 301 spre produs sau colecție. Le-am lăsat așa.
+
+## Referința (29.10–25.11.2026) și titlurile
+| Articol | Afișări | Poziție | Clicuri | Ce s-a făcut | Titlu înainte → după | Titlu SEO nou |
+|---|---|---|---|---|---|---|
+| `bergamota-este-se-foloseste-suplimente` | 842 | 8.5 | 6 | rescris | „Bergamotă: ce este și cum se folosește în suplimente” → „Bergamota: ce este, cum arată fructul și la ce se folosește” | „Ce este bergamota: fructul, ceaiul Earl Grey și uleiul” |
+| `cand-se-ia-coenzima-q10-dimineata-masa-grasimi` | 508 | 7 | 4 | retuș | „Când se ia coenzima Q10: dimineața, cu masa și cu grăsimi” → „Când se ia coenzima Q10: dimineața sau seara, după masă” | „Când se ia coenzima Q10: dimineața sau seara?” |
+| `cand-se-ia-glutamina` | 455 | 6.3 | 4 | retuș | „Când se ia glutamina: dimineața, seara sau după antrenament” → „Când se ia glutamina: dimineața, seara sau după antrenament” | „Când se ia glutamina? Ora, doza pe zi și stomacul” |
+| `cata-vitamina-d-zi-doze-analize-greseli` | 896 | 5.8 | 17 | retuș | „Câtă vitamina D pe zi: doze, analize și greșeli” → „Câtă vitamina D se ia pe zi: doza recomandată și analize” | „Câtă vitamina D pe zi? Doza recomandată în µg și UI” |
+| `coenzima-q10-si-omega-3` | 522 | 6.7 | 13 | rescris | „Coenzima Q10 și Omega-3: sinergia pentru energie celulară” → „Omega-3 și coenzima Q10 împreună: se iau la aceeași masă?” | „Omega-3 și coenzima Q10 împreună: cum le iei corect” |
+| `coenzima-q10-ubiquinona-ubiquinol-forma-alegi` | 476 | 4.9 | 13 | retuș | „Coenzima Q10: ubiquinonă sau ubiquinol, ce formă alegi” → „Coenzima Q10 ubiquinol sau ubiquinonă: ce formă alegi” | „Coenzima Q10 ubiquinol vs ubiquinonă: ce formă alegi” |
+| `creatina-sau-creatinina-diferenta` | 879 | 5.9 | 7 | retuș | „Creatină sau creatinină: care este diferența” → „Creatină vs creatinină: care este diferența și ce arată analizele” | „Creatină vs creatinină: diferența și ce arată analizele” |
+| `crema-orez-inainte-antrenament-cand-cat-mananci` | 494 | 5.6 | 3 | rescris | „Crema de orez înainte de antrenament: când și cât mănânci” → „Crema de orez înainte de antrenament: când și cât mănânci” | „Crema de orez Prime înainte de antrenament: când și cât” |
+| `dextrina-ciclica-vs-maltodextrina` | 516 | 7.1 | 2 | rescris | „Dextrină ciclică vs maltodextrină la intra-workout” → „Dextrina ciclică: ce este și diferența față de maltodextrină” | „Dextrina ciclică: ce este și cum diferă de maltodextrină” |
+| `gatit-cu-pudra-proteica` | 697 | 4.5 | 16 | rescris | „Cum gătești cu pudră proteică: 7 greșeli de evitat” → „Cum gătești cu pudră proteică: temperatură, rețete, greșeli” | „Cum gătești cu pudră proteică: temperatură și rețete” |
+| `in-cat-timp-face-efect-creatina` | 602 | 5.2 | 10 | rescris | „În cât timp face efect creatina: primele 30 de zile” → „În cât timp își face efectul creatina: 6 zile sau 4 săptămâni” | „În cât timp își face efectul creatina? 6 sau 28 de zile” |
+| `pauza-de-creatina` | 473 | 4.3 | 12 | rescris | „Pauza de creatină: când o faci fără să pierzi progresul” → „Pauza de creatină: trebuie făcută? Și creatina expiră?” | „Pauza de creatină: e necesară? Ce spun studiile” |
+| `picolinat-crom-cand-se-ia-doza` | 909 | 4.5 | 14 | retuș | „Picolinat de crom: când se ia și ce doză” → „Picolinat de crom: când se ia, dimineața sau seara, și ce doză” | „Picolinat de crom: când se ia, dimineața sau seara?” |
+| `proteina-din-zer-vs-vegetala` | 555 | 7.4 | 15 | rescris | „Proteina din zer vs vegetală: ce alegi pentru mușchi” → „Proteina vegetală pentru masă musculară vs proteina din zer” | „Proteina vegetală pentru masă musculară vs zer: ce alegi” |
+| `shake-proteic-apa-lapte-diferente-alegi` | 606 | 6.9 | 2 | retuș | „Shake proteic cu apă sau cu lapte: diferențe și ce alegi” → „Lapte proteic sau shake cu apă: diferențe și ce alegi” | „Lapte proteic sau shake cu apă? Calorii, proteine, gust” |
+
+## Ce s-a urmărit la fiecare
+- **Bergamota:** căutarea principală e „ce este bergamota / bergamota fruct”. Articolul răspunde acum ca la o plantă: fructul, Earl Grey, uleiul esențial și soarele (bergapten). Suplimentul apare doar cu datele de pe etichetă. Nu apare nicăieri colesterol, glicemie sau inimă, pentru că bergamota nu are mențiune UE (scris explicit).
+- **Dextrina ciclică:** titlul începe acum cu „Dextrina ciclică” (căutările „dextrina”, 156 de afișări, și „dextrina ciclica”, 124). Mențiunea UE pentru carbohidrați-electroliți NU e folosită: osmolalitatea nu e declarată, iar sodiul depășește limita la 300 ml. A rămas doar mențiunea potasiului, la 369 mg.
+- **Proteina vegetală vs zer:** acum răspunde la „proteina vegetală pentru masă musculară”, cu 6 studii, între care meta-analize. Spune deschis că Prime Supplements nu are acum o pudră vegetală.
+- **Pauza de creatină și „în cât timp face efect creatina”:** cronologia măsurată în studii, cu încărcare (~6 zile) sau cu 3 g pe zi (~28 de zile), plus revenirea la normal în ~4 săptămâni după oprire. Am adăugat și „creatina expiră?”. Nu promit nimic despre forță sau kilograme.
+- **Q10 și Omega-3:** am scos „sinergia pentru energie celulară” din titlu. Mențiunea EPA+DHA e folosită doar la 250 mg pe zi (o capsulă are 300 mg). Q10 nu are mențiune UE.
+- **Cremă de orez înainte de antrenament:** am scos regula „1–4 g/kg (ACSM)”, care nu apare în rezumatele studiilor. Porția e cea de pe etichetă: 45 g cu 150–200 ml de lichid rece.
+- **Retușuri:**
+  - **„dimineața sau seara”** e adăugat în titlurile de la Q10 și crom, care sunt căutările reale.
+  - **Glutamina:** H2 „Glutamina pentru stomac: ce se știe” (fără mențiune UE, cu „mergi la medic”).
+  - **Lapte proteic:** H2 nou pentru căutarea „lapte proteic”, care are 114 afișări, poziția 12,9.
+  - **Creatină vs creatinină:** acum are link spre ghidul `ce-este-creatina`.
+  - **Picolinatul de crom:** titlul SEO nu mai folosește „| Prime”.
+
+## Linkurile spre pagina ascunsă `la-ce-ajuta-creatina-mentiunea-autorizata` (301)
+Trimit acum direct la `ce-este-creatina`. Excepție face articolul `ce-este-creatina` însuși: acolo linkul ar fi dus cititorul înapoi pe aceeași pagină, așa că trimite la `cum-se-ia-creatina`. Articolele corectate: `ce-este-creatina`, `faza-de-incarcare-creatina-formula-eticheta`, `cum-citesti-eticheta-creatinei-ce-verifici`, `creatina-contraindicatii-cine-nu-o-ia`, `creatina-vegetarieni-vegani-conteaza` (`build-linkuri-la-ce-ajuta.mjs`).
+
+## Măsurătorile sunt programate
+Sarcinile programate `prime-masurare-rescrieri-pozitii-5-10-26-12` (26.12.2026, 10:00) și `prime-masurare-rescrieri-pozitii-5-10-23-01` (23.01.2027, 10:00) compară toate cele 3 loturi cu referința. Ele doar citesc date, scriu un raport în `seo/` și o intrare în JURNAL. Rulează dacă aplicația de pe calculator e deschisă; dacă e închisă, rulează la următoarea pornire.
+
+## De verificat de Marius (nu e blocant)
+- **Bergamota:** eticheta numește ingredientul „Bergamonte®”, marcă de ingredient, permisă ca la Creapure® și Kyowa®.
+- **Crema de orez:** titlul SEO folosește „Crema de orez Prime”, adică numele produsului, pentru căutarea cu marca („crema de orez prime”, 39 de afișări, poziția 5,8).
+- **Studii:** câteva studii despre dextrina ciclică sunt semnate de cercetători de la firma care produce ingredientul. Firma nu e numită în articol.

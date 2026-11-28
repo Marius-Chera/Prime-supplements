@@ -800,3 +800,7 @@ Marius a trimis un brief complet pentru o aplicație GEO/AEO (Radar AI, audit te
 
 ## 29.11.2026 – Reddit
 Marius: contul de Reddit e pe numele mărcii (ex. u/PrimeSupplementsRO), pe contact@primesupplements.ro, făcut de el (reddit.com e blocat pentru browserul aplicației și pentru extensia Chrome). Regula: transparență (bio cu „contul oficial Prime Supplements”), 2–3 săptămâni doar răspunsuri utile fără linkuri, apoi linkuri doar când ajută; Claude pregătește răspunsurile, Marius le postează.
+- 29.11: Marius: „fă tot ce trebuie să faci să faci îmbunătățiri masive”. Pe partea de rescrieri asta a însemnat:
+  - lotul 3 (15 articole) și corectarea linkurilor spre pagina ascunsă;
+  - măsurători programate pe 26.12 și 23.01.
+  - Regulă aplicată: articolele aflate în lucru la alte sesiuni nu se ating.

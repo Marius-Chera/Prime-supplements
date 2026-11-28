@@ -8,6 +8,8 @@ Fișiere:
 - `PREVIZUALIZARE-PAGINA.html`: cum ar arăta articolul (local, nepublicat), generat cu `node scripts/build-previzualizare.mjs`.
 - `scripts/`: colectarea (`get.sh`, `ex.js`, `prot.js`) și calculul (`node calc.mjs date.csv clasament.csv calc.json`). Studiul se poate reface în fiecare trimestru cu aceleași reguli.
 
+> **Actualizare 28.11 (după analiza juridică, `AVIZ-JURIDIC.md`):** pentru articolul public, calculul folosește **prețul afișat în ziua comparației** (redus, dacă produsul era la reducere), nu prețul de listă. Așa, Prime Whey 2 kg e pe **locul 8 din 36** (Myprotein 1 kg la Nutriland, la 169 lei, iese sub noi), iar mediana la zer e **7,53 lei**. **Superlativul „cel mai mare procent de proteine” e retras**, pentru că alte arome Prime au 23–24 g într-o porție de 30 g. Cifrele de mai jos sunt calculul inițial, pe prețul de listă.
+
 ## Metoda
 - **50 de produse** (gramaje) de pudră proteică din zer, de la **12 mărci**, vândute în **7 magazine** din România: Prime Supplements, Genius Nutrition, Pro Nutrition, Vitabolic și Myprotein pe site-ul propriu, plus GymBeam (marca proprie și Optimum Nutrition, PVL, Activlab, Amix) și Nutriland (Optimum Nutrition, Genius, Pro Nutrition, Myprotein, Weider, Ostrovit).
 - **Prețul:** cel afișat pe 28.11.2026, prețul întreg. Unde exista o reducere temporară (preț tăiat), am trecut prețul întreg în calcul și prețul redus separat (coloana „reducere_temporara”).

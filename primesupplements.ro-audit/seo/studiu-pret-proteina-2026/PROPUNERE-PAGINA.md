@@ -11,7 +11,7 @@ Un articol pe blog, în șablonul obișnuit (fără design nou): `/blogs/news/pr
 3. **Tabelul complet**, pe două categorii: proteină din zer (concentrat și amestec) și izolat. Coloane: marcă, produs, magazin, preț, proteine la 100 g, lei per 25 g, link spre sursă. Prime apare acolo unde iese, nu doar sus.
 4. **Ce am aflat:** aceeași marcă la prețuri foarte diferite în magazine diferite; procentul de proteine variază între 60 și 90 %; tubul mare costă de obicei cu 10–14 % mai puțin pe gram.
 5. **Cum alegi singur:** un mic exemplu de calcul pe orice tub (preț, gramaj, proteina la 100 g) și ce să cauți pe etichetă.
-6. **Prime, onest:** „Prime Whey 2 kg are 81,5 g de proteine la 100 g, cel mai mare procent dintre concentratele din studiu, și costă 5,98 lei per 25 g. Nu e cea mai ieftină din piață: Activlab, Pro Nutrition la Nutriland și Ostrovit au fost mai ieftine pe 28.11.”
+6. **Prime, onest:** paragraf generat automat din date (locul în clasament și lista produselor mai ieftine), fără superlative (vezi `AVIZ-JURIDIC.md`).
 7. **Limite** (ca în `RAPORT.md`) și **data următoarei actualizări** (martie 2027).
 8. **Surse:** linkurile spre fiecare produs. Fără link spre furnizorul sau fabrica produselor Prime (regula permanentă).
 
@@ -21,6 +21,7 @@ Un articol pe blog, în șablonul obișnuit (fără design nou): `/blogs/news/pr
 - Autor: Marius Chera, cu pagina de autor existentă, și „Actualizat la” vizibil.
 
 ## Numele altor firme: e voie? (întrebarea lui Marius, 28.11)
+> Analiza completă, cu legile, amenzile și cele 7 corecturi deja aplicate: `AVIZ-JURIDIC.md`.
 Da, publicitatea comparativă e permisă în UE și în România (Directiva 2006/114/CE, Legea 158/2008), dar numai cu condiții. Pentru că articolul e pe site-ul unui magazin, e considerat publicitate și legea se aplică integral:
 1. **Să nu înșele:** prețuri corecte la data afișată, refăcute în ziua publicării, apoi trimestrial. Un preț vechi rămas pe pagină devine înșelător.
 2. **Produse comparabile:** doar proteine din zer cu proteine din zer, aceeași formulă pentru toți.

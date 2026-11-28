@@ -1,0 +1,94 @@
+{%- comment -%}
+  FAQPage JSON-LD (2026-11-18, Scorul Prime; 2026-11-28: heading variants). Built only from the "Întrebări frecvente"
+  section that is already visible on the page, word for word; nothing is added to the page itself. Input: `html` =
+  article body, product description or the collection SEO text.
+  Heading: any <h2>/<h3> whose text contains "Întrebări frecvente" (also "Întrebări Frecvente", "… (FAQ)",
+  "FAQ - …", "… despre X"). 28.11: 54 articles had a visible FAQ but no FAQPage because only the exact text
+  "Întrebări frecvente</h" was recognised.
+  Two formats are recognised after the heading:
+  - <h3>Question?</h3><p>Answer</p> (articles, collection SEO text);
+  - <p><strong>Question?</strong></p><p>Answer</p> (product descriptions).
+  The section ends at the next <h2> (and, in the second format, at the next <h3>). Only questions that end in "?" are
+  used, and the block is emitted only when at least 2 questions are found. The old hidden creatine FAQ stays off
+  (snippets/faq-schema-creatina.liquid): its questions were not visible on the page.
+{%- endcomment -%}
+{%- comment -%} empty headings left by the editor (<h2><br></h2>, <h3><br></h3>) would end the section or hide answers {%- endcomment -%}
+{%- assign norm = html | replace: 'Întrebări Frecvente', 'Întrebări frecvente' | replace: 'ÎNTREBĂRI FRECVENTE', 'Întrebări frecvente' | remove: '<h2><br></h2>' | remove: '<h3><br></h3>' | remove: '<h2><br/></h2>' | remove: '<h3><br/></h3>' | remove: '<h2><br /></h2>' | remove: '<h3><br /></h3>' -%}
+{%- if norm contains 'Întrebări frecvente' -%}
+  {%- liquid
+    comment
+      pick the last occurrence that is a heading: the text up to the next closing tag is short and holds no other tag
+    endcomment
+    assign faq = ''
+    assign segments = norm | split: 'Întrebări frecvente'
+    for seg in segments
+      if forloop.first
+        continue
+      endif
+      unless seg contains '</h'
+        continue
+      endunless
+      assign head = seg | split: '</h' | first
+      if head.size < 140
+        unless head contains '<'
+          assign faq = seg | remove_first: head
+        endunless
+      endif
+    endfor
+  -%}
+  {%- if faq != '' -%}
+  {%- liquid
+    assign faq = faq | split: '<h2' | first
+    assign before_strong = faq | split: '<strong>' | first
+    assign mod_h3 = false
+    if before_strong contains '<h3'
+      assign mod_h3 = true
+    endif
+    if mod_h3
+      assign parts = faq | split: '<h3'
+      assign end_tag = '</h3>'
+    else
+      assign faq = faq | split: '<h3' | first
+      assign parts = faq | split: '<strong>'
+      assign end_tag = '</strong>'
+    endif
+    assign count = 0
+  -%}
+  {%- capture items -%}
+    {%- for part in parts -%}
+      {%- if forloop.first -%}{%- continue -%}{%- endif -%}
+      {%- liquid
+        assign q_html = part | split: end_tag | first
+        assign q_tag = q_html
+        if mod_h3
+          comment
+            in the <h3 format the part starts with the rest of the opening tag (">Question?" or ' id="x">Question?')
+          endcomment
+          assign q_tag = q_html | prepend: '<x'
+        endif
+        assign q = q_tag | strip_html | strip_newlines | split: ' ' | join: ' ' | strip
+        assign a_html = part | remove_first: q_html | remove_first: end_tag
+        comment
+          the answer is the first paragraph after the question only, so text that follows the FAQ (collection link, disclaimer, author box) never ends up in the last answer
+        endcomment
+        assign a_parts = a_html | split: '</p>'
+        assign a_src = a_parts[0]
+        unless mod_h3
+          assign a_src = a_parts[1] | default: a_parts[0]
+        endunless
+        assign a = a_src | replace: '<', ' <' | strip_html | strip_newlines | split: ' ' | join: ' ' | strip | replace: ' .', '.' | replace: ' ,', ',' | replace: ' ;', ';' | replace: ' :', ':' | replace: ' )', ')' | replace: '( ', '(' | truncate: 1000, '…'
+      -%}
+      {%- if q contains '?' and a != blank -%}
+        {%- if count > 0 %},{% endif -%}
+        {"@type":"Question","name":{{ q | json }},"acceptedAnswer":{"@type":"Answer","text":{{ a | json }}}}
+        {%- assign count = count | plus: 1 -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if count >= 2 -%}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{{ items }}]}
+</script>
+  {%- endif -%}
+  {%- endif -%}
+{%- endif -%}

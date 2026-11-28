@@ -2636,3 +2636,18 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
 ## 2026-11-28 – Yahoo: răspunsuri Urban Body (certificate) și Headmade (etichete shot)
 - **Urban Body (Beatrice Pristavu, director fabrică) a răspuns la cererea de certificate din 25.11.** Rezumat: `furnizori/RASPUNS-CERTIFICATE-URBANBODY-2026-11-28.md`. COA magneziu bisglicinat citit: raport IBA București nr. 4361/03.09.2026, laborator acreditat RENAR (LI 1210), lot 0707, microbiologie conformă (toate < 10 ufc/g, Salmonella nedetectat) – captură în `furnizori/`. Nu au HALAL/TÜV/alte audituri; CoA D3+K2 nu există încă. PDF-ul „Certificate fabrica” (14 MB, „valabile până în 2027”) blochează previzualizarea Yahoo → necitit, se descarcă doar cu OK-ul lui Marius.
 - **Headmade (Raluca): 3 mesaje fără răspuns (23.11 seara, 24.11, 27.11).** Rezumat + răspunsuri tehnice (x-height 0,9 mm la 30 cm², elementele obligatorii pe shot, EAN-13 minim 80% = 29,8 mm, variante EAN-8 / EAN doar pe cutie, căsuța lot/dată de la Perfect Care): `brand/HEADMADE-RALUCA-RASPUNSURI-23-27-11-2026.md`; poza de referință Fiterman în `brand/`. Nimic trimis.
+
+## 2026-11-28 – Prime Vizibilitate: scor, alerte, raport de vizibilitate organică
+- **Cererea lui Marius:** „intra in aplicatia prime vizibilitate si refa scorul seo sa fie la 100/100 si rezolva toate alertele si da-mi raport in ultimele zile daca am crescut concret in vizibilitate organica”. Raportul complet e în `seo/VIZIBILITATE-SCOR-ALERTE-2026-11-28.md`.
+- **Scorul:** aplicația arăta 91,1, scădere falsă din 24.11. Am pornit din aplicație Search Console (date noi) și verificarea completă a site-ului (16:11). Scorul se recalculează automat la final, peste ~8 ore, cu codul reparat pe 25.11; aștept ~93,7.
+- **FAQPage pe articole:** șablonul `schema-faq-auto` recunoștea doar titlul exact „Întrebări frecvente”, iar titlurile goale `<h2><br></h2>` puse de editor tăiau secțiunea. Varianta reparată e în `theme-fixes/faq-variante-2026-11-28/`, pusă pe copia nepublicată **„Prime – FAQ variante titluri (28.11)” (`194497053047`)**, făcută din tema activă de azi (MD5 identic cu repo-ul).
+  - Previzualizare: 156 din 167 de articole au FAQPage (înainte 102), JSON valid, întrebările identice cu textul vizibil.
+  - Cele 238 de produse, colecții și pagini sunt identice cu site-ul live.
+  - **Așteaptă publicarea de către Marius.**
+- **Alerte:** cele două alerte de poziție din 23.11 („creatina”, „aminoacizi eaa”) au fost închise ca înlocuite de alertele noi din 28.11: 21 → 24,3 și 28,3 → 31,7. Cele noi rămân deschise, fiind reale (decizia „după 1.12”). Rămâne deschisă și confuzia AI cu PRIME/QNT (panelul din 13.12).
+- **Vizibilitate (GSC):**
+  - 20–26.11: 432 de clicuri, 27K afișări, poziția 8,2. Săptămâna dinainte: ~540 de clicuri. Vârful 1–7.11: 894. O lună în urmă (20–26.10): 355.
+  - Scăderea vine din căutările după marcă („prime supplements” 186 → 39), cu afișările stabile.
+  - Fără căutările cu „prime”: 80 față de 102 clicuri, poziția 14,4 față de 14,0, practic stabil.
+  - Pozițiile mai bune: cremă de orez, ceai diuretic, spirulina, taur max, Glycerol. Pozițiile mai slabe: Pudră proteică, Prime Whey 1 kg.
+  - Pe site nu s-a schimbat nimic: regula „SEO după 1.12”.

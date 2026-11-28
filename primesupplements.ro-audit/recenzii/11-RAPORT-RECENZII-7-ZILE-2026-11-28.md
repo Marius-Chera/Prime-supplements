@@ -31,3 +31,13 @@ Judge.me: 15 recenzii pe săptămână, față de 6 cu o săptămână înainte.
 
 ## Completare 28.11: cine e „Elis”
 Marius nu știa cine e. În Shopify există o clientă cu același prenume și aceeași inițială: 15 comenzi online din mai 2025, ultima pe 30.10.2026 (mai ales Prime Whey, plus EAA, creatină, unt de arahide, batoane). Judge.me i-a creat pe 28.11, la 17:25, un cont nou fără comenzi, deci a scris recenziile de pe un alt e-mail decât cel de la comenzi. De aici apare „neverificată”. Din cele 5 produse evaluate, numai EAA apare în comenzile ei online. Celelalte 4 (Water Out, Bergamot, Vitamina C, cremă de orez) puteau fi cumpărate din magazinul PrimeStore, unde bonurile nu au numele clientului. Concluzie: cel mai probabil e o clientă fidelă reală, nu cineva din firmă. Recomandarea se schimbă: recenziile rămân. La Bergamot, răspunsul ne delimitează public de afirmația despre colesterol.
+
+## Răspunsuri propuse (28.11), de postat de Marius din Judge.me
+**Citrus Bergamot, 3★ („Timp prea scurt”):**
+> Mulțumim pentru sinceritate! Ai dreptate: un supliment nu se judecă după câteva zile. Pe etichetă doza este de o capsulă pe zi, iar un flacon ajunge pentru 80 de zile. Suplimentele alimentare nu sunt medicamente și nu înlocuiesc o dietă variată, așa că pentru orice valoare care te interesează îți recomandăm să discuți cu medicul tău. Dacă ai întrebări despre administrare, ne găsești la contact@primesupplements.ro sau la 0775 286 584. Echipa Prime Supplements
+
+**Cremă de orez caramel sărat, 4★:**
+> Mulțumim pentru recenzie și pentru detalii! Ne bucurăm că ți-a plăcut consistența. Băutura vegetală poate estompa puțin aroma; încearcă o porție cu mai puțin lichid sau cu apă și spune-ne dacă se simte mai bine caramelul sărat. Dacă vrei un gust mai intens, recomandăm tort de ciocolată sau biscuiți cu cremă. Echipa Prime Supplements
+
+**Citrus Bergamot, 5★ (răspuns de delimitare):**
+> Mulțumim mult pentru feedback și că ești alături de noi de atâta timp! Precizăm doar că suplimentele alimentare nu sunt medicamente și nu înlocuiesc tratamentul; pentru valorile colesterolului, recomandăm discuția cu medicul. Ne bucurăm că Citrus Bergamot a devenit parte din rutina ta! Echipa Prime Supplements

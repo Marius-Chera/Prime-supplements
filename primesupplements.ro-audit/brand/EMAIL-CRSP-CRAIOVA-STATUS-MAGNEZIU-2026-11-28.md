@@ -1,4 +1,4 @@
-# CRSP Craiova – status notificări (dosarele 1086, 1116, 1117 / 2026) – ciornă 28.11.2026, NETRIMISĂ
+# CRSP Craiova – status notificări (dosarele 1086, 1116, 1117 / 2026) – TRIMIS 28.11.2026 din Yahoo (Marius: „Da, trimite”)
 
 ## Dosarele noastre la CRSP Craiova (din Yahoo, citit 28.11)
 | Dosar | Produs | Cine îl are | Istoric | Ultimul pas |
@@ -12,8 +12,8 @@ Pe 09.09 Marius a cerut statusul la secretariat; răspuns: „vă pot ajuta doar
 De verificat de Marius în extrasele BT din iulie–august: dacă a plătit devizul pentru 1086 (și dacă a primit vreun deviz pentru 1116/1117).
 
 ## Mailul (Yahoo, mesaj nou)
-**Către:** ramona.dinulescu@insp.gov.ro, iuliana.manea@insp.gov.ro
-**CC:** secretariat.craiova@insp.gov.ro
+**Către:** ramona.dinulescu@insp.gov.ro (trimis așa: dr. Manea mutată în CC la cererea lui Marius)
+**CC:** iuliana.manea@insp.gov.ro, secretariat.craiova@insp.gov.ro
 **Subiect:** Status dosare de notificare nr. 1086/12.06.2026, 1116/16.06.2026 și 1117/16.06.2026 – PRIME SPORT SUPPLEMENTS SRL
 
 Bună ziua, doamna doctor Dinulescu, doamna doctor Manea,

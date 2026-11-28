@@ -7,7 +7,7 @@ import fs from 'fs';
 const CDN = 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/';
 const SRC = [
   { dir: 'pinuri-produse', board: () => 'Produse Prime Supplements' },
-  { dir: 'pinuri-haine', board: () => 'Haine de sală Prime' },
+  { dir: 'pinuri-haine', board: () => 'Haine de sală Prime Supplements' },
   { dir: 'pinuri-articole', board: a => a.board },
 ];
 // Grila zilnică în UTC (România = UTC+2): 6 locuri pentru articole + 6 locuri suplimentare.

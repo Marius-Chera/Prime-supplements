@@ -747,3 +747,6 @@ Cererea proprietarului: un instrument gratuit pentru sportivii care au fost deja
 
 ## 28.11.2026 – Scor SEO 100/100 și vizibilitate
 - Marius a cerut scorul SEO la 100/100, toate alertele rezolvate și un raport dacă vizibilitatea organică a crescut concret. Răspuns: 100 nu se poate atinge fără recenzii reale pe ~150 de produse; doar cu texte, maximul e ~96–97. Textele de produs rămân în planul de la 1.12 (regula lui din 25.10 și 23.11). Azi s-au făcut doar măsurătorile și reparația schemei FAQ pe o copie de temă, pe care o publică Marius. Verdictul despre vizibilitate: nu a crescut în ultimele zile; scăderea vine din căutările după marcă (`seo/VIZIBILITATE-SCOR-ALERTE-2026-11-28.md`).
+
+## 28.11.2026 – Pinterest: optimizare maximă și reverificare pe 15.12
+- Marius: „fixează să fie totul maxim din punct de vedere Pinterest… reverificăm pe 15 decembrie”. Decis: panourile se numesc după expresiile căutate în română; sarcina de luni face și alt text + legarea pinurilor din Instagram de site; verificarea rezultatelor pe 15.12. De decis de Marius: ștergerea pinului „Late Black Friday” (oferta s-a încheiat).

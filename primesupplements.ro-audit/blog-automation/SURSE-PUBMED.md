@@ -265,6 +265,21 @@ Verificate prin eutils (esummary + rezumat citit) pe 16.11.2026.
 
 Folosite din bibliotecă: Dawson-Hughes 2015, Mulligan 2010, Schurgers 2007 (D3+K2); Morton 2018, Jäger 2017, Schoenfeld & Aragon 2018 (proteină); Abraham 2010 (cumarina, TDI 0,1 mg/kg). În plus: EFSA 2012, valorile de referință pentru proteine (doi:10.2903/j.efsa.2012.2557), și Reg. (CE) 1334/2008, anexa III (limitele de cumarină).
 
+## Adăugate pe 28.11.2026 (lotul 4: colagen hidrolizat, suplimente pentru sală, BCAA ce este)
+
+| PMID | Lucrare | DOI | Ce susține |
+|---|---|---|---|
+| 16076145 | Iwai K și colab. Identification of food-derived collagen peptides in human blood after oral ingestion of gelatin hydrolysates. J Agric Food Chem. 2005;53(16):6531-6. | 10.1021/jf050206p | peptide cu hidroxiprolină în sânge după 9,4–23 g de gelatină hidrolizată; vârf la 1–2 h (doar absorbție, nu efect) |
+| 31096622 | Paul C, Leser S, Oesser S. Significant Amounts of Functional Collagen Peptides Can Be Incorporated in the Diet While Maintaining Indispensable Amino Acid Balance. Nutrients. 2019;11(5):1079. | 10.3390/nu11051079 | colagenul nu are triptofan → proteină incompletă (autor cu conflict de interese declarat) |
+| 33742704 | de Miranda RB și colab. Effects of hydrolyzed collagen supplementation on skin aging: a systematic review and meta-analysis. Int J Dermatol. 2021;60(12):1449-1461. | 10.1111/ijd.15518 | 19 RCT, 1.125 participanți, 95% femei; diferențe la hidratare/elasticitate. NU e mențiune autorizată – doar cu limitele și „nu promitem” |
+| 34491424 | Khatri M și colab. The effects of collagen peptide supplementation on body composition, collagen synthesis, and recovery from joint injury and exercise: a systematic review. Amino Acids. 2021;53(10):1493-1506. | 10.1007/s00726-021-03072-x | 15 RCT la sportivi; colagenul nu bate proteinele de calitate la sinteza proteinelor musculare |
+| 28698222 | Morton RW și colab. Protein supplementation and resistance training-induced gains in muscle mass and strength: systematic review, meta-analysis and meta-regression. Br J Sports Med. 2018;52(6):376-384. | 10.1136/bjsports-2017-097608 | 49 RCT, 1.863 participanți; beneficiul se oprește în jur de 1,6 g/kg/zi |
+| 28642676 | Jäger R și colab. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. | 10.1186/s12970-017-0177-8 | 1,4–2,0 g proteine/kg/zi pentru cei care se antrenează |
+| 28615996 | Kreider RB și colab. ISSN position stand: safety and efficacy of creatine supplementation. J Int Soc Sports Nutr. 2017;14:18. | 10.1186/s12970-017-0173-z | creatina monohidrată: cea mai studiată formă, sigură la adulți sănătoși la dozele obișnuite |
+| 28638350 | Jackman SR și colab. Branched-Chain Amino Acid Ingestion Stimulates Muscle Myofibrillar Protein Synthesis following Resistance Exercise in Humans. Front Physiol. 2017;8:390. | 10.3389/fphys.2017.00390 | 10 bărbați antrenați, 5,6 g BCAA: sinteza proteinelor miofibrilare +22% față de placebo în 4 h |
+
+Verificate pe 28.11 cu esummary + efetch. Atenție: PMID-urile 33741747 și 28974018 NU sunt despre BCAA (verificate, respinse).
+
 ## De adăugat (verificate înainte de folosire)
 
 Teme încă fără surse în bibliotecă (după 13.11.2026): beta-alanină, citrulină, NAC, ashwagandha, ovăz (zinc, EAA și taurină au surse din 16.11). Prima rulare care scrie despre una dintre ele verifică 3–6 studii prin eutils și le trece aici (prin sesiunea de pe calculator, care are acces la repo).

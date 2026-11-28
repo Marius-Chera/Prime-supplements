@@ -772,3 +772,9 @@ Marius a trimis un brief complet pentru o aplicație GEO/AEO (Radar AI, audit te
 - Coada din `seo/OPORTUNITATI-POZITII-8-20-2026-11-16.md` §A era deja terminată pe 16.11. S-au făcut cele 7 articole din tabelul de la punctul 1 al `CRESTERE-ORGANICA-2026-11-28.md`: 4 rescrise, Creapure retușat. Ceai diuretic și taurina au rămas neschimbate, fiind rescrise pe 16.11; ele se măsoară întâi.
 - Decis: a doua rescriere a unui articol se face abia după măsurătoarea de 4 săptămâni, nu mai devreme. Titlul articolului Creapure rămâne neschimbat, ca să nu concureze cu produsul (decizia din 16.11).
 - Măsurătorile se fac pe 26.12.2026 și pe 23.01.2027. Raportul: `seo/RESCRIERI-POZITII-5-10-2026-11-28.md`.
+
+## 28.11.2026 (seara) – Lotul 4 de articole (căutări fără pagină)
+- Decis la execuție (în aprobarea generală a lui Marius): unde exista deja un articol pe căutare, **l-am rescris pe aceeași adresă** în loc de unul nou (BCAA „ce este”; Q10 doar titlul „Adevărul despre coenzima Q10…”). Articole noi doar unde nu exista nimic: colagen hidrolizat lichid și suplimente pentru sală.
+- „Pastile pentru eliminarea apei” rămâne fără pagină dedicată (decizia din 25.11); propus un H2 în articolul despre ceaiul diuretic, la sesiunea de rescriere.
+- Articolul despre colagen nu folosește nicio mențiune pentru Complete Collagen; mențiunea vitaminei C despre colagen e doar explicată și legată de Vitamina C 1000 mg, pentru că eticheta Complete Collagen nu declară cantitatea de vitamina C.
+- Detalii și ce rămâne: `seo/LOT4-ARTICOLE-NOI-2026-11-28.md`.

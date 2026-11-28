@@ -2713,3 +2713,10 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
   - **Verificare:** toate cele 11 articole sunt verificate live cu `verifica-live.mjs`: 200, titlu nou, FAQPage, text identic cu fișierul și `publishedAt` neschimbat. Adresele și datele sunt aceleași.
   - **Surse:** 7 surse PubMed noi trecute în `blog-automation/SURSE-PUBMED.md`.
   - **Lotul următor** (8 articole, între ele 3 despre creatină cu CTR foarte mic) e listat în raport.
+
+- 28.11 (seara), **SEO lotul 4: căutările cu afișări fără pagină** (aprobarea generală din 28.11). Raport: `seo/LOT4-ARTICOLE-NOI-2026-11-28.md`; surse în `blog-automation/lot4-articole-noi-2026-11-28/`, backup în `backups/blog-lot4-2026-11-28/`.
+  - **2 articole noi:** `colagen-hidrolizat-lichid-ce-este-cum-se-ia` (colagen hidrolizat/lichid, ~814 afișări, până acum doar pagina de produs) și `suplimente-pentru-sala-ce-iti-trebuie-la-inceput` (suplimente sala, 191). Scor 100 SEO / 100 AI, poze din ședințele foto (nimic generat).
+  - **Fără canibalizare:** `bcaa-ce-sunt-si-beneficii` rescris pe aceeași adresă și dată (scoase „febra musculară/DOMS”, „combustibil”), cu secțiunea de efecte secundare; `coenzima-q10-rezultate` are titlul nou „Adevărul despre coenzima Q10: rezultate reale și mituri” (titlu SEO și meta trimise împreună).
+  - **Verificat live** cu `verifica-live.mjs`: 200, FAQPage, BreadcrumbList, text identic cu fișierul, toate linkurile interne 200. Un link spre `cata-proteina-pe-zi-masa-musculara` dădea 404 și a fost înlocuit cu `cata-proteina-trebuie-zi-calcul-greutate-obiectiv`.
+  - **Surse:** 8 PMID noi în `blog-automation/SURSE-PUBMED.md` (secțiunea „lotul 4”).
+  - **Rămase:** linkurile dinspre articole existente spre cele 2 noi, spirulina (`cea-mai-buna-spirulina-…-detoxifiere-…` publicat cu „detoxifiere” în titlu), comasarea creatinei, pinii Pinterest în lotul lunar.

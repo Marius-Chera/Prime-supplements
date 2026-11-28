@@ -37,9 +37,14 @@ Scor (`blog-automation/scor-articol.mjs`): **100 SEO / 100 AI** la colagen, sal�
 ## Ce rămâne (pentru sesiunea următoare)
 1. **Linkuri dinspre articole existente spre cele noi** (cerința „2–3 linkuri”): acum ghidul de sală are 1 (din BCAA), colagenul 0. Propunere: o propoziție în `vitamina-c-doza-pe-varste` și `vitamina-c-sportivi-doza-ce-spune-ue` (→ colagen), în `cand-se-ia-proteina` și `gainer-ce-este-cum-functioneaza-cine-are-nevoie` (→ sală). Nu atinge articolele din coada sesiunii de rescriere.
 2. **Spirulina („cea mai bună spirulină”, 273):** `cea-mai-buna-spirulina-de-pe-piata-ce-iau-expertii-detoxifiere-calatorii` e publicat cu „detoxifiere” în titlu (încalcă regulile). Propunere: îl ascundem cu redirect 301 spre `prospect-spirulina-cum-sa-alegi-spirulina-de` (ca pe 13.11 la `spirulina-beneficii-doza-optima`), iar pe acesta îl rescriem cu titlul „Cea mai bună spirulină: cum o alegi după etichetă și prospect” (scoatem „protecție împotriva stresului oxidativ”, „recuperare sportivă”, „Am slăbit cu spirulina?”). `adevarul-despre-spirulina-…` (rescris pe 16.11) rămâne pe „adevărul/studii/cura”.
-3. **Comasarea creatinei** (rândul 2 din `CAUTARI-FARA-CONTINUT`): lăsată sesiunii de rescriere, dacă e în lista ei; altfel sesiunea următoare.
+3. **Comasarea creatinei** (rândul 2 din `CAUTARI-FARA-CONTINUT`: `ce-este-creatina` / `la-ce-ajuta-creatina-mentiunea-autorizata` / `creatina-sau-creatinina-diferenta`): **nu e la nimeni** (confirmat de sesiunea de rescriere pe 28.11) → de făcut în sesiunea următoare.
 4. **Pinterest:** cele 2 articole noi intră la lotul lunar de articole (`social/pinterest/PINTEREST-2026-11-24.md`, pasul 2: export → `build-lista.mjs` → `make-pins.ps1 -Only <handle>` → Files → CSV).
 5. **Măsurare:** Prime Vizibilitate (raportul de luni) și panelul lunar; articolele noi apar de obicei în 2–8 săptămâni.
+
+## Coordonare cu sesiunea de rescriere (28.11, `seo/RESCRIERI-POZITII-5-10-2026-11-28.md`)
+- Nu se suprapune nimic cu lotul 4.
+- **Nu atinge acum** (modificate de ea azi): `cand-se-ia-vitamina-d3-k2`, `cata-proteina-trebuie-zi-calcul-greutate-obiectiv`, `magneziu-seara-somn-il-iei-doza`, `scortisoara-ceylon-…`, `creapure-vs-creatina-…`, plus linkurile adăugate în `cata-vitamina-d-zi-doze-analize-greseli`, `vitamina-d-iarna-scade-mentii`, `zinc-magneziu-seara-combinatia-zma-explicata`, `semne-deficit-magneziu-sa-urmaresti`, `retete-crema-orez-6-idei-dulci-proteice`, `retete-rapide-proteina-whey-micul-dejun`. Pentru linkurile spre articolele noi alege alte articole (cele propuse la punctul 1 sunt libere).
+- `ceai-diuretic-…` și `taurina-…` rămân neschimbate până la măsurătoarea din 26.12; H2-ul „pastile pentru eliminarea apei” e notat pentru după ea.
 
 ## Lecție de lucru
 Corpul articolului se trimite prin conectorul Shopify copiat de mână; la BCAA au scăpat două greșeli de transcriere, prinse de `verifica-live.mjs` (comparație cuvânt cu cuvânt) și corectate. Verificarea „text identic” rămâne obligatorie după fiecare publicare.

@@ -194,7 +194,7 @@
   },
   "beneficii": {
     "titlu": "Water Out tinctură: ce primești în sticla de 500 ml",
-    "intro": "Water Out tinctură îți dă un extract 1:6 din 8 plante, cu o singură porție de 5 ml pe zi. Plantele nu au mențiuni de sănătate autorizate în UE, de aceea pagina descrie compoziția, nu efecte.",
+    "intro": "Water Out tinctură îți dă un extract 1:6 din 8 plante. Produsul este notificat la IBA București (aviz de notificare SNPMAPS nr. 17093 din 26.02.2024), iar mențiunile de mai jos sunt cele din macheta etichetei avizate.",
     "conditie": "Pentru adulți, la doza de pe etichetă: o porție de 5 ml pe zi",
     "cifre": [
       {
@@ -224,6 +224,18 @@
         "icon": "echilibru",
         "titlu": "Patru plante la 10%",
         "text": "Urzica, rădăcina de brusture, sânzienele și frunzele de afin au câte 10% din amestec.",
+        "mentiune_autorizata": false
+      },
+      {
+        "icon": "scut",
+        "titlu": "Produs notificat IBA",
+        "text": "Aviz de notificare IBA București – SNPMAPS nr. 17093 din 26.02.2024: produsul poate fi fabricat și comercializat în România.",
+        "mentiune_autorizata": false
+      },
+      {
+        "icon": "echilibru",
+        "titlu": "Din eticheta avizată",
+        "text": "Urzica ajută la eliminarea renală a apei; ienupărul susține funcționarea normală a tractului urinar; sânzienele susțin echilibrul electrolitic.",
         "mentiune_autorizata": false
       },
       {

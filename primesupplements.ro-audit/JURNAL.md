@@ -2749,3 +2749,5 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
     - am scos mențiunea „proteinele… oase normale”, pentru că formularea RO exactă nu s-a putut confirma;
     - am scos coloana de 0,1 g/kg din tabelul creatinei, pentru că dădea doze peste etichetă.
   - **Surse:** 10 surse PubMed noi, trecute în `blog-automation/SURSE-PUBMED.md`.
+
+- 28.11 (noaptea), **SEO lotul 4, partea a doua** (Marius: „fă absolut tot”): spirulina – articolul cu „detoxifiere” în titlu ascuns + redirect 301, `prospect-spirulina-…` rescris ca „Cea mai bună spirulină: cum o alegi și ce scrie în prospect” (100/100, verificat live); linkuri spre colagen și ghidul de sală din 4 articole existente (verificate live); pinii Pinterest 163–164 în coada de luni; `ce-este-creatina` actualizat (titlu, mențiunea UE, FAQ), restul comasării creatinei predat sesiunii de rescriere. Detalii: `seo/LOT4-ARTICOLE-NOI-2026-11-28.md`.

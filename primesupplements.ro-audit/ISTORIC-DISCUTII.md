@@ -788,3 +788,4 @@ Marius a trimis un brief complet pentru o aplicație GEO/AEO (Radar AI, audit te
   - `creatina-sau-creatinina-diferenta` rămâne separat (e în top 5);
   - `cum-se-ia-creatina` acoperă doza, iar `cand-se-ia-creatina-…` momentul, cu linkuri între ele.
   - Regulă aplicată: tabelele de doză nu trec de maximul de pe etichetă.
+- 28.11 (noaptea): Marius: „fă absolut tot, ai acordul meu”. Articolul publicat cu „detoxifiere” în titlu (spirulină) a fost ascuns cu redirect 301 spre ghidul rescris (nu șters). Întrebarea lui despre mai multe articole pe retenția de apă: da, ca grup separat, cu listă aprobată înainte de publicare și fără promisiuni de „eliminare a apei”.

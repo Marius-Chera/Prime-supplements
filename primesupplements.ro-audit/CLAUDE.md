@@ -11,7 +11,7 @@ Aceste reguli vin de la proprietar și se aplică în fiecare sesiune și în fi
 
 ## Conținut
 - Nicăieri pe site nu se menționează furnizorul sau fabrica produselor (excepție: mărcile de ingrediente din titluri, de ex. Creapure®, Kyowa®).
-- Doar mențiuni de sănătate autorizate în UE; fără promisiuni de slăbire sau vindecare.
+- Doar mențiuni de sănătate autorizate în UE; fără promisiuni de slăbire sau vindecare. Excepție (Marius, 29.11.2026): la produsele din plante cu aviz de notificare IBA/SNPMAPS se pot folosi mențiunile din macheta avizată, cuvânt cu cuvânt, cu numărul avizului (fără greutate/slăbire și detoxifiere; fără numele fabricii). Detalii: `furnizori/AVIZE-IBA-TINCTURI-2026-11-29.md`.
 - Designul nu se schimbă fără aprobarea proprietarului.
 
 ## Reduceri și afiliați

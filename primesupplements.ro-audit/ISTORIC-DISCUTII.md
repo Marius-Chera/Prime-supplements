@@ -764,3 +764,6 @@ Cererea proprietarului: un instrument gratuit pentru sportivii care au fost deja
   - pașii 6–14 și 19 din `seo/PLAN-DUPA-BLACK-FRIDAY-2026.md`: textele de produs, FAQ, titlurile și colecțiile noi, linkurile produs → ghid, Shopping gratuit.
 - Regulile permanente din `CLAUDE.md` rămân valabile: fără mențiuni de sănătate neautorizate, fără furnizor/fabrică, design doar cu aprobare (o temă nouă o publică Marius), fără stoc/status, fără coduri de reducere noi.
 - Aplicat imediat: pasul 11, titlurile celor 7 colecții. Restul l-am împărțit în sesiuni separate, câte una pe temă.
+
+## 28.11.2026 – „Vizibilitate Prime AI”
+Marius a trimis un brief complet pentru o aplicație GEO/AEO (Radar AI, audit tehnic, optimizarea produselor, motor de conținut, semnale externe, atribuire), în 4 faze, cu aprobarea lui după fiecare fază. Reguli: nimic publicat automat, temă doar pe copie, fără spam sau cloaking, chei în .env, permisiuni Shopify minime. Propunerea (fără cod) e în `seo/VIZIBILITATE-PRIME-AI-PROPUNERE-2026-11-28.md`. Se așteaptă OK-ul lui.

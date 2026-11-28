@@ -1,0 +1,11 @@
+Add-Type -AssemblyName System.Drawing
+function Save-Jpg($bmp,$path){ $enc=[System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders()|?{$_.MimeType -eq 'image/jpeg'}; $p=New-Object System.Drawing.Imaging.EncoderParameters 1; $p.Param[0]=New-Object System.Drawing.Imaging.EncoderParameter([System.Drawing.Imaging.Encoder]::Quality,[long]86); $bmp.Save($path,$enc,$p) }
+function Crop($src,$dst,$x,$y,$w,$h,$outW){ $i=[System.Drawing.Image]::FromFile($src); $outH=[int]($outW*9/16); $b=New-Object System.Drawing.Bitmap($outW,$outH); $g=[System.Drawing.Graphics]::FromImage($b); $g.InterpolationMode='HighQualityBicubic'; $r1=New-Object System.Drawing.Rectangle(0,0,$outW,$outH); $r2=New-Object System.Drawing.Rectangle($x,$y,$w,$h); $g.DrawImage($i,$r1,$r2,[System.Drawing.GraphicsUnit]::Pixel); Save-Jpg $b $dst; $g.Dispose();$b.Dispose();$i.Dispose() }
+function Compose($src,$dst){ $i=[System.Drawing.Image]::FromFile($src); $W=1600;$H=900; $b=New-Object System.Drawing.Bitmap($W,$H); $g=[System.Drawing.Graphics]::FromImage($b)
+ $small=New-Object System.Drawing.Bitmap(32,18); $gs=[System.Drawing.Graphics]::FromImage($small); $gs.InterpolationMode='HighQualityBicubic'; $sh=[int]($i.Width*9/16); $sy=[int](($i.Height-$sh)/2); $iw=$i.Width; $r1=New-Object System.Drawing.Rectangle(0,0,32,18); $r2=New-Object System.Drawing.Rectangle(0,$sy,$iw,$sh); $gs.DrawImage($i,$r1,$r2,[System.Drawing.GraphicsUnit]::Pixel)
+ $g.InterpolationMode='HighQualityBilinear'; $bw=$W+80;$bh=$H+80; $r3=New-Object System.Drawing.Rectangle(-40,-40,$bw,$bh); $g.DrawImage($small,$r3)
+ $fw=[int]($i.Width*$H/$i.Height); $g.InterpolationMode='HighQualityBicubic'; $fx=[int](($W-$fw)/2); $r4=New-Object System.Drawing.Rectangle($fx,0,$fw,$H); $g.DrawImage($i,$r4); Save-Jpg $b $dst; $g.Dispose();$b.Dispose();$i.Dispose() }
+$d=(Get-Location).Path
+Crop (Join-Path $d 'full-sedinta-foto-sala-produse-recovery-eaa-shaker-1.jpg') (Join-Path $d 'blog-eaa-recovery-bcaa-sala-16x9.jpg') 0 110 2000 1125 1600
+Crop (Join-Path $d 'full-sedinta-foto-sala-cluster-shaker-de-sus.jpg') (Join-Path $d 'blog-cluster-bomb-sedinta-foto-sala-16x9.jpg') 60 400 1350 759 1600
+Compose (Join-Path $d 'full-prime-fiber-500g-portocala-rosie-bucatarie-1.jpg') (Join-Path $d 'blog-fiber-portocala-rosie-bucatarie-16x9.jpg')

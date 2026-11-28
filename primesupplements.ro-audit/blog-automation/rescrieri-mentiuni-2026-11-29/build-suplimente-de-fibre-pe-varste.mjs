@@ -128,7 +128,7 @@ ${productBox(P, 'Pudră pentru băutură cu 7,4 g de fibre în porția de 10 g, 
   <li><strong>„Copiii au nevoie de aceeași cantitate ca adulții.”</strong> Fals. Aportul EFSA crește de la 10 g la 1–3 ani până la 25 g la adulți.</li>
   <li><strong>„Orice produs cu inulină poate scrie că ajută intestinul.”</strong> Fals. Mențiunea cere cel puțin 12 g pe zi de inulină nativă din cicoare, declarată pe etichetă (${REG_2314}).</li>
 </ul>
-<p>Despre inulină și acacia, separat, am scris în ghidul <a href="/blogs/news/fibre-dieta-antiinflamatoare">fibre de inulină și acacia: ce sunt și cum le iei</a>.</p>
+<p>Despre inulină și acacia, separat, am scris în ghidul <a href="/blogs/news/fibre-inulina-acacia-ce-sunt">inulina și fibrele de acacia: ce sunt și prin ce diferă</a>.</p>
 
 ${productBox(P, 'Fiber de la Prime Supplements: o porție de 10 g pe zi, înainte de masă, în 150–250 ml de apă. Nota 5 din 5, din 2 recenzii.', 'Comandă Fiber')}
 
@@ -158,7 +158,7 @@ const SOURCES = [
 
 const RELATED = [
   { handle: 'digestie-suplimente-fibre-alimentatie-rezultate-maxime', title: 'Fibre de acacia: ce sunt, cum le iei și ce alimente au fibre', img: A + 'blog-suplimente-fibre-alimentatie-rezultate-maxime-2026-1773539233822_f94a7eca-7807-4d7e-8f81-4b8a3ff9a8ab.png?v=1792127178', summary: 'Fibrele de acacia și alimentele cu fibre.' },
-  { handle: 'fibre-dieta-antiinflamatoare', title: 'Fibre de inulină și acacia: ce sunt și cum le iei', img: A + 'blog-fiber-blood-orange-anti-inflammatory-foods-guide-1778911342446.png?v=1792131382', summary: 'De unde vin și cum le folosești.' },
+  { handle: 'fibre-inulina-acacia-ce-sunt', title: 'Inulina și fibrele de acacia: ce sunt și prin ce diferă', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-fiber-portocala-rosie-bucatarie-16x9.jpg?v=1795908868', summary: 'De unde vin și cum le folosești.' },
   { handle: 'bei-mai-multa-apa-7-trucuri-care-chiar-functioneaza', title: 'Cum bei mai multă apă: 7 trucuri care chiar funcționează', img: A + 'blog-bei-mai-multa-apa-7-trucuri-care-chiar-functioneaza.jpg?v=1792210104', summary: 'Obiceiuri simple pentru hidratare.' },
 ];
 

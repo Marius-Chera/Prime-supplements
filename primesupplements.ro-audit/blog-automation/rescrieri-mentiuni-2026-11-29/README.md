@@ -105,3 +105,14 @@ Corecturi de fapt: porția Cluster Bomb e 30 g (textul vechi spunea 40 g); EAA a
 
 ### Linkuri interne de actualizat la o republicare (merg prin 301)
 `ce-este-intra-workout` face link spre handle-ul vechi al articolului despre doza intra-workout; articolul `cluster-insulin-bomb-zilele-cardio-forta` are încă „insulin” în handle.
+
+## 29.11: ultimele 3 poze înlocuite (Marius: „Înlocuiește cele 3 poze”)
+| Articol | Poza nouă | Sursa |
+|---|---|---|
+| cum-combini-aminoacizii-esentiali | `blog-eaa-recovery-bcaa-sala-16x9.jpg` | `sedinta-foto-sala-produse-recovery-eaa-shaker-1.jpg` (ședință reală, doar produse), decupată |
+| intra-workout-doza-carbohidrati-antrenament | `blog-cluster-bomb-sedinta-foto-sala-16x9.jpg` | `sedinta-foto-sala-cluster-shaker-de-sus.jpg` (Ana Savici), decupată pe produse și bară |
+| fibre-inulina-acacia-ce-sunt | `blog-fiber-portocala-rosie-bucatarie-16x9.jpg` | `prime-fiber-500g-portocala-rosie-bucatarie-1.jpg`, întreagă, pe fundal estompat |
+
+Cardul „Articole similare” din `suplimente-de-fibre-pe-varste` ducea spre adresa veche, cu titlul și poza vechi. L-am corectat și am republicat articolul. Cu asta, toate pozele AI false de pe articolele curățate au fost înlocuite (10 în total).
+
+**Încă o etichetă reală cu mențiuni neautorizate:** pe Cluster Bomb scrie „Endurance · Energy · Recovery · INSULIN BOMB”, la fel ca la Thermo Core și Ashwagandha. Se schimbă la următorul tiraj.

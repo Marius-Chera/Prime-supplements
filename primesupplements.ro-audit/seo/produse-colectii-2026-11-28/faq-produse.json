@@ -1,0 +1,70 @@
+{
+"_nota": "FAQ scrise pe 28.11.2026 în custom.faq_produs (afișat de snippets/prime-ghid-produs.liquid după publicarea temei „Prime – Citește și + Pentru cine (28.11)”). Doar date din etichetă / detalii_produs; mențiuni de sănătate doar din pagina-produs-vizuala/mentiuni-autorizate.json.",
+"taurine-80-caps": [
+ ["Câtă taurină are o capsulă?", "O capsulă are 1000 mg de taurină, iar flaconul conține 80 de capsule."],
+ ["Câtă taurină iei pe zi?", "Eticheta indică între 500 mg și 2000 mg de taurină pe zi, adică una sau două capsule. Nu depăși doza zilnică recomandată."],
+ ["O iei cu sau fără mâncare?", "Capsulele se pot lua cu sau fără alimente, în doza de pe etichetă."],
+ ["Cât ține un flacon?", "La o capsulă pe zi, flaconul de 80 de capsule ține 80 de zile; la două capsule pe zi, 40 de zile."],
+ ["Cine nu ar trebui să ia taurină?", "Produsul este destinat adulților. În caz de sarcină, alăptare, afecțiuni sau tratament medicamentos, consultă medicul înainte de utilizare."]
+],
+"instant-oat-cream-800g-25-serv": [
+ ["Cum se prepară crema de ovăz instant?", "Pui pudra în bol, adaugi apă fierbinte sau lapte și lași amestecul să se hidrateze 1–3 minute, apoi amesteci."],
+ ["Câte porții are cutia de 800 g?", "Cutia are 25 de porții. Cantitatea pe care o pui o alegi după necesarul tău și după restul meselor din zi."],
+ ["Ce arome există?", "Instant Oat Cream există în aromele ciocolată și biscuiți (Cookie)."],
+ ["Ce conține?", "Făină de ovăz, cacao cu conținut redus de grăsime, arome și îndulcitori (sucraloză, acesulfam-K). Valorile nutriționale exacte sunt pe eticheta cutiei."],
+ ["Când o mănânci?", "La micul dejun sau ca gustare înainte ori după antrenament; o poți completa cu fructe, nuci, semințe sau miere."]
+],
+"prime-whey-go": [
+ ["Cât are un plic Prime Whey Go?", "Un plic are 30 g de pudră; pudra furnizează 82 g de proteine la 100 g de produs."],
+ ["Cu ce îl amesteci?", "Cu apă sau lapte, într-un shaker sau într-o sticlă. Plicul e gândit pentru sală, birou sau drum, fără cutie și fără măsură."],
+ ["Când îl iei?", "După antrenament sau ca gustare între mese. Proteinele contribuie la creșterea masei musculare."],
+ ["Ce arome există?", "Șapte: ciocolată cu cocos, vanilie Bourbon, cheesecake cu căpșuni, ciocolată albă cu zmeură, caramel cu ciocolată, caramel sărat și afine cu vanilie."],
+ ["Plic sau cutie mare Prime Whey?", "E aceeași proteină din zer Prime Whey, în plic de 30 g. Plicurile se cumpără la bucată sau în cutie de 15; pentru acasă există tuburile Prime Whey de 1 kg și 2 kg."]
+],
+"baton-proteic-caramel-sarat": [
+ ["Câte proteine are batonul caramel sărat?", "Un baton de 55 g are 20 g de proteine (36 g la 100 g), din concentrat proteic din zer, peptide de colagen, izolat proteic din soia și lapte praf integral."],
+ ["Câte calorii are un baton?", "Un baton furnizează 209 kcal, 6,6 g de grăsimi și 20,96 g de carbohidrați, din care 4,80 g zaharuri și 16,16 g polioli."],
+ ["Când îl mănânci?", "Ca gustare între mese, după antrenament sau când nu ai timp de o masă completă, în funcție de compoziția dietei și de necesarul zilnic de proteine."],
+ ["Ce alergeni conține?", "Lapte, soia, grâu și orz; poate conține urme de nuci și arahide."],
+ ["Are efecte laxative?", "Conține polioli (sirop de maltitol); consumul excesiv poate avea efect laxativ."]
+],
+"baton-proteic-ciocolata-fructe-de-padure": [
+ ["Câte proteine are batonul?", "Un baton de 55 g are 20 g de proteine, din concentrat proteic din zer, peptide de colagen, izolat proteic din soia și lapte praf integral."],
+ ["Câte calorii are un baton?", "Un baton are 246 kcal; 32,5 % din energie vine din proteine."],
+ ["Când îl mănânci?", "Ca gustare în geantă, la birou, la sală sau pe drum, după cum este necesar, în funcție de compoziția dietei și de necesarul zilnic de proteine."],
+ ["Cum îl păstrezi?", "Într-un loc uscat, la cel mult 25 °C, ferit de lumina directă a soarelui și de îngheț; îl consumi imediat după deschidere."],
+ ["Are efecte laxative?", "Conține polioli (sirop de maltitol); consumul excesiv poate avea efect laxativ."]
+],
+"cardio-calm-500-ml": [
+ ["Ce conține Cardio Calm?", "O tinctură din flori și frunze de păducel, coada-șoricelului, frunze de vâsc, flori de hibiscus, salvie, leurdă și rădăcină de valeriană, extrase într-o soluție hidroetanolică (1:6)."],
+ ["Cum se ia?", "O linguriță diluată în 100 ml de apă, de 3–4 ori pe zi, pe stomacul gol."],
+ ["Cât durează o cură?", "Eticheta recomandă cure de 3 luni, urmate de o pauză de 30 de zile."],
+ ["Cine nu ar trebui să o folosească?", "Este contraindicată copiilor sub 12 ani, în sarcină și alăptare, în caz de alergie la oricare dintre componente și persoanelor cărora le este interzis sau limitat consumul de alcool. Dacă urmezi un tratament, consultă medicul."],
+ ["Cum se păstrează?", "Flaconul de 500 ml se păstrează bine închis, ferit de lumină, umiditate și căldură."]
+],
+"scortisoara-ceylon-bio-200g": [
+ ["Ce conține punga?", "Un singur ingredient: scorțișoară de Ceylon pudră, din agricultură ecologică, 200 g, în pungă de hârtie kraft."],
+ ["Prin ce diferă de scorțișoara cassia?", "Scorțișoara de Ceylon are o aromă fină, ușor dulce; cassia are un gust mai intens."],
+ ["La ce o folosești?", "În terci de ovăz, iaurt, cafea sau ceai, clătite, prăjituri, compot ori preparate cu mere și dovleac, dar și în tocănițe sau marinade."],
+ ["Câtă scorțișoară folosești?", "Cantitățile obișnuite din rețete, de exemplu un vârf de linguriță într-un bol de terci. Este un condiment, nu un supliment; nu depășiți cantitățile obișnuite."]
+],
+"unt-de-caju": [
+ ["Ce valori nutriționale are untul de caju?", "La 100 g: 582 kcal, 43,8 g grăsimi (din care 7,8 g saturate), 18 g proteine, 27 g glucide (din care 5,9 g zaharuri), 3,3 g fibre și 0 g sare."],
+ ["Cum îl folosești?", "Pe pâine sau pe clătite, în smoothie-uri și în deserturi de casă."],
+ ["Cât mănânci?", "Este un aliment dens energetic, așa că se consumă în porții mici, adaptate necesarului zilnic."],
+ ["Ce alergeni conține?", "Conține caju, un fruct cu coajă; nu este potrivit persoanelor alergice la fructe cu coajă."]
+],
+"_frutilu": [
+ ["Câtă băutură iese dintr-un plic Frutilu?", "Un plic de 10 g se dizolvă în cel puțin 1,5 l de apă; la multe arome, pe plic se recomandă până la 3 l, pentru un gust mai discret."],
+ ["Are zahăr?", "Nu are zahăr adăugat; este îndulcită cu îndulcitori, la multe arome cu stevia. Lista exactă de ingrediente este pe plic."],
+ ["Cum se prepară?", "Torni conținutul plicului în sticla cu apă rece și agiți câteva secunde, până se dizolvă complet. Poți adăuga gheață și o felie de lămâie."],
+ ["Conține cafeină?", "Cafeina apare doar în gama Frutilu Energy; celelalte arome nu au cafeină în informațiile produsului."],
+ ["Unde o iei cu tine?", "Plicul de 10 g încape în buzunar sau în geantă, așa că îl dizolvi într-o sticlă de apă la birou, la sală sau pe drum."]
+],
+"_frutilu_energy": [
+ ["Ce conține Frutilu Energy?", "Cafeină, taurină și vitamina C, fără zahăr adăugat, fără aspartam și fără acesulfam K."],
+ ["Câtă băutură iese dintr-un plic?", "Un plic de 10 g se dizolvă în cel puțin 1,5 l de apă rece sau minerală carbogazoasă; recomandarea de pe plic este 3 l."],
+ ["Cum se prepară?", "Torni plicul în apă rece, agiți câteva secunde până la dizolvare și servești cu gheață și frunze de mentă."],
+ ["Cine nu ar trebui să o bea?", "Conține cafeină: nu este recomandată copiilor, femeilor însărcinate sau care alăptează și persoanelor sensibile la cafeină."]
+]
+}

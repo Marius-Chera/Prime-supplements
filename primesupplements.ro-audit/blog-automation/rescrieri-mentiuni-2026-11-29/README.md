@@ -34,3 +34,29 @@ Am refolosit poze existente, fără să generez altele noi (regula din 25.11). L
 | crema-de-orez-dimineata | `blog-crema-de-orez-mic-dejun-16x9.jpg` | `prime-crema-de-orez-tort-de-ciocolata-1kg-mic-dejun-2.jpg`, întreagă, pe fundal estompat din aceeași poză |
 
 Verificat pe site: poza nouă apare în pagină și în og:image, iar pozele vechi nu mai apar. Pozele vechi, pentru revenire: `articles/blog-omega-3-beneficii-cluster-insulin-bomb-1000g-signs-1779084682999.png`, `articles/blog-fat-burner-x10-thermo-core-120-caps-weight-1779866613528.png`, `articles/blog-omega-9-6-3-crema-de-orez-tort-de-1786725669726.png` (cdn.shopify.com/s/files/1/0917/5138/3415/).
+
+## Lotul 2 (29.11, Marius: „Da, următoarele 5”)
+Am ales întâi articolele spre care duc redirecturile din 29.11 (efecte secundare: 2, ashwagandha: 1, ghidul Thermo Core: 1), apoi magneziul (produs principal) și fibrele (aveau secțiuni rămase goale).
+
+| Articol | Titlu | Scor | Mențiunea UE | Live |
+|---|---|---|---|---|
+| arzatoare-de-grasimi-efecte-secundare | Suplimente cu cafeină și sinefrină: efecte secundare | 100/100 | crom (50 µg = 125% VNR) | 200, identic, FAQPage |
+| ashwagandha-ksm-66-beneficii | Ashwagandha KSM-66: ce este, cum se ia și ce spun studiile | 100/100 | niciuna (spus explicit) | 200, identic, FAQPage |
+| thermo-core-ghid | Thermo Core: ce conține și cum citești eticheta | 100/100 | crom (50 µg = 125% VNR) | 200, identic, FAQPage |
+| magneziu-bisglicinat-rezultate-30-de-zile | Magneziu bisglicinat: cum îl iei și ce scrie pe etichetă | 100/100 | magneziu: oboseală, mușchi, echilibru electrolitic (3 caps. = 64,56% VNR conform etichetei) | 200, identic, FAQPage |
+| suplimente-de-fibre-pe-varste | Suplimente de fibre pe vârste: aport, etichetă și mituri | 100/100 | niciuna pentru produs (doar „bogat în fibre”, Reg. 1924/2006) | 200, identic, FAQPage |
+
+### Poze AI false (de înlocuit, la fel ca pe 29.11; am schimbat doar textul alternativ)
+- `arzatoare-de-grasimi-efecte-secundare`: flacon inventat „Hotecty / FAT BURNING BOOSTER SHOT”, cu flacără și broșură „MEAL REPLACEMENT GUIDE”;
+- `thermo-core-ghid`: borcan inventat „etltera”, cântar și „zzz” (sugerează slăbire și somn);
+- `magneziu-bisglicinat-rezultate-30-de-zile`: flacoane inventate „Clungola / NATURAL / SYNTHETIC”;
+- `ashwagandha-ksm-66-beneficii`: borcan maro cu text stricat, nu flaconul real.
+`suplimente-de-fibre-pe-varste` are o poză generică (ovăz, măr, borcan fără etichetă), fără produs fals: rămâne.
+
+### De verificat de Marius
+- **Eticheta magneziului bisglicinat:** scrie 21,52% VNR pe capsulă (≈ 81 mg Mg), dar 300 mg de bisglicinat conțin chimic ≈ 42 mg Mg (≈ 11%). Trebuie verificată fișa tehnică. Mențiunile rămân valabile oricum (≥15% VNR pe 3 capsule). Articolul nu dă un număr de mg.
+- **Recenzia Judge.me de la magneziu bisglicinat** sugerează un efect asupra somnului („iau 2 pastile înainte de somn… odihna mea s-a schimbat complet”).
+- Descrierile `recovery-glutamin` și `fiber-blood-orange` spun „unitate certificată ISO și HACCP”; formularea permisă e „ISO 22000 (include HACCP)”.
+- Ashwagandha: Shopify spune „cu sau fără alimente”, iar articolul urmează Shopify.
+
+Rămân de rescris 7 articole: intra-workout-dozaj-optim-carbohidrati-combatere-stres (handle nou + redirect), cum-combini-aminoacizii-esentiali, vitamine-b12-90-zile-vitamina-d3-k2, ovaz-instant-secrete-nutritie-crema-ovaz-energie (handle cu „energie”), alpinia-galanga-beneficii, fibre-dieta-antiinflamatoare, oboseala-post-antrenament-batoane-proteice.

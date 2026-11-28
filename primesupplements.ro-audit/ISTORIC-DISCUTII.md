@@ -778,3 +778,8 @@ Marius a trimis un brief complet pentru o aplicație GEO/AEO (Radar AI, audit te
 - „Pastile pentru eliminarea apei” rămâne fără pagină dedicată (decizia din 25.11); propus un H2 în articolul despre ceaiul diuretic, la sesiunea de rescriere.
 - Articolul despre colagen nu folosește nicio mențiune pentru Complete Collagen; mențiunea vitaminei C despre colagen e doar explicată și legată de Vitamina C 1000 mg, pentru că eticheta Complete Collagen nu declară cantitatea de vitamina C.
 - Detalii și ce rămâne: `seo/LOT4-ARTICOLE-NOI-2026-11-28.md`.
+
+## 28.11.2026 – Studiul „Prețul real al proteinei în România 2026”: articol pe blog
+- Marius a ales ideea 1 din lista de vizibilitate AI. Datele sunt gata: `seo/studiu-pret-proteina-2026/` (50 de produse, 12 mărci, 7 magazine).
+- **Decizie (Marius: „Da, articol pe blog”):** studiul se publică ca **articol pe blog**, nu ca pagină, cu numele tuturor concurenților (Marius: „pai si nu are nimic daca apar si numele altor firme?”; i s-au explicat condițiile publicității comparative).
+- Condiții: după 1.12; prețurile se refac în ziua publicării; fără logouri sau poze ale concurenților; avocatul citește textul înainte; actualizare trimestrială pe aceeași adresă (`/blogs/news/pretul-real-al-proteinei-romania-2026`). Structura: `PROPUNERE-PAGINA.md`, previzualizarea: `PREVIZUALIZARE-PAGINA.html`.

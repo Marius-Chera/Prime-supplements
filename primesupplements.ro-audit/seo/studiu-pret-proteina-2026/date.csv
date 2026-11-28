@@ -1,0 +1,51 @@
+magazin,marca,produs,tip,gramaj_g,pret_lei,reducere_temporara,proteina_100g,sursa_proteina,url
+primesupplements.ro,Prime Supplements,Prime Whey 1 kg,concentrat,1000,215.00,nu,81.3,tabel nutritional (Blueberry Vanilla),https://primesupplements.ro/products/prime-whey-1000g
+primesupplements.ro,Prime Supplements,Prime Whey 2 kg,concentrat,2000,390.00,nu,81.5,tabel nutritional (Bourbon Vanilla),https://primesupplements.ro/products/prime-whey-2000g
+primesupplements.ro,Prime Supplements,Pure Isolate 2 kg,izolat,2000,510.00,nu,87.0,tabel nutritional,https://primesupplements.ro/products/pure-isolate-2000g
+primesupplements.ro,Prime Supplements,Prime Whey Go 15 x 30 g,plicuri (concentrat),450,150.00,nu,82.0,descriere produs (82 g la 100 g),https://primesupplements.ro/products/prime-whey-go
+gymbeam.ro,GymBeam,Just Whey Grass-Fed Protein 1 kg,blend din zer,1000,199.90,nu,74,tabel 100 g (prima aroma),https://gymbeam.ro/proteine-just-whey-1000-g-gymbeam.html
+gymbeam.ro,GymBeam,Just Whey Grass-Fed Protein 2 kg,blend din zer,2000,369.90,nu,74,tabel 100 g (prima aroma),https://gymbeam.ro/proteine-just-whey-1000-g-gymbeam.html
+gymbeam.ro,GymBeam,True Whey 1 kg,concentrat,1000,179.90,nu,74,tabel 100 g (ciocolata),https://gymbeam.ro/proteine-true-whey-gymbeam.html
+gymbeam.ro,GymBeam,True Whey 2.5 kg,concentrat,2500,439.90,nu,74,tabel 100 g (ciocolata),https://gymbeam.ro/proteine-true-whey-gymbeam.html
+gymbeam.ro,GymBeam,Pure IsoWhey 1 kg,izolat,1000,259.90,nu,84,tabel 100 g (prima aroma),https://gymbeam.ro/proteina-pure-isowhey-gymbeam.html
+gymbeam.ro,GymBeam,Pure IsoWhey 2.5 kg,izolat,2500,599.90,nu,84,tabel 100 g (prima aroma),https://gymbeam.ro/proteina-pure-isowhey-gymbeam.html
+gymbeam.ro,GymBeam,IsoFue 2 kg,izolat,2000,539.90,nu,83,tabel 100 g (vanilie),https://gymbeam.ro/proteine-isofue-gymbeam.html
+gymbeam.ro,Optimum Nutrition,100% Whey Gold Standard 768 g,blend din zer,768,232.90,nu,76,tabel 100 g (bogat in ciocolata),https://gymbeam.ro/gold-standard-100-proteine-din-zer-optimum-nutrition.html
+gymbeam.ro,Optimum Nutrition,100% Whey Gold Standard 4.54 kg,blend din zer,4540,1039.90,nu,76,tabel 100 g (bogat in ciocolata),https://gymbeam.ro/gold-standard-100-proteine-din-zer-optimum-nutrition.html
+gymbeam.ro,Optimum Nutrition,Gold Standard 100% Isolate 930 g,izolat,930,328.90,nu,83,tabel 100 g (ciocolata),https://gymbeam.ro/gold-standard-100-izolat-optimum-nutrition.html
+gymbeam.ro,PVL,Mutant Whey 2.27 kg,blend din zer,2270,289.90,nu,60,tabel 100 g (ciocolata tripla),https://gymbeam.ro/proteine-mutant-whey-kg-pvl.html
+gymbeam.ro,Activlab,100% Whey Premium 2 kg,concentrat,2000,273.90,nu,75,tabel 100 g (ciocolata),https://gymbeam.ro/100-whey-premium-activlab.html
+gymbeam.ro,Amix,Anabolic Monster Whey 2 kg,blend din zer,2000,431.90,nu,80,tabel 100 g (prima aroma),https://gymbeam.ro/proteina-anabolic-monster-whey-amix.html
+pronutrition.ro,Pro Nutrition,Whey Protein 1 kg,concentrat,1000,369.00,nu,76.5,tabel 100 g (prima aroma; 76.5-79.5 dupa aroma),https://www.pronutrition.ro/whey-protein.html
+pronutrition.ro,Pro Nutrition,Whey Protein 2 kg,concentrat,2000,635.00,nu,76.5,tabel 100 g (prima aroma; 76.5-79.5 dupa aroma),https://www.pronutrition.ro/whey-protein.html
+pronutrition.ro,Pro Nutrition,Whey Protein 4 kg,concentrat,4000,1059.00,nu,76.5,tabel 100 g (prima aroma; 76.5-79.5 dupa aroma),https://www.pronutrition.ro/whey-protein.html
+pronutrition.ro,Pro Nutrition,Pro Whey 900 g,blend din zer,900,235.00,nu,63.5,tabel 100 g (ciocolata),https://www.pronutrition.ro/pro-whey.html
+pronutrition.ro,Pro Nutrition,Pro Whey 2 kg,blend din zer,2000,469.00,nu,63.5,tabel 100 g (ciocolata),https://www.pronutrition.ro/pro-whey.html
+pronutrition.ro,Pro Nutrition,Iso Whey Gold 900 g,blend din zer,900,337.00,nu,81.3,porție 30 g = 24.4 g proteine,https://www.pronutrition.ro/iso-whey-gold-edition.html
+pronutrition.ro,Pro Nutrition,Iso Whey Gold 2.1 kg,blend din zer,2100,699.00,nu,81.3,porție 30 g = 24.4 g proteine,https://www.pronutrition.ro/iso-whey-gold-edition.html
+pronutrition.ro,Pro Nutrition,WPI 900 g,izolat,900,385.00,nu,90.4,tabel 100 g (ciocolata),https://www.pronutrition.ro/wpi.html
+pronutrition.ro,Pro Nutrition,WPI 2 kg,izolat,2000,799.00,nu,90.4,tabel 100 g (ciocolata),https://www.pronutrition.ro/wpi.html
+pronutrition.ro,Pro Nutrition,Whey Fusion 900 g,blend din zer,900,179.00,nu,60.0,tabel 100 g (ciocolata),https://www.pronutrition.ro/whey-fusion.html
+vitabolic.ro,Vitabolic,Premium Whey Trilogy 2 kg,blend din zer,2000,398.00,nu,73.3,porție 33 g = 24.2 g proteine,https://www.vitabolic.ro/catalog-suplimente/proteine-din-zer-cazeina-carne-ou-lapte-soia/premium-whey-2kg
+vitabolic.ro,Vitabolic,Whey Trilogy Standard 2 kg,blend din zer,2000,370.00,nu,70.0,porție 30 g = 21.0 g proteine,https://www.vitabolic.ro/catalog-suplimente/proteine-din-zer-cazeina-carne-ou-lapte-soia/whey-trilogy-2kg
+vitabolic.ro,Vitabolic,Whey Trilogy Standard 900 g,blend din zer,900,185.00,nu,70.0,porție 30 g = 21.0 g proteine,https://www.vitabolic.ro/catalog-suplimente/proteine-din-zer-cazeina-carne-ou-lapte-soia/whey-trilogy-900g
+myprotein.ro,Myprotein,Impact Whey Protein (840 g net),concentrat,840,333.00,"da: 183.14 lei pe 28.11 (reducere permanenta fata de RRP)",72,tabel 100 g (aroma implicita),https://www.myprotein.ro/sports-nutrition/impact-whey-protein/10530943.html
+geniusnutrition.ro,Genius Nutrition,Whey-X5 900 g,blend din zer,900,274.00,nu,77.4,porție 33 g = 24.7-26.4 g proteine (mijlocul intervalului),https://geniusnutrition.ro/products/whey-x5-900g-28serv
+geniusnutrition.ro,Genius Nutrition,Whey-X5 2 kg,blend din zer,2000,526.00,nu,77.4,porție 33 g = 24.7-26.4 g proteine (mijlocul intervalului),https://geniusnutrition.ro/products/whey-x5-2000g-61serv
+geniusnutrition.ro,Genius Nutrition,Isolate-X5 2 kg,izolat,2000,552.00,nu,82.5,27-28 g proteine per porție; porția = 2000 g / 60 porții,https://geniusnutrition.ro/products/isolate-x5-2000g-60serv
+geniusnutrition.ro,Genius Nutrition,iWhey 900 g,blend din zer,900,286.00,nu,75.0,~25 g proteine per porție; porția = 2000 g / 60 porții,https://geniusnutrition.ro/products/iwhey-900g-28serv
+geniusnutrition.ro,Genius Nutrition,iWhey 2 kg,blend din zer,2000,544.00,nu,75.0,~25 g proteine per porție; porția = 2000 g / 60 porții,https://geniusnutrition.ro/products/iwhey-2000g-60serv
+geniusnutrition.ro,Genius Nutrition,iWhey Isolate 900 g,izolat,900,289.00,nu,79.7,25.3-27 g proteine per porție; porția = 2000 g / 61 porții,https://geniusnutrition.ro/products/iwhey-isolate-900g-28serv
+geniusnutrition.ro,Genius Nutrition,iWhey Isolate 2 kg,izolat,2000,536.00,nu,79.7,25.3-27 g proteine per porție; porția = 2000 g / 61 porții,https://geniusnutrition.ro/products/iwhey-isolate-2000g-61serv
+geniusnutrition.ro,Genius Nutrition,Precise Whey 2 kg (fără aromă),concentrat,2000,521.00,nu,79.9,descriere produs (79.9% proteină),https://geniusnutrition.ro/products/precise-whey-2000g-66serv
+geniusnutrition.ro,Genius Nutrition,Hydro-X5 1.8 kg,hidrolizat,1800,498.00,nu,75.0,porție 30 g = 22-23 g proteine (mijlocul intervalului),https://geniusnutrition.ro/products/hydro-x5-1800g-60serv
+nutriland.ro,Optimum Nutrition,100% Whey Gold Standard 780 g,blend din zer,780,350.00,nu,76,tabelul aceluiasi produs pe gymbeam.ro,https://www.nutriland.ro/products/whey-gold-std-780g-pudra-optimum-nutrition-supliment-alimentar-de-tip-proteina-din-zer
+nutriland.ro,Optimum Nutrition,Gold Standard 100% Isolate 930 g,izolat,930,275.00,nu,83,tabelul aceluiasi produs pe gymbeam.ro,https://www.nutriland.ro/products/100-gold-standard-isolate-pudra-930g-optimum-nutrition-izolat-proteic-din-zer
+nutriland.ro,Genius Nutrition,iWhey 900 g,blend din zer,900,171.00,nu,75.0,porția declarată pe geniusnutrition.ro (arome diferite la Nutriland),https://www.nutriland.ro/products/iwhey-900g-28serv
+nutriland.ro,Genius Nutrition,iWhey 2 kg,blend din zer,2000,485.00,nu,75.0,porția declarată pe geniusnutrition.ro (arome diferite la Nutriland),https://www.nutriland.ro/products/iwhey-2000g-61serv
+nutriland.ro,Pro Nutrition,Whey Protein 1 kg,concentrat,1000,164.00,nu,76.5,tabelul de pe pronutrition.ro (arome diferite la Nutriland; posibil alt lot),https://www.nutriland.ro/products/whey-protein-pudra-1000g-pro-nutrition-concentrat-proteic-din-zer
+nutriland.ro,Pro Nutrition,Whey Protein 2 kg,concentrat,2000,305.00,nu,76.5,tabelul de pe pronutrition.ro (arome diferite la Nutriland; posibil alt lot),https://www.nutriland.ro/products/whey-protein-pudra-2kg-pro-nutrition-concentrat-proteic-din-zer
+nutriland.ro,Pro Nutrition,WPI 2 kg,izolat,2000,404.00,nu,90.4,tabelul de pe pronutrition.ro,https://www.nutriland.ro/products/wpi-pudra-2000g-pudra-por-nutrition-izolat-proteic-din-zer
+nutriland.ro,Myprotein,Impact Whey Protein 1 kg,concentrat,1000,240.00,"da: 169 lei pe 28.11",72,tabelul de pe myprotein.ro,https://www.nutriland.ro/products/impact-whey-protein-pudra-1-kg-myprotein-concentrat-proteic-din-zer
+nutriland.ro,Weider,Gold Whey 2 kg,concentrat,2000,479.00,nu,80,descriere produs (80% proteine),https://www.nutriland.ro/products/gold-whey-2kg-pudra-weider-pudra-proteica
+nutriland.ro,Ostrovit,Whey Protein 700 g,concentrat,700,102.00,nu,70,descriere produs (70% proteine),https://www.nutriland.ro/products/whey-protein-700g

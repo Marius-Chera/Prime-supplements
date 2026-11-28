@@ -756,3 +756,11 @@ Cererea proprietarului: un instrument gratuit pentru sportivii care au fost deja
 - 28.11: **Recenzii Judge.me:** se răspunde doar la recenziile noi, de acum încolo (Marius: „sunt prea vechi, raspundem doar de acum incolo”). Cele 12 recenzii vechi fără răspuns rămân așa. Pentru 28.11 sunt pregătite răspunsurile la 3 recenzii (Bergamot 3★, caramel sărat 4★, Bergamot 5★ „LDL”).
 
 - **28.11.2026 – Shot-uri (Magneziu, Collagen):** Marius: flaconul de 25 ml se vinde **și la bucată** → pe flacon toate mențiunile obligatorii + EAN propriu, scrise scurt; mențiunile de sănătate doar pe cutie. Codurile EAN pentru shot-uri trebuie să fie GS1 (cerute de la Perfect Care pe 28.11); codurile interne 4002026… nu se folosesc pe etichete.
+
+## 28.11.2026 (seara) – Aprobare generală pentru creșterea organică
+- Marius: „ok ai acordul meu si aprob orice sa fixezi aceste probleme cat mai repede si cat mai eficient”, după `seo/CRESTERE-ORGANICA-2026-11-28.md`. **Asta ridică regula „SEO după 1.12”** pentru lucrările din acel document:
+  - coada de rescriere a articolelor de pe pozițiile 5–10 (`seo/OPORTUNITATI-POZITII-8-20-2026-11-16.md`);
+  - lotul 4 de articole noi (`seo/CAUTARI-FARA-CONTINUT-2026-11-25.md`);
+  - pașii 6–14 și 19 din `seo/PLAN-DUPA-BLACK-FRIDAY-2026.md`: textele de produs, FAQ, titlurile și colecțiile noi, linkurile produs → ghid, Shopping gratuit.
+- Regulile permanente din `CLAUDE.md` rămân valabile: fără mențiuni de sănătate neautorizate, fără furnizor/fabrică, design doar cu aprobare (o temă nouă o publică Marius), fără stoc/status, fără coduri de reducere noi.
+- Aplicat imediat: pasul 11, titlurile celor 7 colecții. Restul l-am împărțit în sesiuni separate, câte una pe temă.

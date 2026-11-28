@@ -75,3 +75,33 @@ Neutilizat: `sedinta-foto-sala-nitrox-3d-2.jpg` (sportivul tatuat de la Evo Gym,
 - **Thermo Core:** pe flacon scrie „FAT BURNER · Energy · Appetite control · Fat metabolism”. Sunt promisiuni de efect fără mențiune autorizată în Reg. 432/2012 (slăbire, apetit, metabolismul grăsimilor), tipărite pe ambalaj și vizibile în toate pozele de produs de pe site.
 - **Ashwagandha KSM-66:** pe flacon scrie „Promovează calitatea somnului · Sprijină sănătatea cognitivă”. Ashwagandha nu are mențiuni autorizate.
 - De discutat la următorul tiraj de etichete, cu producătorul (aceeași discuție ca la eticheta creatinei, în SYSTEM.md).
+
+## Lotul 3 (29.11, Marius: „Da, ultimele 7”) – rescrierile din 28.11 sunt TERMINATE
+Instrucțiunile comune sunt în `INSTRUCTIUNI-LOT3.md`. Toate cele 7 au 100 SEO / 100 AI, iar pe site textul e identic cu fișierul (status 200, titlu, FAQPage). Pentru verificare, cele 4 adrese vechi au fost testate cu curl și întorc 301.
+
+| Articol (handle vechi → nou) | Titlu | Mențiunea UE |
+|---|---|---|
+| intra-workout-dozaj-optim-carbohidrati-combatere-stres → **intra-workout-doza-carbohidrati-antrenament** (301) | Doza de carbohidrați intra-workout: câte grame pe oră | potasiu – mușchi (369 mg = 18,5% VNR); carbohidrați-electroliți NU (condiții neîndeplinite) |
+| cum-combini-aminoacizii-esentiali | Cum combini EAA cu BCAA: are sens și ce scrie pe etichetă | niciuna pentru EAA/BCAA; proteine la Prime Whey; B6 la Recovery BCAA (106% VNR) |
+| vitamine-b12-90-zile-vitamina-d3-k2 | Vitamina D3+K2 și B12: cum le iei și ce scrie pe etichetă | D (oase, mușchi, imunitar), K (oase, coagulare), B12 la Daily Vitamin Formula |
+| ovaz-instant-secrete-nutritie-crema-ovaz-energie → **ovaz-instant-ce-este-cum-se-prepara** (301) | Ovăz instant: ce este, cum îl prepari și ce scrie pe etichetă | doar proteine (Prime Whey adăugat); beta-glucan NU (nedeclarat) |
+| alpinia-galanga-beneficii | Alpinia galanga (galangal): ce este și ce scrie pe etichetă | niciuna (plantă, on hold) |
+| fibre-dieta-antiinflamatoare → **fibre-inulina-acacia-ce-sunt** (301) | Inulina și fibrele de acacia: ce sunt și prin ce diferă | niciuna; doar „bogat în fibre” (Reg. 1924/2006) |
+| oboseala-post-antrenament-batoane-proteice → **baton-proteic-dupa-antrenament** (301) | Baton proteic după antrenament: ce conține și când îl mănânci | proteine (31–38% din energie, sursă de proteine) |
+
+Corecturi de fapt: porția Cluster Bomb e 30 g (textul vechi spunea 40 g); EAA are 8 aminoacizi esențiali, fără histidină.
+
+### Poze care rămân de înlocuit (am schimbat doar textul alternativ)
+- `fibre-inulina-acacia-ce-sunt`: borcan fals „Fiber”, turmeric și o revistă „Anti-inflammatory foods guide”;
+- `intra-workout-doza-carbohidrati-antrenament`: model fitness la bustul gol, cu text neon „INTRA WORKOUT” (corp de model, text adăugat);
+- `cum-combini-aminoacizii-esentiali`: grafice și capsule colorate, fără legătură cu EAA/BCAA (nu e falsă, dar nu e potrivită).
+
+### Date greșite pe paginile de produs (de corectat de Marius sau cu „da”)
+- **Baton ciocolată și fructe de pădure:** aroma trecută „Alune & Caramel”; carbohidrații pe baton (20,96 g) nu se potrivesc cu cei la 100 g; alergenii spun doar „urme de nuci, arahide”, deși are zer, soia, lapte, grâu și orz.
+- **Baton caramel sărat:** fibre 100 mg/100 g, dar 400 mg pe baton (imposibil); descrierea scurtă spune „sursă excelentă de fibre și vitamine” și „energie” (mențiuni neautorizate). „Sursă excelentă de fibre și vitamine” apare și la fructe de pădure.
+- **Instant Oat Cream:** valorile nutriționale pe porție lipsesc din Shopify; tubul arată „20 SERVINGS”, iar handle-ul și FAQ-ul spun 25; descrierea SEO spune „Sursă de fibre și carbohidrați complecși”; descrierea scurtă spune „gustare sănătoasă”.
+- **„unitate certificată ISO și HACCP”** apare la recovery-glutamin, fiber-blood-orange, EAA, Recovery BCAA, nitrox-no-stim și daily-vitamin-formula (formularea permisă e „ISO 22000 (include HACCP)”).
+- Încă ~30 de drafturi BlogGenAuto nepublicate (ovăz, Fiber) au titluri cu energie sau glicemie: nu sunt pe site, dar nu se publică așa.
+
+### Linkuri interne de actualizat la o republicare (merg prin 301)
+`ce-este-intra-workout` face link spre handle-ul vechi al articolului despre doza intra-workout; articolul `cluster-insulin-bomb-zilele-cardio-forta` are încă „insulin” în handle.

@@ -44,3 +44,6 @@ Păducel (activitate cardiacă, circulație, somn, calm), coada-șoricelului (fu
 3. Fața etichetei tincturii („Tinctură din plante pentru eliminarea retenției de apă”) nu apare în macheta avizată, dar e acoperită de mențiunile urzicii/brusturelui („eliminarea renală a apei”). Rămâne așa.
 
 Notificările CRSP ale produselor de la Pro Nutrition (pulberi, capsule): `NOTIFICARI-PRODUSE-PRONUTRITION-2026-11-29.md`.
+
+## Chenarul de pe pagina de produs (29.11, în copia de temă)
+Metafield `custom.aviz_notificare` pe Water Out, Cardio Calm și Testo Revive („Produs notificat IBA București – aviz nr. 1709x din 26.02.2024”). Afișat ca al doilea chenar sub „Produs în Uniunea Europeană”, cu scut verde, doar în tema „Prime – chenar notificare IBA (29.11)” (`194500559223`) până o publică Marius. Liver Protect: când trece pe Active, se pune „… nr. 17636 din 12.09.2024”.

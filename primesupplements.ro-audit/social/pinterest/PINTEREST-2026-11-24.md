@@ -52,3 +52,9 @@ Profil: https://ro.pinterest.com/primesupplementsro/
 3. ~~Instagram → Pinterest~~ **legat pe 24.11** (Marius s-a logat și a aprobat): „Conectat la @primesupplements_ro”, publicare automată pornită, pe panoul **„Produse Prime Supplements”**. Panoul gol „Social”, creat automat de Pinterest la conectare, a fost șters pe 24.11 cu acordul lui Marius (avea 0 pinuri); au rămas cele 8 panouri.
 4. Aplicația Pinterest din Shopify: instalată, dar fără folos în RO. **Marius (24.11): rămâne instalată deocamdată.**
 5. Peste 2–3 săptămâni: statisticile Pinterest (afișări, clicuri) + GA4 pe `utm_source=pinterest`.
+
+## Verificare 28.11.2026 (la 4 zile de la primele pinuri)
+- Profil: **36 de pinuri publicate** (10 imediat pe 24.11 + ~6 articole/zi din 25.11), **79 programate** (din limita de 100), 9 panouri, **0 urmăritori**.
+- Statistici Pinterest (analytics.pinterest.com): „Nu există suficiente date” – contul business e prea nou, raportul încă se oprește la 20.11.
+- Shopify (sesiuni 20–28.11): **0 sesiuni** cu `utm_source=pinterest` sau referrer Pinterest (linkurile pinurilor au UTM corect). Pentru comparație, în aceeași perioadă: Google ~700, Facebook/Instagram ~270.
+- Concluzie: încă niciun efect măsurabil; normal pentru Pinterest (pinurile prind afișări în 2–8 săptămâni). Următoarea verificare: ~15.12 (statistici Pinterest + sesiuni UTM). Coada se completează automat lunea (30.11) prin `pinterest-coada-saptamanala`.

@@ -2629,3 +2629,6 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
 ## 2026-11-28 – WhatsApp App Review (Meta): verificare
 - contact@ (Gmail, toate dosarele, ultimele 10 zile): de la Meta tot doar e-mailul din 23.11 „Your app has been submitted and pending review”. Fără aprobare sau respingere.
 - Meta for Developers (Chrome, contul lui Marius): trimiterea „Prime Total Admin” e tot **„Review in progress”** (whatsapp_business_messaging, whatsapp_business_management, public_profile); Alert Inbox are doar alerta din 23.11. Ziua 5 din ~20 (termen orientativ ~13.12). Pașii G–M așteaptă.
+
+## 2026-11-28 – Pinterest: prima verificare a rezultatelor
+- 36 de pinuri publicate, 79 programate, 0 urmăritori; statisticile Pinterest nu au încă date (cont nou); în Shopify 0 sesiuni din Pinterest între 20 și 28.11. Încă prea devreme; următoarea verificare ~15.12. Detalii: `social/pinterest/PINTEREST-2026-11-24.md` (secțiunea „Verificare 28.11”).

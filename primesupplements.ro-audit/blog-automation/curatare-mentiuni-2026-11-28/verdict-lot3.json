@@ -1,0 +1,643 @@
+[
+ {
+  "slug": "carbohidrati-intra-workout-rezultate",
+  "recomandare_articol": null,
+  "motiv_articol": "Corpul e descriptiv (etichetă, mod de folosire); doar titlul promite „rezultate”. Creatina e 2,4 g/porție (sub pragul de 3 g al mențiunii), deci fără mențiune de performanță.",
+  "schimbari": [
+   {
+    "original": "Carbohidrați intra-workout: rezultate după 90 de zile",
+    "verdict": "reformuleaza",
+    "nou": "Carbohidrați intra-workout: ce notezi în 90 de zile",
+    "motiv": "(titlul articolului) „Rezultate” în titlu sugerează un efect pentru care produsul nu are mențiune autorizată."
+   }
+  ]
+ },
+ {
+  "slug": "crema-orez-glicemia-inseamna-indicele-glicemic",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "suplimente-de-fibre-pe-varste",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Secțiunile de beneficii sunt „Reglarea glicemiei” și „Sănătatea cardiovasculară” pentru inulină și acacia, care nu au astfel de mențiuni autorizate; titlul promite „rezultate reale”.",
+  "schimbari": [
+   {
+    "original": "Suplimente de fibre pe vârste: rezultate reale vs. mituri",
+    "verdict": "reformuleaza",
+    "nou": "Suplimente de fibre pe vârste: aport, etichetă și mituri",
+    "motiv": "(titlul articolului) „Rezultate reale” sugerează efecte neautorizate."
+   },
+   {
+    "original": "În această perioadă, organismul este în creștere, iar fibrele, ca parte a unei diete echilibrate, pot susține o glicemie mai stabilă după mese.",
+    "verdict": "reformuleaza",
+    "nou": "În această perioadă, organismul este în creștere, iar fibrele își au locul într-o dietă echilibrată.",
+    "motiv": "Glicemia mai stabilă nu e mențiune autorizată pentru fibre în general."
+   },
+   {
+    "original": "Fibrele contribuie la un tranzit intestinal regulat, iar o dietă bogată în fibre este asociată cu o sănătate cardiovasculară mai bună.",
+    "verdict": "reformuleaza",
+    "nou": "Fibrele sunt componente din plante pe care organismul nu le digeră complet; cele mai multe ajung în intestinul gros.",
+    "motiv": "„Tranzit regulat” și sănătatea cardiovasculară nu sunt mențiuni autorizate pentru fibrele generice (mențiunile de tranzit există doar pentru anumite fibre, în anumite doze)."
+   },
+   {
+    "original": "Fibrele solubile, precum cele din inulină și acacia, se dizolvă în apă și formează un gel care încetinește digestia și poate contribui la o glicemie mai stabilă după mese.",
+    "verdict": "reformuleaza",
+    "nou": "Fibrele solubile, precum inulina și fibrele de acacia, se dizolvă în apă.",
+    "motiv": "Efect asupra glicemiei fără mențiune autorizată pentru aceste fibre."
+   },
+   {
+    "original": "Reglarea glicemiei",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Titlu de secțiune construit pe un efect neautorizat (glicemie)."
+   },
+   {
+    "original": "Fibrele solubile încetinesc absorbția carbohidraților și pot contribui la o glicemie mai stabilă după mese, ca parte a unei diete echilibrate.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Promisiune de efect asupra glicemiei, fără mențiune autorizată."
+   },
+   {
+    "original": "Sănătatea cardiovasculară",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Titlu de secțiune construit pe un efect neautorizat (cardiovascular)."
+   },
+   {
+    "original": "Studiile observaționale asociază o dietă bogată în fibre cu o sănătate cardiovasculară mai bună; acest lucru ține de alimentația în ansamblu, nu doar de un supliment.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Sugerează un efect cardiovascular, fără link la studiu și fără mențiune autorizată."
+   },
+   {
+    "original": "Deși fibrele sunt esențiale pentru digestie, ele contribuie și la sațietate și la o glicemie mai stabilă după mese.",
+    "verdict": "reformuleaza",
+    "nou": "Fibrele sunt o parte obișnuită a unei alimentații echilibrate.",
+    "motiv": "Sațietatea și glicemia nu au mențiuni autorizate pentru fibrele din articol."
+   },
+   {
+    "original": "Sațietate, glicemie mai stabilă după mese",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Listează efecte neautorizate (sațietate, glicemie)."
+   },
+   {
+    "original": "O glicemie mai stabilă după mese, ca parte a unei diete echilibrate.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Efect neautorizat asupra glicemiei."
+   }
+  ]
+ },
+ {
+  "slug": "aminoacizi-rezultate-in-cat-timp",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Tot articolul e despre „în cât timp apar rezultatele” la EAA/BCAA, care nu au nicio mențiune autorizată, plus secțiuni de beneficii ale glutaminei pentru stomac și imunitate; redirect spre ghidul despre glutamină/aminoacizi după rescriere sau spre colecția de aminoacizi.",
+  "schimbari": [
+   {
+    "original": "Beneficiile L-glutaminei pentru stomac și imunitate",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Glutamina nu are mențiuni autorizate (stomac, imunitate)."
+   },
+   {
+    "original": "Când discutăm despre contraindicațiile L-glutaminei , persoanele cu afecțiuni hepatice sau renale severe trebuie să fie foarte precaute.",
+    "verdict": "reformuleaza",
+    "nou": "Dacă ai o afecțiune hepatică sau renală, discută cu medicul înainte să iei L-glutamină.",
+    "motiv": "Păstrăm avertismentul, în formula „discută cu medicul”."
+   },
+   {
+    "original": "Beneficiile L-glutaminei pentru stomac și imunitate",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Duplicat al titlului de beneficii neautorizate."
+   },
+   {
+    "original": "Impactul asupra sistemului imunitar",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Secțiune despre imunitate pentru un nutrient fără mențiune."
+   },
+   {
+    "original": "În perioadele de antrenament intens, sistemul imunitar este vulnerabil.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Pregătește o promisiune implicită de imunitate."
+   },
+   {
+    "original": "Unii aminoacizi, precum glutamina, sunt o sursă de energie pentru celulele imunitare.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Sugerează un rol imunitar al glutaminei; „sursă de energie” e formulare interzisă."
+   },
+   {
+    "original": "Analizele de sânge periodice, recomandate de medic, te ajută să monitorizezi și funcția hepatică, mai ales dacă folosești L-glutamină în ciuda unor posibile contraindicații .",
+    "verdict": "reformuleaza",
+    "nou": "Dacă ai o afecțiune sau urmezi un tratament, discută cu medicul înainte să folosești L-glutamină.",
+    "motiv": "Textul inițial încurajează folosirea „în ciuda contraindicațiilor” și vorbește de funcția hepatică."
+   },
+   {
+    "original": "Glutamina este un aminoacid important pentru organism, cu rol în funcționarea sistemului imunitar și a intestinului.",
+    "verdict": "reformuleaza",
+    "nou": "Glutamina este un aminoacid neesențial, pe care organismul îl produce singur; în UE nu există nicio mențiune de sănătate autorizată pentru glutamină.",
+    "motiv": "Rolul imunitar și intestinal nu e mențiune autorizată."
+   }
+  ]
+ },
+ {
+  "slug": "thermo-core-ghid",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Ghidul de produs prezintă Thermo Core ca ajutor de slăbire (plan de slăbire, poftă de dulce, carnitina „pentru stagnare”); se poate păstra ca ghid de ingrediente și doză, cu singura mențiune legitimă: cromul și glucoza din sânge (de verificat pe etichetă că doza aduce minimum 15% VNR).",
+  "schimbari": [
+   {
+    "original": "Suplimentul susține un plan de slăbire bazat pe deficit caloric și antrenament, nu îl înlocuiește.",
+    "verdict": "reformuleaza",
+    "nou": "Pentru ingredientele din Thermo Core nu există mențiuni de sănătate autorizate legate de slăbire; greutatea corporală ține de dietă și de antrenament.",
+    "motiv": "Suplimentul prezentat ca susținere pentru slăbire."
+   },
+   {
+    "original": "Ceaiul verde (Camellia sinensis) este unul dintre cele mai studiate ingrediente din suplimentele pentru slăbit, datorită conținutului de EGCG (galat de epigalocatechină) și de cafeină.",
+    "verdict": "reformuleaza",
+    "nou": "Ceaiul verde (Camellia sinensis) conține EGCG (galat de epigalocatechină) și cafeină; pentru extractul de ceai verde nu există mențiuni de sănătate autorizate în UE.",
+    "motiv": "Ingredientul încadrat ca „pentru slăbit”."
+   },
+   {
+    "original": "Cromul picolinat și controlul glicemic",
+    "verdict": "reformuleaza",
+    "nou": "Picolinatul de crom și glucoza din sânge",
+    "motiv": "„Control glicemic” nu e formularea mențiunii autorizate."
+   },
+   {
+    "original": "Controlul poftei de dulce este o parte importantă a slăbirii.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Leagă cromul de pofta de dulce și slăbire, fără mențiune autorizată."
+   },
+   {
+    "original": "Control Glicemic",
+    "verdict": "reformuleaza",
+    "nou": "Crom: nivel normal al glucozei în sânge",
+    "motiv": "Etichetă scurtă aliniată la mențiunea autorizată."
+   },
+   {
+    "original": "Control Glicemic",
+    "verdict": "reformuleaza",
+    "nou": "Crom: nivel normal al glucozei în sânge",
+    "motiv": "Etichetă scurtă aliniată la mențiunea autorizată."
+   },
+   {
+    "original": "Stagnarea în slăbire: L-carnitina susține utilizarea grăsimilor ca sursă de energie, alături de deficitul caloric.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "L-carnitina nu are mențiuni autorizate; promisiune de slăbire."
+   },
+   {
+    "original": "Echilibrul glicemic: Cromul contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "verdict": "reformuleaza",
+    "nou": "Glucoza din sânge: cromul contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Mențiunea e corectă; schimbăm doar eticheta „Echilibrul glicemic”. De verificat doza de crom pe etichetă (minimum 6 µg/zi, 15% VNR)."
+   }
+  ]
+ },
+ {
+  "slug": "ovaz-si-balonare-reactii-digestive",
+  "recomandare_articol": null,
+  "motiv_articol": "Articolul e despre toleranța digestivă; mențiunile pentru beta-glucani se aduc la formularea oficială, cu condițiile lor, iar energia și poftele de dulce se scot.",
+  "schimbari": [
+   {
+    "original": "Beta-glucanul din ovăz contribuie la menținerea colesterolului normal (la 3 g pe zi) și poate atenua creșterea glicemiei după masă.",
+    "verdict": "reformuleaza",
+    "nou": "Beta-glucanii din ovăz contribuie la menținerea unui nivel normal al colesterolului din sânge (la un consum zilnic de 3 g de beta-glucani din ovăz).",
+    "motiv": "Formularea oficială; „poate atenua creșterea glicemiei” e mențiune cu condiție (4 g beta-glucani la 30 g carbohidrați disponibili pe masă) pe care ovăzul simplu nu o îndeplinește de obicei."
+   },
+   {
+    "original": "Acesta este mecanismul prin care beta-glucanul din ovăz contribuie la menținerea nivelului normal al colesterolului din sânge, efect benefic la un aport de 3 g pe zi.",
+    "verdict": "reformuleaza",
+    "nou": "Acesta este mecanismul prin care beta-glucanii din ovăz contribuie la menținerea unui nivel normal al colesterolului din sânge; efectul benefic se obține la un consum zilnic de 3 g de beta-glucani din ovăz.",
+    "motiv": "Aliniat la formularea și condiția oficială."
+   },
+   {
+    "original": "Impactul asupra glicemiei",
+    "verdict": "reformuleaza",
+    "nou": "Beta-glucanii din ovăz și glicemia după masă",
+    "motiv": "Titlu neutru, legat de nutrientul care are mențiunea."
+   },
+   {
+    "original": "Consumați ca parte a unei mese, beta-glucanii din ovăz contribuie la reducerea creșterii glicemiei după acea masă, ceea ce înseamnă și o energie mai constantă.",
+    "verdict": "reformuleaza",
+    "nou": "Consumați ca parte a unei mese, beta-glucanii din ovăz contribuie la reducerea creșterii glicemiei după acea masă, dacă masa aduce cel puțin 4 g de beta-glucani la fiecare 30 g de carbohidrați disponibili.",
+    "motiv": "Mențiunea autorizată, cu condiția ei; scoasă „energia mai constantă”."
+   },
+   {
+    "original": "Dacă dorești să optimizezi acest efect, poți învăța cum să combini fibrele prebiotice într-o dietă antiinflamatoare .",
+    "verdict": "reformuleaza",
+    "nou": "Despre inulină și fibrele de acacia găsești un ghid separat.",
+    "motiv": "„Să optimizezi acest efect” și „dietă antiinflamatoare” sugerează efecte neautorizate."
+   },
+   {
+    "original": "Fără o hidratare adecvată, acestea pot cauza constipație în loc să o prevină.",
+    "verdict": "reformuleaza",
+    "nou": "Fără suficientă apă, fibrele pot favoriza constipația.",
+    "motiv": "„Să o prevină” sugerează prevenirea unei afecțiuni."
+   },
+   {
+    "original": "Prin atenuarea creșterii glicemiei după masă, ovăzul instant poate reduce poftele de dulce care apar adesea după-amiaza.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Efect neautorizat asupra poftelor de dulce, dedus din glicemie."
+   },
+   {
+    "original": "Vârfurile glicemice: Beta-glucanii din ovăz pot atenua creșterea glicemiei după masă.",
+    "verdict": "reformuleaza",
+    "nou": "Glicemia după masă: consumați ca parte a unei mese, beta-glucanii din ovăz contribuie la reducerea creșterii glicemiei după acea masă (cel puțin 4 g de beta-glucani la 30 g de carbohidrați disponibili).",
+    "motiv": "Formularea oficială, cu condiția."
+   }
+  ]
+ },
+ {
+  "slug": "cum-alegi-un-arzator-de-grasimi",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Articolul e construit în jurul „arzătoarelor de grăsimi” (termen interzis, „arde grăsimea”); chiar dacă spune corect că nu există mențiuni de slăbire, ghidul cere să nu construim articole în jurul efectului; redirect spre ghidul Thermo Core rescris.",
+  "schimbari": [
+   {
+    "original": "Cum alegi un arzător de grăsimi: ingrediente și calitate",
+    "verdict": "reformuleaza",
+    "nou": "Suplimente termogenice: ce ingrediente conțin și ce spune UE",
+    "motiv": "(titlul articolului) Variantă doar dacă articolul rămâne online; „arzător de grăsimi” sugerează arderea grăsimii."
+   },
+   {
+    "original": "Dacă vrei să afli ce s-a studiat la aceste ingrediente, poți consulta acest ghid despre ce spun studiile despre suplimentele promovate pentru slăbit .",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Trimite spre alt articol despre suplimente „pentru slăbit”."
+   }
+  ]
+ },
+ {
+  "slug": "vitamina-c-sportivi-doza-ce-spune-ue",
+  "recomandare_articol": null,
+  "motiv_articol": "Mențiunile sunt cele autorizate, cu condiția de 200 mg; doar întrebarea despre răceală se reformulează.",
+  "schimbari": [
+   {
+    "original": "Vitamina C previne răceala?",
+    "verdict": "reformuleaza",
+    "nou": "Ce spune UE despre vitamina C și răceală?",
+    "motiv": "Întrebarea „previne răceala?” aduce în titlu prevenirea unei boli; răspunsul rămâne cel corect."
+   }
+  ]
+ },
+ {
+  "slug": "creatina-si-retentia-de-apa",
+  "recomandare_articol": null,
+  "motiv_articol": "Afirmații despre absorbție și eficiență prin insulină, fără link la studii; se păstrează ca sfat practic de administrare.",
+  "schimbari": [
+   {
+    "original": "Absorbția poate fi îmbunătățită atunci când este consumată alături de carbohidrați cu indice glicemic ridicat.",
+    "verdict": "reformuleaza",
+    "nou": "Creatina se poate lua împreună cu o masă care conține carbohidrați.",
+    "motiv": "Promisiune de absorbție îmbunătățită, fără sursă."
+   },
+   {
+    "original": "Preluarea creatinei în mușchi este stimulată de insulină, ceea ce înseamnă că momentul și alimentele cu care o consumi contează pentru eficiența celor 60 de serviri dintr-o cutie.",
+    "verdict": "reformuleaza",
+    "nou": "Creatina se poate lua odată cu o masă; important e să iei zilnic doza de pe etichetă (o cutie are 60 de serviri).",
+    "motiv": "Sugerează că eficiența produsului depinde de insulină, fără sursă."
+   },
+   {
+    "original": "Rolul carbohidraților cu indice glicemic ridicat",
+    "verdict": "reformuleaza",
+    "nou": "Creatina și mesele cu carbohidrați",
+    "motiv": "Titlu neutru."
+   },
+   {
+    "original": "Consumul de creatină monohidrat alături de carbohidrați (cum ar fi dextroza sau sucul de fructe) crește secreția de insulină, care „deschide” porțile celulelor musculare pentru aminoacizi și creatină.",
+    "verdict": "reformuleaza",
+    "nou": "Carbohidrații dintr-o masă (de exemplu dextroza sau sucul de fructe) cresc nivelul de insulină din sânge; creatina monohidrat se poate lua odată cu o astfel de masă.",
+    "motiv": "Scos „deschide porțile celulelor”, promisiune de efect."
+   },
+   {
+    "original": "Unele cercetări indică un ușor avantaj pentru administrarea după antrenament, datorită sensibilității crescute la insulină după efort.",
+    "verdict": "reformuleaza",
+    "nou": "Creatina se poate lua înainte sau după antrenament; important e să o iei zilnic, în doza de pe etichetă.",
+    "motiv": "„Unele cercetări indică” fără link la studiu."
+   }
+  ]
+ },
+ {
+  "slug": "l-carnitina-rezultate",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Tot articolul promite „rezultate reale” de slăbire cu L-carnitina, care nu are nicio mențiune autorizată; redirect spre pagina produsului sau un ghid neutru de L-carnitină.",
+  "schimbari": [
+   {
+    "original": "În centrul fiecărui proces de slăbire se află mitocondria, „centrala electrică” a celulei.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Încadrează articolul ca proces de slăbire."
+   },
+   {
+    "original": "Carbohidrații din masă: Luarea carnitinei împreună cu o masă care conține carbohidrați poate ajuta, prin efectul insulinei, la transportul ei în mușchi.",
+    "verdict": "reformuleaza",
+    "nou": "L-carnitina se poate lua împreună cu o masă.",
+    "motiv": "Promisiune de transport în mușchi, fără sursă."
+   },
+   {
+    "original": "Slăbirea nu este un joc de noroc.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Încadrare de slăbire."
+   },
+   {
+    "original": "Stagnarea în slăbire: Susține utilizarea grăsimilor ca sursă de energie, ca parte a unei diete cu deficit caloric.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Promisiune de efect pentru slăbire, fără mențiune autorizată."
+   },
+   {
+    "original": "Prin combinarea acestui supliment cu instrumente moderne de monitorizare, poți transforma o simplă cură de slăbire într-un proces precis de optimizare metabolică.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Promite „cură de slăbire” și „optimizare metabolică”."
+   }
+  ]
+ },
+ {
+  "slug": "ovaz-instant-secrete-nutritie-crema-ovaz-energie",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Titlul și handle-ul promit „energie de durată” (formulare interzisă explicit); e nevoie de titlu nou, handle nou și redirect de la cel vechi.",
+  "schimbari": [
+   {
+    "original": "Ovăz instant: beneficii, nutriție și energie de durată",
+    "verdict": "reformuleaza",
+    "nou": "Ovăz instant: valori nutriționale și cum îl folosești",
+    "motiv": "(titlul articolului) „Beneficii” și „energie de durată” sunt interzise."
+   },
+   {
+    "original": "Ovăzul instant oferă un flux constant de energie datorită indicelui glicemic controlat.",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "„Flux constant de energie” și „indice glicemic controlat” sunt efecte neautorizate."
+   },
+   {
+    "original": "Control Glicemic",
+    "verdict": "sterge",
+    "nou": null,
+    "motiv": "Etichetă construită pe un efect neautorizat."
+   },
+   {
+    "original": "Ovăzul conține și avenantramide, antioxidanți specifici ovăzului; unele studii sugerează că acestea pot avea efecte antiinflamatorii.",
+    "verdict": "reformuleaza",
+    "nou": "Ovăzul conține și avenantramide, compuși specifici ovăzului, pentru care nu există mențiuni de sănătate autorizate în UE.",
+    "motiv": "Efecte antiinflamatorii sugerate fără link și fără mențiune."
+   },
+   {
+    "original": "Cum pot folosi ovăz instant în dietele de slăbire?",
+    "verdict": "reformuleaza",
+    "nou": "Cum potrivesc ovăzul instant într-o dietă cu calorii numărate?",
+    "motiv": "Întrebarea asociază produsul cu slăbirea."
+   }
+  ]
+ },
+ {
+  "slug": "coenzima-q10-rezultate",
+  "recomandare_articol": null,
+  "motiv_articol": "Corpul semnalat e neutru; titlul promite „rezultate reale” pentru un nutrient fără mențiune autorizată.",
+  "schimbari": [
+   {
+    "original": "Adevărul despre coenzima Q10: rezultate reale și mituri",
+    "verdict": "reformuleaza",
+    "nou": "Coenzima Q10: ce este, cum se ia și ce spun studiile",
+    "motiv": "(titlul articolului) „Rezultate” în titlu e interzis pentru coenzima Q10."
+   }
+  ]
+ },
+ {
+  "slug": "apa-de-cocos-intra-workout",
+  "recomandare_articol": null,
+  "motiv_articol": "Titlul promite „beneficii”; afirmația despre indicele glicemic pentru diabetici se înlocuiește cu trimiterea la medic.",
+  "schimbari": [
+   {
+    "original": "Apa de cocos intra-workout: beneficii și cât bei pe zi",
+    "verdict": "reformuleaza",
+    "nou": "Apa de cocos intra-workout: ce conține și cât bei pe zi",
+    "motiv": "(titlul articolului) „Beneficii” sugerează efecte fără mențiune autorizată."
+   },
+   {
+    "original": "Diabeticii ar trebui să o consume cu moderație și sub supraveghere medicală, deși indicele glicemic este relativ mic comparativ cu sucurile de fructe.",
+    "verdict": "reformuleaza",
+    "nou": "Dacă ai diabet, discută cu medicul; apa de cocos conține zaharuri, iar cantitatea o vezi pe etichetă.",
+    "motiv": "Sfat medical și comparație de indice glicemic fără sursă."
+   }
+  ]
+ },
+ {
+  "slug": "glutamina-dieta-slabit-are-sens",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Articolul e construit în jurul slăbirii cu glutamină, doar ca să spună că mențiunea nu există, exact ce interzice ghidul; redirect spre ghidul despre glutamină rescris.",
+  "schimbari": []
+ },
+ {
+  "slug": "vitamina-c-doza-pe-varste",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "pre-workout-nu-mai-are-efect",
+  "recomandare_articol": null,
+  "motiv_articol": "Frazele semnalate sunt OK; titlul presupune un „efect” al pre-workout-ului (energie, performanță), fără mențiune autorizată. De verificat restul corpului pentru același unghi.",
+  "schimbari": [
+   {
+    "original": "Pre-workout-ul nu mai are efect? Cauze, semne și soluții",
+    "verdict": "reformuleaza",
+    "nou": "Pre-workout: de ce simți altfel aceeași doză și ce verifici",
+    "motiv": "(titlul articolului) „Nu mai are efect” sugerează un efect neautorizat."
+   }
+  ]
+ },
+ {
+  "slug": "picolinat-crom-cand-se-ia-doza",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "citicolina-ghid-pre-workout-fara-cafeina",
+  "recomandare_articol": null,
+  "motiv_articol": "Citicolina nu are mențiuni autorizate; titlul promite „beneficii”.",
+  "schimbari": [
+   {
+    "original": "Citicolina în pre-workout fără cafeină: doză și beneficii",
+    "verdict": "reformuleaza",
+    "nou": "Citicolina în pre-workout fără cafeină: ce este și ce doză",
+    "motiv": "(titlul articolului) „Beneficii” e interzis în titlu pentru citicolină."
+   },
+   {
+    "original": "Totuși, verifică întotdeauna lista de contraindicații ale citicolinei dacă ai afecțiuni neurologice preexistente.",
+    "verdict": "reformuleaza",
+    "nou": "Dacă ai o afecțiune neurologică sau urmezi un tratament, discută cu medicul înainte să iei citicolină.",
+    "motiv": "Formula standard „discută cu medicul”."
+   }
+  ]
+ },
+ {
+  "slug": "proteina-cum-alegi-pudra-proteica-calitate",
+  "recomandare_articol": null,
+  "motiv_articol": "O singură întrebare leagă proteina de slăbire.",
+  "schimbari": [
+   {
+    "original": "Pot folosi pudra proteică pentru slăbit?",
+    "verdict": "reformuleaza",
+    "nou": "Pot folosi pudra proteică într-o dietă cu deficit caloric?",
+    "motiv": "Proteina nu are mențiune de slăbire; contextul dietei rămâne."
+   }
+  ]
+ },
+ {
+  "slug": "proteina-din-zer-vs-vegetala",
+  "recomandare_articol": null,
+  "motiv_articol": "O singură întrebare leagă proteina de slăbire.",
+  "schimbari": [
+   {
+    "original": "Ce aleg când țin o dietă de slăbire: zer sau vegetal?",
+    "verdict": "reformuleaza",
+    "nou": "Ce aleg când țin o dietă cu deficit caloric: zer sau vegetal?",
+    "motiv": "Proteina nu are mențiune de slăbire."
+   }
+  ]
+ },
+ {
+  "slug": "alpinia-galanga-beneficii",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Titlul și handle-ul promit „beneficii pentru focus” pentru un extract din plante fără mențiune autorizată; titlu și handle noi, cu redirect.",
+  "schimbari": [
+   {
+    "original": "Alpinia galanga: beneficii pentru focus fără cafeină",
+    "verdict": "reformuleaza",
+    "nou": "Alpinia galanga: ce este și cum apare în pre-workout",
+    "motiv": "(titlul articolului) Focus/concentrare e efect neautorizat."
+   }
+  ]
+ },
+ {
+  "slug": "fibre-dieta-antiinflamatoare",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Articolul e construit pe „dieta antiinflamatoare” (efect de sănătate neautorizat pentru inulină și acacia); titlu și handle noi, cu redirect.",
+  "schimbari": [
+   {
+    "original": "Fibre în dieta antiinflamatoare: inulină și acacia",
+    "verdict": "reformuleaza",
+    "nou": "Fibre de inulină și acacia: ce sunt și cum le iei",
+    "motiv": "„Antiinflamatoare” sugerează un efect asupra sănătății fără mențiune autorizată."
+   }
+  ]
+ },
+ {
+  "slug": "oboseala-post-antrenament-batoane-proteice",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Premisa e că batonul proteic ajută la oboseala de după antrenament; proteinele nu au mențiune pentru oboseală (doar masa musculară).",
+  "schimbari": [
+   {
+    "original": "Oboseala post-antrenament și când te ajută un baton proteic",
+    "verdict": "reformuleaza",
+    "nou": "Batonul proteic după antrenament: când îl alegi și ce verifici",
+    "motiv": "(titlul articolului) „Oboseala… te ajută” e efect neautorizat."
+   },
+   {
+    "original": "Batonul cu caramel sărat este potrivit pentru slăbit?",
+    "verdict": "reformuleaza",
+    "nou": "Cum potrivesc batonul cu caramel sărat într-o dietă cu calorii numărate?",
+    "motiv": "Întrebarea asociază produsul cu slăbirea."
+   }
+  ]
+ },
+ {
+  "slug": "creatina-dupa-40-de-ani",
+  "recomandare_articol": null,
+  "motiv_articol": "Creatina are mențiune autorizată (3 g/zi, eforturi scurte și intense), dar „cum ajută” după 40 de ani lasă loc unei promisiuni mai largi.",
+  "schimbari": [
+   {
+    "original": "Creatina după 40 de ani: de ce scade forța și cum ajută",
+    "verdict": "reformuleaza",
+    "nou": "Creatina după 40 de ani: forța, doza și ce spune UE",
+    "motiv": "(titlul articolului) „Cum ajută” sugerează efecte peste mențiunea autorizată."
+   }
+  ]
+ },
+ {
+  "slug": "taurina-doza-si-cand-se-ia",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "crema-de-orez-dimineata",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Titlul „rutina matinală pentru energie” e exact exemplul interzis în ghid („cremă de orez pentru energie”); articolul e probabil construit pe energie.",
+  "schimbari": [
+   {
+    "original": "Crema de orez dimineața: rutina matinală pentru energie",
+    "verdict": "reformuleaza",
+    "nou": "Crema de orez dimineața: cum o pregătești la micul dejun",
+    "motiv": "(titlul articolului) Energie ca efect al produsului e interzis."
+   }
+  ]
+ },
+ {
+  "slug": "crema-orez-inainte-antrenament-cand-cat-mananci",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "izolat-proteic-intoleranta-lactoza-trebuie-sa-stii",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "bauturi-fara-zahar-indulcite-stevia-trebuie-sa-stii",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "multivitamine-plicuri-alegi-formula-zilnica",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "cluster-insulin-bomb-zilele-cardio-forta",
+  "recomandare_articol": null,
+  "motiv_articol": "Toate frazele semnalate sunt OK (descrieri neutre, mențiuni autorizate sau trimiterea la medic).",
+  "schimbari": []
+ },
+ {
+  "slug": "proteina-whey-satietatea-te-ajuta-controlul-foamei",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Articolul e construit în jurul sațietății și controlului foamei (efect neautorizat pentru proteine), chiar dacă discută și legea UE; redirect spre ghidul de alegere a proteinei.",
+  "schimbari": [
+   {
+    "original": "Pudra este o comoditate, nu o obligație, iar pentru gustări solide poți vedea și batoanele proteice în dieta de slăbit .",
+    "verdict": "reformuleaza",
+    "nou": "Pudra este o comoditate, nu o obligație, iar pentru gustări solide poți vedea și ghidul despre batoanele proteice.",
+    "motiv": "Linkul trimite spre „batoane proteice în dieta de slăbit”."
+   }
+  ]
+ },
+ {
+  "slug": "glutamina-beneficii",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Titlul promite „beneficii pentru recuperare și imunitate” pentru glutamină, care nu are nicio mențiune autorizată; poate deveni ținta redirecturilor de la celelalte articole despre glutamină.",
+  "schimbari": [
+   {
+    "original": "Glutamina: beneficii pentru recuperare și imunitate",
+    "verdict": "reformuleaza",
+    "nou": "Glutamina: ce este, cum se ia și ce spune UE",
+    "motiv": "Recuperarea și imunitatea sunt efecte neautorizate pentru glutamină."
+   }
+  ]
+ }
+]

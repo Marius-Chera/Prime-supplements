@@ -1,0 +1,122 @@
+[
+ {
+  "slug": "intra-workout-dozaj-optim-carbohidrati-combatere-stres",
+  "id": "gid://shopify/Article/1023537578359",
+  "aplicate": 19,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": true,
+  "verificat": true,
+  "eroare": null,
+  "note": [
+   "Meta description (global.description_tag) înlocuit prin metafieldsSet.",
+   "„Insulina, carbohidrații și cortizolul” înlocuit în 2 locuri (cuprins + H2); „Cluster Dextrina este un exemplu ... prăbușiri glicemice.” șters în 2 locuri.",
+   "Tabelul final: rândul „Stabilitatea Glicemiei | Ajută la evitarea prăbușirilor glicemice” a fost scos întreg (celula de beneficiu rămânea goală după ștergere); noul titlu „Dextrina ciclică: ce este” apare la H3.",
+   "Rămas în text, nemarcat în listă (de revăzut la rescrierea completă): rândul de tabel „Dextrină ciclică | Poate limita creșterea cortizolului”, H3-urile „Dextrina ciclică: ce este” și „Ce se întâmplă cu carbohidrații în corp” au rămas fără paragraf sub ele, plus alte fraze cu energie/cortizol (Pe scurt, FAQ, lista „5 probleme”, Concluzie)."
+  ]
+ },
+ {
+  "slug": "cum-se-ia-arzatorul-de-grasimi",
+  "id": "gid://shopify/Article/1024041845111",
+  "aplicate": 7,
+  "negasite": [],
+  "titlu_schimbat": true,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "note": [
+   "Titlu nou: „Supliment cu cafeină și sinefrină: doză, moment și durată”.",
+   "„Siguranța și contraindicațiile suplimentelor de slăbit” (2 intrări) înlocuit în cuprins și în H2.",
+   "„Echilibrul glicemic:” → eticheta <strong>Crom:</strong> + „contribuie la menținerea ...” (structura listei păstrată)."
+  ]
+ },
+ {
+  "slug": "adevarul-despre-spirulina-90-zile-spirulina-evaluare-studii",
+  "id": "gid://shopify/Article/1024779878775",
+  "aplicate": 4,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "note": [
+   "„Am slăbit cu spirulina?” scos din cuprins și din H2 (rămâne „Ce arată meta-analizele”; ancora #am-slabit-cu-spirulina neschimbată).",
+   "H3 FAQ „Am slăbit cu spirulina: e meritul ei?” scos; paragraful de răspuns („Cel mai probabil nu în principal. ...”) nu era pe listă și a rămas, acum orfan sub întrebarea „Are spirulina mențiuni de sănătate aprobate în UE?” – de decis dacă se șterge."
+  ]
+ },
+ {
+  "slug": "cum-combini-batoanele-proteice-cu-creatina",
+  "id": "gid://shopify/Article/1023943508343",
+  "aplicate": 2,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null
+ },
+ {
+  "slug": "citicolina-ghid-pre-workout-fara-cafeina",
+  "id": "gid://shopify/Article/1023329403255",
+  "aplicate": 2,
+  "negasite": [],
+  "titlu_schimbat": true,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "note": ["Titlu nou: „Citicolina în pre-workout fără cafeină: ce este și ce doză”."]
+ },
+ {
+  "slug": "nac-600-mg-cum-sa-combini-n-acetilcisteina",
+  "id": "gid://shopify/Article/1023876104567",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "note": ["Prima scriere a avut o greșeală de transcriere (ï în loc de i în „cisteină”); rescris imediat, verificat identic cu varianta așteptată."]
+ },
+ {
+  "slug": "doza-optima-izolat-proteic",
+  "id": "gid://shopify/Article/1023559172471",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": true,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "note": ["Doar titlul: „Doza de izolat proteic: cât iei pe zi și când”; corpul neatins."]
+ },
+ {
+  "slug": "vitamina-c-sportivi-doza-ce-spune-ue",
+  "id": "gid://shopify/Article/1025280180599",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "note": ["Răspunsul FAQ începe în continuare cu „Nu putem promite asta.”, care sună ciudat după noua întrebare „Ce spune UE despre vitamina C și răceală?” – nemodificat, nu era pe listă."]
+ },
+ {
+  "slug": "proteina-din-zer-vs-vegetala",
+  "id": "gid://shopify/Article/1023722193271",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null
+ },
+ {
+  "slug": "crema-de-orez-dimineata",
+  "id": "gid://shopify/Article/1024780697975",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": true,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "note": ["Doar titlul: „Crema de orez dimineața: cum o pregătești la micul dejun”; corpul neatins (articol marcat pentru rescriere completă)."]
+ }
+]

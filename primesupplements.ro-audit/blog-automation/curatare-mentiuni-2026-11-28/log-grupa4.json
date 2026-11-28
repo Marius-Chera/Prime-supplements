@@ -1,0 +1,117 @@
+[
+ {
+  "slug": "ce-este-intra-workout",
+  "id": "gid://shopify/Article/1023971328375",
+  "aplicate": 9,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": true,
+  "verificat": true,
+  "eroare": null,
+  "nota": "„tehnologia de volumizare” inlocuit in 2 locuri (cuprins + H2), ancora #cluster-insulin-bomb-review pastrata."
+ },
+ {
+  "slug": "thermo-core-ghid",
+  "id": "gid://shopify/Article/1024776438135",
+  "aplicate": 8,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "nota": "„Control Glicemic” inlocuit in ambele tabele; elementul de lista „Stagnarea in slabire” scos integral."
+ },
+ {
+  "slug": "dextrina-ciclica-vs-maltodextrina",
+  "id": "gid://shopify/Article/1023589286263",
+  "aplicate": 6,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null
+ },
+ {
+  "slug": "ovaz-instant-secrete-nutritie-crema-ovaz-energie",
+  "id": "gid://shopify/Article/1023603081591",
+  "aplicate": 5,
+  "negasite": [],
+  "titlu_schimbat": true,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "nota": "„Control Glicemic” (sterge) era eticheta unui rand de tabel: s-a scos tot randul <tr> (celelalte celule promiteau eliberare lenta de energie)."
+ },
+ {
+  "slug": "izolat-proteic-pentru-slabit",
+  "id": "gid://shopify/Article/1023756435831",
+  "aplicate": 2,
+  "negasite": [],
+  "titlu_schimbat": true,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null
+ },
+ {
+  "slug": "crom-picolinat-beneficii",
+  "id": "gid://shopify/Article/1024760217975",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null
+ },
+ {
+  "slug": "cromul-glicemia-spune-mentiunea-aprobata-ue",
+  "id": "gid://shopify/Article/1025465581943",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null
+ },
+ {
+  "slug": "nac-glutationul-legatura-exista",
+  "id": "gid://shopify/Article/1025515028855",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null
+ },
+ {
+  "slug": "carbohidrati-intra-workout-rezultate",
+  "id": "gid://shopify/Article/1024193200503",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": true,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "nota": "doar titlu; verificat prin recitire (title) dupa articleUpdate"
+ },
+ {
+  "slug": "proteina-cum-alegi-pudra-proteica-calitate",
+  "id": "gid://shopify/Article/1023361548663",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": false,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null
+ },
+ {
+  "slug": "creatina-dupa-40-de-ani",
+  "id": "gid://shopify/Article/1024181109111",
+  "aplicate": 1,
+  "negasite": [],
+  "titlu_schimbat": true,
+  "meta_schimbat": false,
+  "verificat": true,
+  "eroare": null,
+  "nota": "doar titlu; verificat prin recitire (title) dupa articleUpdate"
+ }
+]

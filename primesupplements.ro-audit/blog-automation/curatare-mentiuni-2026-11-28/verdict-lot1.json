@@ -1,0 +1,145 @@
+[
+ {
+  "slug": "intra-workout-dozaj-optim-carbohidrati-combatere-stres",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Articolul e construit în jurul unor efecte neautorizate (cortizol/stres, glicemie stabilă, control al insulinei, energie constantă); și handle-ul conține „combatere-stres”, deci la rescriere se schimbă handle-ul cu redirect de pe cel vechi.",
+  "schimbari": [
+   {"original": "Cum dozezi carbohidrații intra-workout: Cluster Dextrin pentru energie constantă fără prăbușiri glicemice, insulină controlată și refacere musculară.", "verdict": "reformuleaza", "nou": "Cum dozezi carbohidrații intra-workout: cât Cluster Bomb pui la o porție, în câtă apă îl amesteci și cum îl bei pe parcursul antrenamentului.", "motiv": "Meta description cu „energie constantă”, glicemie, insulină și refacere: efecte fără mențiune autorizată."},
+   {"original": "Cluster Dextrina oferă un aport constant de energie fără prăbușiri glicemice.", "verdict": "sterge", "nou": null, "motiv": "Promisiune de energie și de efect asupra glicemiei, fără mențiune autorizată."},
+   {"original": "Insulina, carbohidrații și cortizolul", "verdict": "reformuleaza", "nou": "Carbohidrații în timpul antrenamentului", "motiv": "Titlul de secțiune leagă produsul de cortizol (stres), efect neautorizat. Apare de două ori."},
+   {"original": "Dozajul optim de carbohidrați intra-workout depinde de durata și intensitatea antrenamentului: pentru o sesiune intensă, o porție de Cluster Bomb (40 g, aproximativ 2 măsuri, în 300-400 ml de apă), băută treptat pe parcursul antrenamentului, asigură energie constantă fără prăbușiri glicemice.", "verdict": "reformuleaza", "nou": "Cantitatea de carbohidrați intra-workout depinde de durata și intensitatea antrenamentului: pentru o sesiune intensă, o porție de Cluster Bomb (40 g, aproximativ 2 măsuri, în 300-400 ml de apă) se bea treptat, pe parcursul antrenamentului.", "motiv": "Se păstrează doza, se scoate promisiunea de energie constantă și glicemie."},
+   {"original": "Dextrina ciclică din formulă se absoarbe rapid, fără disconfort gastric, iar controlul răspunsului insulinic poate limita creșterea cortizolului, hormonul stresului.", "verdict": "reformuleaza", "nou": "Formula conține dextrină ciclică, un carbohidrat care se absoarbe rapid.", "motiv": "Promisiune de efect asupra cortizolului/stresului și a confortului digestiv, fără mențiune autorizată."},
+   {"original": "Hidratarea adecvată este esențială pentru menținerea performanței și prevenirea epuizării.", "verdict": "reformuleaza", "nou": "Apa contribuie la menținerea funcțiilor fizice și cognitive normale, la un aport zilnic de cel puțin 2 litri de apă din toate sursele.", "motiv": "„Prevenirea epuizării” nu e mențiune autorizată; se folosește mențiunea oficială pentru apă, cu condiția ei."},
+   {"original": "Carbohidrații consumați în timpul antrenamentului oferă energie rapidă și constantă, prevenind scăderea glicemiei și menținând rezistența.", "verdict": "reformuleaza", "nou": "Carbohidrații consumați în timpul antrenamentului sunt folosiți de mușchi ca și combustibil, alături de glicogenul deja stocat.", "motiv": "„Energie rapidă și constantă” e interzisă; rămâne descrierea fiziologică, fără promisiune legată de produs."},
+   {"original": "Cluster Dextrina este un exemplu de carbohidrat care, de regulă, nu cauzează prăbușiri glicemice.", "verdict": "sterge", "nou": null, "motiv": "Efect implicit asupra glicemiei, fără mențiune autorizată. Apare de două ori."},
+   {"original": "Stabilitatea Glicemiei", "verdict": "reformuleaza", "nou": "Dextrina ciclică: ce este", "motiv": "Titlu de secțiune care promite glicemie stabilă. Apare de două ori."},
+   {"original": "Un alt avantaj al Cluster Dextrinei este capacitatea sa de a menține glicemia stabilă, evitând astfel stările de oboseală bruscă post-antrenament.", "verdict": "sterge", "nou": null, "motiv": "Promisiune de glicemie stabilă și de oboseală redusă, fără mențiune autorizată pentru dextrina ciclică."},
+   {"original": "Strategii de Control al Insulinei", "verdict": "reformuleaza", "nou": "Cum împarți porția pe durata antrenamentului", "motiv": "„Control al insulinei” sugerează un efect metabolic al produsului."},
+   {"original": "Prin gestionarea atentă a aportului de carbohidrați, glicemia rămâne mai stabilă pe parcursul antrenamentului.", "verdict": "reformuleaza", "nou": "Porția se bea treptat, în înghițituri, pe parcursul antrenamentului, nu dintr-odată.", "motiv": "Se scoate promisiunea de glicemie stabilă; rămâne indicația de folosire."},
+   {"original": "Carbohidrații și Răspunsul Insulinic", "verdict": "reformuleaza", "nou": "Ce se întâmplă cu carbohidrații în corp", "motiv": "Titlu neutru, descriptiv, fără sugestia unui efect al produsului."},
+   {"original": "Suplimentele de carbohidrați, precum Cluster Dextrina, ajută la menținerea unui răspuns insulinic echilibrat, promovând astfel o bună gestionare a stresului fizic.", "verdict": "sterge", "nou": null, "motiv": "Promisiune de efect asupra insulinei și a stresului, fără mențiune autorizată."},
+   {"original": "Cluster Dextrina este un tip de carbohidrat cu absorbție rapidă, utilizat pentru a oferi energie constantă și a preveni prăbușirile glicemice.", "verdict": "reformuleaza", "nou": "Cluster Dextrin este o dextrină ciclică, un tip de carbohidrat cu absorbție rapidă, folosit în băuturile consumate în timpul antrenamentului.", "motiv": "Se scot „energie constantă” și „previne prăbușirile glicemice”."},
+   {"original": "Suplimentele adecvate pot menține un răspuns insulinic echilibrat și pot limita creșterea cortizolului în timpul efortului intens.", "verdict": "sterge", "nou": null, "motiv": "Efect asupra insulinei și cortizolului, fără mențiune autorizată."},
+   {"original": "Furnizează energie constantă fără prăbușiri glicemice.", "verdict": "sterge", "nou": null, "motiv": "„Energie constantă” și efect glicemic, interzise."},
+   {"original": "Ajută la evitarea prăbușirilor glicemice", "verdict": "sterge", "nou": null, "motiv": "Efect asupra glicemiei, fără mențiune autorizată."},
+   {"original": "Controlul Insulinei", "verdict": "reformuleaza", "nou": "Dextrină ciclică", "motiv": "Etichetă care promite control al insulinei."}
+  ]
+ },
+ {
+  "slug": "ce-este-intra-workout",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Textul e scris ca reclamă (volumizare imediată, avantaj competitiv, sistem de livrare a nutrienților) și meta description promite un rol al omega 3 în recuperare, efect fără mențiune autorizată; probabil corpul are și alte pasaje despre recuperare neprinse de filtru.",
+  "schimbari": [
+   {"original": "Cele 4 semne ale epuizării glicogenului, ce aduc dextrina ciclică și apa de cocos din Cluster Insulin Bomb și ce rol are omega 3 în recuperare. Vezi ghidul.", "verdict": "reformuleaza", "nou": "Ce este intra-workout, 4 semne că rezervele de glicogen scad la antrenamentele lungi și ce conține Cluster Insulin Bomb: dextrină ciclică și apă de cocos.", "motiv": "„Omega 3 în recuperare” e efect neautorizat."},
+   {"original": "Cluster Insulin Bomb combină hidratarea cu nutrienții cheie pentru volumizare imediată.", "verdict": "reformuleaza", "nou": "Cluster Insulin Bomb combină carbohidrați (dextrină ciclică) cu apă de cocos.", "motiv": "„Volumizare imediată” e promisiune de efect fără mențiune autorizată."},
+   {"original": "Cluster Insulin Bomb: tehnologia de volumizare", "verdict": "reformuleaza", "nou": "Cluster Insulin Bomb: ce conține", "motiv": "Titlu care promite volumizare. Apare de două ori."},
+   {"original": "Pentru hidratare, Cluster Insulin Bomb integrează apă de cocos, o sursă naturală de electroliți.", "verdict": "reformuleaza", "nou": "Cluster Insulin Bomb conține și apă de cocos.", "motiv": "„Sursă de electroliți” e mențiune nutrițională neautorizată; „pentru hidratare” sugerează efect."},
+   {"original": "Cluster Insulin Bomb nu este doar un mix de carbohidrați; este un sistem de livrare a nutrienților.", "verdict": "sterge", "nou": null, "motiv": "Afirmație de marketing fără acoperire, sugerează efect."},
+   {"original": "Energie fără vârfuri bruște de insulină", "verdict": "reformuleaza", "nou": "Dextrina ciclică: ce este", "motiv": "Promisiune de energie și de efect asupra insulinei."},
+   {"original": "Cluster Insulin Bomb îți oferă avantajul competitiv de care ai nevoie pentru a transforma fiecare sesiune de antrenament într-o oportunitate de creștere.", "verdict": "sterge", "nou": null, "motiv": "Promisiune de performanță și creștere musculară fără mențiune autorizată pentru produs."},
+   {"original": "Dextrina ciclică are o rată de golire gastrică mai rapidă, ceea ce înseamnă energie fără balonare sau creșteri bruște ale glicemiei, fiind ideală pentru performanță constantă.", "verdict": "reformuleaza", "nou": "Dextrina ciclică are o rată de golire gastrică mai rapidă, adică părăsește stomacul mai repede.", "motiv": "Se păstrează faptul, se scot energie, glicemie și performanță."},
+   {"original": "Fără zaharuri ieftine care cauzează vârfuri bruște de insulină", "verdict": "reformuleaza", "nou": "Carbohidratul din formulă este dextrina ciclică", "motiv": "Sugerează un efect asupra insulinei prin comparație."}
+  ]
+ },
+ {
+  "slug": "l-carnitina-pentru-cine-este-potrivita",
+  "recomandare_articol": null,
+  "motiv_articol": "Articolul e corect (spune clar că nu există mențiune pentru slăbire), dar repetă tema slăbirii de prea multe ori; rămâne o singură întrebare frecventă despre ea.",
+  "schimbari": [
+   {"original": "Pe forumuri, întrebările despre L-carnitină se repetă: dacă te ajută la slăbit, în cât timp „se vede ceva”, dacă are rost fără sală și dacă e mai bună lichidă sau în capsule.", "verdict": "reformuleaza", "nou": "Pe forumuri, întrebările despre L-carnitină se repetă: dacă are rost fără sală și dacă e mai bună lichidă sau în capsule.", "motiv": "Se scot slăbitul și „se vede ceva” (efect așteptat), ca articolul să nu fie construit în jurul slăbirii."},
+   {"original": "Dacă vezi pe un ambalaj de L-carnitină promisiuni de slăbire, ele nu au acoperire legală în UE.", "verdict": "sterge", "nou": null, "motiv": "A treia repetare a temei slăbirii; ideea rămâne în întrebarea frecventă."},
+   {"original": "Nu e un produs de slăbit.", "verdict": "sterge", "nou": null, "motiv": "Repetare; aceeași idee e deja în concluzia studiilor și în întrebarea frecventă."}
+  ]
+ },
+ {
+  "slug": "prospect-spirulina-cum-sa-alegi-spirulina-de",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Spirulina nu are nicio mențiune autorizată, iar articolul are secțiuni despre slăbit (cu mărturii), efect antioxidant/antiinflamator și imunitate; trebuie rescris doar ca ghid despre ce este, cum se citește eticheta și cum se ia.",
+  "schimbari": [
+   {"original": "Am slăbit cu spirulina?", "verdict": "sterge", "nou": null, "motiv": "Secțiune construită în jurul slăbirii; se șterge cu tot cu textul ei. Apare de două ori."},
+   {"original": "Calitatea apei determină în mod direct puritatea finală a capsulelor pe care le consumăm zilnic pentru susținerea sistemului imunitar.", "verdict": "reformuleaza", "nou": "Calitatea apei în care e cultivată spirulina influențează direct puritatea finală a capsulelor.", "motiv": "Spirulina nu are mențiune pentru sistemul imunitar."},
+   {"original": "Efectul antioxidant și antiinflamator", "verdict": "reformuleaza", "nou": "Ce cercetează studiile despre spirulină", "motiv": "Efecte fără mențiune autorizată; în secțiune se scrie deschis că în UE nu există mențiune autorizată."},
+   {"original": "De asemenea, dacă ai probleme cu ficatul, este recomandat să consulți un specialist și să monitorizezi semnele de oboseală hepatică înainte de a începe un regim intensiv.", "verdict": "reformuleaza", "nou": "Dacă ai o afecțiune a ficatului sau urmezi un tratament, discută cu medicul înainte să iei spirulină.", "motiv": "„Oboseală hepatică” și „regim intensiv” sunt sfat pseudo-medical; rămâne recomandarea standard spre medic."},
+   {"original": "Mulți utilizatori afirmă: \" Am slăbit cu spirulina \".", "verdict": "sterge", "nou": null, "motiv": "Mărturie neverificată de slăbire."},
+   {"original": "Conținutul ridicat de proteine poate contribui la senzația de sațietate, ceea ce poate ajuta la controlul porțiilor, dar slăbirea depinde de dietă și de mișcare, nu de un supliment.", "verdict": "sterge", "nou": null, "motiv": "Sugerează indirect slăbirea (sațietate, controlul porțiilor); face parte din secțiunea care se șterge."},
+   {"original": "Sistemul imunitar: Unele studii sugerează că spirulina poate susține răspunsul imunitar, ca parte a unui stil de viață sănătos.", "verdict": "sterge", "nou": null, "motiv": "Efect imunitar fără mențiune autorizată și „unele studii” fără sursă."}
+  ]
+ },
+ {
+  "slug": "potasiu-si-retentia-de-apa",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Titlul și subiectul leagă potasiul de reducerea retenției de apă, efect pentru care nu există mențiune autorizată; mențiunile folosite în text sunt corecte, dar unghiul articolului trebuie schimbat (potasiul: din ce alimente îl iei, ce mențiuni are, ce scrie pe etichetă).",
+  "schimbari": [
+   {"original": "Oboseala și slăbiciunea musculară", "verdict": "reformuleaza", "nou": "Ce se întâmplă când potasiul e scăzut", "motiv": "Potasiul nu are mențiune pentru oboseală; titlul sugerează că îl tratează."},
+   {"original": "Atunci când nivelul scade, transmiterea impulsurilor nervoase către mușchi poate fi afectată, iar rezultatul este slăbiciune și oboseală.", "verdict": "reformuleaza", "nou": "Atunci când nivelul de potasiu din sânge scade, transmiterea impulsurilor nervoase către mușchi poate fi afectată; un nivel scăzut se confirmă prin analize, iar cauza o stabilește medicul.", "motiv": "Descrierea fiziologică rămâne, dar fără să sugereze că suplimentul rezolvă oboseala; se trimite la medic."},
+   {"original": "Sănătatea cardiovasculară în focus", "verdict": "reformuleaza", "nou": "Potasiul și tensiunea arterială", "motiv": "„Sănătatea cardiovasculară” e mai largă decât mențiunea autorizată (tensiune arterială normală)."}
+  ]
+ },
+ {
+  "slug": "dextrina-ciclica-vs-maltodextrina",
+  "recomandare_articol": null,
+  "motiv_articol": "Comparația dintre doi carbohidrați e un subiect legitim; se scot promisiunile de energie și de efect asupra insulinei.",
+  "schimbari": [
+   {"original": "Spre deosebire de maltodextrină, dextrina ciclică asigură o eliberare constantă de energie fără a provoca vârfuri insulinice bruște.", "verdict": "reformuleaza", "nou": "Diferența principală față de maltodextrină ține de structură: dextrina ciclică are o moleculă mai mare și mai ramificată.", "motiv": "Promisiune de energie constantă și de efect asupra insulinei."},
+   {"original": "Viteza cu care un carbohidrat părăsește stomacul este un factor important în prevenirea „blocajului” digestiv în timpul antrenamentelor de mare intensitate.", "verdict": "reformuleaza", "nou": "Viteza cu care un carbohidrat părăsește stomacul contează pentru confortul digestiv în timpul antrenamentelor de mare intensitate.", "motiv": "Formulare mai prudentă, fără „prevenire”."},
+   {"original": "Răspunsul glicemic și controlul insulinei", "verdict": "reformuleaza", "nou": "Ce se întâmplă cu glicemia după fiecare tip de carbohidrat", "motiv": "„Controlul insulinei” sugerează un efect al produsului."},
+   {"original": "În timp ce zahărul obișnuit provoacă un vârf insulinic urmat de o scădere bruscă (crash), dextrina ciclică oferă o energie mai susținută pe parcursul efortului.", "verdict": "sterge", "nou": null, "motiv": "Promisiune de energie susținută, fără mențiune autorizată."},
+   {"original": "Deși acestea sunt valabile pentru a demonstra viteza de absorbție a dextrinei ciclice , este la fel de important să analizăm cum utilizarea constantă influențează sensibilitatea la insulină pe termen lung.", "verdict": "sterge", "nou": null, "motiv": "Deschide o temă medicală (sensibilitatea la insulină) fără sursă și cu efect implicit."},
+   {"original": "Pot folosi dextrina ciclică dacă sunt la dietă de slăbire?", "verdict": "reformuleaza", "nou": "Pot folosi dextrina ciclică dacă sunt în deficit caloric?", "motiv": "Evită asocierea produsului cu slăbirea."}
+  ]
+ },
+ {
+  "slug": "crom-picolinat-beneficii",
+  "recomandare_articol": null,
+  "motiv_articol": null,
+  "schimbari": [
+   {"original": "O capsulă Prime are 200 µg de crom, iar cine ia medicamente pentru glicemie vorbește întâi cu medicul.", "verdict": "reformuleaza", "nou": "O capsulă de crom picolinat Prime Supplements are 200 µg de crom, iar cine ia medicamente pentru glicemie vorbește întâi cu medicul.", "motiv": "Nu e problemă de mențiune, ci regula de brand: „Prime Supplements”, nu „Prime” singur."}
+  ]
+ },
+ {
+  "slug": "vitamine-k-ce-vitamine-aleg-expertii-sanatatea",
+  "recomandare_articol": null,
+  "motiv_articol": null,
+  "schimbari": [
+   {"original": "Suplimentarea corectă susține atât densitatea osoasă, cât și sistemul imunitar.", "verdict": "reformuleaza", "nou": "Vitamina D contribuie la menținerea oaselor normale și la funcționarea normală a sistemului imunitar, iar vitamina K contribuie la menținerea oaselor normale.", "motiv": "„Susține densitatea osoasă” nu e formularea autorizată; se folosesc mențiunile oficiale, legate de nutrient."},
+   {"original": "Beneficiile pentru sistemul imunitar", "verdict": "reformuleaza", "nou": "Vitamina D și sistemul imunitar", "motiv": "„Beneficii” în titlu; se leagă de nutrientul care are mențiunea."}
+  ]
+ },
+ {
+  "slug": "cum-combini-batoanele-proteice-cu-creatina",
+  "recomandare_articol": null,
+  "motiv_articol": null,
+  "schimbari": [
+   {"original": "Nu uita să prioritizezi calitatea ingredientelor și să eviți excesul de zahăr adăugat, optând pentru îndulcitori moderni precum maltitolul, care au un impact mai mic asupra glicemiei decât zahărul.", "verdict": "reformuleaza", "nou": "Citește eticheta și evită excesul de zahăr adăugat: consumul de alimente care conțin maltitol în locul zahărului contribuie la o creștere mai mică a glicemiei după consum, comparativ cu alimentele care conțin zahăr.", "motiv": "Se folosește formularea oficială a mențiunii autorizate pentru polioli în locul zahărului."},
+   {"original": "Control Glicemic", "verdict": "reformuleaza", "nou": "Zahăr și îndulcitori", "motiv": "„Control glicemic” sugerează un efect asupra glicemiei."}
+  ]
+ },
+ {
+  "slug": "cum-combini-aminoacizii-esentiali",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Titlul „…pentru recuperare” promite refacere, iar EAA și BCAA nu au nicio mențiune autorizată; titlul, title_tag și unghiul articolului se schimbă în ghid despre ce sunt și cum se iau.",
+  "schimbari": [
+   {"original": "Leucina, izoleucina și valina acționează rapid deoarece sunt metabolizate în principal în mușchi, nu în ficat.", "verdict": "reformuleaza", "nou": "Leucina, izoleucina și valina sunt metabolizate în principal în mușchi, nu în ficat.", "motiv": "„Acționează rapid” sugerează un efect; rămâne faptul fiziologic."}
+  ]
+ },
+ {
+  "slug": "combinatii-arzatoare-de-grasimi",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Subiectul în sine („arzătoare de grăsimi: ce funcționează”) promite arderea grăsimilor, formulare interzisă; nu poate fi salvat prin reformulare de fraze (frazele prinse, despre medic, sunt corecte).",
+  "schimbari": []
+ },
+ {
+  "slug": "beta-alanina-cum-sa-citesti-eticheta-suplimente",
+  "recomandare_articol": null,
+  "motiv_articol": "Frazele prinse sunt corecte; de verificat separat titlul, care conține „beneficii” pentru un ingredient fără mențiune autorizată (se poate schimba în „Beta-alanină: furnicături, doză și cum citești eticheta”).",
+  "schimbari": []
+ },
+ {
+  "slug": "l-carnitina-pentru-slabit-pareri",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Tot articolul e construit în jurul slăbirii cu L-carnitină (efect fără mențiune autorizată, interzis și ca negație); redirect spre l-carnitina-pentru-cine-este-potrivita, care tratează corect subiectul.",
+  "schimbari": [
+   {"original": "L-carnitina pentru slăbit: păreri și cum funcționează", "verdict": "reformuleaza", "nou": "L-carnitina: ce este, ce spun studiile și cum o iei", "motiv": "Titlul promite slăbire; doar dacă proprietarul preferă să păstreze articolul în loc de ascundere."}
+  ]
+ }
+]

@@ -1,0 +1,521 @@
+[
+ {
+  "slug": "vitamina-d-imunitate-ce-spune-ue",
+  "recomandare_articol": null,
+  "motiv_articol": "Articol construit corect în jurul unei mențiuni autorizate; doar formularea mențiunii pentru vitamina C și o întrebare din FAQ de ajustat.",
+  "schimbari": [
+   {
+    "original": "contribuie la funcționarea normală a sistemului imunitar, inclusiv în timpul și după efortul fizic intens (la 200 mg în plus față de aportul zilnic recomandat)",
+    "verdict": "reformuleaza",
+    "nou": "contribuie la menținerea funcționării normale a sistemului imunitar în timpul exercițiilor fizice intense și după acestea (mențiunea se aplică la un aport zilnic de 200 mg în plus față de aportul zilnic recomandat)",
+    "motiv": "Formularea oficială a mențiunii pentru vitamina C la efort intens; 200 mg e condiție de utilizare, nu prag de efect."
+   },
+   {
+    "original": "Vitamina D ajută imunitatea?",
+    "verdict": "reformuleaza",
+    "nou": "Ce spune mențiunea UE despre vitamina D și sistemul imunitar?",
+    "motiv": "„Ajută imunitatea” nu e formularea autorizată și sugerează un efect peste funcționarea normală."
+   }
+  ]
+ },
+ {
+  "slug": "arzatoare-de-grasimi-efecte-secundare",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Tot articolul e încadrat ca „arzătoare de grăsimi” și „pentru slăbit” (efect interzis), iar cromul e legat de controlul poftelor; informațiile de siguranță sunt utile și pot rămâne într-un articol despre efectele secundare ale suplimentelor cu cafeină și sinefrină.",
+  "schimbari": [
+   {
+    "original": "Arzătoare de grăsimi: efecte secundare și contraindicații",
+    "verdict": "reformuleaza",
+    "nou": "Suplimente cu cafeină și sinefrină: efecte secundare",
+    "motiv": "„Arzător de grăsimi” e o promisiune de tip „arde grăsimea”; titlul descrie ingredientele, nu efectul."
+   },
+   {
+    "original": "Cromul picolinat contribuie la menținerea unui nivel normal al glicemiei, ceea ce poate ajuta la controlul poftelor.",
+    "verdict": "reformuleaza",
+    "nou": "Cromul (sub formă de picolinat de crom) contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Controlul poftelor e efect neautorizat; mențiunea se dă în formularea oficială."
+   },
+   {
+    "original": "L-carnitina pentru slăbit: integrarea cu înlocuitorii de masă",
+    "verdict": "reformuleaza",
+    "nou": "L-carnitina și înlocuitorii de masă: cum se folosesc împreună",
+    "motiv": "Pentru L-carnitină nu există nicio mențiune autorizată; „pentru slăbit” e promisiune de slăbire."
+   },
+   {
+    "original": "În nutriția modernă, L-carnitina nu mai este privită doar ca un simplu ajutor pentru slăbit, ci ca un „navetist” molecular esențial.",
+    "verdict": "reformuleaza",
+    "nou": "În corp, L-carnitina participă la transportul acizilor grași în mitocondrii; ca supliment, în UE nu are nicio mențiune de sănătate autorizată.",
+    "motiv": "Elimină „ajutor pentru slăbit”; descrierea fiziologică rămâne neutră."
+   },
+   {
+    "original": "Cromul picolinat prezent în unele formule contribuie la menținerea unui nivel normal al glicemiei.",
+    "verdict": "reformuleaza",
+    "nou": "Cromul (sub formă de picolinat de crom) prezent în unele formule contribuie la menținerea unui nivel normal al glucozei în sânge, dacă doza zilnică de pe etichetă aduce cel puțin 15% din valoarea de referință.",
+    "motiv": "Formularea oficială și condiția de 15% din VNR."
+   },
+   {
+    "original": "Aceasta este o componentă crucială pentru cei care urmează un plan de 8 săptămâni cu izolat proteic pentru slăbit , deoarece poate ajuta la controlul poftelor de dulce care apar adesea după un antrenament intens.",
+    "verdict": "sterge",
+    "nou": "",
+    "motiv": "Leagă cromul de controlul poftelor și de slăbire; nu se poate salva."
+   },
+   {
+    "original": "L-carnitina pentru slăbit: integrarea cu înlocuitorii de masă",
+    "verdict": "reformuleaza",
+    "nou": "L-carnitina și înlocuitorii de masă: cum se folosesc împreună",
+    "motiv": "A doua apariție a aceluiași titlu; aceeași corectură."
+   },
+   {
+    "original": "Când utilizezi L-carnitina pentru slăbit , sincronizarea cu dieta este totul.",
+    "verdict": "reformuleaza",
+    "nou": "Dacă iei L-carnitină, urmează doza și momentul de pe etichetă; în UE nu există o mențiune autorizată care să o lege de slăbire.",
+    "motiv": "Elimină promisiunea de slăbire."
+   },
+   {
+    "original": "Cromul picolinat contribuie la menținerea unui nivel normal al glicemiei, ceea ce poate ajuta la evitarea gustărilor nesănătoase.",
+    "verdict": "reformuleaza",
+    "nou": "Cromul (sub formă de picolinat de crom) contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Evitarea gustărilor e efect neautorizat; formularea oficială."
+   },
+   {
+    "original": "Poftele incontrolabile de zahăr: Cromul contribuie la menținerea unui nivel normal al glicemiei.",
+    "verdict": "reformuleaza",
+    "nou": "Crom: contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Eticheta „poftele de zahăr” leagă mențiunea de un efect neautorizat."
+   },
+   {
+    "original": "Totuși, cele mai bune rezultate în arderea grăsimilor se obțin atunci când suplimentul este combinat cu cel puțin 30 de minute de mișcare zilnică.",
+    "verdict": "reformuleaza",
+    "nou": "Pentru pierderea în greutate contează deficitul caloric și mișcarea zilnică, de exemplu cel puțin 30 de minute; niciun supliment nu le înlocuiește.",
+    "motiv": "„Arderea grăsimilor” ca rezultat al suplimentului e interzisă."
+   },
+   {
+    "original": "Glicemie normală",
+    "verdict": "reformuleaza",
+    "nou": "Nivel normal al glucozei în sânge (crom)",
+    "motiv": "Formularea oficială a mențiunii, legată de nutrientul care o are."
+   },
+   {
+    "original": "Cromul contribuie la menținerea unui nivel normal al glicemiei.",
+    "verdict": "reformuleaza",
+    "nou": "Cromul contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Formularea oficială românească a mențiunii."
+   }
+  ]
+ },
+ {
+  "slug": "cromul-glicemia-spune-mentiunea-aprobata-ue",
+  "recomandare_articol": null,
+  "motiv_articol": "Articol prudent, construit pe mențiunea autorizată; doar formularea mențiunii trebuie adusă la textul oficial.",
+  "schimbari": [
+   {
+    "original": "În UE există o singură mențiune autorizată despre crom și glicemie: cromul contribuie la menținerea concentrațiilor normale ale glucozei din sânge.",
+    "verdict": "reformuleaza",
+    "nou": "În UE există o singură mențiune autorizată despre crom și glicemie: cromul contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Formularea oficială românească din Reg. 432/2012."
+   }
+  ]
+ },
+ {
+  "slug": "arzatoarele-de-grasimi-functioneaza",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Întrebarea articolului e chiar dacă un supliment „de slăbit” funcționează, adică un efect interzis, iar ghidul nu permite articole construite în jurul lui nici ca să-l nege; redirect spre articolul rescris despre siguranța suplimentelor cu cafeină și sinefrină sau spre colecția produsului. Dacă rămâne online până la redirect, se aplică schimbările de mai jos.",
+  "schimbari": [
+   {
+    "original": "Termogeneza, glicemia și cromul picolinat",
+    "verdict": "reformuleaza",
+    "nou": "Cafeina, ceaiul verde și cromul picolinat: ce sunt",
+    "motiv": "Elimină asocierea termogeneză–glicemie–slăbire."
+   },
+   {
+    "original": "Eficacitatea unui supliment de slăbit nu se bazează pe marketing, ci pe mecanisme biologice clare.",
+    "verdict": "sterge",
+    "nou": "",
+    "motiv": "Afirmă eficacitatea unui supliment de slăbit."
+   },
+   {
+    "original": "Control Glicemic",
+    "verdict": "reformuleaza",
+    "nou": "Nivel normal al glucozei în sânge (crom)",
+    "motiv": "„Control glicemic” sugerează un efect asupra glicemiei, nu mențiunea oficială."
+   },
+   {
+    "original": "Glicemie normală",
+    "verdict": "reformuleaza",
+    "nou": "Nivel normal al glucozei în sânge (crom)",
+    "motiv": "Formularea oficială, legată de crom."
+   },
+   {
+    "original": "Termogeneza, glicemia și cromul picolinat",
+    "verdict": "reformuleaza",
+    "nou": "Cafeina, ceaiul verde și cromul picolinat: ce sunt",
+    "motiv": "A doua apariție a aceluiași titlu; aceeași corectură."
+   },
+   {
+    "original": "Cromul este un mineral care contribuie la menținerea unui nivel normal al glucozei în sânge, iar o glicemie stabilă poate reduce „crash-urile” energetice care duc uneori la supraalimentare.",
+    "verdict": "reformuleaza",
+    "nou": "Cromul este un mineral care contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Partea despre crash-uri energetice și supraalimentare e efect implicit neautorizat."
+   },
+   {
+    "original": "Un aport suficient de crom, pentru o glicemie normală",
+    "verdict": "reformuleaza",
+    "nou": "Un aport suficient de crom: cromul contribuie la menținerea unui nivel normal al glucozei în sânge",
+    "motiv": "Formularea oficială cu „contribuie la”."
+   },
+   {
+    "original": "Căutați suplimente care combină termogenice (cum ar fi ceaiul verde și cafeaua verde) cu L-carnitină și crom picolinat, care contribuie la menținerea unei glicemii normale.",
+    "verdict": "reformuleaza",
+    "nou": "Unele formule combină extract de ceai verde și de cafea verde cu L-carnitină și crom picolinat; dintre acestea, doar cromul are o mențiune autorizată: contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Elimină recomandarea de „termogenice” pentru slăbit și aduce mențiunea la nutrientul care o are."
+   },
+   {
+    "original": "Echilibrul glicemic: Cromul contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "verdict": "reformuleaza",
+    "nou": "Crom: contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "„Echilibrul glicemic” nu e formularea autorizată."
+   },
+   {
+    "original": "Știința slăbirii este clară: succesul depinde în primul rând de deficitul caloric, de antrenament și de somn, iar arzătoarele de grăsimi pot oferi doar un ajutor modest.",
+    "verdict": "reformuleaza",
+    "nou": "La pierderea în greutate contează în primul rând deficitul caloric, antrenamentul și somnul; în UE nu există nicio mențiune autorizată care să lege un supliment de slăbire.",
+    "motiv": "„Un ajutor modest” la slăbire rămâne o promisiune de efect."
+   }
+  ]
+ },
+ {
+  "slug": "cum-se-ia-arzatorul-de-grasimi",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Subiectul (doză, moment, durată) e permis, dar articolul e încadrat ca „arzător de grăsimi” și „supliment de slăbit”; trebuie rescris ca ghid de folosire a unui supliment cu cafeină, sinefrină, L-carnitină și crom, după etichetă.",
+  "schimbari": [
+   {
+    "original": "Cum se ia arzătorul de grăsimi: doză, moment și durată",
+    "verdict": "reformuleaza",
+    "nou": "Supliment cu cafeină și sinefrină: doză, moment și durată",
+    "motiv": "„Arzător de grăsimi” e o promisiune de tip „arde grăsimea”."
+   },
+   {
+    "original": "Siguranța și contraindicațiile suplimentelor de slăbit",
+    "verdict": "reformuleaza",
+    "nou": "Siguranță și contraindicații",
+    "motiv": "„Suplimente de slăbit” promite slăbirea."
+   },
+   {
+    "original": "Contribuie la menținerea unui nivel normal al glicemiei.",
+    "verdict": "reformuleaza",
+    "nou": "Cromul contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "Formularea oficială, cu nutrientul numit explicit."
+   },
+   {
+    "original": "Siguranța și contraindicațiile suplimentelor de slăbit",
+    "verdict": "reformuleaza",
+    "nou": "Siguranță și contraindicații",
+    "motiv": "A doua apariție a aceluiași titlu; aceeași corectură."
+   },
+   {
+    "original": "Slăbirea responsabilă înseamnă sănătate pe termen lung, nu doar estetică imediată.",
+    "verdict": "sterge",
+    "nou": "",
+    "motiv": "Leagă implicit produsul de slăbire și de sănătate; frază fără conținut util."
+   },
+   {
+    "original": "Echilibrul glicemic: Cromul contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "verdict": "reformuleaza",
+    "nou": "Crom: contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "„Echilibrul glicemic” nu e formularea autorizată."
+   },
+   {
+    "original": "Este un supliment alimentar care combină ingrediente cu roluri diferite: termogenice (cafeină, ceai verde, sinefrină), L-carnitină pentru utilizarea grăsimilor ca sursă de energie și minerale precum cromul, care contribuie la menținerea unei glicemii normale.",
+    "verdict": "reformuleaza",
+    "nou": "Este un supliment alimentar care combină cafeină, extract de ceai verde, sinefrină, L-carnitină și crom; dintre acestea, doar cromul are o mențiune de sănătate autorizată în UE: contribuie la menținerea unui nivel normal al glucozei în sânge.",
+    "motiv": "„Termogenice” și „utilizarea grăsimilor ca sursă de energie” sunt efecte neautorizate."
+   }
+  ]
+ },
+ {
+  "slug": "vitamine-b12-90-zile-vitamina-d3-k2",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Titlul și firul articolului promit „rezultate în 90 de zile”, iar simptomele de deficit sunt prezentate ca ceva ce cura rezolvă; mențiunile se păstrează, dar fără termen de rezultat.",
+  "schimbari": [
+   {
+    "original": "Vitamina D3+K2 și B12: rezultate în 90 de zile",
+    "verdict": "reformuleaza",
+    "nou": "Vitamina D3+K2 și B12: cum le iei și ce scrie pe etichetă",
+    "motiv": "„Rezultate” într-un termen e promisiune de efect, interzisă în titlu."
+   },
+   {
+    "original": "O cură de 90 de zile poate contribui la menținerea sănătății oaselor și la funcționarea normală a sistemului imunitar.",
+    "verdict": "reformuleaza",
+    "nou": "Vitamina D contribuie la menținerea sănătății oaselor și la funcționarea normală a sistemului imunitar.",
+    "motiv": "Mențiunea aparține nutrientului, nu unei cure de 90 de zile."
+   },
+   {
+    "original": "În 90 de zile de administrare constantă, vitamina D3, K2 și vitamina B12 pot contribui la reducerea oboselii, la funcționarea normală a sistemului imunitar și la menținerea sănătății oaselor.",
+    "verdict": "reformuleaza",
+    "nou": "Vitamina B12 contribuie la reducerea oboselii și extenuării și la funcționarea normală a sistemului imunitar; vitamina D contribuie la funcționarea normală a sistemului imunitar și la menținerea sănătății oaselor; vitamina K contribuie la menținerea sănătății oaselor.",
+    "motiv": "Fiecare mențiune legată de nutrientul care o are, fără termen de rezultat."
+   },
+   {
+    "original": "Un deficit de vitamina B12 se manifestă adesea prin furnicături în extremități, ceață mentală și o stare de slăbiciune generalizată care nu trece cu odihnă.",
+    "verdict": "reformuleaza",
+    "nou": "Semnele unui posibil deficit de vitamina B12, de exemplu furnicături în extremități sau o stare de slăbiciune care nu trece cu odihnă, sunt nespecifice; deficitul se confirmă prin analize, la medic.",
+    "motiv": "Evită autodiagnosticul și sugestia că suplimentul rezolvă simptomele."
+   },
+   {
+    "original": "Lipsa vitaminei D3 se manifestă prin dureri osoase difuze, slăbiciune musculară și o susceptibilitate crescută la infecții respiratorii.",
+    "verdict": "reformuleaza",
+    "nou": "Un deficit de vitamina D poate da semne nespecifice, precum dureri osoase difuze sau slăbiciune musculară; se confirmă prin analize, la medic.",
+    "motiv": "Legătura cu infecțiile respiratorii sugerează prevenirea bolii."
+   }
+  ]
+ },
+ {
+  "slug": "batoane-proteice-dieta-slabit-integrezi",
+  "recomandare_articol": null,
+  "motiv_articol": "Tratează corect dieta (deficit caloric, batonul în locul unei gustări) și spune explicit că batonul nu are efect de slăbire; nicio frază de schimbat.",
+  "schimbari": []
+ },
+ {
+  "slug": "adevarul-despre-spirulina-90-zile-spirulina-evaluare-studii",
+  "recomandare_articol": null,
+  "motiv_articol": "Rezumă corect studiile și spune că nu există mențiune; întrebarea din FAQ despre slăbit repetă însă tema interzisă de mai multe ori și se scoate.",
+  "schimbari": [
+   {
+    "original": "Am slăbit cu spirulina?",
+    "verdict": "sterge",
+    "nou": "",
+    "motiv": "Întrebare FAQ construită în jurul slăbirii; ideea e deja spusă o dată, cu sursă."
+   },
+   {
+    "original": "Am slăbit cu spirulina?",
+    "verdict": "sterge",
+    "nou": "",
+    "motiv": "A doua apariție (cuprins/FAQ); aceeași corectură."
+   },
+   {
+    "original": "Dacă ai slăbit în perioada în care ai luat spirulină, cel mai probabil a contat ce ai schimbat în alimentație și în mișcare, nu capsulele.",
+    "verdict": "sterge",
+    "nou": "",
+    "motiv": "Răspunsul la întrebarea FAQ ștearsă."
+   },
+   {
+    "original": "Am slăbit cu spirulina: e meritul ei?",
+    "verdict": "sterge",
+    "nou": "",
+    "motiv": "Variantă a aceleiași întrebări despre slăbit."
+   }
+  ]
+ },
+ {
+  "slug": "nac-600-mg-cum-sa-combini-n-acetilcisteina",
+  "recomandare_articol": null,
+  "motiv_articol": "Mențiunile pentru vitamina C, zinc și seleniu sunt corecte; doar un răspuns lasă impresia că NAC e pentru sistemul imunitar.",
+  "schimbari": [
+   {
+    "original": "Da, de exemplu pentru sistemul imunitar",
+    "verdict": "reformuleaza",
+    "nou": "Da. Mențiunea pentru funcționarea normală a sistemului imunitar aparține vitaminei C, zincului și seleniului, nu NAC",
+    "motiv": "NAC nu are mențiune autorizată; mențiunea se leagă de nutrientul care o are."
+   }
+  ]
+ },
+ {
+  "slug": "cata-vitamina-d-zi-doze-analize-greseli",
+  "recomandare_articol": null,
+  "motiv_articol": "Mențiuni autorizate și recomandări corecte de a discuta cu medicul.",
+  "schimbari": []
+ },
+ {
+  "slug": "semne-deficit-magneziu-sa-urmaresti",
+  "recomandare_articol": null,
+  "motiv_articol": "Doar trimiteri corecte la medic și context; nimic de schimbat.",
+  "schimbari": []
+ },
+ {
+  "slug": "izolat-proteic-pentru-slabit",
+  "recomandare_articol": null,
+  "motiv_articol": "Corpul vorbește de folosire în dietă și de mențiunea pentru proteine, dar titlul promite slăbire și „rezultate”; se corectează titlul și o întrebare din FAQ (verifică și restul corpului pentru „rezultate”).",
+  "schimbari": [
+   {
+    "original": "Izolat proteic pentru slăbit: rezultate în 8 săptămâni",
+    "verdict": "reformuleaza",
+    "nou": "Izolat proteic în dieta de slăbire: plan de 8 săptămâni",
+    "motiv": "„Pentru slăbit” și „rezultate” sunt promisiuni de efect în titlu."
+   },
+   {
+    "original": "Câte shake-uri cu izolat proteic ar trebui să beau pe zi pentru slăbit?",
+    "verdict": "reformuleaza",
+    "nou": "Câte shake-uri cu izolat proteic pot bea pe zi într-o dietă de slăbire?",
+    "motiv": "Shake-ul nu slăbește; se încadrează în dietă."
+   }
+  ]
+ },
+ {
+  "slug": "combat-pro-combat-pro-2-0-diferente-alegi",
+  "recomandare_articol": null,
+  "motiv_articol": "Trimiteri corecte la medic și un studiu de siguranță citat cu cifre; nimic de schimbat.",
+  "schimbari": []
+ },
+ {
+  "slug": "ashwagandha-in-cat-timp-face-efect",
+  "recomandare_articol": "ascundere + redirect",
+  "motiv_articol": "Premisa articolului (în cât timp face efect asupra stresului) e un efect pentru care ashwagandha nu are mențiune; redirect spre articolul ashwagandha-ksm-66-beneficii, după rescrierea lui.",
+  "schimbari": []
+ },
+ {
+  "slug": "cum-alegi-ovazul-instant",
+  "recomandare_articol": null,
+  "motiv_articol": "Trimite porția la medic sau nutriționist pe baza tabelului nutrițional; corect.",
+  "schimbari": []
+ },
+ {
+  "slug": "ashwagandha-ksm-66-beneficii",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Titlul promite „beneficii și vitalitate”, interzise pentru ashwagandha; articolul trebuie rescris ca ghid despre ce este, cum se ia și ce cercetează studiile (frazele despre tiroidă și testosteron sunt corecte).",
+  "schimbari": [
+   {
+    "original": "Ashwagandha KSM-66: beneficii și vitalitate la orice vârstă",
+    "verdict": "reformuleaza",
+    "nou": "Ashwagandha KSM-66: ce este, cum se ia și ce spun studiile",
+    "motiv": "„Beneficii” și „vitalitate” sunt interzise în titlu pentru o plantă fără mențiune autorizată."
+   }
+  ]
+ },
+ {
+  "slug": "zinc-citrat-dozaj-optim-zinc-imunitate-evaluare",
+  "recomandare_articol": null,
+  "motiv_articol": "Mențiuni autorizate; doar cea pentru testosteron trebuie adusă la textul oficial.",
+  "schimbari": [
+   {
+    "original": "Zincul contribuie la menținerea concentrațiilor normale de testosteron din sânge.",
+    "verdict": "reformuleaza",
+    "nou": "Zincul contribuie la menținerea unui nivel normal de testosteron în sânge.",
+    "motiv": "Formularea oficială românească din Reg. 432/2012."
+   }
+  ]
+ },
+ {
+  "slug": "nac-glutationul-legatura-exista",
+  "recomandare_articol": null,
+  "motiv_articol": "Studiile sunt rezumate corect; o frază despre utilizările clinice trebuie delimitată clar de suplimentul alimentar.",
+  "schimbari": [
+   {
+    "original": "O recenzie narativă din 2021 (Schwalfenberg) trece în revistă utilizările clinice ale NAC și notează că folosirea lui în intoxicația cu paracetamol, în fibroza chistică și în boala pulmonară obstructivă cronică este bine documentată.",
+    "verdict": "reformuleaza",
+    "nou": "O recenzie narativă din 2021 (Schwalfenberg) trece în revistă utilizările NAC ca medicament și notează că folosirea lui în intoxicația cu paracetamol, în fibroza chistică și în boala pulmonară obstructivă cronică este bine documentată; acestea sunt tratamente sub control medical, iar un supliment alimentar cu NAC nu se folosește pentru tratarea vreunei afecțiuni.",
+    "motiv": "Fără delimitare, lista de boli sugerează că suplimentul le tratează."
+   }
+  ]
+ },
+ {
+  "slug": "doza-optima-izolat-proteic",
+  "recomandare_articol": null,
+  "motiv_articol": "Fraza din corp e corectă; titlul promite refacere musculară, efect fără mențiune.",
+  "schimbari": [
+   {
+    "original": "Doza optimă de izolat proteic pentru refacere musculară",
+    "verdict": "reformuleaza",
+    "nou": "Doza de izolat proteic: cât iei pe zi și când",
+    "motiv": "„Refacere” e efect interzis în titlu; mențiunea autorizată e pentru masa musculară."
+   }
+  ]
+ },
+ {
+  "slug": "magneziu-bisglicinat-rezultate-30-de-zile",
+  "recomandare_articol": "rescriere completa",
+  "motiv_articol": "Premisa „rezultate după 30 de zile” e o promisiune de efect; articolul trebuie rescris ca ghid de folosire și citire a etichetei (fraza despre lipsa mențiunilor pentru somn și stres e corectă).",
+  "schimbari": [
+   {
+    "original": "Magneziu bisglicinat: rezultate după 30 de zile",
+    "verdict": "reformuleaza",
+    "nou": "Magneziu bisglicinat: cum îl iei și ce scrie pe etichetă",
+    "motiv": "„Rezultate” într-un termen e interzis în titlu."
+   }
+  ]
+ },
+ {
+  "slug": "ce-este-creatina",
+  "recomandare_articol": null,
+  "motiv_articol": "Descriere fiziologică neutră.",
+  "schimbari": []
+ },
+ {
+  "slug": "cand-se-ia-glutamina",
+  "recomandare_articol": null,
+  "motiv_articol": "Recomandare corectă de a discuta cu medicul.",
+  "schimbari": []
+ },
+ {
+  "slug": "taurina-efecte-secundare",
+  "recomandare_articol": null,
+  "motiv_articol": "Recomandare corectă despre interacțiuni și medic.",
+  "schimbari": []
+ },
+ {
+  "slug": "aminoacizi-esentiali-dozaj",
+  "recomandare_articol": null,
+  "motiv_articol": "Recomandare corectă de a discuta cu medicul.",
+  "schimbari": []
+ },
+ {
+  "slug": "bcaa-ce-sunt-si-beneficii",
+  "recomandare_articol": null,
+  "motiv_articol": "Recomandare corectă de a întreba medicul.",
+  "schimbari": []
+ },
+ {
+  "slug": "bcaa-doza-si-cand-se-iau",
+  "recomandare_articol": null,
+  "motiv_articol": "Recomandare corectă de a consulta medicul.",
+  "schimbari": []
+ },
+ {
+  "slug": "magneziu-seara-somn-il-iei-doza",
+  "recomandare_articol": null,
+  "motiv_articol": "Recomandare corectă despre intervalele dintre doze și medic.",
+  "schimbari": []
+ },
+ {
+  "slug": "la-ce-ajuta-creatina-mentiunea-autorizata",
+  "recomandare_articol": null,
+  "motiv_articol": "Descriere fiziologică neutră.",
+  "schimbari": []
+ },
+ {
+  "slug": "creatina-sau-creatinina-diferenta",
+  "recomandare_articol": null,
+  "motiv_articol": "Avertisment corect împotriva autotratamentului.",
+  "schimbari": []
+ },
+ {
+  "slug": "leucina-aminoacidul-cheie-muschi",
+  "recomandare_articol": null,
+  "motiv_articol": "Rezumat de studiu cu sursă, fără promisiune legată de produs.",
+  "schimbari": []
+ },
+ {
+  "slug": "unt-arahide-migdale-caju-comparatie-nutritionala",
+  "recomandare_articol": null,
+  "motiv_articol": "Recomandare corectă de a întreba medicul sau nutriționistul.",
+  "schimbari": []
+ },
+ {
+  "slug": "vitamina-c-naturala-sintetica-exista-diferente",
+  "recomandare_articol": null,
+  "motiv_articol": "Mențiune autorizată corectă; doar condiția de 200 mg e prezentată ca prag de efect.",
+  "schimbari": [
+   {
+    "original": "Pentru cine se antrenează intens: vitamina C contribuie la menținerea funcționării normale a sistemului imunitar în timpul exercițiilor fizice intense și după acestea; efectul apare la 200 mg pe zi, în plus față de aportul zilnic recomandat.",
+    "verdict": "reformuleaza",
+    "nou": "Pentru cine se antrenează intens: vitamina C contribuie la menținerea funcționării normale a sistemului imunitar în timpul exercițiilor fizice intense și după acestea; mențiunea se aplică la un aport zilnic de 200 mg în plus față de aportul zilnic recomandat.",
+    "motiv": "200 mg e condiția de utilizare a mențiunii, nu pragul la care „apare efectul”."
+   }
+  ]
+ },
+ {
+  "slug": "crema-orez-gluten-ce-scrie-pe-eticheta",
+  "recomandare_articol": null,
+  "motiv_articol": "Informație factuală despre pragul de gluten, fără promisiune; corect.",
+  "schimbari": []
+ }
+]

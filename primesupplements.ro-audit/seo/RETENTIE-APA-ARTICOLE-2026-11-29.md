@@ -67,3 +67,24 @@ Marius: „Da, varianta strictă” (29.11). Apoi: „Water Out capsule și Wate
 - Măsurarea: Prime Vizibilitate (raportul de luni) și 26.12, împreună cu ceaiul diuretic.
 - Rezerva „retenția de apă înainte de menstruație” n-a fost scrisă. Potasiul acoperă deja ciclul menstrual cu White 2011.
 - După măsurătoarea din 26.12: în articolul central, linkuri spre cele 3 articole noi (acum nu se atinge).
+
+---
+
+# Seria a 2-a (29.11.2026): 6 articole noi pe studiile PubMed + Pinterest
+
+Marius: „fă și pe Pinterest articolele, iar în jurul studiilor de pe PubMed fă încă o serie de 3–5 articole noi… despre retenția de apă și efectul diuretic al produselor noastre”, apoi „6 articole noi, toate azi, perfecte, cu scor 100/100 și studii PubMed”. Regula rămâne varianta strictă: studiile se prezintă ca informație despre plantă (doza și extractul din studiu, limitele), nu ca efect al Water Out. Sursa: `blog-automation/retentie-apa-2026-11-29/build-retentie-2.mjs`.
+
+| Articol | Studii PubMed (verificate cu get_article_metadata) | Produse legate | Scor | Live |
+|---|---|---|---|---|
+| [`coada-calului-ce-este-ce-spun-studiile`](https://primesupplements.ro/blogs/news/coada-calului-ce-este-ce-spun-studiile) | Carneiro 2014 (RCT dublu-orb, 36 de bărbați, 900 mg/zi, ≈ hidroclorotiazidă), Carneiro 2022 (tensiune, 58 de pacienți, 3 luni), Mo 2022, Sureshkumar 2023 | Water Out tinctură + capsule | 100/100 | text identic, FAQ 5, linkuri 200 |
+| [`papadia-ce-este-ce-spun-studiile`](https://primesupplements.ro/blogs/news/papadia-ce-este-ce-spun-studiile) | Clare 2009 (17 voluntari, fără placebo), Fan 2023, Martinez 2015, Posadzki 2013 (efecte adverse), Mo 2022 | capsule (rădăcină 400 mg), tinctură (frunze 15%) | 100/100 | identic, FAQ 4 |
+| [`ortosifon-ceai-de-java-ce-este`](https://primesupplements.ro/blogs/news/ortosifon-ceai-de-java-ce-este) | Ameer 2012, Kieley 2008, Cicero 2012 (produs combinat) | capsule (200 mg, 0,4 mg sinensetină) | 100/100 | identic, FAQ 4 |
+| [`urzica-si-ienuparul-ce-spun-studiile`](https://primesupplements.ro/blogs/news/urzica-si-ienuparul-ce-spun-studiile) | Yarnell 2002, Mo 2022, Devkota 2022, Nirumand 2018 | tinctură (ienupăr 15%, urzică 10%) | 100/100 | identic, FAQ 4 |
+| [`magneziul-si-retentia-de-apa`](https://primesupplements.ro/blogs/news/magneziul-si-retentia-de-apa) | Walker 1998 (RCT, 38 de femei, 200 mg Mg, retenție premenstruală mai mică în luna 2), de Baaij 2015, Moslehi 2019, Gröber 2015 | Magneziu bisglicinat, Potassium Complex, Water Out | 100/100 | identic, FAQ 4 |
+| [`retentia-de-apa-inainte-de-menstruatie`](https://primesupplements.ro/blogs/news/retentia-de-apa-inainte-de-menstruatie) | White 2011 (765 de cicluri), Walker 1998, Moslehi 2019, Foidart 2005 | Magneziu bisglicinat, Water Out | 100/100 | identic, FAQ 4 |
+
+Căutarea „magneziu și retenția de apă” avea 8 afișări (poziția 31) și nicio pagină dedicată. Pentru numele plantelor nu apăream deloc, deci sunt teme noi.
+
+**Pinterest:** 9 pinuri (cele 3 articole din seria 1 + cele 6 de acum): `pinterest-pin-165…173.jpg`, făcute cu `make-pins.ps1`, urcate în Shopify Files (stagedUploads + fileCreate; toate 200 pe CDN), adăugate în `social/pinterest/pinuri-articole/lista.json` pe panoul „Vitamine și minerale – suplimente alimentare”, eticheta SĂNĂTATE, fără `programat_pinterest`. Le programează sarcina `pinterest-coada-saptamanala` luni, 30.11.
+
+**PROBLEMĂ GĂSITĂ (de decis de Marius):** eticheta tincturii Water Out 500 ml (poza de produs `01_WATEROUT_500ml_front.jpg` și pozele vechi `water-out21.jpg`, `water-out-nou1.png`) are scris „Tinctură din plante **pentru eliminarea retenției de apă**”. Asta e o promisiune pe care regula noastră n-o permite (plantele nu au mențiuni autorizate, iar „eliminarea retenției” ține de o problemă de sănătate). În articolele noi n-am mai folosit pozele mari ale tincturii: am pus capsulele, care au doar mențiuni UE (electroliți, energie, oboseală) și cadre din ședința foto. Caseta mică de produs (120 px) arată însă tot eticheta actuală. Propunere: o etichetă nouă la următorul lot de producție (de ex. „Tinctură din 8 plante”) și o poză de produs fără textul acesta.

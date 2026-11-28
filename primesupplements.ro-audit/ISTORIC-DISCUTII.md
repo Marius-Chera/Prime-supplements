@@ -804,3 +804,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - lotul 3 (15 articole) și corectarea linkurilor spre pagina ascunsă;
   - măsurători programate pe 26.12 și 23.01.
   - Regulă aplicată: articolele aflate în lucru la alte sesiuni nu se ating.
+- 29.11 (Retenția de apă, seria a 2-a): Marius a cerut articole „în jurul studiilor de pe PubMed… despre efectul diuretic al produselor noastre”. Decis (în varianta strictă): studiile se descriu ca informație despre plantă, cu doza, extractul și limitele lor, și nu se transferă la Water Out. Pozele cu eticheta veche a tincturii („pentru eliminarea retenției de apă”) nu se mai folosesc ca poze principale. Eticheta rămâne de decis de Marius.

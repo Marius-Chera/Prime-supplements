@@ -91,3 +91,9 @@ Recomand varianta propusă: întrebările importante se repetă săptămânal, i
 - Radar cu OpenAI + Gemini (+ Perplexity), cu 3 repetări, poziție, link, citări, sentiment, fapte greșite, scor, share of voice, plafon.
 - Audit: test cu 10 user-agenți de roboți pe 10 pagini-cheie, schema dublată, Merchant API (citire), robots.
 - **Scorul de pornire** + raport. Testele rulate și arătate. Apoi aștept aprobarea pentru Faza 2.
+
+## 8. Răspunsurile lui Marius (28.11, seara)
+- **Perplexity: nu** („dacă costă, nu îl punem”). Radar rulează doar cu ChatGPT + Gemini: ~15–35 USD pe lună, plafon 50 USD.
+- **Adresa magazinului: lămurită din repo.** Marius a confirmat pe 13.11 că magazinul PrimeStore e pe Str. Rahovei nr. 45A, Sibiu (Piața Rahovei), L–V 10–18, S 10–16. Str. Ioan Virgil Ispas nr. 17A, Cisnădie e **sediul firmei**. În fișa de adevăr și în LocalBusiness intră Rahovei (magazinul), iar Ispas rămâne adresa firmei din Organization.
+- **Clubul Rapid București:** apare deja pe `/pages/pentru-asistenti-ai`, lângă CSU Sibiu și Dinamo, din 13.11 (verificat live pe 28.11, RO + EN). Afirmația din §4 („nepublicat”) era greșită: venea dintr-un rând vechi din JURNAL. Intră și în fișa de adevăr a aplicației și în „Despre noi” (pasul 18).
+- **`read_reports`:** explicat; se așteaptă răspunsul.

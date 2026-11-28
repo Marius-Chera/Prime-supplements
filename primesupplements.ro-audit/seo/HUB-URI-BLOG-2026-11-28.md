@@ -1,0 +1,37 @@
+# Pagini-hub pe temele blogului și paginare – pasul 14 (28.11.2026, noaptea)
+
+Aprobare: Marius a spus „Da, pornește” pe 28.11, pentru pasul 14 din `PLAN-DUPA-BLACK-FRIDAY-2026.md` (mesaj transmis din sesiunea „Prime vizibilitate și SEO 100/100”). Corpul articolelor nu a fost atins; pe ele lucrează alte două sesiuni.
+
+## 1. Cele 11 pagini-hub – LIVE
+Am ales temele după etichetele românești ale articolelor. Fiecare pagină „Ghid complet: …” are: introducere (fără promisiuni, doar mențiuni UE autorizate), lista tuturor articolelor publicate din temă, grupată pe subteme, produsele Prime Supplements ale temei și linkuri spre colecție. Titlul SEO și meta sunt setate separat.
+
+| Pagina | Articole | Produse | Colecție |
+|---|---|---|---|
+| [/pages/ghid-creatina](https://primesupplements.ro/pages/ghid-creatina) | 21 | 3 | creatina, suplimente-pentru-incepatori |
+| [/pages/ghid-proteine](https://primesupplements.ro/pages/ghid-proteine) | 21 | 4 | pudra-proteica |
+| [/pages/ghid-aminoacizi](https://primesupplements.ro/pages/ghid-aminoacizi) | 20 | 4 | aminoacizi |
+| [/pages/ghid-vitamine-si-minerale](https://primesupplements.ro/pages/ghid-vitamine-si-minerale) | 30 | 6 | vitamine-si-minerale, vitamine-pentru-iarna |
+| [/pages/ghid-pre-workout](https://primesupplements.ro/pages/ghid-pre-workout) | 17 | 6 | suplimente-pre-workout, suplimente-intra-workout |
+| [/pages/ghid-arzatoare-de-grasimi](https://primesupplements.ro/pages/ghid-arzatoare-de-grasimi) | 12 | 5 | arzator-de-grasimi |
+| [/pages/ghid-crema-de-orez](https://primesupplements.ro/pages/ghid-crema-de-orez) | 11 | 5 | crema-de-orez |
+| [/pages/ghid-sanatate](https://primesupplements.ro/pages/ghid-sanatate) (Prime Health) | 12 | 6 | prime-health |
+| [/pages/ghid-gainer](https://primesupplements.ro/pages/ghid-gainer) | 9 | 1 | (link spre ghidul de proteine) |
+| [/pages/ghid-alimente](https://primesupplements.ro/pages/ghid-alimente) (unturi, ovăz, fibre) | 9 | 5 | alimente-sanatoase |
+| [/pages/ghid-batoane-proteice](https://primesupplements.ro/pages/ghid-batoane-proteice) | 6 | 4 | batoane-proteice |
+
+- **Verificat live:** toate răspund 200, au un singur H1, între 341 și 610 cuvinte și meta de 139–156 de caractere. Titlurile SEO de 66–70 de caractere (creatină, proteine, vitamine, sănătate) au fost scurtate sub 65.
+- Toate articolele din pagini sunt verificate publicate în Admin API. Singurul depublicat între timp (21:10, de o sesiune de blog), `la-ce-ajuta-creatina-mentiunea-autorizata`, a fost scos din hub-ul de creatină și din „Citește și” la plicurile Ready To Go.
+- Băuturi (3 articole), Colagen (1) și „Suplimente de sală” (1) nu au primit hub, pentru că sunt prea mici.
+- Listele sunt statice (HTML în pagină). Când apar articole noi pe o temă, trebuie adăugate în hub. Cel mai simplu e ca rutina de blog sau o sesiune de întreținere să le actualizeze lunar.
+
+## 2. Copia de temă (aceeași: „Prime – Citește și + Pentru cine (28.11)”, `194499117431`)
+Tema activă era tot „Despre noi ISO 22000” (`194498101623`), deci schimbările merg în aceeași copie. Marius publică o singură dată, cu tot.
+- `templates/blog.json`: **13 articole pe pagină** (primul mare + 12 în grilă), față de 7 până acum. Sub titlul blogului apare un rând „Ghiduri complete:” cu linkuri spre cele 11 hub-uri, în textul deja prevăzut de temă în banner, fără element nou de design.
+- `sections/main-blog.liquid`: bara de filtre **ascunde etichetele interne** (orice etichetă care conține „:”, adică `hub:`, `intent:`, `produs:`). **Problemă găsită azi:** pe blogul live au reapărut ~80 de butoane `hub:…` / `intent:…` (fiecare cu propria pagină `/tagged/`, noindex), aduse de articolele noi. Regresia fusese corectată pe 18.11 prin scoaterea etichetelor; acum filtrul din temă o oprește definitiv, indiferent ce etichete primesc articolele.
+- `snippets/prime-ghid-produs.liquid`: „Citește și” sare peste articolele depublicate.
+- Paginile `/blogs/news/tagged/...` rămân noindex, cum cere planul.
+
+## 3. Ce rămâne
+- **Marius:** previzualizează și publică tema „Prime – Citește și + Pentru cine (28.11)”. Pe lângă blocul de produs, aduce acum și paginarea, rândul de ghiduri pe blog și filtrul de etichete.
+- **Opțional:** linkuri din colecții spre hub (de exemplu colecția Creatină → `/pages/ghid-creatina`). Cer o mică schimbare în șablonul de colecție sau în `seo_text`; nu le-am făcut azi.
+- **Sesiunile de blog:** articolele noi primesc din nou etichete `hub:` și `intent:`. Filtrul din temă le ascunde, dar ar fi bine ca rutina să nu le mai adauge sau să le adauge ca metafield, nu ca etichetă.

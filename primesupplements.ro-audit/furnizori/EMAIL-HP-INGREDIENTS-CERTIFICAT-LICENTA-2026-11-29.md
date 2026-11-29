@@ -1,6 +1,6 @@
 # E-mail către HP Ingredients – cerere certificat de licență Bergamonte® (draft, 29.11.2026)
 
-**Stare:** draft, NETRIMIS. Se trimite din contact@ (Gmail) doar după „da” de la Marius.
+**Stare:** TRIMIS pe 29.11.2026 din contact@ (Gmail), către info@hpingredients.com, CC marius.chera@yahoo.com, cu contractul atașat (PDF, 164 KB). Apare în „Trimise”; nicio respingere (mailer-daemon) imediat după trimitere. Așteptăm certificatul semnat + contractul contrasemnat.
 
 - **Către:** info@hpingredients.com (din broșura Bergamonte 2017, `C:\Users\mariu\Downloads\bergamonte-brochure-2017.pdf`)
 - **În atenția:** Annie Eng, President (semnatara contractului)

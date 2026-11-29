@@ -89,3 +89,5 @@ Creamy Rice 1000 g (toate cele 7 arome), Instant Oats 800 g (Cookie Cream, Cream
 ## Ce se poate face cu ele
 - Numerele AC pot fi puse în pagina produsului, la fel ca la tincturi („Notificat la Ministerul Sănătății, nr. AC …”), fără numele fabricii. Cine caută numărul în registru găsește doar Prime Sport Supplements. Doar cu „da”-ul lui Marius.
 - Lista Petronelei trebuie corectată la Glutamin Blueberry (4968, nu 4698).
+
+Mail de continuare către Petronela + Marta: `EMAIL-PETRONELA-MARTA-NOTIFICARI-2026-11-29.md`.

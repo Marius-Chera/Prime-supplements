@@ -1,0 +1,240 @@
+{
+  "versiune": 1,
+  "handle": "citrus-bergamot",
+  "tema": "verde",
+  "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/prime-citrus-bergamot-80-capsule-sportiva-1.jpg",
+    "alt": "Citrus Bergamot Prime Health, 80 de capsule, lângă un fruct de bergamotă, în prim-plan; în fundal o sportivă în bustieră verde stă la masă pe o terasă însorită"
+  },
+  "nota_cifre": "Valorile sunt per capsulă, adică doza zilnică, din tabelul de pe etichetă.",
+  "badge": [
+    "Bergamonte®",
+    "500 mg / capsulă",
+    "38% polifenoli",
+    "80 de zile"
+  ],
+  "titlu": "Citrus Bergamot: 500 mg de extract de bergamotă pe capsulă",
+  "intro": "O capsulă are [[500 mg]] de extract apos uscat din fructe de bergamotă (Bergamonte®), standardizat la [[38%]] polifenoli: neoeriocitrină, naringină, neohesperidină, melitidină și brutieridină. Se ia [[1 capsulă]] pe zi, iar flaconul de [[80 de capsule]] ajunge pentru [[80 de zile]].",
+  "etichete": [
+    "Bergamonte®",
+    "Fruct de bergamotă",
+    "38% polifenoli",
+    "Capsulă vegetală",
+    "Prime Health"
+  ],
+  "cifre": [
+    {
+      "valoare": "500",
+      "unitate": "mg",
+      "eticheta": "extract per capsulă"
+    },
+    {
+      "valoare": "38",
+      "unitate": "%",
+      "eticheta": "polifenoli în extract"
+    },
+    {
+      "valoare": "1",
+      "unitate": "",
+      "eticheta": "capsulă pe zi"
+    },
+    {
+      "valoare": "80",
+      "unitate": "",
+      "eticheta": "de zile într-un flacon"
+    }
+  ],
+  "mini_carduri": [
+    {
+      "titlu": "Pe zi",
+      "text": "o capsulă"
+    },
+    {
+      "titlu": "Flacon",
+      "text": "80 de capsule, 80 de zile"
+    }
+  ],
+  "card_formula": {
+    "eticheta": "Ce scrie pe etichetă",
+    "titlu": "O capsulă (doza zilnică)",
+    "randuri": [
+      {
+        "nume": "Extract de bergamotă (Bergamonte®)",
+        "valoare": "500 mg"
+      },
+      {
+        "nume": "Polifenoli în extract",
+        "valoare": "38%"
+      },
+      {
+        "nume": "Capsulă vegetală (HPMC)",
+        "valoare": "139 mg"
+      },
+      {
+        "nume": "Făină de orez",
+        "valoare": "100 mg"
+      }
+    ]
+  },
+  "card_puncte": {
+    "titlu": "Ce are Citrus Bergamot",
+    "puncte": [
+      "Extract din fructul de bergamotă (Citrus bergamia)",
+      "Bergamonte®, standardizat la 38% polifenoli",
+      "Cinci polifenoli numiți pe etichetă",
+      "500 mg de extract într-o capsulă",
+      "Capsulă vegetală din hidroxipropilmetilceluloză",
+      "O capsulă pe zi, 80 de zile"
+    ]
+  },
+  "carduri_ingrediente": {
+    "titlu": "Ce conține fiecare capsulă",
+    "carduri": [
+      {
+        "cod": "BRG",
+        "titlu": "Bergamotă · 500 mg",
+        "text": "Extract apos uscat din fructe de Citrus bergamia, marca Bergamonte®."
+      },
+      {
+        "cod": "38%",
+        "titlu": "Polifenoli · 38%",
+        "text": "Neoeriocitrină, naringină, neohesperidină, melitidină și brutieridină."
+      },
+      {
+        "cod": "VEG",
+        "titlu": "Capsulă vegetală · 139 mg",
+        "text": "Din hidroxipropilmetilceluloză."
+      },
+      {
+        "cod": "ORZ",
+        "titlu": "Făină de orez · 100 mg",
+        "text": "Agent de încărcare."
+      }
+    ]
+  },
+  "arome": [],
+  "mod_de_folosire": "O capsulă pe zi, sau cum îți recomandă consultantul de specialitate. Nu depăși doza recomandată pentru consumul zilnic. Nu se consumă de către copii, femei însărcinate sau care alăptează fără avizul medicului.",
+  "sursa_datelor": "Metafield-urile custom.ingrediente și custom.detalii_produs ale produsului citrus-bergamot (transcrierea etichetei), citite prin Admin API pe 15.11.2026.",
+  "de_verificat": [],
+  "curiozitati": {
+    "titlu": "Curiozități despre bergamotă",
+    "intro": "Bergamota e un citric pe care probabil l-ai gustat fără să știi, în ceaiul Earl Grey. Află de unde vine, ce sunt polifenolii și ce conține capsula.",
+    "sectiuni": [
+      {
+        "intrebare": "Ce este bergamota?",
+        "raspuns": "Un citric verde-gălbui, cam cât o portocală, cu gust foarte acru și amar. Nu se mănâncă de obicei ca fruct. Cea mai mare parte a bergamotei din lume crește pe o fâșie îngustă de coastă din Calabria, în sudul Italiei, în jurul orașului Reggio Calabria."
+      },
+      {
+        "intrebare": "Unde ai mai întâlnit bergamota?",
+        "raspuns": "În ceaiul Earl Grey și în parfumuri. Uleiul esențial din coaja de bergamotă dă aroma ceaiului Earl Grey, iar în parfumerie e folosit de secole pentru nota proaspătă de citrice. Extractul din capsulă e făcut din fruct, nu din uleiul esențial."
+      },
+      {
+        "intrebare": "Ce sunt polifenolii?",
+        "raspuns": "O familie mare de compuși naturali din plante. Îi găsești în fructe, legume, ceai, cafea și cacao; flavonoidele sunt cele mai cunoscute dintre ei. Extractul de bergamotă din Citrus Bergamot are 38% polifenoli, adică 190 mg din cele 500 mg de extract ale unei capsule."
+      },
+      {
+        "intrebare": "Ce înseamnă Bergamonte®?",
+        "raspuns": "Este marca înregistrată a extractului de bergamotă folosit în capsulă, trecută pe etichetă. Un extract standardizat are o concentrație de compuși verificată la fiecare lot, aici 38% polifenoli, ca să ai aceeași cantitate în fiecare capsulă."
+      },
+      {
+        "intrebare": "Din ce e făcută capsula?",
+        "raspuns": "Din celuloză vegetală. Pe etichetă apare ca HPMC, adică hidroxipropil metilceluloză, 139 mg pe capsulă, în locul gelatinei de origine animală. Făina de orez, 100 mg, ajută la umplerea capsulei. O cutie are 80 de capsule; ia doza scrisă pe etichetă, cu un pahar de apă."
+      },
+      {
+        "intrebare": "Ce polifenoli conține extractul?",
+        "raspuns": "Cinci, numiți pe etichetă: neoeriocitrina, naringina, neohesperidina, melitidina și brutieridina. Naringina se găsește și în grepfrut, unde dă gustul amar. Melitidina și brutieridina sunt mai rare și apar mai ales în bergamotă. Extractul e apos, adică obținut cu apă, apoi uscat și transformat în pulbere. Ia o capsulă pe zi și nu depăși doza recomandată, avertisment cerut de Directiva 2002/46/CE pentru toate suplimentele."
+      }
+    ],
+    "surse": [
+      {
+        "text": "Regulamentul (UE) nr. 1169/2011 privind informarea consumatorilor (lista de ingrediente)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj"
+      },
+      {
+        "text": "Directiva 2002/46/CE privind suplimentele alimentare (avertismentele obligatorii de pe etichetă)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2002/46/oj"
+      }
+    ]
+  },
+  "beneficii": {
+    "titlu": "Citrus Bergamot: ce primești din extractul de bergamotă",
+    "intro": "Citrus Bergamot îți dă 500 mg de extract de bergamotă Bergamonte® într-o singură capsulă pe zi. Extractul are 38% polifenoli, adică 190 mg, din cinci compuși numiți pe etichetă.",
+    "conditie": "Pentru adulți, la doza zilnică de 1 capsulă",
+    "cifre": [
+      {
+        "valoare": "500",
+        "unitate": "mg",
+        "eticheta": "extract de bergamotă într-o capsulă"
+      },
+      {
+        "valoare": "190",
+        "unitate": "mg",
+        "eticheta": "polifenoli într-o capsulă (38%)"
+      },
+      {
+        "valoare": "80",
+        "unitate": "",
+        "eticheta": "de zile dintr-un flacon de 80 de capsule"
+      }
+    ],
+    "carduri": [
+      {
+        "icon": "frunza",
+        "titlu": "Extract din fruct",
+        "text": "Extractul e obținut cu apă din fructele de bergamotă (Citrus bergamia), apoi uscat. Nu e făcut din uleiul esențial din coajă.",
+        "mentiune_autorizata": false
+      },
+      {
+        "icon": "capsula",
+        "titlu": "500 mg pe capsulă",
+        "text": "Fiecare capsulă are 500 mg de extract Bergamonte®, standardizat, deci aceeași concentrație de polifenoli la fiecare lot.",
+        "mentiune_autorizata": false
+      },
+      {
+        "icon": "echilibru",
+        "titlu": "38% polifenoli",
+        "text": "Pe etichetă sunt numiți toți cinci: neoeriocitrina, naringina, neohesperidina, melitidina și brutieridina.",
+        "mentiune_autorizata": false
+      },
+      {
+        "icon": "scut",
+        "titlu": "Capsulă vegetală",
+        "text": "Învelișul e din hidroxipropilmetilceluloză, 139 mg, fără gelatină. Făina de orez, 100 mg, umple capsula.",
+        "mentiune_autorizata": false
+      }
+    ],
+    "de_ce": {
+      "titlu": "De ce Citrus Bergamot?",
+      "puncte": [
+        "O singură capsulă pe zi: nu ai de împărțit doze în timpul zilei.",
+        "Lista de ingrediente e scurtă: extractul, capsula vegetală și făina de orez.",
+        "Un flacon de 80 de capsule ține 80 de zile, aproape trei luni."
+      ]
+    },
+    "pasi": [
+      {
+        "titlu": "1 capsulă pe zi",
+        "text": "Aceasta e doza de pe etichetă; nu o depăși."
+      },
+      {
+        "titlu": "La aceeași oră",
+        "text": "Alege un moment fix al zilei, cu un pahar de apă, ca să nu uiți capsula."
+      },
+      {
+        "titlu": "Cere avizul medicului",
+        "text": "În sarcină sau alăptare, ori dacă ai o sensibilitate la ingrediente, întreabă întâi medicul."
+      }
+    ],
+    "nota": "Informațiile se referă la doza zilnică de 1 capsulă, cu 500 mg de extract de bergamotă. Pentru bergamotă nu există mențiuni de sănătate autorizate în UE, de aceea descriem doar compoziția. Suplimentele alimentare nu înlocuiesc o dietă variată și echilibrată.",
+    "surse": [
+      {
+        "text": "Directiva 2002/46/CE privind suplimentele alimentare",
+        "url": "https://eur-lex.europa.eu/eli/dir/2002/46/oj"
+      },
+      {
+        "text": "Regulamentul (UE) nr. 1169/2011 privind informarea consumatorilor (ingrediente, valori de referință, alergeni)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj"
+      }
+    ]
+  }
+}

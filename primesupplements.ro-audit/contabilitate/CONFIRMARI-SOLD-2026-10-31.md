@@ -111,3 +111,8 @@ Marius a trimis capturi din Excel-ul de verificare, cu coloanele „Sold azi în
 - **Fără adresă (3):** 26 Kappa System (96 lei), 32 Mednatural Supliment (686 lei), 38 Ovi Gym Moto (2.322,84 lei).
 - **Scoase față de lista de 37:** 11 Cybex, 14 Enjoy It, 15 Extrem-Nicola, 29 Komfitt, 36 Oagaa, 37 Olimpic, 40 Respect Club, 42 SAS Gym, 45 SCM Râmnicu Vâlcea, 47 Stay Fit, 48 Teo & Co, 49 Twenty One.
 - Notele din Excel: la GymOne, Kom Gym și Ovi Gym totalul din PDF include storno-uri care nu apar în lista de facturi. La Mandra, PRS14630 are o diferență de 0,04 lei, închisă în registru.
+
+## Testul trimis (29.11)
+Marius: „Da, trimite testul”. Testul a plecat de pe contact@ (Gmail, în Chrome, `/u/1/`) doar către marius.chera@yahoo.com și adelina.chera@gmail.com. Subiect: „[TEST] Confirmare sold la 31.10.2026 – SC ACTIVE DEE SRL / PRIME SPORT SUPPLEMENTS SRL”. Atașament: PDF-ul Eurotax redenumit `Confirmare-sold-31.10.2026-ACTIVE-DEE.pdf` (copia e în `de-trimis\`). E verificat în Trimise.
+Cum se trimite: URL de compunere, apoi atașamentul prin file_upload pe inputul ascuns. Clicul de „Send” prin tool nu a trimis mailul, l-a lăsat ciornă. A mers cu mousedown/mouseup/click din JS. Trebuie verificat de fiecare dată în Trimise.
+Următorul pas: Marius verifică testul. Celelalte 25 de mailuri pleacă doar după „da”-ul lui.

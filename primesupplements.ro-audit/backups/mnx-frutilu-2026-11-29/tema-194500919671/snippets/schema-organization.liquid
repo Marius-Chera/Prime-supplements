@@ -1,0 +1,110 @@
+{%- comment -%}
+  Site-wide Organization entity (OnlineStore) + WebSite/SearchAction on the homepage.
+  2026-11-16: alternateName no longer "PRIME Supplements" (it reinforced the confusion with the PRIME Hydration drink) + disambiguatingDescription (PRIME Hydration, QNT Prime Whey); see seo/DEZAMBIGUIZARE-NUME-2026-11-16.md.
+  Rewritten 2026-10-12: adds legal name, tax ID, telephone, e-mail, postal address and
+  the real social profiles used in the footer (the old snippet pointed to profiles that
+  do not match the footer links).
+  2026-11-29: Brand nodes for MNX and Frutilu (official distributor in Romania), referenced by product and collection schema; see seo/MNX-FRUTILU-DISTRIBUITOR-OFICIAL-2026-11-29.md.
+{%- endcomment -%}
+{%- liquid
+  assign org_id = shop.url | append: '/#organization'
+  assign founder_id = shop.url | append: '/#marius-chera'
+  assign site_id = shop.url | append: '/#website'
+  assign search_target = shop.url | append: '/search?q=' | append: '{search_term_string'
+  assign search_target = search_target | append: '}'
+-%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "OnlineStore"],
+      "@id": {{ org_id | json }},
+      "name": "Prime Supplements",
+      "legalName": "PRIME SPORT SUPPLEMENTS SRL",
+      "alternateName": ["Prime Supplements România", "primesupplements.ro"],
+      "disambiguatingDescription": "Brand românesc de suplimente nutritive pentru sport din Sibiu (PRIME SPORT SUPPLEMENTS SRL, fondat în 2022). Nu are legătură cu băutura PRIME Hydration și nici cu marca QNT Prime Whey.",
+      "url": {{ shop.url | append: '/' | json }},
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://primesupplements.ro/cdn/shop/files/logo-prime-negru.svg"
+      },
+      "image": "https://primesupplements.ro/cdn/shop/files/prime-supplements.jpg",
+      "description": "Magazin online românesc de suplimente nutritive pentru sport (creatină, proteine, pre-workout, aminoacizi, vitamine) și echipament de sală MNX, cu livrare rapidă în toată România. Distribuitor oficial în România pentru hainele de sală MNX Sportswear și băuturile instant Frutilu.",
+      "foundingDate": "2022",
+      "taxID": "46260823",
+      "vatID": "RO46260823",
+      "telephone": "+40775286584",
+      "email": "contact@primesupplements.ro",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Str. Ioan Virgil Ispas, Nr. 17A",
+        "addressLocality": "Cisnădie",
+        "addressRegion": "Sibiu",
+        "postalCode": "555300",
+        "addressCountry": "RO"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": {{ shop.url | append: '/#marius-chera' | json }},
+        "name": "Marius Chera",
+        "jobTitle": "Antrenor de culturism, fondator Prime Supplements",
+        "url": {{ shop.url | append: '/pages/autor-marius-chera' | json }}
+      },
+      "areaServed": { "@type": "Country", "name": "RO" },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+40775286584",
+          "email": "contact@primesupplements.ro",
+          "availableLanguage": ["ro"],
+          "areaServed": "RO"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/primesupplementsro",
+        "https://www.instagram.com/primesupplements_ro/",
+        "https://www.tiktok.com/@primesupplements.ro",
+        "https://www.youtube.com/@primesupplementsro"
+      ]
+    },
+    {
+      "@type": "Brand",
+      "@id": {{ shop.url | append: '/#brand-mnx' | json }},
+      "name": "MNX",
+      "alternateName": "MNX Sportswear",
+      "description": "Marcă europeană de îmbrăcăminte pentru culturism și fitness. Distribuitor oficial în România: Prime Supplements.",
+      "url": "https://mnxsportswear.com/",
+      "sameAs": ["https://mnxsportswear.com/"]
+    },
+    {
+      "@type": "Brand",
+      "@id": {{ shop.url | append: '/#brand-frutilu' | json }},
+      "name": "Frutilu",
+      "description": "Marcă europeană de băuturi instant fără zahăr adăugat. Distribuitor oficial în România: Prime Supplements.",
+      "url": "https://frutilu.com/",
+      "sameAs": ["https://frutilu.com/"]
+    }{%- if request.page_type == 'index' -%},
+    {
+      "@type": "WebSite",
+      "@id": {{ site_id | json }},
+      "url": {{ shop.url | append: '/' | json }},
+      "name": "Prime Supplements",
+      "inLanguage": "ro",
+      "publisher": { "@id": {{ org_id | json }} },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": {{ search_target | json }}
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    {%- endif %}
+  ]
+}
+</script>
+{%- comment -%}Scorul Prime (2026-11-18): page-type structured data that the theme did not have yet (breadcrumb on articles and pages, FAQPage from the visible FAQ). See snippets/schema-pagina-extra.liquid.{%- endcomment -%}
+{%- render 'schema-pagina-extra' -%}

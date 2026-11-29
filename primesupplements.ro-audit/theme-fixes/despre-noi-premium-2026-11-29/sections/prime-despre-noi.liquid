@@ -43,12 +43,12 @@
   /* Antet */
   #shopify-section-{{ section.id }} .psdn-hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;background:var(--psdn-ink);color:#fff;isolation:isolate}
   #shopify-section-{{ section.id }} .psdn-hero__img{position:absolute;inset:0;z-index:-2}
-  #shopify-section-{{ section.id }} .psdn-hero__img img{width:100%;height:100%;object-fit:cover;object-position:68% 30%}
+  #shopify-section-{{ section.id }} .psdn-hero__img img{width:100%;height:100%;object-fit:cover;object-position:72% 28%}
   #shopify-section-{{ section.id }} .psdn-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.92) 100%)}
   #shopify-section-{{ section.id }} .psdn-hero .psdn-wrap{width:100%;padding-top:120px;padding-bottom:56px}
   #shopify-section-{{ section.id }} .psdn-hero .psdn-eyebrow{color:#fff}
   #shopify-section-{{ section.id }} .psdn-hero h1{font-size:clamp(56px,11vw,132px);max-width:12ch;color:#fff}
-  #shopify-section-{{ section.id }} .psdn-hero h1 span{display:block;color:var(--psdn-red);font-size:.42em;letter-spacing:.04em;margin-top:.35em}
+  #shopify-section-{{ section.id }} .psdn-hero__tag{font-family:'Bebas Neue',sans-serif;color:var(--psdn-red);font-size:clamp(26px,4.6vw,56px) !important;line-height:1 !important;letter-spacing:.04em;margin:.3em 0 0 !important;text-transform:uppercase}
   #shopify-section-{{ section.id }} .psdn-hero__lead{max-width:600px;font-size:16px !important;color:rgba(255,255,255,.88);margin:22px 0 28px !important}
   #shopify-section-{{ section.id }} .psdn-hero__ctas{display:flex;flex-wrap:wrap;gap:12px}
 
@@ -158,7 +158,7 @@
     #shopify-section-{{ section.id }} .psdn-cards,#shopify-section-{{ section.id }} .psdn-brands{grid-template-columns:1fr 1fr}
     #shopify-section-{{ section.id }} .psdn-mosaic{grid-template-columns:repeat(4,1fr)}
     #shopify-section-{{ section.id }} .psdn-places{grid-template-columns:1fr 1fr}
-    #shopify-section-{{ section.id }} .psdn-tl li{grid-template-columns:150px 1fr;gap:28px}
+    #shopify-section-{{ section.id }} .psdn-tl li{grid-template-columns:190px 1fr;gap:28px}
     #shopify-section-{{ section.id }} .psdn-tl b{font-size:44px}
   }
   @media (min-width:1000px){
@@ -190,7 +190,8 @@
     {%- endif -%}
     <div class="psdn-wrap">
       <p class="psdn-eyebrow">Cisnădie, Sibiu · din 2022</p>
-      <h1 id="psdn-h1">Despre Prime Supplements<span>Hardcore Sports Nutrition</span></h1>
+      <h1 id="psdn-h1">Despre Prime Supplements</h1>
+      <p class="psdn-hero__tag">Hardcore Sports Nutrition</p>
       <p class="psdn-hero__lead">Suntem un brand românesc de nutriție sportivă, fondat în 2022 de antrenorul de culturism Marius Chera. Creăm suplimente pentru oamenii care se antrenează serios, le fabricăm în Uniunea Europeană, în unități certificate ISO 22000 / FSSC 22000, și le livrăm în toată România.</p>
       <div class="psdn-hero__ctas">
         <a class="psdn-btn" href="/collections/all">Descoperă produsele</a>

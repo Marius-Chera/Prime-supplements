@@ -3,6 +3,7 @@
 Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 ## Deschis
+- **Haine de sală (29.11, `seo/HAINE-SEO-AI-2026-11-29.md`):** LIVE. De decis de Marius: tab-ul „Ingrediente” → „Material” la haine (copie de temă); mențiunea „colecția Prime by MNX Sportswear” la produsele Prime (regula fără furnizor/fabrică); „raiați” → „reiați” în titlurile vechi.
 - **MNX și Frutilu – distribuitor oficial (29.11, `seo/MNX-FRUTILU-DISTRIBUITOR-OFICIAL-2026-11-29.md`):** pasul A e LIVE; pasul B e LIVE (tema 194500919671, publicată pe 29.11); (C) Marius trimite mesajul WhatsApp către Domen, apoi verificăm linkurile înapoi; (D) cerere de indexare GSC pentru cele 2 șorturi Golden Era, după ~2 săptămâni.
 - **Retenția de apă – grup de articole (28.11):** propus ca sesiune separată (căutări reale din GSC → listă cu „da” → 3–4 articole legate de `ceai-diuretic-…`; ceaiul și taurina nu se ating până la 26.12).
 **Concurența (25.11): `analiza-concurenta-2026-11-25/STRATEGIE.md` – decizii luate pe 25.11 (§7 din fișier). **Start după Late Black Friday, din 29.11 (Marius, 25.11), în ordinea: punctul 2 (reducerea la creatină), 3 (oferta pe cantitate fără afiliați), 5 (prețul pe 100 g).** De făcut: reducerea la creatină (suma), oferta pe cantitate fără combinare cu afiliații (codurile de afiliat nu se ating; doar oferta se setează să nu se combine), prețul pe 100 g (preț unitar Shopify), programul de puncte (Prime Puncte LIVE din 25.11; de urmărit: fila Analiză și e-mailurile, prima lună), e-mail către GymStack.**

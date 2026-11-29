@@ -106,7 +106,7 @@ Mail de continuare către Petronela + Marta: `EMAIL-PETRONELA-MARTA-NOTIFICARI-2
 2. **Emperor Mass și Pure Isolate**: în „Detalii produs” scrie „Denumire: supliment alimentar…”, dar sunt notificate ca alimente cu adaos. Denumirea trebuie verificată pe etichetă.
 3. Pentru alimentele cu adaos 4878–4883 nu avem data notificării (doar numărul).
 
-## Mail separat pentru certificatele de conformitate (pregătit în Yahoo, netrimis)
+## Mail separat pentru certificatele de conformitate (TRIMIS 29.11, cu „da”-ul lui Marius)
 Către: petronelarosca@pronutrition.ro · Subiect: „Certificate de conformitate – Prime Creamy Rice, Instant Oats, Delicious Bar”
 > Bună ziua, Petronela,
 > Vă rog să ne trimiteți certificatele de conformitate (declarațiile de conformitate) pentru produsele Prime încadrate ca alimente, ca să le avem la dosar în caz de control:

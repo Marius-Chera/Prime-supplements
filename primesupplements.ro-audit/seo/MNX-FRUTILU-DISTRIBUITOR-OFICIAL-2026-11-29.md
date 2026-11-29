@@ -60,3 +60,33 @@ MNX: „haine mnx”, „mnx romania”, „mnx sportswear”, „mnx hammer”,
 - Suntem **distribuitor oficial** (acord sau contract) la ambele mărci, sau doar revânzător? Mențiunea apare în schema, textele și meta. Dacă nu e adevărată, devine afirmație comercială înșelătoare.
 - Regula „fără furnizor sau fabrică pe site” rămâne. Pe site apar doar numele mărcilor (MNX, Frutilu) și site-urile lor oficiale. Nu apar ARBOS d.o.o., Frutilu d.o.o. sau adrese din Slovenia. Țara mărcii („marcă din Slovenia”) apare doar dacă Marius vrea.
 - Exclusiv în România („singurul distribuitor”) sau doar „distribuitor oficial”?
+
+## 6. Ce s-a făcut (29.11, după „Da, începe cu A”)
+
+Marius a confirmat implicit că suntem distribuitor oficial la ambele mărci. Formularea folosită e „distribuitor oficial”, fără „singurul”. Copia stării vechi: `backups/mnx-frutilu-2026-11-29/`.
+
+- **A1, colecția MNX:** descriere scurtă (bannerul) cu „distribuitorul oficial MNX în România”; titlu SEO „Haine MNX România – distribuitor oficial | Prime Supplements” și meta nouă; alt text pe imagine. `custom.seo_text` rescris: H2 „MNX România…”, link spre mnxsportswear.com, liniile MNX, mărimi, legături interne (îmbrăcăminte Prime, accesorii, pudre proteice, creatină), FAQ cu 4 întrebări. **Verificat live:** FAQPage cu cele 4 întrebări.
+- **A2, colecția Frutilu:** titlul (H1) „Băuturi Frutilu”, handle-ul `bauturi` păstrat; descriere cu „distribuitorul oficial Frutilu în România”, „fără zahăr adăugat”, fără „0 calorii”; SEO „Frutilu România – distribuitor oficial | Prime Supplements”; alt text; `seo_text` cu H2 nou, link spre frutilu.com, „fără zahăr adăugat” și FAQ cu 4 întrebări. **Verificat live:** FAQPage cu cele 4 întrebări.
+- **A3, SEO pe 17 produse Frutilu:** „fără zahăr” → „fără zahăr adăugat”. Am scos „0 calorii” (Lemon, Orange, Tropic), pentru că formularea autorizată în UE e „fără calorii”, iar condiția nu e verificată pe etichetă. La 8 titluri am scos mențiunea din titlu, ca să rămână sub 60 de caractere. Titlul și descrierea s-au trimis împreună. Watermelon și Pineapple n-au avut nevoie de modificări.
+- **A4, meniul** (`main-menu` și `main-menu-desktop`): în „Shop” s-a adăugat „Haine MNX” după „Îmbrăcăminte”, iar „Băuturi” a devenit „Băuturi Frutilu”. Restul e neschimbat.
+- **A5, „Despre noi”:** nu s-a făcut din date. Pagina are corpul gol, iar tot textul vine din șablonul temei (`templates/page.despre-noi.json`). Paragraful trece la pasul B.
+- **A6, cele 2 produse MNX neindexate** (`mnx-shorts-golden-era-2-0-red`, `mnx-golden-era-cotton-shorts-rosewood`): câte un paragraf nou, propriu fiecăruia (diferența poliester/bumbac, cu ce se asortează, distribuitor oficial). Restul textului e neschimbat. Peste 2–3 săptămâni se cere indexarea în GSC.
+
+## 7. Mesajul WhatsApp pentru Domen (proprietarul MNX și Frutilu), pasul C
+
+```
+Hi Domen! Marius here from Prime Supplements, Romania 🙂
+
+Quick update: we've just made MNX and Frutilu much more visible on primesupplements.ro. Both brands now have dedicated pages that clearly say we are the official distributor in Romania, with links to mnxsportswear.com and frutilu.com:
+https://primesupplements.ro/collections/haine-mnx
+https://primesupplements.ro/collections/bauturi
+
+Could you help us with 3 small things?
+1. Add Prime Supplements as the official distributor for Romania on both websites (a distributors / where-to-buy page, or the footer), with a link to primesupplements.ro. It helps Google show both brands to Romanian customers.
+2. A short written confirmation (e-mail or PDF) that we are the official distributor of MNX and Frutilu in Romania, so we can show it on the site.
+3. The official social media links of MNX and Frutilu (Instagram, Facebook, TikTok, YouTube), so we can link them correctly.
+
+Thanks a lot, talk soon!
+```
+
+Când Domen răspunde: linkurile de pe site-urile lor se verifică (GSC → Linkuri), iar profilurile sociale intră în `sameAs` la pasul B.

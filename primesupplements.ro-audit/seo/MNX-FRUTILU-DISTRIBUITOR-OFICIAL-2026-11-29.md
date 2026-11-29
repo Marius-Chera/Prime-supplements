@@ -90,3 +90,7 @@ Thanks a lot, talk soon!
 ```
 
 Când Domen răspunde: linkurile de pe site-urile lor se verifică (GSC → Linkuri), iar profilurile sociale intră în `sameAs` la pasul B.
+
+## 8. Pasul B (29.11), tema copie `194500919671`, nepublicată
+
+Schema (Organization + Brand MNX/Frutilu, `brand` pe produse, `about` pe colecții), linia „Distribuitor oficial … în România” sub titlu, homepage (titlul MNX + secțiunea „Băuturi Frutilu”, în locul secțiunii oprite `multiple-images-with-text`, din cauza limitei de 25), paragraf în Despre noi, blocul Nitrox scos de pe colecția MNX. Detalii în JURNAL 29.11. Previzualizare: https://primesupplements.ro/?preview_theme_id=194500919671. Când Domen trimite profilurile sociale, se adaugă la `sameAs` în nodurile Brand (`snippets/schema-organization.liquid`).

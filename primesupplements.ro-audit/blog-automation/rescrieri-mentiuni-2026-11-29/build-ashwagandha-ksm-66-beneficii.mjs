@@ -46,7 +46,7 @@ const BODY = `<p><strong>Ashwagandha KSM-66 este un extract uscat din rădăcina
 
 <h2 id="ce-este-ashwagandha-ksm-66">Ce este ashwagandha KSM-66</h2>
 <p>Ashwagandha este denumirea uzuală a plantei Withania somnifera, un arbust mic din familia solanaceelor, aceeași familie cu roșia și cartoful.</p>
-<p>KSM-66® este marca înregistrată a unui extract obținut doar din rădăcină, nu și din frunze. Conform datelor produsului, extractul este obținut fără alcool sau solvenți chimici.</p>
+<p>KSM-66® este marca înregistrată a unui extract obținut doar din rădăcină, nu și din frunze. Marca KSM-66 Ashwagandha® aparține companiei Ixoreal Biomed Inc., iar Prime Supplements o folosește sub licență, în baza unui acord de licență de marcă semnat în 2024. Conform datelor produsului, extractul este obținut fără alcool sau solvenți chimici.</p>
 <p>„Standardizat la 5% withanolide” înseamnă că fiecare lot de extract are aceeași concentrație din compușii caracteristici ai rădăcinii, withanolidele. La 500 mg de extract, asta înseamnă circa 25 mg de withanolide pe capsulă (calcul aproximativ, nu o cantitate separată de pe etichetă).</p>
 
 <h2 id="eticheta">Ce scrie pe eticheta Prime Supplements</h2>
@@ -59,6 +59,7 @@ ${table(['Ce verifici', 'Ashwagandha KSM-66 – 80 capsule'], [
   ['Capsula', 'vegetală, din celuloză, fără agenți de încărcare'],
   ['Mod de administrare', 'cu sau fără alimente, în doza zilnică de pe etichetă'],
   ['Atenționări', 'nu depăși doza zilnică; nu lăsa la îndemâna copiilor; consultă medicul în sarcină, alăptare, afecțiuni sau tratament medicamentos'],
+  ['Marcă', 'KSM-66 Ashwagandha®, marcă înregistrată a Ixoreal Biomed Inc., folosită sub licență'],
 ])}
 <p>Despre cum compari două produse cu ashwagandha (rădăcină sau frunze, extract sau pulbere, procentul de withanolide) am scris pe larg în ghidul <a href="/blogs/news/ashwagandha-ce-este-eticheta">Ashwagandha: ce este și cum citești eticheta</a>.</p>
 

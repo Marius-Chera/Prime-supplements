@@ -325,7 +325,7 @@ Toate cu `mcp__theMarketer__update_product(exclude_from_recommendations=true)`. 
 | Fat Burning Booster Shot – fiole 25 ml | `68552d1e830bb87b330ba080` | Nume cu efect; doza e doar „conform etichetei”; fiolă sau cutie | — |
 | Thermo Core – 120 capsule | `68552d1e830bb87b330ba05e` | Nume cu efect; 40 de porții de câte 3 capsule, dar câte porții pe zi nu e scris | — |
 | Water Out – 120 capsule | `68552d1e830bb87b330ba05d` | Nume cu efect; câte porții pe zi nu e scris | — |
-| Water Out – 500 ml | `68552d1e830bb87b330ba086` | Nume cu efect; epuizat | 90 (100 × 5 ml, 1 pe zi) |
+| Water Out – 500 ml | `68552d1e830bb87b330ba086` | Nume cu efect; epuizat (în stoc la 29.11) | 30 (o linguriță de 5 ml de 3–4 ori pe zi = 25–33 de zile, macheta IBA; corectat 29.11, înainte scria greșit 90 la 1 pe zi) |
 | Liver Protect – 500 ml | `68552d1e830bb87b330ba06d` | Nume cu efect; 5 ml de 3–4 ori pe zi (25–33 de zile); „UNLISTED” în Shopify | 30 |
 | Testo Revive – 500 ml | `68552d1e830bb87b330ba05b` | Nume cu efect; 5 ml de 3–4 ori pe zi | 30 |
 | Cardio Calm – 500 ml | `68552d1e830bb87b330ba05c` | Nume cu efect; o linguriță de 3–4 ori pe zi, cure de 3 luni | 30 |

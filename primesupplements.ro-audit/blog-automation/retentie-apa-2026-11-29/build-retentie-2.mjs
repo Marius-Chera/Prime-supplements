@@ -17,7 +17,7 @@ const WO_CAPS = { handle: 'water-out-120-caps', title: 'Water Out – 120 capsul
 const WO_TINC = { handle: 'water-out-500-ml', title: 'Water Out – tinctură din plante, 500 ml', img: CDN + '01_WATEROUT_500ml_front.jpg?v=1794828908' };
 const MAG = { handle: 'magneziu-bisglicinat-80-caps', title: 'Magneziu bisglicinat 300 mg – 80 de capsule', img: CDN + '01_MAGNEZIU_80cabs_front.jpg?v=1794828861' };
 const boxCaps = () => productBox(WO_CAPS, 'Extracte din 8 plante (păpădie 400 mg, mesteacăn, sparanghel, coada-calului 200 mg, ortosifon 200 mg și altele), plus 375 mg de potasiu, 75 mg de magneziu și 80 mg de vitamina C la 3 capsule. Conține ceai verde și sinefrină: nu se ia sub 18 ani, în sarcină sau alăptare.', 'Vezi Water Out capsule');
-const boxTinc = () => productBox(WO_TINC, 'Tinctură 1:6 din 8 plante: coada-calului, mesteacăn, ienupăr, păpădie (câte 15%), urzică, brusture, sânziene, afin (câte 10%). 5 ml o dată pe zi, dimineața. Fără stimulente declarate, cu 30% alcool.', 'Vezi Water Out tinctură');
+const boxTinc = () => productBox(WO_TINC, 'Tinctură 1:6 din 8 plante: coada-calului, mesteacăn, ienupăr, păpădie (câte 15%), urzică, brusture, sânziene, afin (câte 10%). O linguriță diluată în 100 ml de apă, de 3–4 ori pe zi, pe stomacul gol. Fără stimulente declarate, cu 30% alcool.', 'Vezi Water Out tinctură');
 const boxMag = () => productBox(MAG, 'Magneziu bisglicinat și malat, în capsule vegetale: 3 capsule pe zi aduc aproximativ 64,5% din valoarea nutrițională de referință pentru magneziu, conform etichetei.', 'Vezi magneziul bisglicinat');
 const R = {
   central: { handle: 'ceai-diuretic-sfatul-medicului-cauze-retentie-apa', title: 'Ceai diuretic: ce plante se folosesc și când mergi la medic', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-sfatul-medicului-cauze-retentie-apa-solutii-2026-1773324963902_ac1338e8-9502-4cd2-8827-13162981689e.png?v=1792124657', summary: 'Păpădie, mesteacăn, coada-calului: ce sunt plantele din ceaiurile diuretice și ce știm despre ele.' },
@@ -78,7 +78,7 @@ ${boxTinc()}
 <h2 id="produse">Coada-calului în ceai, tinctură și capsule</h2>
 <p>Coada-calului se găsește în trei forme: ceai (plantă uscată), tinctură (extract în alcool și apă) și capsule cu extract uscat. Cantitatea de plantă diferă mult între ele.</p>
 <ul>
-  <li><a href="/products/water-out-500-ml">Water Out tinctură din plante</a>: coada-calului, părți aeriene, reprezintă 15% din amestecul de 8 plante, în extract 1:6; porția e de 5 ml pe zi.</li>
+  <li><a href="/products/water-out-500-ml">Water Out tinctură din plante</a>: coada-calului, părți aeriene, reprezintă 15% din amestecul de 8 plante, în extract 1:6; se ia câte o linguriță (5 ml) diluată, de 3–4 ori pe zi.</li>
   <li><a href="/products/water-out-120-caps">Water Out capsule</a>: 200 mg de extract de coada-calului la 3 capsule, alături de alte 7 plante, potasiu (375 mg), magneziu (75 mg) și vitamina C. Potasiul contribuie la funcționarea normală a sistemului muscular, iar magneziul contribuie la echilibrul electrolitic (${REG}).</li>
 </ul>
 <p>Doza din capsule (200 mg) e mai mică decât cea testată (900 mg), iar extractul e altul. Am scris despre diferențele dintre cele două forme în <a href="/blogs/news/water-out-capsule-tinctura-forma-alegi">Water Out capsule sau tinctură</a>.</p>
@@ -170,7 +170,7 @@ ${PLANT_EU}
 <p>Tradițional, frunzele se folosesc „pentru urinare”, iar rădăcina „pentru digestie”, adică exact ce găsești în cele două forme Water Out:</p>
 <ul>
   <li><a href="/products/water-out-120-caps">Water Out capsule</a>: 400 mg de extract din <strong>rădăcină</strong> de păpădie (cu 8 mg de inulină) la 3 capsule, cea mai mare cantitate dintre cele 8 plante. Capsulele au și 375 mg de potasiu și 75 mg de magneziu; potasiul contribuie la funcționarea normală a sistemului muscular, iar magneziul contribuie la echilibrul electrolitic (${REG}).</li>
-  <li><a href="/products/water-out-500-ml">Water Out tinctură din plante</a>: <strong>frunze</strong> de păpădie, 15% din amestecul de 8 plante, în extract 1:6; porția e de 5 ml pe zi.</li>
+  <li><a href="/products/water-out-500-ml">Water Out tinctură din plante</a>: <strong>frunze</strong> de păpădie, 15% din amestecul de 8 plante, în extract 1:6; se ia câte o linguriță (5 ml) diluată, de 3–4 ori pe zi.</li>
 </ul>
 <p>Cum le alegi după ce trebuie să eviți (stimulente, alcool) am explicat în <a href="/blogs/news/water-out-capsule-tinctura-forma-alegi">Water Out capsule sau tinctură</a>.</p>
 
@@ -340,7 +340,7 @@ ${table(['Plantă', 'Parte folosită', 'Folosire tradițională', 'Dovezi la om'
 ${boxTinc()}
 
 <h2 id="tinctura">Urzica și ienupărul în tinctura Water Out</h2>
-<p><a href="/products/water-out-500-ml">Water Out tinctură din plante</a> are 8 plante în extract 1:6 (alcool și apă): coada-calului, mesteacăn, ienupăr (fructe) și păpădie (frunze), câte 15%, plus urzică (frunze), brusture (rădăcină), sânziene și afin (frunze), câte 10%. Porția e de 5 ml o dată pe zi, dimineața. Tinctura are 30% alcool și nu are stimulente declarate.</p>
+<p><a href="/products/water-out-500-ml">Water Out tinctură din plante</a> are 8 plante în extract 1:6 (alcool și apă): coada-calului, mesteacăn, ienupăr (fructe) și păpădie (frunze), câte 15%, plus urzică (frunze), brusture (rădăcină), sânziene și afin (frunze), câte 10%. Se ia câte o linguriță diluată în 100 ml de apă, de 3–4 ori pe zi, pe stomacul gol. Tinctura are 30% alcool și nu are stimulente declarate.</p>
 <p><a href="/products/water-out-120-caps">Water Out capsule</a> au altă rețetă, fără urzică și ienupăr, dar cu potasiu (375 mg), magneziu (75 mg) și vitamina C la 3 capsule. Potasiul contribuie la funcționarea normală a sistemului muscular, iar magneziul contribuie la echilibrul electrolitic (${REG}). Cum alegi între ele: <a href="/blogs/news/water-out-capsule-tinctura-forma-alegi">Water Out capsule sau tinctură</a>.</p>
 ${PLANT_EU}
 

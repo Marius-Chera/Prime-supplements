@@ -39,7 +39,7 @@ Păducel (activitate cardiacă, circulație, somn, calm), coada-șoricelului (fu
 - Fără numele fabricii, fără scanul avizului.
 
 ## De lămurit (Marius)
-1. **Doza la Water Out tinctură:** site-ul, pagina vizuală și articolele spun „5 ml o dată pe zi, dimineața”; macheta avizată spune „o linguriță diluată în 100 ml apă, de 3–4 ori pe zi, pe stomacul gol, cure de 3 luni + 30 de zile pauză”. Ce scrie pe sticla reală?
+1. ~~**Doza la Water Out tinctură:**~~ **Rezolvat 29.11:** Marius a confirmat că pe sticlă e doza din machetă; site-ul și articolele au fost corectate (vezi JURNAL 29.11). Rămâne doar `ceai-diuretic` (după 26.12). Textul inițial: site-ul, pagina vizuală și articolele spun „5 ml o dată pe zi, dimineața”; macheta avizată spune „o linguriță diluată în 100 ml apă, de 3–4 ori pe zi, pe stomacul gol, cure de 3 luni + 30 de zile pauză”. Ce scrie pe sticla reală?
 2. Macheta pentru Testo Revive și Liver Protect (pagina 2 a avizelor): arhiva din mailul Adelinei sau de la fabrică.
 3. Fața etichetei tincturii („Tinctură din plante pentru eliminarea retenției de apă”) nu apare în macheta avizată, dar e acoperită de mențiunile urzicii/brusturelui („eliminarea renală a apei”). Rămâne așa.
 

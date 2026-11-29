@@ -7,7 +7,7 @@
 //   water-out-120-caps: 3 capsule = 375 mg potasiu (18,8% VNR), 75 mg magneziu (20% VNR), 80 mg vitamina C (100% VNR), 2000 mg extracte
 //     din 8 plante (păpădie 400, mesteacăn 300, sparanghel 300, ceai verde 300, coada-calului 200, frasin 200, ortosifon 200,
 //     Citrus aurantium 100 cu 6 mg sinefrine); nu sub 18 ani, sarcină/alăptare, sensibili la stimulente; nu pe stomacul gol.
-//   water-out-500-ml: tinctură 1:6, 8 plante, 30% alcool v/v, 5 ml o dată pe zi, dimineața; nu copiilor, sarcină/alăptare, cine evită alcoolul.
+//   water-out-500-ml: tinctură 1:6, 8 plante, 30% alcool v/v; macheta avizată IBA (aviz SNPMAPS 17093/26.02.2024, confirmat de Marius pe sticlă 29.11): o linguriță diluată în 100 ml apă de 3–4 ori pe zi, pe stomacul gol, cure de 3 luni + 30 de zile pauză; nu copii sub 12 ani, sarcină/alăptare, alergie la componente, cine are alcoolul interzis/limitat. (Corectat 29.11: înainte scria greșit 5 ml o dată pe zi, dimineața.)
 //   potassium-complex-80-caps: 3 capsule = 324 mg potasiu (16,2% VNR), 240 mg magneziu (63,9% VNR), la masă.
 // Studii verificate azi cu get_article_metadata (PubMed): 25154702, 24416202, 26702122, 28657601, 19678785 (diuretice naturale);
 //   23939641, 3699002, 10755663, 33878207 (picioare umflate); 23558162, 24366578, 10751219, 23312287 (sare).
@@ -22,7 +22,7 @@ const WO_CAPS = { handle: 'water-out-120-caps', title: 'Water Out – 120 capsul
 const WO_TINC = { handle: 'water-out-500-ml', title: 'Water Out – tinctură din plante, 500 ml', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_WATEROUT_500ml_front.jpg?v=1794828908' };
 const POT = { handle: 'potassium-complex-80-caps', title: 'Potassium Complex – potasiu și magneziu, 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/ALL_MERCH3.png?v=1794828955' };
 const WO_CAPS_LINE = 'Extracte din 8 plante (păpădie, mesteacăn, sparanghel, coada-calului, ortosifon și altele), plus 375 mg de potasiu, 75 mg de magneziu și 80 mg de vitamina C la 3 capsule. Conține ceai verde și sinefrină: nu se ia sub 18 ani, în sarcină sau alăptare.';
-const WO_TINC_LINE = 'Tinctură din 8 plante (coada-calului, mesteacăn, ienupăr, păpădie, urzică, brusture, sânziene, afin), 5 ml o dată pe zi, dimineața. Fără stimulente declarate, dar cu 30% alcool.';
+const WO_TINC_LINE = 'Tinctură din 8 plante (coada-calului, mesteacăn, ienupăr, păpădie, urzică, brusture, sânziene, afin): o linguriță diluată în apă, de 3–4 ori pe zi. Fără stimulente declarate, dar cu 30% alcool.';
 const IMG = {
   central: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-sfatul-medicului-cauze-retentie-apa-solutii-2026-1773324963902_ac1338e8-9502-4cd2-8827-13162981689e.png?v=1792124657',
   potasiu: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-suplimente-potasiu-alimentatie-calatorii-2026-1776206864825_3b7f8204-c1e4-47d5-ab4b-931df9112d77.png?v=1795904631',
@@ -102,7 +102,7 @@ ${table(['Aliment', 'Ce aduce', 'Cum îl folosești'], [
 <p>La Prime Supplements, plantele acestea se găsesc în <a href="/products/water-out-120-caps">Water Out capsule</a> și în <a href="/products/water-out-500-ml">Water Out tinctură din plante</a>. Sunt rețete diferite; diferențele sunt explicate în <a href="/blogs/news/water-out-capsule-tinctura-forma-alegi">Water Out capsule sau tinctură</a>.</p>
 <ul>
   <li><strong>Capsulele</strong> au extracte din 8 plante (inclusiv sparanghel, 300 mg la 3 capsule) și minerale. La 3 capsule aduc 375 mg de potasiu (18,8% VNR), 75 mg de magneziu (20% VNR) și 80 mg de vitamina C. Potasiul contribuie la funcționarea normală a sistemului muscular, iar magneziul contribuie la echilibrul electrolitic (${REG}).</li>
-  <li><strong>Tinctura</strong> are 8 plante, în extract 1:6, și se ia câte 5 ml dimineața. Nu are minerale declarate și conține 30% alcool.</li>
+  <li><strong>Tinctura</strong> are 8 plante, în extract 1:6, și se ia de 3–4 ori pe zi. Nu are minerale declarate și conține 30% alcool.</li>
 </ul>
 
 ${figure(IMG.wo2, 'Sportivă în echipament Prime Supplements care ține în față flacoanele Water Out și Thermo Core, în sală', 'Water Out capsule, la ședința foto Prime Supplements din sală.')}
@@ -218,7 +218,7 @@ ${figure(IMG.banca, 'Sportivă în echipament alb, așezată pe o bancă de sal�
 <p>Niciun supliment alimentar nu are în UE o mențiune autorizată pentru picioare umflate, edem sau retenția de apă, iar un supliment nu înlocuiește consultul. Dacă folosești <a href="/products/water-out-120-caps">Water Out capsule</a> sau <a href="/products/water-out-500-ml">Water Out tinctură din plante</a>, le iei pentru ce conțin, după etichetă, nu ca remediu pentru umflare:</p>
 <ul>
   <li>capsulele au extracte din 8 plante folosite tradițional (păpădie, mesteacăn, coada-calului, ortosifon și altele) și, la 3 capsule, 375 mg de potasiu și 75 mg de magneziu. Potasiul contribuie la funcționarea normală a sistemului muscular, iar magneziul contribuie la echilibrul electrolitic (${REG});</li>
-  <li>tinctura are 8 plante, 5 ml pe zi, și conține 30% alcool.</li>
+  <li>tinctura are 8 plante, se ia câte o linguriță diluată de 3–4 ori pe zi și conține 30% alcool.</li>
 </ul>
 <p>Dacă ești însărcinată, iei medicamente pentru tensiune, inimă sau rinichi ori ai o boală cronică, spune-i medicului înainte de orice supliment cu plante sau cu potasiu.</p>
 

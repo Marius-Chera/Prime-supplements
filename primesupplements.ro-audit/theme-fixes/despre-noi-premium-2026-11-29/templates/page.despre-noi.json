@@ -1,0 +1,69 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "80ch"
+      }
+    },
+    "prime_despre_noi": {
+      "type": "prime-despre-noi",
+      "settings": {
+        "hero_image": "shopify://shop_images/sedinta-foto-sala-crema-de-orez-7.jpg",
+        "story_image": "shopify://shop_images/sedinta-foto-sala-cluster-1.jpg",
+        "story_caption": "Ana Savici · ședința foto Prime Supplements",
+        "founder_image": "shopify://shop_images/author-photo-primesupplements1-myshopify-com.jpg",
+        "quality_image": "shopify://shop_images/sedinta-foto-sala-produse-prime-whey-1.jpg",
+        "gallery_1": "shopify://shop_images/sedinta-foto-sala-crema-de-orez-3.jpg",
+        "gallery_1_caption": "Mihai Diaconu · Creamy Rice",
+        "gallery_2": "shopify://shop_images/sedinta-foto-sala-nitrox-no-stim-5.jpg",
+        "gallery_2_caption": "Paula Adelina Chera · Nitrox No-Stim",
+        "gallery_3": "shopify://shop_images/sedinta-foto-sala-cluster-3.jpg",
+        "gallery_3_caption": "Ana Savici · Cluster Bomb",
+        "gallery_4": "shopify://shop_images/sedinta-foto-sala-produse-recovery-eaa-shaker-1.jpg",
+        "gallery_4_caption": "Recovery, EAA și shakerul Prime Supplements"
+      }
+    },
+    "blog_posts_KAgDhz": {
+      "type": "blog-posts",
+      "blocks": {
+        "blog_G4Q7Fc": {
+          "type": "blog",
+          "settings": {
+            "blog": "news",
+            "posts_count": 3,
+            "stack_items": false
+          }
+        }
+      },
+      "block_order": [
+        "blog_G4Q7Fc"
+      ],
+      "name": "Blog posts",
+      "settings": {
+        "full_width": true,
+        "show_excerpt": true,
+        "show_date": true,
+        "show_author": false,
+        "show_comments_count": false,
+        "show_category": true,
+        "subheading": "Blogul Prime Supplements",
+        "title": "Ghiduri de la echipa noastră",
+        "content": "",
+        "link_url": "",
+        "link_text": "Vezi toate",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "prime_despre_noi",
+    "blog_posts_KAgDhz"
+  ]
+}

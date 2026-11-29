@@ -91,3 +91,26 @@ Creamy Rice 1000 g (toate cele 7 arome), Instant Oats 800 g (Cookie Cream, Cream
 - Lista Petronelei trebuie corectată la Glutamin Blueberry (4968, nu 4698).
 
 Mail de continuare către Petronela + Marta: `EMAIL-PETRONELA-MARTA-NOTIFICARI-2026-11-29.md`.
+
+## Pe site (29.11, cerut de Marius: „pune pe site ca și la tincturi, chenarul verde…”)
+- **Chenar verde** = metafield `custom.aviz_notificare` (pe produs) și, nou, `custom.aviz_notificare` **pe variantă** (definiție „Aviz notificare (aromă)”), pentru produsele cu câte un număr pe aromă.
+- **Texte:** suplimente: „Notificat la Ministerul Sănătății – supliment alimentar nr. AC … din …”; alimente cu adaos: „Notificat la Ministerul Sănătății ca aliment cu adaos – nr. …” (autoritatea verificată pe notificarea Fiber: Ministerul Sănătății, registrul „alimente la care s-au adăugat vitamine, minerale și alte substanțe”, Ordinul 369/2010); alimente: „Produs alimentar, cu certificat de conformitate”.
+- **„Detalii produs”** (linie înainte de „Brand:”) și **„Beneficii cheie”** (`custom.beneficii_cheie`, ultima linie), ca la tincturi.
+- **Live acum (chenar + liste):** Water Out 120 caps, Thermo Core, L-Carnitine, NAC, Taurine, Turmeric, Spirulina, Omega-3, Creatină Creapure (AC 4334, ambele gramaje), Creatină monohidrată 300 g, Energy Pump, Fat Burning Booster, Nitrox No-Stim, Fiber; alimente: 7 × Creamy Rice, Instant Oat Cream, 4 batoane active.
+- **Pe arome (listele live; chenarul doar după tema nouă):** Prime Whey 1 kg / 2 kg / Go, EAA, Recovery Glutamin (Blueberry = AC 4968, numărul corect), Recovery BCAA, Nitrox 3D (Cherry AC 4356, Pineapple Mango AC 4355; Passion Fruit și Strawberry Lime nimic), Creatine Ready to Go, Emperor Mass, Pure Isolate (Strawberry Cheesecake și White Chocolate Raspberry nimic).
+- **Nimic** la produsele în lucru sau care nu se pot notifica (cerut de Marius).
+- **Tema:** chenarul actual citește doar metafield-ul produsului. Pentru arome e gata șablonul nou `theme-fixes/notificari-ms-2026-11-29/product.json` (citește întâi varianta aleasă, se schimbă la `variant:change`, se ascunde la aromele fără număr). Nu a putut fi urcat: magazinul are 20 de teme (limita Shopify), iar Claude nu are voie să șteargă teme. După ce Marius șterge o temă veche: copie a temei live → upsert `templates/product.json` + `product.creatina2.json` (+ rând cu notificarea în tab-ul vizual „Beneficii cheie”, `snippets/prime-beneficii.liquid`) → Marius publică.
+
+## De lămurit (găsit la punerea pe site)
+1. **NAC**: pe site și pe etichetă scrie 500 mg/capsulă; Petronela scrie că notificarea AC 6394 e „cu 300 mg/caps”. Dacă produsul vândut are 500 mg, nu corespunde notificării.
+2. **Emperor Mass și Pure Isolate**: în „Detalii produs” scrie „Denumire: supliment alimentar…”, dar sunt notificate ca alimente cu adaos. Denumirea trebuie verificată pe etichetă.
+3. Pentru alimentele cu adaos 4878–4883 nu avem data notificării (doar numărul).
+
+## Mail separat pentru certificatele de conformitate (pregătit în Yahoo, netrimis)
+Către: petronelarosca@pronutrition.ro · Subiect: „Certificate de conformitate – Prime Creamy Rice, Instant Oats, Delicious Bar”
+> Bună ziua, Petronela,
+> Vă rog să ne trimiteți certificatele de conformitate (declarațiile de conformitate) pentru produsele Prime încadrate ca alimente, ca să le avem la dosar în caz de control:
+> – Prime Creamy Rice 1000 g – toate cele 7 arome (Natur, Blueberry Muffin, Chocolate Cake, Coconut Cream Pie, Cookie Cream, Maple Sugar, Salted Caramel);
+> – Instant Oats 800 g – Cookie Cream și Cream Chocolate;
+> – Prime Delicious Bar 55 g – toate cele 7 arome (Choco-Orange, Chocolate, Coconut, Forest Fruits, Lemon, Salty Caramel, Strawberry).
+> Dacă se poate, pentru loturile aflate acum în vânzare, în format PDF.

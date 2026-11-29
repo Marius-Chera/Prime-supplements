@@ -46,7 +46,8 @@
   "primaryImageOfPage": { "@type": "ImageObject", "url": "https://primesupplements.ro/cdn/shop/files/sedinta-foto-sala-crema-de-orez-7.jpg" },
   "significantLink": [{{ shop.url | append: '/pages/autor-marius-chera' | json }}, {{ shop.url | append: '/pages/contact' | json }}, {{ shop.url | append: '/collections/all' | json }}],
   {%- endif %}
-  "dateModified": {{ page.updated_at | default: page.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }}
+  {%- comment -%} 2026-11-29: Liquid nu expune page.updated_at; data reală a ultimei modificări vine din metafieldul paginii custom.date_modified (date_time), altfel data publicării {%- endcomment -%}
+  "dateModified": {{ page.metafields.custom.date_modified.value | default: page.metafields.custom.date_modified | default: page.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }}
 }
 </script>
 {%- endif -%}

@@ -40,7 +40,7 @@
                 if gp2[0] == pid2 and gp2[1] == cheie
                   assign qty = qty | plus: li2.quantity
                   for dal in li2.line_level_discount_allocations
-                    if dal.discount_application.type == 'automatic' and dal.discount_application.title contains 'bucăți'
+                    if dal.discount_application.type == 'automatic' and dal.amount > 0
                       assign aplicata = true
                     endif
                   endfor

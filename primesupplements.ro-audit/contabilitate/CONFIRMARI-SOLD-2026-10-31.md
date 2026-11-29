@@ -104,3 +104,10 @@ Fișiere locale:
 - `plan-trimitere.json` (Către, CC, subiect, text, PDF)
 
 Subiect: „Confirmare sold la 31.10.2026 – <FIRMĂ> / PRIME SPORT SUPPLEMENTS SRL”. Textul cere: (1) confirmarea soldului sau semnalarea diferențelor; (2) fișa de cont a PRIME SPORT SUPPLEMENTS SRL din contabilitatea lor (01.01–31.10.2026), pentru punctaj. Precizează și că plățile de după 31.10 nu apar în document.
+
+## Lista finală a lui Marius (29.11): 29 de firme „Gata de trimis”
+Marius a trimis capturi din Excel-ul de verificare, cu coloanele „Sold azi în registru”, „Verificare înainte de trimitere” și „Motiv”, plus numele PDF-ului. Se trimite doar la acestea: 1, 2, 5, 6, 8, 9, 10, 12, 13, 17, 18, 19, 20, 21, 22, 24, 26, 27, 28, 30, 31, 32, 34, 38, 41, 43, 50, 52, 53.
+- **Pregătite:** 26 de mailuri (138.241,31 lei), încă NETRIMISE. Previzualizarea locală e refăcută.
+- **Fără adresă (3):** 26 Kappa System (96 lei), 32 Mednatural Supliment (686 lei), 38 Ovi Gym Moto (2.322,84 lei).
+- **Scoase față de lista de 37:** 11 Cybex, 14 Enjoy It, 15 Extrem-Nicola, 29 Komfitt, 36 Oagaa, 37 Olimpic, 40 Respect Club, 42 SAS Gym, 45 SCM Râmnicu Vâlcea, 47 Stay Fit, 48 Teo & Co, 49 Twenty One.
+- Notele din Excel: la GymOne, Kom Gym și Ovi Gym totalul din PDF include storno-uri care nu apar în lista de facturi. La Mandra, PRS14630 are o diferență de 0,04 lei, închisă în registru.

@@ -215,3 +215,10 @@
   .pb .pb-box{padding:20px 16px}
   .pb .pb-card{padding:16px}
 }
+/* 29.11.2026 – nimic mai lat decât ecranul: coloanele grid se pot îngusta, pozele nu depășesc coloana,
+   valorile din rânduri (ex. „creatină monohidrată (Creapure®)”) trec pe rândul următor pe telefon. */
+.ppv-hero>*,.ppv-two>*{min-width:0}
+.ppv img{max-width:100%}
+@media (max-width:749px){
+  .ppv-rows b{white-space:normal;text-align:right}
+}

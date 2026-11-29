@@ -202,3 +202,16 @@
   .pb-cards,.pb-duo{grid-template-columns:1fr}
   .pb-card{padding:18px}
 }
+
+/* 29.11.2026 – telefon: fără ramă în ramă. Textul din „Despre produs” și „Beneficii cheie” stătea în 3 margini
+   (secțiune 20 + wrap 16 + card 22 px pe fiecare parte, plus 24 px la dreapta din acordeonul temei) și rămânea ~235 px lat.
+   Acum: wrap fără margine, carduri cu 16 px lateral, acordeonul fără marginea din dreapta → ~303 px de text la 375 px. */
+@media (max-width:749px){
+  .accordion__content:has(.ppv,.pb){padding-inline-end:0!important}
+  .ppv .ppv__wrap{padding-inline:0;gap:18px}
+  .ppv .ppv-panel{padding:22px 16px}
+  .ppv .ppv-card{padding:20px 16px}
+  .pb .pb__wrap{padding-inline:0}
+  .pb .pb-box{padding:20px 16px}
+  .pb .pb-card{padding:16px}
+}

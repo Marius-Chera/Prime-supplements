@@ -1,0 +1,62 @@
+{%- comment -%}
+  Pasul 8 din seo/PLAN-DUPA-BLACK-FRIDAY-2026.md (28.11.2026): tabelul comun „Care proteină ți se potrivește”,
+  afișat pe Prime Whey 1 kg, Prime Whey 2 kg, Pure Isolate 2 kg și Prime Whey Go (din snippets/prime-ghid-produs.liquid).
+  Proteinele vin din detaliile de pe etichetă; prețul pe porție se calculează din prețul curent al produsului (cel mai mic preț de variantă).
+  29.11.2026: pe telefon (sub 750 px) tabelul devine carduri, câte unul pe produs, cu eticheta din data-label – fără swipe stânga-dreapta.
+{%- endcomment -%}
+{%- assign w1 = all_products['prime-whey-1000g'] -%}
+{%- assign w2 = all_products['prime-whey-2000g'] -%}
+{%- assign iso = all_products['pure-isolate-2000g'] -%}
+{%- assign go = all_products['prime-whey-go'] -%}
+<h3>Care proteină Prime ți se potrivește</h3>
+<div class="prime-tabel-proteine">
+  <table>
+    <thead>
+      <tr><th>Produs</th><th>Tip</th><th>Porție</th><th>Proteine pe porție</th><th>Proteine la 100 g</th><th>Porții</th><th>Preț pe porție</th><th>Pentru cine</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="Produs"><a href="{{ w1.url | default: '/products/prime-whey-1000g' }}">Prime Whey 1 kg</a></td>
+        <td data-label="Tip">concentrat proteic din zer</td><td data-label="Porție">30 g</td><td data-label="Proteine pe porție">în jur de 24 g (24,4 g la Blueberry Vanilla)</td><td data-label="Proteine la 100 g">în jur de 81 g</td><td data-label="Porții">33</td>
+        <td data-label="Preț pe porție">{%- if w1.price -%}{{ w1.price | divided_by: 33 | money }}{%- endif -%}</td>
+        <td data-label="Pentru cine">când încerci o aromă nouă</td>
+      </tr>
+      <tr>
+        <td data-label="Produs"><a href="{{ w2.url | default: '/products/prime-whey-2000g' }}">Prime Whey 2 kg</a></td>
+        <td data-label="Tip">concentrat proteic din zer</td><td data-label="Porție">30 g</td><td data-label="Proteine pe porție">în jur de 24 g (24,4 g la Bourbon Vanilla)</td><td data-label="Proteine la 100 g">81,5 g (Bourbon Vanilla)</td><td data-label="Porții">66</td>
+        <td data-label="Preț pe porție">{%- if w2.price -%}{{ w2.price | divided_by: 66 | money }}{%- endif -%}</td>
+        <td data-label="Pentru cine">consum aproape zilnic, cu aroma deja aleasă</td>
+      </tr>
+      <tr>
+        <td data-label="Produs"><a href="{{ iso.url | default: '/products/pure-isolate-2000g' }}">Pure Isolate 2 kg</a></td>
+        <td data-label="Tip">izolat proteic din zer, microfiltrat</td><td data-label="Porție">27 g</td><td data-label="Proteine pe porție">23,5 g</td><td data-label="Proteine la 100 g">87,0 g</td><td data-label="Porții">74</td>
+        <td data-label="Preț pe porție">{%- if iso.price -%}{{ iso.price | divided_by: 74 | money }}{%- endif -%}</td>
+        <td data-label="Pentru cine">cine vrea mai multe proteine la 100 g de pudră</td>
+      </tr>
+      <tr>
+        <td data-label="Produs"><a href="{{ go.url | default: '/products/prime-whey-go' }}">Prime Whey Go (plic)</a></td>
+        <td data-label="Tip">concentrat proteic din zer, în plic</td><td data-label="Porție">30 g</td><td data-label="Proteine pe porție">în jur de 24,6 g</td><td data-label="Proteine la 100 g">82 g</td><td data-label="Porții">1 plic (sau cutie cu 15)</td>
+        <td data-label="Preț pe porție">{%- if go.price -%}{{ go.price | money }}{%- endif -%}</td>
+        <td data-label="Pentru cine">la sală, la birou sau pe drum, fără măsură</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p>Toate patru conțin lapte (zer). Valorile sunt din declarația nutrițională de pe ambalaj; diferă puțin de la o aromă la alta. Proteinele contribuie la creșterea masei musculare. Vezi toate <a href="/collections/pudra-proteica">pudrele proteice</a>.</p>
+<style>
+  .prime-tabel-proteine { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-bottom: 16px; }
+  .prime-tabel-proteine table { min-width: 720px; border-collapse: collapse; width: 100%; }
+  .prime-tabel-proteine th, .prime-tabel-proteine td { padding: 8px 10px; border-bottom: 1px solid rgba(0,0,0,.12); text-align: left; vertical-align: top; font-size: 14px; }
+  @media (max-width: 749px) {
+    .prime-tabel-proteine { overflow: visible; }
+    .prime-tabel-proteine table { min-width: 0; display: block; }
+    .prime-tabel-proteine thead { display: none; }
+    .prime-tabel-proteine tbody { display: grid; gap: 12px; }
+    .prime-tabel-proteine tr { display: block; border: 1px solid rgba(0,0,0,.12); border-radius: 14px; padding: 4px 14px; background: #fff; }
+    .prime-tabel-proteine td { display: grid; grid-template-columns: 42% 1fr; gap: 10px; padding: 8px 0; font-size: 14px; }
+    .prime-tabel-proteine tr td:last-child { border-bottom: 0; }
+    .prime-tabel-proteine td::before { content: attr(data-label); font-weight: 600; color: rgba(0,0,0,.6); }
+    .prime-tabel-proteine td[data-label="Produs"] { display: block; font-size: 16px; font-weight: 700; padding-top: 12px; }
+    .prime-tabel-proteine td[data-label="Produs"]::before { content: none; }
+  }
+</style>

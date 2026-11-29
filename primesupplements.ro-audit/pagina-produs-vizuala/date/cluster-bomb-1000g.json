@@ -9,15 +9,15 @@
   "nota_cifre": "Valorile sunt per porție de 30 g, din tabelul nutrițional de pe tub.",
   "sursa_datelor": "Metafield-urile custom.ingrediente și custom.detalii_produs ale produsului cluster-bomb-1000g (transcrierea etichetei), citite prin Admin API pe 15.11.2026.",
   "badge": [
-    "Cluster Dextrin®",
+    "Cluster Dextrin™ licențiat",
     "Intra-workout",
     "19,9 g carbohidrați",
     "33 de porții"
   ],
   "titlu": "Cluster Bomb: 19,9 g de carbohidrați și 2400 mg de creatină pe porție",
-  "intro": "O porție de [[30 g]] are [[19,9 g de carbohidrați]] din Cluster Dextrin®, plus câte [[2400 mg]] de creatină monohidrată, aminoacizi esențiali și L-citrulină. Mai are [[369 mg]] de potasiu ([[18,5% VNR]]) și [[366 mg]] de sodiu. O bei în timpul antrenamentului, într-un shaker cu [[300–400 ml]] de apă.",
+  "intro": "O porție de [[30 g]] are [[19,9 g de carbohidrați]] din Cluster Dextrin™, plus câte [[2400 mg]] de creatină monohidrată, aminoacizi esențiali și L-citrulină. Mai are [[369 mg]] de potasiu ([[18,5% VNR]]) și [[366 mg]] de sodiu. O bei în timpul antrenamentului, într-un shaker cu [[300–400 ml]] de apă.",
   "etichete": [
-    "Cluster Dextrin®",
+    "Cluster Dextrin™",
     "Pudră de apă de cocos",
     "Creatină monohidrată",
     "Aminoacizi esențiali",
@@ -97,7 +97,7 @@
   "card_puncte": {
     "titlu": "Ce are Cluster Bomb",
     "puncte": [
-      "Cluster Dextrin® ca sursă de carbohidrați, primul ingredient",
+      "Cluster Dextrin™ ca sursă de carbohidrați, primul ingredient",
       "Pulbere din apă de cocos, al doilea ingredient",
       "Câte 2400 mg de creatină, aminoacizi esențiali și L-citrulină",
       "Potasiu și sodiu din săruri trecute pe etichetă",
@@ -110,7 +110,7 @@
     "carduri": [
       {
         "cod": "CCD",
-        "titlu": "Cluster Dextrin® · 19,9 g carbohidrați",
+        "titlu": "Cluster Dextrin™ · 19,9 g carbohidrați",
         "text": "Dextrină ciclică puternic ramificată, primul ingredient de pe etichetă."
       },
       {
@@ -166,12 +166,12 @@
   "mod_de_folosire": "O porție (30 g) amestecată cu 300–400 ml de apă, consumată pe parcursul antrenamentului. Nu depăși doza zilnică recomandată. Conține L-fenilalanină.",
   "de_verificat": [],
   "curiozitati": {
-    "titlu": "Curiozități despre Cluster Bomb și Cluster Dextrin®",
-    "intro": "Cluster Bomb e o băutură pentru antrenamentele lungi. Află ce este Cluster Dextrin®, cât carbohidrat recomandă cercetătorii pe oră și de ce are apă de cocos.",
+    "titlu": "Curiozități despre Cluster Bomb și Cluster Dextrin™",
+    "intro": "Cluster Bomb e o băutură pentru antrenamentele lungi. Află ce este Cluster Dextrin™, cât carbohidrat recomandă cercetătorii pe oră și de ce are apă de cocos.",
     "sectiuni": [
       {
-        "intrebare": "Ce este Cluster Dextrin®?",
-        "raspuns": "Este un carbohidrat obținut din amidon cu ajutorul enzimelor. Enzimele rup amidonul și îl reasamblează în molecule mari, foarte ramificate, cu formă de inel. Numele științific este dextrină ciclică foarte ramificată. Cluster Dextrin® e marca înregistrată a ingredientului."
+        "intrebare": "Ce este Cluster Dextrin™?",
+        "raspuns": "Este un carbohidrat obținut din amidon cu ajutorul enzimelor. Enzimele rup amidonul și îl reasamblează în molecule mari, foarte ramificate, cu formă de inel. Numele științific este dextrină ciclică foarte ramificată. Cluster Dextrin™ este marcă a Ezaki Glico Co., Ltd. (Japonia); o folosim sub licență de la Glico Nutrition Co., Ltd. din octombrie 2023."
       },
       {
         "intrebare": "Câți carbohidrați îți trebuie în timpul efortului?",
@@ -191,7 +191,7 @@
       },
       {
         "intrebare": "Cum prepari Cluster Bomb pentru un antrenament lung?",
-        "raspuns": "Într-o sticlă mare, cu apă rece. Pune porția în apă, agită bine și bea câte puțin pe parcursul antrenamentului, nu tot dintr-odată. Cluster Dextrin® se dizolvă ușor și nu lasă gust de amidon. Tubul de 1 kg are 33 de porții. La antrenamentele foarte lungi, ia și apă simplă alături."
+        "raspuns": "Într-o sticlă mare, cu apă rece. Pune porția în apă, agită bine și bea câte puțin pe parcursul antrenamentului, nu tot dintr-odată. Cluster Dextrin™ se dizolvă ușor și nu lasă gust de amidon. Tubul de 1 kg are 33 de porții. La antrenamentele foarte lungi, ia și apă simplă alături."
       }
     ],
     "surse": [
@@ -211,7 +211,7 @@
   },
   "beneficii": {
     "titlu": "Cluster Bomb: ce primești într-o porție de 30 g la antrenament",
-    "intro": "Cluster Bomb este o băutură pentru antrenament cu 19,9 g de carbohidrați din Cluster Dextrin® într-o porție de 30 g. Tot acolo primești câte 2400 mg de creatină monohidrată, aminoacizi esențiali și L-citrulină.",
+    "intro": "Cluster Bomb este o băutură pentru antrenament cu 19,9 g de carbohidrați din Cluster Dextrin™ într-o porție de 30 g. Tot acolo primești câte 2400 mg de creatină monohidrată, aminoacizi esențiali și L-citrulină.",
     "conditie": "Pentru antrenamente, la doza de o porție de 30 g în 300–400 ml de apă",
     "cifre": [
       {
@@ -234,7 +234,7 @@
       {
         "icon": "energie",
         "titlu": "19,9 g de carbohidrați",
-        "text": "Vin din Cluster Dextrin®, o dextrină ciclică puternic ramificată, primul ingredient de pe etichetă.",
+        "text": "Vin din Cluster Dextrin™, o dextrină ciclică puternic ramificată, primul ingredient de pe etichetă.",
         "mentiune_autorizata": false
       },
       {
@@ -261,7 +261,8 @@
       "puncte": [
         "Pentru eforturi de 2–3 ore, o recenzie din 2014 indică până la 60 g de carbohidrați pe oră; o porție are 19,9 g.",
         "Poziția ACSM din 2007 recomandă să eviți pierderi de lichide de peste 2% din greutatea corporală la efort.",
-        "Pe etichetă vezi fiecare aminoacid esențial, de la 480 mg de L-leucină la 96 mg de L-triptofan."
+        "Pe etichetă vezi fiecare aminoacid esențial, de la 480 mg de L-leucină la 96 mg de L-triptofan.",
+        "Ingredient licențiat: Cluster Dextrin™, sub licență de la Glico Nutrition Co., Ltd."
       ]
     },
     "pasi": [

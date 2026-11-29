@@ -133,5 +133,5 @@ Plus: Emperor Mass și Pure Isolate (4878–4883) au data **29.08.2023** (din �
 
 ### De lămurit (Marius)
 1. **Complete Collagen**: compoziția din certificat (măceș, cătină, soc, ienupăr, mentă, coada-calului, hibiscus, aloe; fără vitamina C) nu bate cu textul de pe site („salcie, soc, mentă, urzică, ienupăr, cătină, măceș, hibiscus, aloe, vitamina C”). Certificatul spune: „actul devine nul în situația modificării compoziției”. Ce scrie pe eticheta actuală?
-2. **D3 + K2**: există și o notificare nouă pe Prime, CRSP Craiova nr. 698 din 22.09.2026 („Vitamina K2+D3 4000 UI + 100 mg, 30/60/90 capsule moi”), probabil comanda nouă din octombrie. Pe site am pus AC 4637 (capsulele vegetale de acum).
+2. **D3 + K2** (decis de Marius, 29.11): notificarea Craiova nr. 698/22.09.2026 e pentru un produs nou, făcut la PerfectCare; deocamdată nu se atinge. Pe site rămâne AC 4637 (produsul Urban Body vândut acum).
 3. **Coenzima Q10**: data exactă a certificatului (04 sau 05.09.2024).

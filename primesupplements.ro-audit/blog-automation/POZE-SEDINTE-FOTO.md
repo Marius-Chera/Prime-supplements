@@ -62,6 +62,7 @@ Produse care au acum poze de ședință și nu aveau: cremă de orez (Creamy Ric
 | `sedinta-foto-sala-crema-de-orez-4.jpg` | `925418A3-C43C-4009-9F5D-A9BDE6AF8A8A.jpeg` |
 | `sedinta-foto-sala-crema-de-orez-5.jpg` | `96606008-97A8-44F5-BB1A-1BAB7A9850B4.jpeg` |
 | `sedinta-foto-sala-crema-de-orez-6.jpg` | `DD4455EC-4966-4251-8F99-DC4DA06FAF8E.jpeg` |
+| `sedinta-foto-sala-crema-de-orez-7.jpg` | `IMG_8849.jpeg` (2400 px, urcată 29.11 pentru antetul „Despre noi”) |
 
 ### Shooting foto evo gym\shooting evo gym (27)
 

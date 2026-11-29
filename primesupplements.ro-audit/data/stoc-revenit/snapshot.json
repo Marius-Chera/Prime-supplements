@@ -1,5 +1,5 @@
 {
- "data": "2026-11-28",
+ "data": "2026-11-29",
  "produse_active": 213,
  "nota": "Produsele MNX/haine cu stoc mic (<=11) nu sunt listate individual; sunt excluse oricum din campanii. Produsele absente din snapshot sunt tratate ca stoc 0. Variantele pe arome nu mai sunt salvate (se compară doar totalInventory). Pachetele neindividualizate din snapshotul vechi (pachet-trio..., pachet-rutina-zilnica..., etc.) nu mai sunt active azi. Actualizat 21.11: valorile suplimentelor/cremelor reîmprospătate din Shopify; produsele cu stoc 0 neschimbate.",
  "produse": {
@@ -20,7 +20,7 @@
    "publishedAt": "2025-05-05"
   },
   "vitamina-d3-k2": {
-   "totalInventory": 932,
+   "totalInventory": 929,
    "publishedAt": "2025-11-19"
   },
   "testo-revive-500-ml": {
@@ -44,7 +44,7 @@
    "publishedAt": "2025-05-05"
   },
   "supliment-alimentar-chromium-picolinate-80-caps": {
-   "totalInventory": 6,
+   "totalInventory": 5,
    "publishedAt": "2025-05-05"
   },
   "l-carnitine-1000-80-caps": {
@@ -80,7 +80,7 @@
    "publishedAt": "2025-05-05"
   },
   "baton-proteic-cocos-si-caramel": {
-   "totalInventory": 45,
+   "totalInventory": 43,
    "publishedAt": "2025-05-05"
   },
   "magneziu-bisglicinat-80-caps": {
@@ -92,11 +92,11 @@
    "publishedAt": "2025-10-30"
   },
   "creatina-creapure": {
-   "totalInventory": 173,
+   "totalInventory": 171,
    "publishedAt": "2025-05-05"
   },
   "eaa-aminoacizi-esentiali": {
-   "totalInventory": 321,
+   "totalInventory": 320,
    "publishedAt": "2025-05-05"
   },
   "emperor-mass_3000g": {
@@ -124,7 +124,7 @@
    "publishedAt": "2025-05-05"
   },
   "combat-pro": {
-   "totalInventory": 101,
+   "totalInventory": 100,
    "publishedAt": "2025-05-05"
   },
   "maiou-stringer": {
@@ -184,7 +184,7 @@
    "publishedAt": "2025-05-05"
   },
   "prime-whey-2000g": {
-   "totalInventory": 442,
+   "totalInventory": 441,
    "publishedAt": "2025-05-05"
   },
   "cluster-bomb-1000g": {
@@ -220,7 +220,7 @@
    "publishedAt": "2025-05-05"
   },
   "glycerol-max-pump-500g-125-serv": {
-   "totalInventory": 73,
+   "totalInventory": 72,
    "publishedAt": "2025-05-05"
   },
   "fiber-blood-orange": {
@@ -264,15 +264,15 @@
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-biscuiti-cu-crema": {
-   "totalInventory": 218,
+   "totalInventory": 216,
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-plactina-cu-cocos": {
-   "totalInventory": 220,
+   "totalInventory": 219,
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-tort-de-ciocolata": {
-   "totalInventory": 202,
+   "totalInventory": 198,
    "publishedAt": "2026-07-02"
   },
   "instant-drink-frutilu-almond-10g": {

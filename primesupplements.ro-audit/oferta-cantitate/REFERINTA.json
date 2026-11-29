@@ -1,0 +1,51 @@
+{
+  "descriere": "Referința pentru raportul săptămânal „Oferta pe cantitate −3%/−5%”: perioada fără ofertă, 4 săptămâni înainte de Late Black Friday. Valorile „pe_saptamana” sunt totalul pe 4 săptămâni împărțit la 4.",
+  "perioada": "26.10.2026 00:00 – 22.11.2026 23:59 (ora României)",
+  "calculat_la": "2026-11-29",
+  "sursa": "Shopify Admin GraphQL, comenzi necanceltate (createdAt în perioadă); „fără cod” = discountCodes gol; grupele = cele 12 din sarcina programată (crema de orez = o singură grupă, 7 arome)",
+  "total_4_saptamani": {
+    "comenzi_necanceltate": 552,
+    "comenzi_fara_cod_toate": 143,
+    "A_fara_cod_cu_produse_din_grupe": {
+      "comenzi": 108,
+      "cu_2plus_bucati_aceeasi_grupa": 28,
+      "cu_3plus_bucati_aceeasi_grupa": 9,
+      "bucati_din_grupe": 175,
+      "subtotal_lei": 26849.00,
+      "comenzi_cu_2plus_pe_grupa": { "Cremă de orez": 27, "Creatină Creapure": 1 }
+    },
+    "C_cu_cod_cu_produse_din_grupe": {
+      "nota": "toate codurile la un loc (aproape toate sunt coduri de afiliat; includ și vouchere/recenzie)",
+      "comenzi": 350,
+      "cu_2plus_bucati_aceeasi_grupa": 131,
+      "cu_3plus_bucati_aceeasi_grupa": 55,
+      "bucati_din_grupe": 801,
+      "comenzi_cu_2plus_pe_grupa": { "Cremă de orez": 105, "Prime Whey 2 kg": 15, "Prime Whey 1 kg": 11, "Pure Isolate": 3, "Creatină Creapure": 3, "EAA": 1, "Nitrox 3D": 1, "Glutamin": 1 }
+    }
+  },
+  "pe_saptamana": {
+    "A_comenzi_fara_cod_cu_produse_din_grupe": 27.0,
+    "A_cu_2plus": 7.0,
+    "A_procent_2plus": 25.9,
+    "A_cu_3plus": 2.25,
+    "A_procent_3plus": 8.3,
+    "A_bucati_din_grupe_pe_comanda": 1.62,
+    "C_comenzi_cu_cod_cu_produse_din_grupe": 87.5,
+    "C_cu_2plus": 32.75,
+    "C_procent_2plus": 37.4,
+    "D_valoare_medie_comanda_fara_cod_cu_produse_din_grupe_lei": 248.60,
+    "D_valoare_medie_toate_comenzile_fara_cod_lei": 228.14
+  },
+  "pe_fiecare_saptamana_A": [
+    { "saptamana": "26.10–01.11", "comenzi": 26, "cu_2plus": 8 },
+    { "saptamana": "02.11–08.11", "comenzi": 25, "cu_2plus": 3 },
+    { "saptamana": "09.11–15.11", "comenzi": 31, "cu_2plus": 7 },
+    { "saptamana": "16.11–22.11", "comenzi": 26, "cu_2plus": 10 }
+  ],
+  "observatii": [
+    "Doar 143 din 552 de comenzi (26 %) sunt fără cod; restul au cod (în principal de afiliat), deci oferta pe cantitate poate atinge cam un sfert din comenzi.",
+    "La comenzile fără cod, 27 din cele 28 cu 2+ bucăți identice sunt cremă de orez; la celelalte 11 grupe aproape nimeni nu cumpără 2 bucăți fără cod (1 comandă în 4 săptămâni).",
+    "Procentul săptămânal variază mult (12 %–38 %) la ~26 de comenzi pe săptămână: o diferență mică față de 25,9 % nu înseamnă nimic.",
+    "În perioadă nu a existat nicio reducere automată pe comenzi."
+  ]
+}

@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { pubmed, REG, A, REG_SRC, productBox, table, build } from './lib.mjs';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
-const P = { handle: 'ashwagandha-ksm-66', title: 'Ashwagandha KSM-66 – 80 capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_ASHWAGANDHA_80cabs_front.jpg?v=1794828861' };
+const P = { handle: 'ashwagandha-ksm-66', title: 'Ashwagandha KSM-66® – 80 capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_ASHWAGANDHA_80cabs_front.jpg?v=1794828861' };
 
 const META = {
   handle: 'ashwagandha-ksm-66-beneficii',
@@ -51,7 +51,7 @@ const BODY = `<p><strong>Ashwagandha KSM-66 este un extract uscat din rădăcina
 
 <h2 id="eticheta">Ce scrie pe eticheta Prime Supplements</h2>
 <p>Pe eticheta Ashwagandha KSM-66 citești cantitatea de extract pe capsulă, standardizarea, partea plantei și ce mai conține capsula:</p>
-${table(['Ce verifici', 'Ashwagandha KSM-66 – 80 capsule'], [
+${table(['Ce verifici', 'Ashwagandha KSM-66® – 80 capsule'], [
   ['Extract pe capsulă', '500 mg extract KSM-66® din rădăcină de Withania somnifera'],
   ['Standardizare', '5% withanolide (circa 25 mg pe capsulă, calcul aproximativ)'],
   ['Porție', 'o capsulă'],

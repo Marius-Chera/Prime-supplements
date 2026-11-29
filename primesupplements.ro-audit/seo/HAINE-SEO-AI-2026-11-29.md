@@ -42,3 +42,7 @@ Am folosit aceleași reguli ca Scorul Prime (`prime-indexare/src/m/onpage.ts`), 
 - Unele titluri vechi scriu „raiați” în loc de „reiați” (de exemplu „Pantaloni scurți raiați MNX Hammer 3.0”).
 
 Fișiere: `backups/haine-seo-ai-2026-11-29/` (starea de dinainte: `inainte-108-produse.json`; generatorul: `genereaza.mjs` + `rescrieri.mjs`; ce s-a trimis: `bulk.jsonl`; colecția: `col.mjs`; auditul: `audit.mjs`).
+
+## Actualizare 29.11
+- Tab-ul „Material” la haine e făcut în tema copie `194501050743`, verificat în previzualizare; o publică Marius.
+- „Prime by MNX Sportswear” rămâne: decizia lui Marius, e colecția proprie făcută la MNX.

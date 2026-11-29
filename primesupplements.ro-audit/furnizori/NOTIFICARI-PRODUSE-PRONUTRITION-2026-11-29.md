@@ -126,8 +126,8 @@ Surse: `OneDrive\Desktop\NOTIFICARI\`, `OneDrive\Desktop\PRIME\PRIME\NOTIFICARE 
 | Vitamina D3 + K2 (`vitamina-d3-k2`) | MS, CRSP Cluj, AC 4637 din 12.06.2024 („D3+K2, 4000 UI + 100 µg”, ca pe site) | „Notificat la Ministerul Sănătății – supliment alimentar nr. AC 4637 din 12.06.2024” |
 | Complete Collagen (`complete-collagen`) | MS, CRSP Iași, AD 5343 din 01.07.2024 (producător Faunus Plant) | „… nr. AD 5343 din 01.07.2024” |
 | Coenzima Q10 (`coenzima-q10-80-caps`) | MS, CRSP Cluj, AC 4821 (registru: 04.09.2024; pe site scria deja 05.09.2024) | „… nr. AC 4821/2024” (fără zi, din cauza diferenței) |
-| Magneziu bisglicinat (`magneziu-bisglicinat-80-caps`) | **nenotificat încă**: dosar nr. 1086/12.06.2026 la CRSP Craiova, în lucru | nimic; **scos rândul greșit „AC nr. 4637/2024”** (era numărul de la D3+K2) |
-| Scorțișoară bio, unturi de arahide/migdale/caju | alimente | nimic (nu avem certificate de conformitate) |
+| Magneziu bisglicinat (`magneziu-bisglicinat-80-caps`) | MS, CRSP Cluj, **AC 4820 din 04.09.2024**, notificat inițial ca „Complete Mag, capsule” (deținător în registru: Urban Body Studios SRL), redenumit prin anexă în Magneziu bisglicinat (spus de Marius). Dosarul Craiova nr. 1086/12.06.2026 e pentru **shot-ul nou de la PerfectCare** | „Notificat la Ministerul Sănătății – supliment alimentar nr. AC 4820 din 04.09.2024” |
+| Scorțișoară bio, unturi de arahide/migdale/caju | alimente | „Produs alimentar, cu certificat de conformitate” (cerut de Marius, ca la crema de orez) |
 
 Plus: Emperor Mass și Pure Isolate (4878–4883) au data **29.08.2023** (din „Informare Certificate Notificare PRIME SPORT SUPPLEMENTS.pdf”, CRSP Timișoara) → completată în chenar și în Detalii produs.
 

@@ -2,6 +2,8 @@
 
 Deciziile din 25.11 (STRATEGIE.md §7): pct. 2 reducere reală la creatină (vechiul preț tăiat cu negru, noul preț cu roșu), pct. 5 preț pe 100 g. Nimic modificat încă în Shopify.
 
+**APLICAT 29.11:** 98 tăiat → 69 (Marius, cu riscul Omnibus asumat), creatina exclusă din colecția codurilor; preț unitar pe 28 de produse (lista din JURNAL 29.11), fără blenduri și capsule.
+
 ## A. Creatina micronizată 300 g
 
 ### Starea actuală (Shopify, citit 29.11)

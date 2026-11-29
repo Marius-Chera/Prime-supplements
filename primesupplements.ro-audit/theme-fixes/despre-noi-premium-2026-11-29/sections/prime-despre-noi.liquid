@@ -175,6 +175,21 @@
     #shopify-section-{{ section.id }} .psdn-place--wide{grid-column:span 3}
     #shopify-section-{{ section.id }} .psdn-legal__box{grid-template-columns:280px 1fr;align-items:center;padding:36px 40px}
   }
+  /* 29.11 telefon: mai mult loc pentru text (margini laterale 16 px, cronologie cu anul deasupra, carduri mai aerisite în interior) */
+  @media (max-width:699px){
+    #shopify-section-{{ section.id }} .psdn-wrap{padding:0 16px}
+    #shopify-section-{{ section.id }} .psdn-sec{padding:56px 0}
+    #shopify-section-{{ section.id }} .psdn-hero .psdn-wrap{padding-top:96px;padding-bottom:44px}
+    #shopify-section-{{ section.id }} .psdn-hero__ctas .psdn-btn{flex:1 1 100%}
+    #shopify-section-{{ section.id }} .psdn-brief__text p{font-size:16px}
+    #shopify-section-{{ section.id }} .psdn-tl li{grid-template-columns:1fr;gap:6px;padding:18px 0}
+    #shopify-section-{{ section.id }} .psdn-tl b{font-size:30px}
+    #shopify-section-{{ section.id }} .psdn-card,#shopify-section-{{ section.id }} .psdn-brand{padding:22px 18px}
+    #shopify-section-{{ section.id }} .psdn-place{padding:22px 18px}
+    #shopify-section-{{ section.id }} .psdn-legal__box{padding:24px 18px}
+    #shopify-section-{{ section.id }} .psdn-faq details p{padding-right:0}
+    #shopify-section-{{ section.id }} .psdn-quote{font-size:17px !important}
+  }
   @media (prefers-reduced-motion:reduce){
     #shopify-section-{{ section.id }} .psdn *{transition:none !important}
   }

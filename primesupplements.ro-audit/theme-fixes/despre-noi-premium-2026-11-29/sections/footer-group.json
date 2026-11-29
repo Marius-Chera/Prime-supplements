@@ -140,7 +140,7 @@
         "text_gYCxRa"
       ],
       "custom_css": [
-        "@media screen and (min-width: 1000px) and (max-width: 1439px) {.footer__block-list {flex-wrap: wrap !important;} .footer__block--newsletter {order: -2; flex: 0 1 calc(50% - 24px) !important;} .footer__block--text:not(:last-child) {order: -1; flex: 0 1 calc(50% - 24px) !important;}}"
+        "@media screen and (min-width: 1000px) and (max-width: 1439px) {.footer__block-list {flex-wrap: wrap !important;} .footer__block--newsletter {order: -2; flex: 0 1 calc(50% - 48px) !important;} .footer__block--text:not(:last-child) {order: -1; flex: 0 1 calc(50% - 48px) !important;}}"
       ],
       "settings": {
         "show_social_media": true,

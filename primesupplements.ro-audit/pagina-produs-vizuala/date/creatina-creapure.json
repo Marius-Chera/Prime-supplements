@@ -9,7 +9,7 @@
   "nota_cifre": "Doza zilnică recomandată pe etichetă: 3–5 g de creatină.",
   "sursa_datelor": "Metafield-urile custom.ingrediente, custom.detalii_produs și custom.beneficii_cheie ale produsului (transcrierea etichetei tubului), citite prin Admin API pe 15.11.2026.",
   "badge": [
-    "Creapure®",
+    "Partener Creapure®",
     "Monohidrată micronizată",
     "5 g / porție",
     "100 de porții"
@@ -105,7 +105,7 @@
       {
         "cod": "®",
         "titlu": "Creapure®",
-        "text": "Marcă înregistrată de creatină monohidrată, declarată pe fața tubului."
+        "text": "Marcă înregistrată a Alzchem Trostberg GmbH (Germania). Suntem partener Creapure® (Nutrition Partner)."
       },
       {
         "cod": "0",
@@ -136,7 +136,7 @@
       },
       {
         "intrebare": "Cum se obține creatina Creapure® din tub?",
-        "raspuns": "Prin sinteză, nu din carne. Creatina monohidrată se obține din două materii prime simple, sarcozinat și cianamidă, apoi se purifică, se usucă și se macină. „Monohidrată” înseamnă că fiecare moleculă de creatină are legată o moleculă de apă. „Micronizată” înseamnă particule mai fine, care se amestecă mai ușor. Creapure® e marca înregistrată a ingredientului, trecută pe eticheta tubului."
+        "raspuns": "Prin sinteză, nu din carne. Creatina monohidrată se obține din două materii prime simple, sarcozinat și cianamidă, apoi se purifică, se usucă și se macină. „Monohidrată” înseamnă că fiecare moleculă de creatină are legată o moleculă de apă. „Micronizată” înseamnă particule mai fine, care se amestecă mai ușor. Creapure® e marca înregistrată a Alzchem Trostberg GmbH (Germania); suntem partener Creapure® (Nutrition Partner)."
       },
       {
         "intrebare": "Este creatina un steroid?",
@@ -216,7 +216,7 @@
     "de_ce": {
       "titlu": "De ce creatină Creapure®?",
       "puncte": [
-        "Creapure® este marca de ingredient tipărită pe tub: „made of Creapure®”.",
+        "Partener Creapure®: creatina e produsă în Germania de Alzchem Trostberg GmbH, care deține marca.",
         "Corpul tău transformă zilnic o parte din creatină în creatinină, iar diferența vine din dietă și din sinteza proprie, arată o recenzie din 2007."
       ]
     },

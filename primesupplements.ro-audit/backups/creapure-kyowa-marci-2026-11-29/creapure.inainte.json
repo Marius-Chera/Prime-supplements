@@ -1,0 +1,253 @@
+{
+  "versiune": 1,
+  "handle": "creatina-creapure",
+  "tema": "albastru",
+  "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-exterior-creatina-creapure-nitrox-3d-vitamina-c-1.jpg?v=1794336057",
+    "alt": "Cutie de creatină Prime Creatine Creapure lângă Nitrox 3D și un flacon de Vitamina C 1000"
+  },
+  "nota_cifre": "Doza zilnică recomandată pe etichetă: 3–5 g de creatină.",
+  "sursa_datelor": "Metafield-urile custom.ingrediente, custom.detalii_produs și custom.beneficii_cheie ale produsului (transcrierea etichetei tubului), citite prin Admin API pe 15.11.2026.",
+  "badge": [
+    "Creapure®",
+    "Monohidrată micronizată",
+    "5 g / porție",
+    "100 de porții"
+  ],
+  "titlu": "Creatină Creapure®: un singur ingredient, 5 g pe porție",
+  "intro": "O porție de [[5 g]] de pulbere înseamnă [[creatină monohidrată micronizată (Creapure®)]], singurul ingredient de pe etichetă: fără arome, îndulcitori sau coloranți. Doza zilnică recomandată este de [[3–5 g]], iar efectul benefic se obține la un aport zilnic de [[3 g]] de creatină.",
+  "etichete": [
+    "1 ingredient",
+    "Fără aromă",
+    "Fără îndulcitori",
+    "Fără coloranți",
+    "Tub de 300 g sau 500 g",
+    "Pentru adulți"
+  ],
+  "cifre": [
+    {
+      "valoare": "5",
+      "unitate": "g",
+      "eticheta": "creatină per porție"
+    },
+    {
+      "valoare": "3–5",
+      "unitate": "g",
+      "eticheta": "doza zilnică recomandată"
+    },
+    {
+      "valoare": "100",
+      "unitate": "",
+      "eticheta": "porții în tubul de 500 g"
+    },
+    {
+      "valoare": "60",
+      "unitate": "",
+      "eticheta": "porții în tubul de 300 g"
+    }
+  ],
+  "mini_carduri": [
+    {
+      "titlu": "Porție",
+      "text": "5 g de pulbere"
+    },
+    {
+      "titlu": "Se amestecă",
+      "text": "în apă sau în shake-ul proteic"
+    }
+  ],
+  "card_formula": {
+    "eticheta": "Ce scrie pe etichetă",
+    "titlu": "Ingredient, porție și gramaje",
+    "randuri": [
+      {
+        "nume": "Ingredient",
+        "valoare": "creatină monohidrată (Creapure®)"
+      },
+      {
+        "nume": "Porție",
+        "valoare": "5 g"
+      },
+      {
+        "nume": "Doza zilnică recomandată",
+        "valoare": "3–5 g"
+      },
+      {
+        "nume": "Tub de 300 g",
+        "valoare": "60 de porții"
+      },
+      {
+        "nume": "Tub de 500 g",
+        "valoare": "100 de porții"
+      }
+    ]
+  },
+  "card_puncte": {
+    "titlu": "Ce are Creatina Creapure®",
+    "puncte": [
+      "Un singur ingredient: creatină monohidrată micronizată",
+      "Creapure®, marca declarată pe fața tubului",
+      "Fără arome, îndulcitori sau coloranți în lista de ingrediente",
+      "Se amestecă în apă sau în shake-ul proteic",
+      "Două gramaje: 300 g (60 de porții) sau 500 g (100 de porții)",
+      "Pentru adulții care fac antrenamente de mare intensitate"
+    ]
+  },
+  "carduri_ingrediente": {
+    "titlu": "Ce face fiecare ingredient",
+    "carduri": [
+      {
+        "cod": "CRE",
+        "titlu": "Creatină monohidrată · 5 g",
+        "text": "Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate. Efectul benefic se obține la un aport zilnic de 3 g de creatină.",
+        "mentiune_autorizata": true
+      },
+      {
+        "cod": "®",
+        "titlu": "Creapure®",
+        "text": "Marcă înregistrată de creatină monohidrată, declarată pe fața tubului."
+      },
+      {
+        "cod": "0",
+        "titlu": "Fără adaosuri",
+        "text": "Lista de ingrediente are un singur element: nu conține arome, îndulcitori sau coloranți."
+      },
+      {
+        "cod": "H2O",
+        "titlu": "Lichide",
+        "text": "Pe durata utilizării consumi suficiente lichide pe parcursul zilei, cum cere eticheta."
+      }
+    ]
+  },
+  "arome": [],
+  "mod_de_folosire": "3–5 g de creatină pe zi, amestecate în apă sau în shake-ul proteic. Pe durata utilizării consumă suficiente lichide pe parcursul zilei. Nu depăși doza zilnică recomandată. Nu se recomandă persoanelor sub 18 ani și femeilor în perioada de sarcină și alăptare.",
+  "de_verificat": [],
+  "curiozitati": {
+    "titlu": "Curiozități despre creatină și Creapure®",
+    "intro": "Creatina este unul dintre cele mai studiate suplimente din sport, iar Creapure® este marca ingredientului din tubul nostru. Aici afli de unde vine numele, cum se obține pulberea din tub și ce e adevărat din lucrurile care se spun despre ea.",
+    "sectiuni": [
+      {
+        "intrebare": "De unde vine numele creatinei?",
+        "raspuns": "Din grecescul „kreas”, adică „carne”. Chimistul francez Michel Eugène Chevreul a descoperit-o în 1832, în extract de carne. Carnea și peștele au rămas principalele surse din alimentație, iar cine nu mănâncă produse de origine animală primește aproape deloc creatină din mâncare."
+      },
+      {
+        "intrebare": "Corpul tău produce creatină?",
+        "raspuns": "Da, o parte din ea. Organismul o produce din trei aminoacizi: glicină, arginină și metionină. În mușchi, creatina și fosfocreatina formează o rezervă din care se reface rapid ATP-ul, molecula de energie a celulelor. Zilnic, o parte din creatină se transformă spontan în creatinină și se elimină, așa că rezerva se reface din alimentație și din producția proprie."
+      },
+      {
+        "intrebare": "Cum se obține creatina Creapure® din tub?",
+        "raspuns": "Prin sinteză, nu din carne. Creatina monohidrată se obține din două materii prime simple, sarcozinat și cianamidă, apoi se purifică, se usucă și se macină. „Monohidrată” înseamnă că fiecare moleculă de creatină are legată o moleculă de apă. „Micronizată” înseamnă particule mai fine, care se amestecă mai ușor. Creapure® e marca înregistrată a ingredientului, trecută pe eticheta tubului."
+      },
+      {
+        "intrebare": "Este creatina un steroid?",
+        "raspuns": "Nu. Creatina e un compus format din aminoacizi, prezent în carne, în pește și în propriii tăi mușchi, fără nicio legătură chimică cu steroizii. Confuzia apare printre cele 12 întrebări frecvente analizate într-o recenzie din 2021. Tot acolo scrie că faza de încărcare nu e obligatorie: varianta obișnuită e o doză zilnică de 3–5 g. Un studiu din 1996 pe 31 de bărbați a arătat că 3 g pe zi umplu rezerva din mușchi în aproximativ 28 de zile."
+      },
+      {
+        "intrebare": "Cum o folosești în bucătărie și la antrenament?",
+        "raspuns": "Pui 5 g în apă, suc, iaurt sau în shake-ul de proteine. Pulberea e fără aromă, deci nu schimbă gustul rețetei. Se dizolvă mai ușor în lichid călduț; amestecă din nou înainte de ultima înghițitură, pentru că o parte se depune. Ora o alegi tu, important e să iei porția zilnic și să bei suficiente lichide. Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate. Efectul benefic se obține la un aport zilnic de 3 g de creatină."
+      }
+    ],
+    "surse": [
+      {
+        "text": "Brosnan JT, Brosnan ME. Creatine: endogenous metabolite, dietary, and therapeutic supplement. Annu Rev Nutr. 2007",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17430086/"
+      },
+      {
+        "text": "Antonio J și colab. Common questions and misconceptions about creatine supplementation. J Int Soc Sports Nutr. 2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33557850/"
+      },
+      {
+        "text": "Regulamentul (UE) nr. 432/2012 – mențiunile de sănătate permise",
+        "url": "https://eur-lex.europa.eu/eli/reg/2012/432/oj"
+      },
+      {
+        "text": "Hultman E și colab. Muscle creatine loading in men. J Appl Physiol. 1996",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8828669/"
+      }
+    ]
+  },
+  "beneficii": {
+    "titlu": "Creatină Creapure®: mențiunea autorizată, la 3 g pe zi",
+    "intro": "Creatina Creapure® din tub are un singur ingredient, creatină monohidrată micronizată, iar o porție de 5 g depășește pragul de 3 g pe zi. La acest aport, creatina poate purta mențiunea autorizată în UE.",
+    "conditie": "Pentru adulții care fac antrenamente de mare intensitate, la o doză zilnică de 3–5 g",
+    "cifre": [
+      {
+        "valoare": "3",
+        "unitate": "g",
+        "eticheta": "creatină pe zi pentru mențiunea autorizată"
+      },
+      {
+        "valoare": "5",
+        "unitate": "g",
+        "eticheta": "creatină într-o porție"
+      },
+      {
+        "valoare": "100",
+        "unitate": "",
+        "eticheta": "de porții în tubul de 500 g"
+      }
+    ],
+    "carduri": [
+      {
+        "icon": "energie",
+        "titlu": "Efort scurt și intens",
+        "text": "Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate.",
+        "mentiune_autorizata": true
+      },
+      {
+        "icon": "capsula",
+        "titlu": "Condiția: 3 g pe zi",
+        "text": "Efectul benefic se obține la un aport zilnic de 3 g de creatină.",
+        "mentiune_autorizata": true
+      },
+      {
+        "icon": "frunza",
+        "titlu": "Un singur ingredient",
+        "text": "Pe etichetă scrie doar creatină monohidrată micronizată (Creapure®): fără arome, îndulcitori sau coloranți.",
+        "mentiune_autorizata": false
+      },
+      {
+        "icon": "echilibru",
+        "titlu": "Două mărimi de tub",
+        "text": "Tubul de 300 g are 60 de porții, iar cel de 500 g are 100 de porții, de câte 5 g.",
+        "mentiune_autorizata": false
+      }
+    ],
+    "de_ce": {
+      "titlu": "De ce creatină Creapure®?",
+      "puncte": [
+        "Creapure® este marca de ingredient tipărită pe tub: „made of Creapure®”.",
+        "Corpul tău transformă zilnic o parte din creatină în creatinină, iar diferența vine din dietă și din sinteza proprie, arată o recenzie din 2007."
+      ]
+    },
+    "pasi": [
+      {
+        "titlu": "3–5 g pe zi",
+        "text": "Aceasta este doza zilnică de pe etichetă."
+      },
+      {
+        "titlu": "Bei suficiente lichide",
+        "text": "Pe durata utilizării, eticheta îți cere să consumi suficiente lichide pe parcursul zilei."
+      },
+      {
+        "titlu": "Doar pentru adulți",
+        "text": "Nu se recomandă sub 18 ani, în sarcină sau în alăptare. Nu depăși doza zilnică."
+      }
+    ],
+    "nota": "Mențiunea de sănătate se aplică la un aport zilnic de 3 g de creatină, iar o porție de 5 g din tub îl acoperă. Suplimentele alimentare nu înlocuiesc o dietă variată și echilibrată.",
+    "surse": [
+      {
+        "text": "Regulamentul (UE) nr. 432/2012 – mențiunile de sănătate permise",
+        "url": "https://eur-lex.europa.eu/eli/reg/2012/432/oj"
+      },
+      {
+        "text": "Brosnan JT, Brosnan ME. Creatine: endogenous metabolite, dietary, and therapeutic supplement. Annu Rev Nutr. 2007",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17430086/"
+      },
+      {
+        "text": "Directiva 2002/46/CE privind suplimentele alimentare",
+        "url": "https://eur-lex.europa.eu/eli/dir/2002/46/oj"
+      }
+    ]
+  }
+}

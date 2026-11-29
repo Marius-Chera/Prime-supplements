@@ -94,7 +94,7 @@
       {
         "cod": "GLN",
         "titlu": "L-glutamină Kyowa® · 4000 mg",
-        "text": "Aminoacid neesențial, adică unul pe care organismul îl poate produce. Kyowa® e marca înregistrată a ingredientului."
+        "text": "Aminoacid neesențial, adică unul pe care organismul îl poate produce. Kyowa® este marca companiei japoneze Kyowa Hakko Bio Co., Ltd."
       },
       {
         "cod": "1",
@@ -167,7 +167,7 @@
       },
       {
         "intrebare": "Cum se produce L-glutamina Kyowa®?",
-        "raspuns": "Prin fermentație. Microorganismele, hrănite cu zaharuri din plante, produc aminoacidul, care apoi se purifică și se usucă. O recenzie din 2014 descrie această producție biotehnologică. Kyowa® e marca înregistrată a ingredientului, iar Japonia e una dintre țările care au dezvoltat fermentația aminoacizilor."
+        "raspuns": "Prin fermentație. Microorganismele, hrănite cu zaharuri din plante, produc aminoacidul, care apoi se purifică și se usucă. O recenzie din 2014 descrie această producție biotehnologică. Kyowa® este marca companiei japoneze Kyowa Hakko Bio Co., Ltd.; Japonia e una dintre țările care au dezvoltat fermentația aminoacizilor."
       },
       {
         "intrebare": "Cum o prepari corect?",
@@ -243,7 +243,7 @@
     "de_ce": {
       "titlu": "De ce L-glutamină Kyowa®?",
       "puncte": [
-        "Kyowa® este marca ingredientului trecută pe etichetă.",
+        "Ingredient Kyowa®, marcă a Kyowa Hakko Bio (Japonia).",
         "Glutamina este cel mai abundent aminoacid din corp, conform unei recenzii din 2018.",
         "Studiile au folosit doze de până la 28 g pe zi, timp de 14 zile, fără efecte adverse; porția ta are 4 g."
       ]

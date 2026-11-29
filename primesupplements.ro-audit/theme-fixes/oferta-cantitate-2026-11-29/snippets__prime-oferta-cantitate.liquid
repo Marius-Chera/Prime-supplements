@@ -1,0 +1,81 @@
+{%- comment -%}
+  Prime – ofertă pe cantitate (29.11.2026). Randat din prime-cos-cart (coș + fereastra „Adăugat în coș”).
+  Reducerile automate native: 2 buc. din același produs −3 %, 3+ buc. −5 % (12 grupe).
+  Shopify aplică o singură reducere de produs pe comandă, iar cu un cod (afiliat, WELCOME5, PP-) se aplică doar codul,
+  de aceea: cu cod în coș nu afișăm nimic; dacă o grupă are deja reducerea, nu promitem reduceri la alte grupe.
+  Grupe: id produs | cheie | nume afișat (cremele de orez = o singură grupă).
+{%- endcomment -%}
+{%- liquid
+  assign are_cod = false
+  for da in cart.discount_applications
+    if da.type == 'discount_code'
+      assign are_cod = true
+    endif
+  endfor
+
+  if are_cod == false and cart.item_count > 0
+    assign grupe = '14971469398391|w1|Prime Whey 1 kg,14971469529463|w2|Prime Whey 2 kg,14971467530615|iso|Pure Isolate,14999064969591|go|Prime Whey Go,14971467268471|crp|Creatină Creapure®,14971467301239|eaa|EAA,14971467628919|glu|Glutamin,14971467596151|bcaa|BCAA,15509049639287|cro|cremă de orez,15509051408759|cro|cremă de orez,15509051605367|cro|cremă de orez,15509052326263|cro|cremă de orez,15509052850551|cro|cremă de orez,15509053342071|cro|cremă de orez,15509053636983|cro|cremă de orez,14971467399543|nx|Nitrox 3D,14971469791607|cp2|Combat Pro 2.0,14971467334007|em|Emperor Mass' | split: ','
+
+    comment
+      Pentru fiecare grupă din coș: câte bucăți și dacă are deja reducerea aplicată.
+    endcomment
+    assign chei_vazute = ','
+    assign linii = ''
+    assign vreo_reducere = false
+    for li in cart.items
+      for g in grupe
+        assign gp = g | split: '|'
+        assign pid = li.product_id | append: ''
+        if gp[0] == pid
+          assign cheie = gp[1]
+          assign marker = ',' | append: cheie | append: ','
+          unless chei_vazute contains marker
+            assign chei_vazute = chei_vazute | append: cheie | append: ','
+            assign qty = 0
+            assign aplicata = false
+            for li2 in cart.items
+              for g2 in grupe
+                assign gp2 = g2 | split: '|'
+                assign pid2 = li2.product_id | append: ''
+                if gp2[0] == pid2 and gp2[1] == cheie
+                  assign qty = qty | plus: li2.quantity
+                  for dal in li2.line_level_discount_allocations
+                    if dal.discount_application.type == 'automatic' and dal.discount_application.title contains 'bucăți'
+                      assign aplicata = true
+                    endif
+                  endfor
+                endif
+              endfor
+            endfor
+            if aplicata
+              assign vreo_reducere = true
+            endif
+            assign linii = linii | append: cheie | append: '|' | append: gp[2] | append: '|' | append: qty | append: '|' | append: aplicata | append: ';'
+          endunless
+        endif
+      endfor
+    endfor
+    assign linii = linii | split: ';'
+  endif
+-%}
+{%- if are_cod == false and linii.size > 0 -%}
+  {%- capture mesaje -%}
+    {%- for l in linii -%}
+      {%- assign p = l | split: '|' -%}
+      {%- assign q = p[2] | plus: 0 -%}
+      {%- if q >= 3 and p[3] == 'true' -%}
+        <li><strong>{{ p[1] }}</strong>: ai <strong>−5 %</strong> la cele {{ q }} bucăți.</li>
+      {%- elsif q == 2 and p[3] == 'true' -%}
+        <li><strong>{{ p[1] }}</strong>: ai deja <strong>−3 %</strong>. Mai adaugă 1 bucată și ai <strong>−5 %</strong> la toate 3.</li>
+      {%- elsif q == 1 and vreo_reducere == false -%}
+        <li><strong>{{ p[1] }}</strong>: mai adaugă 1 bucată (orice aromă) și primești <strong>−3 %</strong> la amândouă; la 3 bucăți, <strong>−5 %</strong>.</li>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if mesaje != blank -%}
+    <div class="pc-oferta" style="margin:0 0 16px;padding:12px 14px;border:1px solid #ec1e24;border-radius:6px;background:#fff6f6;font-size:14px;line-height:1.45;">
+      <p style="margin:0 0 6px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;color:#ec1e24;">Ofertă pe cantitate</p>
+      <ul style="margin:0;padding-left:18px;">{{ mesaje }}</ul>
+    </div>
+  {%- endif -%}
+{%- endif -%}

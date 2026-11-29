@@ -114,3 +114,24 @@ Către: petronelarosca@pronutrition.ro · Subiect: „Certificate de conformitat
 > – Instant Oats 800 g – Cookie Cream și Cream Chocolate;
 > – Prime Delicious Bar 55 g – toate cele 7 arome (Choco-Orange, Chocolate, Coconut, Forest Fruits, Lemon, Salty Caramel, Strawberry).
 > Dacă se poate, pentru loturile aflate acum în vânzare, în format PDF.
+
+## Gama Prime Health (Urban Body și alți producători) – notificări găsite și puse pe site (29.11)
+Cerut de Marius: „caută fie în calculator fie pe mail la restul produselor din gama health notificările și caută pe Yahoo mailurile de la Andrada de la Urban Body”.
+Surse: `OneDrive\Desktop\NOTIFICARI\`, `OneDrive\Desktop\PRIME\PRIME\NOTIFICARE PRODUSE PRIME SUPPLEMENTS\`, `OneDrive\Desktop\Notificare - Complete Collagen - Scan_Prime Sport.pdf`; Yahoo: Andrada Mircea (office@privatelabel.consulting) „Fwd: Avize prime sports” (5.03.2026, PDF „Avize citrus si ashwagandha”, citit în previzualizare, nedescărcat); registrul MS (CRSP). Originalele avizelor IBA sunt la Urban Body („originalele sunt la noi”, Andrada cere adresa pentru curier).
+
+| Produs (handle) | Notificare | Chenar pe site |
+|---|---|---|
+| Citrus Bergamot (`citrus-bergamot`) | aviz IBA – SNPMAPS nr. 17021 din 25.01.2024 (producător Urban Body) | „Produs notificat IBA București – aviz nr. 17021 din 25.01.2024” |
+| Ashwagandha KSM-66 (`ashwagandha-ksm-66`) | aviz IBA – SNPMAPS nr. 17013 din 18.01.2024 (Urban Body) | „… aviz nr. 17013 din 18.01.2024” |
+| Vitamina D3 + K2 (`vitamina-d3-k2`) | MS, CRSP Cluj, AC 4637 din 12.06.2024 („D3+K2, 4000 UI + 100 µg”, ca pe site) | „Notificat la Ministerul Sănătății – supliment alimentar nr. AC 4637 din 12.06.2024” |
+| Complete Collagen (`complete-collagen`) | MS, CRSP Iași, AD 5343 din 01.07.2024 (producător Faunus Plant) | „… nr. AD 5343 din 01.07.2024” |
+| Coenzima Q10 (`coenzima-q10-80-caps`) | MS, CRSP Cluj, AC 4821 (registru: 04.09.2024; pe site scria deja 05.09.2024) | „… nr. AC 4821/2024” (fără zi, din cauza diferenței) |
+| Magneziu bisglicinat (`magneziu-bisglicinat-80-caps`) | **nenotificat încă**: dosar nr. 1086/12.06.2026 la CRSP Craiova, în lucru | nimic; **scos rândul greșit „AC nr. 4637/2024”** (era numărul de la D3+K2) |
+| Scorțișoară bio, unturi de arahide/migdale/caju | alimente | nimic (nu avem certificate de conformitate) |
+
+Plus: Emperor Mass și Pure Isolate (4878–4883) au data **29.08.2023** (din „Informare Certificate Notificare PRIME SPORT SUPPLEMENTS.pdf”, CRSP Timișoara) → completată în chenar și în Detalii produs.
+
+### De lămurit (Marius)
+1. **Complete Collagen**: compoziția din certificat (măceș, cătină, soc, ienupăr, mentă, coada-calului, hibiscus, aloe; fără vitamina C) nu bate cu textul de pe site („salcie, soc, mentă, urzică, ienupăr, cătină, măceș, hibiscus, aloe, vitamina C”). Certificatul spune: „actul devine nul în situația modificării compoziției”. Ce scrie pe eticheta actuală?
+2. **D3 + K2**: există și o notificare nouă pe Prime, CRSP Craiova nr. 698 din 22.09.2026 („Vitamina K2+D3 4000 UI + 100 mg, 30/60/90 capsule moi”), probabil comanda nouă din octombrie. Pe site am pus AC 4637 (capsulele vegetale de acum).
+3. **Coenzima Q10**: data exactă a certificatului (04 sau 05.09.2024).

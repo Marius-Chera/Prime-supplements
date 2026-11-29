@@ -19,7 +19,7 @@
 {%- capture faq_q4 -%}De unde pot cumpăra produsele Prime Supplements?{%- endcapture -%}
 {%- capture faq_a4 -%}Online, pe primesupplements.ro, cu livrare în toată România; în magazinul PrimeStore din Sibiu (Strada Rahovei nr. 45A); și la recepția a peste 200 de săli partenere din țară.{%- endcapture -%}
 {%- capture faq_q5 -%}Ce ingrediente cu marcă folosește Prime Supplements?{%- endcapture -%}
-{%- capture faq_a5 -%}Creapure® (Alzchem Trostberg GmbH, Germania) în Creatina Creapure®, Bergamonte® (licență HP Ingredients Corp.) în Citrus Bergamot, Cluster Dextrin™ (licență Glico Nutrition) în Cluster Bomb și L-glutamină Kyowa® (Kyowa Hakko Bio Co., Ltd.) în Recovery Glutamin.{%- endcapture -%}
+{%- capture faq_a5 -%}Creapure® (Alzchem Trostberg GmbH, Germania) în Creatina Creapure®, Bergamonte® (licență HP Ingredients Corp.) în Citrus Bergamot, Cluster Dextrin™ (licență Glico Nutrition) în Cluster Bomb, KSM-66® (licență Ixoreal Biomed Inc.) în Ashwagandha KSM-66 și L-glutamină Kyowa® (Kyowa Hakko Bio Co., Ltd.) în Recovery Glutamin.{%- endcapture -%}
 {%- capture faq_q6 -%}Cum iau legătura cu echipa Prime Supplements?{%- endcapture -%}
 {%- capture faq_a6 -%}Prin e-mail la contact@primesupplements.ro, telefonic la +40 775 286 584 sau din pagina Contact a site-ului.{%- endcapture -%}
 
@@ -158,6 +158,7 @@
     #shopify-section-{{ section.id }} .psdn-cards,#shopify-section-{{ section.id }} .psdn-brands{grid-template-columns:1fr 1fr}
     #shopify-section-{{ section.id }} .psdn-mosaic{grid-template-columns:repeat(4,1fr)}
     #shopify-section-{{ section.id }} .psdn-places{grid-template-columns:1fr 1fr}
+    #shopify-section-{{ section.id }} .psdn-brand:last-child:nth-child(odd){grid-column:1 / -1}
     #shopify-section-{{ section.id }} .psdn-tl li{grid-template-columns:190px 1fr;gap:28px}
     #shopify-section-{{ section.id }} .psdn-tl b{font-size:44px}
   }
@@ -221,7 +222,7 @@
       <li><b>2022</b><span>anul în care a fost fondat Prime Supplements, la Cisnădie (Sibiu)</span></li>
       <li><b>200+</b><span>săli partenere din România, cu produsele noastre la recepție</span></li>
       <li><b>10</b><span>carduri IFBB Pro obținute de sportivii pregătiți de fondatorul nostru</span></li>
-      <li><b>4</b><span>ingrediente cu marcă: Creapure®, Bergamonte®, Cluster Dextrin™, Kyowa®</span></li>
+      <li><b>5</b><span>ingrediente cu marcă: Creapure®, Bergamonte®, Cluster Dextrin™, KSM-66®, Kyowa®</span></li>
     </ul>
   </section>
 
@@ -238,7 +239,7 @@
         <div><dt>Fondat</dt><dd>2022, Cisnădie, jud. Sibiu</dd></div>
         <div><dt>Fondator</dt><dd><a href="/pages/autor-marius-chera">Marius Chera</a>, antrenor de culturism</dd></div>
         <div><dt>Fabricație</dt><dd>Uniunea Europeană, unități ISO 22000 / FSSC 22000</dd></div>
-        <div><dt>Ingrediente cu marcă</dt><dd>Creapure®, Bergamonte®, Cluster Dextrin™, Kyowa®</dd></div>
+        <div><dt>Ingrediente cu marcă</dt><dd>Creapure®, Bergamonte®, Cluster Dextrin™, KSM-66®, Kyowa®</dd></div>
         <div><dt>Unde găsești produsele</dt><dd>Online, PrimeStore Sibiu, peste 200 de săli partenere</dd></div>
         <div><dt>Distribuitor oficial în România</dt><dd><a href="/collections/haine-mnx">MNX Sportswear</a> și <a href="/collections/bauturi">Frutilu</a></dd></div>
       </dl>
@@ -298,7 +299,7 @@
         <li><b>Apoi</b><div><strong>Antrenor de campioni</strong><p>Se dedică pregătirii sportivilor, care obțin carduri IFBB Pro și titluri europene și mondiale.</p></div></li>
         <li><b>2022</b><div><strong>Se naște Prime Supplements</strong><p>Firma PRIME SPORT SUPPLEMENTS SRL este înființată la Cisnădie, județul Sibiu.</p></div></li>
         <li><b>2023</b><div><strong>Cluster Dextrin™</strong><p>Din octombrie, folosim Cluster Dextrin™ sub licență de la Glico Nutrition Co., Ltd. (Japonia), în <a href="/products/cluster-bomb-1000g">Cluster Bomb</a>.</p></div></li>
-        <li><b>2024</b><div><strong>Bergamonte®</strong><p>Din ianuarie, folosim Bergamonte® sub licență de la HP Ingredients Corp. (SUA), în <a href="/products/citrus-bergamot">Citrus Bergamot</a>.</p></div></li>
+        <li><b>2024</b><div><strong>Bergamonte® și KSM-66®</strong><p>Din ianuarie, folosim Bergamonte® sub licență de la HP Ingredients Corp. (SUA), în <a href="/products/citrus-bergamot">Citrus Bergamot</a>. Tot în 2024 semnăm acordul de licență pentru marca KSM-66 Ashwagandha® cu Ixoreal Biomed Inc., pentru <a href="/products/ashwagandha-ksm-66">Ashwagandha KSM-66</a>.</p></div></li>
         <li><b>Azi</b><div><strong>Prezenți în toată țara</strong><p>Peste 200 de săli partenere, magazinul PrimeStore din Sibiu, parteneriate cu cluburi sportive și distribuția oficială MNX Sportswear și Frutilu în România.</p></div></li>
       </ol>
     </div>
@@ -341,6 +342,10 @@
         <article class="psdn-brand">
           <h3>Cluster Dextrin™</h3><span class="psdn-brand__tag">Japonia · licență din octombrie 2023</span>
           <p>Dextrina ciclică din <a href="/products/cluster-bomb-1000g">Cluster Bomb</a> este folosită sub licență de la Glico Nutrition Co., Ltd. (Japonia), din octombrie 2023. Cluster Dextrin™ este marcă a Ezaki Glico Co., Ltd.</p>
+        </article>
+        <article class="psdn-brand">
+          <h3>KSM-66®</h3><span class="psdn-brand__tag">licență din 2024</span>
+          <p>Extractul din rădăcină de ashwagandha din <a href="/products/ashwagandha-ksm-66">Ashwagandha KSM-66</a> este folosit sub licență de marcă de la Ixoreal Biomed Inc., din 2024. KSM-66 Ashwagandha® este marcă înregistrată a Ixoreal Biomed Inc.</p>
         </article>
         <article class="psdn-brand">
           <h3>Kyowa®</h3><span class="psdn-brand__tag">Japonia</span>

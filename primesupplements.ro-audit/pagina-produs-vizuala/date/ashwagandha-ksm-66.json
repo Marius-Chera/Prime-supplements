@@ -9,7 +9,7 @@
   "nota_cifre": "Valori per capsulă, din lista de ingrediente de pe flacon.",
   "sursa_datelor": "Metafield-urile custom.ingrediente, custom.detalii_produs și custom.beneficii_cheie (transcrierea etichetei), citite prin Admin API pe 15.11.2026.",
   "badge": [
-    "KSM-66®",
+    "KSM-66® licențiat",
     "500 mg / capsulă",
     "5% withanolide",
     "80 de capsule"
@@ -98,7 +98,7 @@
       {
         "cod": "KSM",
         "titlu": "Extract KSM-66® · 500 mg",
-        "text": "Extract din rădăcină de ashwagandha (Withania somnifera). KSM-66® este marca înregistrată a extractului."
+        "text": "Extract din rădăcină de ashwagandha (Withania somnifera). KSM-66® este marcă înregistrată a Ixoreal Biomed Inc., folosită de noi sub licență."
       },
       {
         "cod": "5%",
@@ -138,7 +138,7 @@
       },
       {
         "intrebare": "Ce înseamnă KSM-66®?",
-        "raspuns": "Este marca înregistrată a unui extract obținut doar din rădăcina plantei. Multe extracte de ashwagandha folosesc și frunze, care au un profil diferit de compuși. Conform datelor produsului, KSM-66® e extras fără alcool sau solvenți chimici."
+        "raspuns": "Este marca înregistrată a unui extract obținut doar din rădăcina plantei. Marca KSM-66 Ashwagandha® aparține companiei Ixoreal Biomed Inc., iar Prime Supplements o folosește sub licență, pe baza unui acord de licență de marcă semnat în 2024. Multe extracte de ashwagandha folosesc și frunze, care au un profil diferit de compuși. Conform datelor produsului, KSM-66® e extras fără alcool sau solvenți chimici."
       },
       {
         "intrebare": "Cum se ia ashwagandha?",
@@ -210,7 +210,7 @@
     "de_ce": {
       "titlu": "De ce ashwagandha KSM-66®?",
       "puncte": [
-        "KSM-66® e o marcă înregistrată de extract, trecută pe etichetă împreună cu standardizarea lui.",
+        "KSM-66® e marcă înregistrată a Ixoreal Biomed Inc., folosită de Prime Supplements sub licență și trecută pe etichetă împreună cu standardizarea extractului.",
         "Withanolidele sunt compușii după care se măsoară calitatea extractului din Withania somnifera.",
         "Capsula din celuloză e potrivită și pentru cei care evită gelatina.",
         "O porție înseamnă o capsulă, deci flaconul de 80 de capsule are 80 de porții."

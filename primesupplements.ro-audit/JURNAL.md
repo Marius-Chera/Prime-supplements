@@ -2831,3 +2831,18 @@ eclame-prime` (repo local, ca prime-afiliati; commit a3781dd). Conectori Meta (M
 - `email-marketing/themarketer/audit_catalog.md`: intervalul propus de reaprovizionare pentru Water Out 500 ml 90 → 30 de zile (în theMarketer intervalul e 0, produsul nu e în flux).
 - Nu am putut schimba: descrierea de pe eMAG (produsul 272 „în validare”, dacă a fost copiată din vechea descriere Shopify), portofoliul pentru distribuitori (`distribuitori/`, „100 servings, 5 ml per serving”, corect dar fără frecvență) și macheta/eticheta fizică.
 - Mail către Petronela Roșca + Marta Nagy (Pro Nutrition), pregătit în Yahoo ca redirecționare a tabelului din 7.09: pașii pentru a termina toate notificările (dosare începute, Cluster redenumit, rețete noi pentru Combat Pro, Nitrox 3D și Glycerol, capsulele Zinc, Magneziu, Vitamina C și Nattokinase, Pure Isolate WCR) + cele 3 neconcordanțe. Text: `furnizori/EMAIL-PETRONELA-MARTA-NOTIFICARI-2026-11-29.md`. **Netrimis**, așteaptă „da”.
+- 29.11: **Linkuri interne reparate**, din lista Prime Vizibilitate (KV `sanatate`, 28.11, 22:25 UTC), la cererea sesiunii principale, cu aprobarea generală a lui Marius. Backup-ul e în `backups/linkuri-interne-2026-11-29/`, scriptul în `blog-automation/linkuri-interne-2026-11-29/build.mjs`.
+  - **404 rezolvate:** în `magneziu-sportivi-necesar-pierderi-prin-transpiratie`, linkul `electroliti-si-hidratare-la-sala` trimite acum la `antrenamente-peste-90-minute-carbohidrati-hidratare`, iar `magneziu-bisglicinat-vs-citrat` la `magneziu-bisglicinat-cum-iti-dai-seama-daca`.
+  - **Linkuri spre redirecturi, mutate pe articole existente:**
+    - în produsele-pachet (lista „Citește și”):
+      - pre-workout: `pre-workout-nu-mai-are-efect`;
+      - fibre: `digestie-suplimente-fibre-alimentatie-rezultate-maxime`;
+      - NAC: `nac-glutationul-legatura-exista`; în pachetul de iarnă am actualizat și titlurile linkurilor spre D3+K2 și magneziu seara.
+    - în `bcaa-doza-si-cand-se-iau`, linkul spre aminoacizi pe vârste trimite acum la `aminoacizi-esentiali-ce-sunt`;
+    - în colecții (`custom.seo_text` și `custom.hub_articles`):
+      - `alimente-sanatoase`: s-au scos 4 articole redirecționate din `hub_articles`; acum are 4 articole live;
+      - `suplimente-pre-workout`: s-au scos cele 2 redirecționate; în loc a intrat `pre-workout-nu-mai-are-efect`.
+      - Câmpul `custom.ghid_hub` nu s-a atins.
+    - `magneziu-bisglicinat-rezultate-30-de-zile` nu mai avea linkurile vechi.
+  - **Etichetele „intent:” orfane:** le-am scos de pe 3 articole ascunse (`la-ce-ajuta-creatina-…`, `glutamina-dieta-slabit-are-sens`, `proteina-whey-satietatea-…`). Tema MAIN „Prime – ghid din colecții (29.11)” oricum nu mai arată pe `/blogs/news` etichetele care conțin „:”; verificat, pagina nu mai are niciun link `tagged/`.
+  - **Verificare live:** 200, linkurile noi sunt prezente, cele vechi au dispărut; textul și descrierile citite înapoi sunt identice cu fișierele.

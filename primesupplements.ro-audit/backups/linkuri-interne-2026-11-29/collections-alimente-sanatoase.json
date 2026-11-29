@@ -1,0 +1,45 @@
+{
+ "id": "gid://shopify/Collection/671130976631",
+ "handle": "alimente-sanatoase",
+ "updatedAt": "2026-11-28T22:29:02Z",
+ "descriptionHtml": "<p>Colecția Alimente sănătoase reunește produsele alimentare Prime Supplements gândite pentru un stil de viață activ: alimente simple, ușor de pregătit, care completează dieta de zi cu zi a celor care fac sport sau vor pur și simplu să mănânce mai echilibrat.</p><p>Instant Oat Cream 800g, cu 25 de porții, este un ovăz instant disponibil în aromele Chocolate și Cookie, o sursă de fibre potrivită pentru micul dejun sau pentru o gustare rapidă. Fiber 500g, cu 50 de porții și aromă de portocale roșii, este o băutură instant creată pentru cei care vor un aport suplimentar de fibre într-un mod plăcut, fără gustul neutru sau de legume al altor produse de acest tip.</p><p>Alege în funcție de momentul zilei și de nevoia ta: ovăzul instant pentru mese consistente și rapide, băutura cu fibre pentru completarea aportului zilnic. Ambele sunt produse instant, rapid de pregătit, și se potrivesc cu orice program de antrenament.</p>",
+ "metafields": {
+  "nodes": [
+   {
+    "id": "gid://shopify/Metafield/182028259590519",
+    "namespace": "custom",
+    "key": "seo_text",
+    "type": "rich_text_field",
+    "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Mic dejun și gustări rapide, fără gătit\"}]},{\"type\":\"list\",\"listType\":\"unordered\",\"children\":[{\"type\":\"list-item\",\"children\":[{\"type\":\"link\",\"url\":\"/collections/crema-de-orez\",\"children\":[{\"type\":\"text\",\"value\":\"Cremă de orez (cream of rice)\",\"bold\":true}]},{\"type\":\"text\",\"value\":\" – instant, 1 kg, 22 de porții de 45 g, fără aromă sau în 6 arome. Se prepară cu apă sau lapte, fără fierbere.\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"link\",\"url\":\"/products/instant-oat-cream-800g-25-serv\",\"children\":[{\"type\":\"text\",\"value\":\"Instant Oat Cream\",\"bold\":true}]},{\"type\":\"text\",\"value\":\" – cremă de ovăz instant, 800 g, 25 de porții, aromă de ciocolată sau cookie. Sursă de fibre.\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"link\",\"url\":\"/products/fiber-blood-orange\",\"children\":[{\"type\":\"text\",\"value\":\"Fiber\",\"bold\":true}]},{\"type\":\"text\",\"value\":\" – băutură cu 7,4 g de fibre la porția de 10 g, din inulină, acacia, bambus, ovăz și glucomanan; aromă de portocală roșie, 50 de porții.\"}]}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Orez sau ovăz?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Crema de orez e fină și ușor de mâncat înainte de antrenament; crema de ovăz are mai multe fibre și ține de foame mai mult. Amandouă se combină bine cu o porție de \"},{\"type\":\"link\",\"url\":\"/collections/pudra-proteica\",\"children\":[{\"type\":\"text\",\"value\":\"proteină whey\"}]},{\"type\":\"text\",\"value\":\" sau cu o lingură de unt de arahide.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Despre fibre: \"},{\"type\":\"link\",\"url\":\"/blogs/news/doza-zilnica-de-fibre\",\"children\":[{\"type\":\"text\",\"value\":\"câte fibre îți trebuie pe zi\"}]},{\"type\":\"text\",\"value\":\". Despre ovăz: \"},{\"type\":\"link\",\"url\":\"/blogs/news/cum-alegi-ovazul-instant\",\"children\":[{\"type\":\"text\",\"value\":\"cum alegi ovăzul instant\"}]},{\"type\":\"text\",\"value\":\".\"}]}]}"
+   },
+   {
+    "id": "gid://shopify/Metafield/182028259623287",
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Alimente sănătoase – ovăz și fibre | Prime Supplements"
+   },
+   {
+    "id": "gid://shopify/Metafield/182028259656055",
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Alimente sănătoase: Instant Oat Cream 800g cu 25 de porții (Chocolate, Cookie) și Fiber 500g cu 50 de porții și gust de portocale roșii. Comandă online."
+   },
+   {
+    "id": "gid://shopify/Metafield/204657656430967",
+    "namespace": "custom",
+    "key": "hub_articles",
+    "type": "list.single_line_text_field",
+    "value": "[\"lipsa-de-fibre-simptome\",\"ovaz-instant-secrete-nutritie-crema-ovaz-energie\",\"cand-se-consuma-ovazul-instant\",\"doza-zilnica-de-fibre\",\"ovaz-si-balonare-reactii-digestive\",\"cum-alegi-ovazul-instant\"]"
+   },
+   {
+    "id": "gid://shopify/Metafield/206878868537719",
+    "namespace": "custom",
+    "key": "ghid_hub",
+    "type": "list.page_reference",
+    "value": "[\"gid://shopify/Page/705076724087\",\"gid://shopify/Page/705076625783\"]"
+   }
+  ]
+ }
+}

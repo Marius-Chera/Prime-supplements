@@ -921,3 +921,10 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - **30.11 – De ce nu vând reclamele:** analiza (`reclame-prime/DE-CE-NU-VAND-RECLAMELE-2026-11-30.md`) arată că problema e publicul Meta pentru Whey/creatină, nu bugetul. Propunerile așteaptă decizia lui Marius. Bara „Cumpără acum” pe profilul Instagram: Marius a verificat, nu apare (în RO apare doar pe reclamă).
 - **30.11 – Marius: „fă tu tot cum este mai eficient dar să nu depășim bugetul stabilit”.** Claude a aplicat imediat planul (nu pe 5–7.12): reclamele noi Whey 1 kg și creatina micronizată pornite, cele vechi oprite, bugetul Meta mutat spre crema de orez (40/14/10), iar pe Google mai mult pe Search Prime Whey (15) și mai puțin pe PMax (6). Motivul: Whey și creatina nu ar fi ieșit oricum din învățare cu 0 comenzi.
 - **30.11 – Instagram după modelul Genius:** Marius vrea să copiem cât mai mult din grafica și ideile Genius pe postările programate în Zernio. Am citit ultimele 100 de postări Genius (`social/2026-11-30-genius-vs-zernio/README.md`). Copiem formatele (om cu produsul, carusel erou → infografic → mod de folosire, rețete cu titlu, concurs), nu pozele, textele sau mențiunile lor neautorizate. Așteaptă decizia lui Marius: concursul pe 13.12 (premiu + regulament pe site), pozele cu oameni (reale întâi, apoi OpenArt), caruselele și rețetele; Zernio se modifică doar cu „da”.
+- **30.11 – Audit pe 5 piloni (SEO, GEO, AIO, AEO, SXO):** Marius a cerut scoruri /100 după postarea @chrisdonnellyofficial. Rezultat: media 52/100 (`seo/AUDIT-5-PILONI-SEO-GEO-AIO-AEO-SXO-2026-11-30.md`), care continuă `seo/SEO-AEO-GEO-100-2026-11-25.md`. Fără decizii noi. Propuneri noi, toate doar cu „da”:
+  - analiza scăderii checkout-ului;
+  - un element Wikidata;
+  - „Customer Reviews” tradus;
+  - sameAs completat.
+
+  Refacem auditul pe 30.12.

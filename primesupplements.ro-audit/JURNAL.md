@@ -3029,3 +3029,4 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - S-a modificat direct rândul din lista activă, cu însemnare în jurnalul aplicației; comenzile făcute deja își păstrează prețul.
   - Câștigul pe cutie, după comisionul de 20 lei: 44,45 lei (40 %), față de 32,45 lei înainte.
   - Regula de comision rămâne neschimbată; Marius o activează.
+- 30.11: **Prime B2B: Marius a activat regula de comision** „Prime Supplements 3 % · batoane și shot-uri 1 leu/buc.” (verificat pe live: activă, valabilă de la 01.11.2026). Testul aplicației cu Trif e programat pentru 1.12.

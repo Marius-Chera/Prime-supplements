@@ -3017,3 +3017,11 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - „OP la termen” are ramburs 0 pe AWB, iar factura nu e marcată încasată. În lista din Total Admin apare „OP la termen”.
   - Ambele cazuri sunt verificate cu teste (Total Admin are 304 teste, toate trec). Commit în prime-expediere.
 - 30.11: Prime B2B, tab-ul Prețuri: butonul **„Șterge”** apare la listele arhivate (cerut de Marius), cu confirmare că ștergerea e definitivă. O listă activă se arhivează întâi. Comenzile făcute cu o listă ștearsă își păstrează prețurile, salvate pe comandă.
+- 30.11: **Prime B2B: comisionul agentului LIVE** (deciziile lui Marius: în așteptare de la comandă, se adună după încasarea facturii; doar Prime Supplements, 3 % din valoarea cu TVA; batoane și shot-uri 1 leu pe bucată; alte firme 0; fără comision sub listă sau la prețuri preferențiale; suma se facturează cu TVA inclus).
+  - Regulile se creează din Claude (`prime-b2b/scripts/comision.mjs`, `comisioane/prime-3-la-suta-2026-11.json`): procent pe brand + 29 de excepții pe cod Oblio. Regula e pe live **ca ciornă** și se activează din Comision → Reguli.
+  - Ecranul „Comision”: agentul vede doar comisionul lui (pe lună, pe comenzi și pe produse); proprietarul vede toți agenții, alege luna, vede „cât facturează fiecare agent” și are Printează / CSV.
+  - În coș, bifa „Înregistrează comision” se dezactivează singură la listă preferențială sau la un preț sub listă.
+  - Total Admin: rută nouă, doar de citire, pentru încasări (ramburs Cargus din contul colector, OP din extras potrivit cu factura PRS) + numărul facturii la statusuri. Commit `a736ff0`; publicat.
+  - Migrația D1 `0007_comision.sql`; teste: Prime B2B 41, Total Admin 307. Verificat local pe telefon (proprietar + agent).
+  - Separat: `agenti/RENTABILITATE-COMISION-NOU-2026-11-30.md`: toate cele 55 de produse din lista standard rămân pe profit (marja minimă 22 %, media 38 %). Batoanele și shot-urile costă mai mult decât la 5 %, dar rămân la 33–40 %.
+  - Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §14.

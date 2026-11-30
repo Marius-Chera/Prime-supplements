@@ -272,3 +272,37 @@ Teste: 27, toate trec. Fluxul a fost verificat local pe telefon.
 - La **pasul 2**: **lista verde „În coș”** sus, cu +/-, rămâne vizibilă oricât cauți alte produse. Produsele din coș sunt verzi și în rezultate.
 
 **Trimiterea în Shopify rămâne OPRITĂ** până o pornește Marius din Setări („PORNESC”), după ce se uită la „Vezi exact ce se trimite” la prima comandă reală a lui Trif.
+
+## 14. Comisionul agentului (30.11, LIVE; regula așteaptă activarea)
+
+**Deciziile lui Marius:**
+1. Comisionul se socotește **la fiecare comandă**, unde stă „în așteptare”. Când factura e **încasată**, trece în altă stare și se adună la totalul de facturat de agent.
+2. Comisionul se dă doar la **produsele Prime Supplements**:
+   - **1 leu pe baton** (cutia de 12 = 12 lei);
+   - **1 leu pe shot**, la Energy Pump Shot și Fat Burning Booster Shot (cutia de 20 = 20 lei);
+   - **3 %** la restul produselor Prime, din prețul cu TVA;
+   - **0** la alte firme (Born Winner, Frutilu, Applied, MNX…).
+3. **Sub listă** sau la **prețuri preferențiale** nu se dă comision; agentul e obligat să debifeze.
+4. Agentul facturează suma **cu TVA inclus**: 3.000 lei rămân 3.000 lei.
+5. Rentabilitatea se calculează separat: `RENTABILITATE-COMISION-NOU-2026-11-30.md`. Pe scurt: toate produsele rămân pe profit, cu minimum 22 % și o medie de 38 %.
+
+**Cum merge:**
+- **Regulile** se fac din Claude, ca listele de prețuri: `prime-b2b/scripts/comision.mjs` creează din `prime-b2b/comisioane/*.json` o regulă care intră ca **ciornă**. Marius o activează din Comision → Reguli de comision.
+  - O regulă are: procentul general (0), procentele pe brand (Prime Supplements 3 %, după vendorul din Shopify) și excepțiile pe cod Oblio (procent sau lei pe bucată).
+  - Prima regulă e `prime-3-la-suta-2026-11.json`, valabilă de la 01.11.2026. Are **29 de excepții**: 8 cutii și 8 batoane la bucată, 2 cutii și 2 shot-uri la bucată, plus 9 produse Prime care sunt doar în Oblio, la 3 %.
+  - La fiecare comandă se aplică regula activată valabilă la data comenzii. Regulile vechi rămân în istoric.
+- **Calculul** se face din liniile comenzii. Comenzile anulate, debifate, pe listă preferențială sau cu un preț sub lista folosită nu au comision, iar motivul apare pe ecran. În coș, bifa se dezactivează singură în aceste cazuri.
+- **Încasarea** o dă Total Admin, printr-o rută nouă `ComenziPentruB2b.incasari`, care doar citește din D1:
+  - ramburs: linia din contul colector Cargus;
+  - OP: plata din extras, potrivită cu factura PRS (eticheta FACTURA-nr de pe comanda Shopify);
+  - sau Shopify „PAID”.
+
+  Se verifică automat o dată pe oră, iar proprietarul o poate verifica la buton. O încasare se poate pune și scoate de mână, cu jurnal.
+- **Ecranul „Comision”:**
+  - **agentul** vede doar comisionul lui: de facturat (încasate în lună) și în așteptare, pe comenzi și pe produse, plus lunile trecute;
+  - **proprietarul** vede toți agenții sau unul, alege luna, vede tabelul „Cât facturează fiecare agent” și are Printează / CSV.
+  - În luna încasării intră și comenzile din lunile trecute.
+
+**Teste:** Prime B2B 41 (8 noi), Total Admin 307 (3 noi). Verificat local pe telefon, ca proprietar și ca agent. Commit-uri: `a736ff0` (prime-expediere), plus cel din `prime-b2b`.
+
+**Pe live:** pe live nu există încă nicio comandă. Regula e ciornă (id 1) și **o activează Marius**.

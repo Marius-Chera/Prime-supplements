@@ -886,3 +886,16 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - adresa nouă introdusă „ca la Cargus”, ca AWB-ul și rambursul în contul colector să meargă ușor din Total Admin.
 
   Toate sunt făcute și publicate.
+- **30.11 – Prime B2B, comisionul agentului (Marius):**
+  - „se socoteste dupa fiecare comanda intra in pending apoi dupa ce comanda / factura este incasata intra in alt status in care se aduna la total de facturat de catre agent”;
+  - „Doar la produsele Prime Supplements: la fiecare baton se primeste 1 leu … si la shoturile de energy shot si fat burnin tot asa 1 leu pe fiecare shot … in rest la toate produsele Prime Supplements primeste 3%. La produsele de la alte firme nu primeste comision”;
+  - „daca vinde sub lista este obligat sa debifeze butonul de contorizare comision … daca trimite la anumite firme unde facem preturi preferentiale nu mai are comision”;
+  - „el factureaza cu tot cu tva deci daca se aduna 3000 lei … raman 3000 lei cu tva inclus”;
+  - „tu aici separat sa ne socotesti daca suntem rentabili sau nu”.
+
+  Făcute și publicate. Ales de Claude:
+  - 3 % se aplică la valoarea liniei **cu TVA** (Marius: „din pretul cu tot cu tva”); se schimbă din regulă („baza”);
+  - „Prime Supplements” = vendorul din Shopify, plus produsele Prime care sunt doar în Oblio, trecute pe cod;
+  - aplicația scoate singură comisionul la sub listă sau la listă preferențială, nu doar agentul;
+  - comisionul intră în **luna încasării**, ca în contract (art. 5.6);
+  - proprietarul poate pune de mână o încasare pe care Total Admin nu o vede.

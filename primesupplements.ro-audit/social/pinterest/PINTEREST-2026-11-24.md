@@ -75,3 +75,6 @@ Profil: https://ro.pinterest.com/primesupplementsro/
 
 **De știut (cinstit):** linkurile din Pinterest sunt nofollow, deci nu cresc direct pozițiile din Google; ajută indirect (vizite, brand, imaginile în Google Images). Pinterest are puțini utilizatori în România, iar efectul apare în 2–8 săptămâni.
 **Neacoperit intenționat:** butonul „Salvează” Pinterest pe site (script extern în plus, puțin folosit în RO; ar cere și publicarea temei), reclamele (indisponibile în RO).
+
+## Rularea săptămânală 30.11.2026 (prima rulare automată)
+- 79 programate la start → 19 pinuri urcate (02.12 → 05.12), confirmate în lista.json → 98 programate; coada: 190 (63 articole − 6, 71 produse − 7, 75 haine − 6 la start = 209). Alt text pe 19 pinuri publicate; 3 pinuri din Instagram legate de site (magneziu sportivi, gainer cu creatină/glutamină, pofta de dulce/crom). Lăsate neatinse pentru decizia lui Marius: pinul Instagram cu oferta „Pachet Duo Magneziu” (preț redus) și pinul video „CSU Sibiu” (fără pagină potrivită pe site). 59 de pinuri publicate, 0 urmăritori.

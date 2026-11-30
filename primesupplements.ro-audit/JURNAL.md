@@ -3069,3 +3069,8 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Verificat local; publicat.
 - 30.11: **Total Admin: seria chitanțelor din Oblio = CHPRS** (de la Marius). E setată în `app_settings.oblio_chitanta_serie`. Comenzile B2B cu „Numerar – chitanță (livrare personală)” se facturează acum încasate cu chitanță CHPRS. De verificat la prima: dacă PDF-ul facturii din Oblio include chitanța; dacă nu, o adăugăm la printare.
 - 30.11: **Total Admin: la B2B cu plata cash pe chitanță, printarea scoate automat factura + chitanța** (Marius). După PDF-ul facturii, aplicația citește din Oblio încasările facturii (doar citire) și adaugă PDF-ul chitanței CHPRS. Documentația Oblio nu descrie linkul chitanței: aplicația caută linkul semnat Oblio în datele încasării. Dacă nu-l găsește, printează doar factura, afișează „Chitanța nu s-a putut adăuga (printeaz-o din Oblio)” și notează în jurnalul Total Admin forma răspunsului Oblio, fără date, ca să ajustăm. De verificat la prima comandă reală. Teste Total Admin: 314. Publicat.
+
+## 2026-11-30 – WhatsApp App Review (Meta): verificare
+
+- Meta for Developers (Chrome, contul lui Marius): trimiterea „Prime Total Admin” e tot **„Review in progress”** (whatsapp_business_messaging, whatsapp_business_management, public_profile). În contact@ singurul e-mail de la Meta despre aplicație e cel din 23.11 („submitted and pending review”). Ziua 7 din ~20 (termen orientativ ~13.12). Pașii G–M așteaptă.
+- În Spam la contact@ (24–30.11) sunt mai multe mesaje false „Meta Business Team / Meta Business Suite” (bifă albastră „în 48 de ore”, „pagina restricționată”, unul are chiar câmpurile necompletate `{TEN_TRANG}`, `{HAN_PHAN_HOI}`): **phishing**, nu se deschid linkurile.

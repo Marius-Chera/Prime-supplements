@@ -200,7 +200,7 @@ Nu există un scor oficial 0–100 pentru acești piloni. Notele de mai jos sunt
 1. ~~Checkout-ul pierde mai mult decât în octombrie~~: analizat. A fost efectul Black Friday; acum e mai bine decât în octombrie (`seo/CHECKOUT-SCADERE-ANALIZA-2026-11-30.md`).
 2. **Wikidata**: nu există. Era doar idee pe 28.11.
 3. **Gemini** asociază „Prime Whey păreri” mai întâi cu QNT. Se tratează prin pasul 18 (numele complet peste tot) și prin FAQ-ul de pe Prime Whey.
-4. **„Customer Reviews”** (Judge.me) și H1-ul homepage-ului sunt în engleză.
+4. ~~„Customer Reviews” și H1-ul în engleză~~: verificat pe 1.12. Titlul vizibil e „Recenzii Clienți”, iar „Hardcore Sports Nutrition” face parte din marca înregistrată la OSIM (nr. 212389), deci rămâne (`seo/ENTITATE-MARCA-2026-12-01.md`).
 5. **sameAs** fără Pinterest, Trustpilot și Google Business.
 
 Restul („Cum urcăm”) e deja în `seo/PLAN-DUPA-BLACK-FRIDAY-2026.md` și în `DE-FACUT.md`. Nu dublăm.

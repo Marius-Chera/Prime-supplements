@@ -3099,3 +3099,24 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Nimic pornit; aștept „da”.
 - 1.12: **Excepție la regula Meta „doar public nou”**, aprobată de Marius: în martie 2027, test pe public cald (vizitatori și coșuri abandonate), max 5 lei/zi, în plafonul Meta de 1.400. Trecută în CLAUDE.md, `meta-ads/REGULI-META-ADS.md` și `reclame-prime/STRATEGIE-2027-Q1.md`. Pregătirea audiențelor (website: vizitatori 30 de zile, AddToCart 14 zile) se face la sfârșitul lui februarie.
 - 30.11–1.12 (noaptea): **Instagram după modelul Genius pus în Zernio** (Marius: „Tot, fără concurs”, apoi „mai adaugă o postare de 1 decembrie … în rest e perfect”). Fără concurs. 21 de imagini noi în Shopify Files (`ig-2026-*.jpg`): 6 postări cu oameni (4 din bibliotecă, 2 generate OpenArt pe ambalajul real), 5 carusele de produs cu infografic (lei/porție) și mod de folosire, 2 rețete cu titlu (23.12 bulgărași în locul Daily Vitamin, 8.01 mic dejun), postare nouă IG 1.12 la 12:00 cu poză reală din ședință (fără AI) + aceeași poză pe FB 1.12. 28 de postări actualizate în Zernio (IG + FB) și verificate înapoi; corectată aroma Recovery Glutamin (zmeură). Poza profilului: `social/2026-11-30-genius-vs-zernio/PLAN-PROFIL-INSTAGRAM.jpg`, detalii în README §7.
+
+## 2026-12-01 – Propunerile din 30.11: pornite 1, 3, 5, 9
+
+Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la toti, asteptam raspuns, 5 incepe sa faci, 9, fixeaza restul”.
+
+- **Marca OSIM găsită și verificată:**
+  - PRIME HARDCORE SPORTS NUTRITION, certificat nr. 212389 (M 2024 10922), clasa 5, protejată până la 13.12.2034;
+  - surse: TMview + certificatul semnat de la Marius, copiat în `brand/marca-osim/`.
+- **Punctul 3 (entitate):** `seo/ENTITATE-MARCA-2026-12-01.md`.
+  - **LIVE:** pagina `/pages/pentru-asistenti-ai` are marca, plus Pinterest, Trustpilot și Google Maps.
+  - **Pe tema nepublicată „Prime – marca OSIM + sameAs (1.12)”** (`194519990647`), MD5 verificat, previzualizare fără erori:
+    - schema Organization cu `slogan`, nodul Brand `#brand-prime` (identifier OSIM 212389) și sameAs complet;
+    - `/llms.txt` propriu (`templates/llms.txt.liquid`); `/agents.md` rămâne cel de la Shopify;
+    - „Despre noi” cu marca în 5 locuri (cererea lui Marius), fără schimbare de design.
+  - **De publicat de Marius.**
+  - Wikidata (QuickStatements gata), Bing Places și Apple Business: pașii pentru Marius sunt în fișier.
+- **Punctul 9:**
+  - H1-ul „Hardcore sports nutrition” rămâne: face parte din marca înregistrată.
+  - „Customer Reviews”: vizibil e deja „Recenzii Clienți”, nimic de reparat.
+  - Bounce-ul de 82 % pe desktop vine din boți (China `/blogs/news` 644, SUA homepage 445, `/password` 63); desktopul real din România e în regulă.
+- **Punctele 1 și 5:** ciornele (lotul 1 Prime Whey 2 kg + Creapure; ghidurile pentru întrebările AI) sunt în lucru, doar în repo, nimic live.

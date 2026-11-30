@@ -935,3 +935,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - **30.11 – 10 propuneri pentru cei 5 piloni:** `seo/PROPUNERI-10-FIX-5-PILONI-2026-11-30.md`. Așteaptă alegerea lui Marius.
 - **1.12 – Marius: „Da, în martie”.** Aprobat testul pe public cald din martie 2027 (vizitatori și coșuri abandonate, max 5 lei/zi din plafonul Meta de 1.400). E excepție de la regula „doar public nou” din 19.11, iar pornirea se face tot cu „da”.
 - **1.12 – Instagram: poze reale cu oamenii noștri (Marius):** planul după Genius e aprobat („în rest e perfect”), fără concurs; s-a adăugat postarea de 1 Decembrie din partea echipei. Direcție nouă: treptat, cât mai multe poze reale, lifestyle, cu oamenii Prime Supplements, fără AI, ca profilul să se umple cu persoane reale; imaginile AI rămân doar rezervă până vin pozele.
+- **1.12 – propunerile din 30.11:**
+  - Marius pornește 1, 3, 5 și 9. Punctul 2 (recenziile) e făcut, după Marius; la 4 a trimis e-mailurile și așteaptă răspunsuri.
+  - Marca OSIM PRIME HARDCORE SPORTS NUTRITION nr. 212389. Decizie: sloganul „Hardcore Sports Nutrition” rămâne peste tot (e marcă înregistrată), deci H1-ul homepage-ului nu se schimbă.
+  - „Despre noi” trebuie să spună că suntem marcă înregistrată (cererea lui Marius; făcut pe tema nepublicată).

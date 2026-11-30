@@ -3001,3 +3001,9 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Comanda agentului e gata: clienți ANAF, coș, confirmare, offline fără dubluri, istoric. Comenzile nu merg încă în Shopify (Faza 4).
   - Constatare: 5 grupe de produse au TVA 21 % în Oblio față de 11 % în portofoliu; se folosește Oblio.
   - Commit `69fda5f` în `prime-b2b`. Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §11.
+- 30.11 (noaptea): **Prime B2B, Faza 4 publicată, cu trimiterea în Shopify OPRITĂ.**
+  - Comanda B2B se creează în Shopify prin Total Admin, pe o cale păzită care permite doar `orderCreate` B2B: fără e-mail, fără client Shopify, neplătită, stocul rezervat ca pe site; ramburs = COD.
+  - Previzualizarea exactă e disponibilă pentru proprietar; comenzile nu se dublează; starea creată / pregătită / expediată se actualizează automat.
+  - Firmele din Oblio (persoane juridice, cu facturile din 2026) se importă în Clienți.
+  - Potrivirea se face doar după SKU (gri = doar în Oblio).
+  - Commit-uri: `88eca0d` (prime-expediere), plus cel din `prime-b2b`. Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §12.

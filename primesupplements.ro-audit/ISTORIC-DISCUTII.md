@@ -871,3 +871,10 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - produsele care lipsesc dintr-o listă preferențială iau prețul standard;
   - la activarea unei liste standard noi, cea veche se arhivează;
   - lista PDF activată deja de Marius rămâne neatinsă până o arhivează el.
+- **30.11 – Prime B2B, Faza 4:**
+  - Marius: „dar nu ai importat si lista de persoane juridice…”. Făcut: firmele din nomenclatorul Oblio intră în Clienți.
+  - Marius: „la potrivire … de ce apar produse cu rosu? potriveste totul pe baza de SKU”. Explicat: roșu era doar „cod inexistent ca SKU pe site”. Acum se potrivește doar după cod, iar restul e gri, „doar în Oblio”, și intră ca linie separată.
+  - Ales de Claude:
+    - comanda se creează prin Total Admin (are deja `write_orders`), fără aplicație Shopify nouă și fără chei noi;
+    - trimiterea rămâne oprită până la Faza 5 și până la „PORNESC” de la Marius;
+    - fără client Shopify pe comenzile B2B, ca să nu plece niciun e-mail.

@@ -203,3 +203,47 @@ Faza 1 (produse din Oblio + potrivirea cu Shopify) pe varianta aleasă. Comenzil
 Comenzile rămân „primite · așteaptă Shopify” până la Faza 4. **Nimic nu se trimite încă în Shopify.**
 
 Teste: 27, toate trec. Fluxul a fost verificat local pe telefon.
+
+## 12. Faza 4 – comanda în Shopify (30.11, noaptea, publicată, trimiterea OPRITĂ)
+
+**Cum merge:**
+- Prime B2B nu are cheie Shopify. Comanda o creează Total Admin, pe o **cale păzită nouă** (`prime-expediere/src/guard.ts` → `assertB2bOrderCreate`).
+- Calea permite **doar** `orderCreate` și doar cu:
+  - eticheta B2B și sursa prime-b2b;
+  - plata în așteptare (PENDING);
+  - **fără client Shopify și fără e-mail**;
+  - `sendReceipt` și `sendFulfillmentReceipt` = false, deci clientul nu primește nimic;
+  - stocul rezervat ca la o comandă de pe site.
+- Orice altă cerere e blocată înainte să plece. Total Admin are 298 de teste, iar 5 dintre ele testează această cale.
+
+**Ce conține comanda Shopify:**
+- liniile cu prețul B2B cu TVA inclus și TVA-ul din Oblio pe fiecare linie;
+- SKU = codul Oblio, inclusiv pentru produsele care nu sunt pe site (intră ca linie separată, iar stocul scade din Oblio la facturare);
+- atributele pentru factura pe firmă (CUI cu RO, denumire, Reg. Com.), adresele de facturare și livrare (cu județ și cod poștal), nota pentru depozit, etichetele `B2B`, `agent:…`, `livrare:…`, `prime-b2b-<nr>`, `plata:op/ramburs` și metafield-urile `b2b.*`;
+- „Ramburs” are gateway-ul „Cash on Delivery (COD)”, ca Total Admin să pună rambursul pe AWB; „OP la termen” are „Ordin de plată (B2B)”, fără ramburs.
+
+**Fără dubluri:**
+- înainte de creare, aplicația caută comanda după eticheta `prime-b2b-<nr>`;
+- două trimiteri simultane sunt blocate;
+- după o eroare, butonul „Retrimite” nu dublează comanda.
+
+**Totaluri și stare:**
+- calculul pe linie e acum ca pe factura Oblio cu TVA inclus (preț unitar cu TVA × cantitate), deci totalul din Prime B2B = comanda Shopify = factura, la ban (testat);
+- cantitățile sunt întregi;
+- starea din Shopify se actualizează automat: creată → pregătită (facturată) → expediată.
+
+**Previzualizare exactă:** în pagina comenzii, „Vezi exact ce se trimite” (doar proprietarul) arată payload-ul integral. **Trimiterea e OPRITĂ** în Setări; o pornește doar Marius, scriind „PORNESC”.
+
+**Firmele din Oblio** (cererea lui Marius din timpul lucrului):
+- Total Admin citește nomenclatorul de clienți din Oblio (doar persoane juridice cu CUI valid, fără Prime) și numărul de facturi din 2026 / data ultimei facturi;
+- Prime B2B le adaugă în Clienți la fiecare actualizare a produselor sau din butonul „Importă firmele din Oblio”;
+- firmele sunt ordonate după ultima comandă sau factură.
+
+**Potrivirea** se face doar după cod, cum a cerut Marius: verde = pe site, **gri = doar în Oblio**, ceea ce nu e o eroare. Sugestiile după nume au fost scoase.
+
+**Înainte de prima comandă reală (regula 4), recomandarea Claude:**
+- trimiterea rămâne oprită până la **Faza 5**, adică modificările din Total Admin:
+  - chenarul albastru;
+  - un singur buton pentru factură + AWB, cu factura printată și fără packing slip;
+  - comenzile B2B scutite de confirmarea rambursului pe WhatsApp, care altfel blochează comenzile B2B cu ramburs („ramburs neconfirmat pe WhatsApp”);
+- apoi Marius se uită la previzualizarea unei comenzi reale și pornește trimiterea.

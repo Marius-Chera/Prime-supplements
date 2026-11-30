@@ -919,3 +919,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
   **De la Marius:** seria chitanțelor din Oblio, apoi o verificare: apare chitanța în PDF-ul facturii din Oblio?
 - **30.11 – De ce nu vând reclamele:** analiza (`reclame-prime/DE-CE-NU-VAND-RECLAMELE-2026-11-30.md`) arată că problema e publicul Meta pentru Whey/creatină, nu bugetul. Propunerile așteaptă decizia lui Marius. Bara „Cumpără acum” pe profilul Instagram: Marius a verificat, nu apare (în RO apare doar pe reclamă).
+- **30.11 – Marius: „fă tu tot cum este mai eficient dar să nu depășim bugetul stabilit”.** Claude a aplicat imediat planul (nu pe 5–7.12): reclamele noi Whey 1 kg și creatina micronizată pornite, cele vechi oprite, bugetul Meta mutat spre crema de orez (40/14/10), iar pe Google mai mult pe Search Prime Whey (15) și mai puțin pe PMax (6). Motivul: Whey și creatina nu ar fi ieșit oricum din învățare cu 0 comenzi.

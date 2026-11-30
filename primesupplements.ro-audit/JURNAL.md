@@ -3067,3 +3067,4 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
     - în coș și pe server rămâne oprirea pentru orice cantitate peste stoc.
   - **Anularea:** în lista Comenzi, butonul **„Anulează”** apare la comenzile care n-au intrat în Shopify (primite sau cu eroare). Comanda rămâne în istoric ca anulată și nu intră la comision. În pagina comenzii există și „Anulează și refă în coș”.
   - Verificat local; publicat.
+- 30.11: **Total Admin: seria chitanțelor din Oblio = CHPRS** (de la Marius). E setată în `app_settings.oblio_chitanta_serie`. Comenzile B2B cu „Numerar – chitanță (livrare personală)” se facturează acum încasate cu chitanță CHPRS. De verificat la prima: dacă PDF-ul facturii din Oblio include chitanța; dacă nu, o adăugăm la printare.

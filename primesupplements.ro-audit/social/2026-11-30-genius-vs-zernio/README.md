@@ -153,3 +153,16 @@ Descrierea primește un bloc scurt cu emoji, ca la Genius (3–5 rânduri cu dat
 - Aprecierile și comentariile sunt cele afișate public pe 30.11. Salvările și distribuirile nu se văd public.
 - Etichetarea pe tipuri e făcută automat după cuvinte din descriere și din textul alternativ al imaginii, deci e aproximativă (de exemplu, „câștigat” din „le-a câștigat” a fost etichetat ca concurs; în tabelul de mai sus l-am numărat de mână doar pe concursul real).
 - Numerele de vizualizări ale reel-urilor nu apar în descrieri. Pentru reel-uri rămân valabile datele din 24.11.
+
+## 7. Ce s-a făcut (30.11 noaptea – 1.12, cu „Tot, fără concurs” și „in rest e perfect” de la Marius)
+
+Concursul NU se face. Restul planului e pus în Zernio, pe Instagram și pe Facebook (fiecare la data lui de pe Facebook).
+
+- **Poza cu tot profilul** (cum arată cele 26 de postări în grilă + slide-urile noi): `PLAN-PROFIL-INSTAGRAM.jpg`.
+- **Nou, 1 Decembrie:** postare pe Instagram pe 1.12 la 12:00 (Zernio `6b0e0023c3044043d0c8fe83`), cu poza reală din ședința Evo Gym (`sedinta-foto-sala-cuplu-prime-whey-1`), tricolor și „La mulți ani, România! · Echipa Prime Supplements” (`dec1.ps1`, fără AI). Aceeași poză a înlocuit imaginea AI de la postarea de Facebook din 1.12 (18:00).
+- **Om cu produsul:** 2.12 Creapure, 20.12 Recovery Glutamin, 4.01 Combat Pro, 6.01 Pure Isolate (poze din biblioteca `POZE-PRODUSE.md`, deja plătite); 12.12 (FB 11.12) Emperor Mass cu un powerlifter și 16.12 Combat Pro 2.0 cu un sportiv (generate în OpenArt pe ambalajul real, Nano Banana 2, 1K; 8 imagini făcute, 4 folosite).
+- **Carusele de produs (erou → infografic cu lei/porție → mod de folosire):** Whey 4.12, Nitrox 8.12 (FB 7.12), Pure Isolate 10.12 (FB 9.12), EAA 14.12, Cluster 27.12. Prețurile pe porție sunt calculate la prețurile din 30.11 (390/66, 190/25, 510/74, 175/83, 220/33).
+- **Rețete cu titlu:** 23.12 „Bulgărași proteici” (înlocuiește Daily Vitamin, pe ambele rețele) și 8.01 „Mic dejun proteic”.
+- **Texte corectate:** 20.12 aroma Recovery Glutamin „afine” → „zmeură” (ca în poză); 16.12 Combat Pro 2.0 „mango și fructe de pădure”; la carusele s-a adăugat „Glisează…” (IG) / „În poze…” (FB).
+- Imaginile sunt în Shopify Files ca `ig-2026-*.jpg` (21 de fișiere, cu text alternativ), sursele în `out/`, `src/`, `gen/`; scripturile `make.ps1` și `dec1.ps1`.
+- **Direcția de acum încolo (Marius, 1.12):** treptat, cât mai multe poze reale, lifestyle, cu oamenii noștri, fără AI, ca să se umple profilul cu persoane reale. AI rămâne doar ca rezervă.

@@ -3016,3 +3016,4 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - „Ramburs” intră în Shopify cu plata „Cash on Delivery”, iar Total Admin pune pe AWB-ul Cargus ramburs = totalul comenzii, în contul colector.
   - „OP la termen” are ramburs 0 pe AWB, iar factura nu e marcată încasată. În lista din Total Admin apare „OP la termen”.
   - Ambele cazuri sunt verificate cu teste (Total Admin are 304 teste, toate trec). Commit în prime-expediere.
+- 30.11: Prime B2B, tab-ul Prețuri: butonul **„Șterge”** apare la listele arhivate (cerut de Marius), cu confirmare că ștergerea e definitivă. O listă activă se arhivează întâi. Comenzile făcute cu o listă ștearsă își păstrează prețurile, salvate pe comandă.

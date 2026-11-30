@@ -3085,3 +3085,9 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Conversia pe 30 de zile: 4,34 %.
   - Checkout finalizat: 43 % (în octombrie, 54,7 %).
   - Wikidata: nu există; `llms.txt`: tot cel generic.
+- 30.11 (seara): **analiza checkout-ului** (Marius: „Da, analizează”), doar citire: `seo/CHECKOUT-SCADERE-ANALIZA-2026-11-30.md`.
+  - Scăderea la 43 % finalizat vine din Black Friday (30.10–15.11). Vârful a fost pe 30.10, ziua publicării temei BF: 136 de sesiuni la checkout, 23 de comenzi.
+  - Comenzile au rămas normale; au crescut doar vizitatorii care se uită la prețul final.
+  - După BF se finalizează 59–63 %, mai bine decât în septembrie–octombrie (50–57 %).
+  - Auditul pe 5 piloni e corectat: SXO 72, media 53/100.
+  - 26 de checkout-uri abandonate cu contact în 16–29.11 (~10.900 lei); două mari, de verificat de Marius dacă sunt firme.

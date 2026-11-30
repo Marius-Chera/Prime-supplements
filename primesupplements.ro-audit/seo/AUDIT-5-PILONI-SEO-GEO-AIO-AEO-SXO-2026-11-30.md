@@ -28,8 +28,8 @@ Nu există un scor oficial 0–100 pentru acești piloni. Notele de mai jos sunt
 | **GEO** | **30 / 100** | AI-ul ne știe când e întrebat de noi (99/100), dar nu ne recomandă singur la „cea mai bună…” (5/100). |
 | **AIO** | **50 / 100** | Datele despre noi sunt corecte și fără greșeli, dar entitatea e subțire: nu suntem pe Wikidata, `llms.txt` e cel generic, avem puține recenzii independente. |
 | **AEO** | **55 / 100** | Avem FAQ și schemă aproape peste tot, dar Google AI Mode ne dă ca răspuns doar în 4 din 25 de întrebări, iar rezultatele cu produse din Google au scăzut. |
-| **SXO** | **68 / 100** | Conversia e peste media pieței (4,3 %), dar 57 % din cei care ajung la checkout nu termină comanda, iar traficul din Meta pleacă imediat. |
-| **Total (media)** | **52 / 100** | Fundația tehnică e foarte bună. Lipsesc semnalele din afara site-ului: linkuri, recenzii, mențiuni, liste „top”. |
+| **SXO** | **72 / 100** | Conversia e peste media pieței (4,3 %), iar după Black Friday checkout-ul se finalizează în 59–63 % din cazuri. Traficul din Meta pleacă însă imediat. |
+| **Total (media)** | **53 / 100** | Fundația tehnică e foarte bună. Lipsesc semnalele din afara site-ului: linkuri, recenzii, mențiuni, liste „top”. |
 
 ---
 
@@ -158,7 +158,9 @@ Nu există un scor oficial 0–100 pentru acești piloni. Notele de mai jos sunt
 - pasul 19: Google/Bing Shopping cu GTIN și stele (blocat de verificarea Microsoft);
 - de adăugat la panelul din 13.12: notăm la fiecare întrebare dacă avem snippet sau „Oamenii întreabă și”.
 
-## 5. SXO – 68 / 100
+## 5. SXO – 72 / 100
+
+> **Corectat după analiză (30.11, seara):** scăderea checkout-ului vine din Black Friday (30.10–15.11), nu dintr-o problemă. Acum se finalizează 59–63 %. Detalii: `seo/CHECKOUT-SCADERE-ANALIZA-2026-11-30.md`.
 
 **Măsurat azi** (Shopify, ultimele 30 de zile):
 
@@ -184,7 +186,6 @@ Nu există un scor oficial 0–100 pentru acești piloni. Notele de mai jos sunt
 - mobilul rapid (Lighthouse 90).
 
 **Ce trage în jos:**
-- 57 % din cei care ajung la checkout nu termină comanda;
 - desktopul are bounce 82 % și conversie de 2,5 %. Poate fi și trafic de boți; de verificat pe surse;
 - pe pagina de produs, titlul secțiunii de recenzii e în engleză („Customer Reviews”), iar H1-ul homepage-ului e în engleză („Hardcore sports nutrition”). Sunt mărunte, dar se văd.
 
@@ -196,7 +197,7 @@ Nu există un scor oficial 0–100 pentru acești piloni. Notele de mai jos sunt
 ---
 
 ## Ce e nou în acest audit (nu era în plan)
-1. **Checkout-ul pierde mai mult decât în octombrie** (43 % finalizat, față de 54,7 %). De analizat, doar citire.
+1. ~~Checkout-ul pierde mai mult decât în octombrie~~: analizat. A fost efectul Black Friday; acum e mai bine decât în octombrie (`seo/CHECKOUT-SCADERE-ANALIZA-2026-11-30.md`).
 2. **Wikidata**: nu există. Era doar idee pe 28.11.
 3. **Gemini** asociază „Prime Whey păreri” mai întâi cu QNT. Se tratează prin pasul 18 (numele complet peste tot) și prin FAQ-ul de pe Prime Whey.
 4. **„Customer Reviews”** (Judge.me) și H1-ul homepage-ului sunt în engleză.

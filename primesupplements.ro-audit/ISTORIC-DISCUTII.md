@@ -928,3 +928,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - sameAs completat.
 
   Refacem auditul pe 30.12.
+- **30.11 – checkout:** nu e o problemă. Scăderea venea din Black Friday, iar acum se finalizează 59–63 % (`seo/CHECKOUT-SCADERE-ANALIZA-2026-11-30.md`). Regulă de raportare: conversia nu se compară pe perioade care includ campanii mari, fără să le separăm.

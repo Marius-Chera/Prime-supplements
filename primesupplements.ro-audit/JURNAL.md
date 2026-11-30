@@ -3042,3 +3042,16 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Prime B2B: noua opțiune apare în lista de la „Plata”, lângă OP la termen / Ramburs / Gratuitate (adăugată și în setarea de pe live). Comanda intră în Shopify fără ramburs („Ordin de plată (B2B)”), cu eticheta `ridicare-agent` și nota „fără AWB, se printează doar factura”.
   - Total Admin: la aceste comenzi adresa și telefonul nu mai blochează butonul. ⚡ emite factura și marchează comanda finalizată, fără AWB, fără e-mail către client, cu eticheta RIDICARE_AGENT_PREDATA, apoi o arhivează. La printare iese doar factura. Rândul B2B arată „RIDICARE PERSONALĂ AGENT”.
   - Teste: Total Admin 309, Prime B2B 43. Ambele publicate.
+- 30.11: **B2B: bifa „Livrare personală Sibiu” + plata cash cu chitanță** (Marius: „mai simplu sa bifeze aici livrare personala Sibiu”, „a 5-a optiune … plata chitanta … printam si factura si chitanta … achita clientii cash”).
+  - Prime B2B, în coș, la „Adresa de livrare”: bifa **Livrare personală Sibiu** (o ducem noi / agentul, fără curier). Bifată:
+    - adresele nu mai sunt cerute;
+    - Ramburs dispare din „Plata”;
+    - confirmarea și comanda arată „Personală Sibiu (fără curier)”.
+  - Plata nouă: **„Numerar – chitanță (livrare personală)”**, care bifează singură livrarea personală. A înlocuit opțiunea „Ridicare personală agent” din lista de plată (setarea de pe live; încă nu exista nicio comandă).
+  - În Shopify: eticheta `ridicare-agent` (și `plata:chitanta`, gateway „Numerar (chitanță)” la cash).
+  - Total Admin:
+    - ⚡ emite factura și marchează comanda predată, fără AWB și fără e-mail;
+    - la cash, factura se emite **încasată cu chitanță** în Oblio (collect „Chitanta”). Are nevoie de **seria chitanțelor din Oblio**; până atunci, la aceste comenzi butonul se oprește cu mesaj și nu emite nimic;
+    - la printare iese factura (PDF-ul din Oblio).
+  - Reparat: numele din Oblio apăreau cu „&amp;” („Teo &amp; Co”). Importul le decodează, iar migrația 0008 le-a curățat pe live.
+  - Verificat local pe telefon (bifa, lista de plată, confirmarea, comanda trimisă, payload-ul Shopify). Teste: Prime B2B 45, Total Admin 311. Ambele publicate.

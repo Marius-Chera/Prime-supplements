@@ -908,3 +908,13 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - opțiunea stă în aceeași listă cu plata;
   - plata se tratează ca OP (agentul nu încasează bani, conform contractului art. 1.3);
   - butonul ⚡ face factura + finalizarea, fără e-mail către client.
+- **30.11 – B2B, livrarea personală și plata cash (Marius):**
+  - „mai simplu sa bifeze aici livrare personala Sibiu sa fie un buton apoi sa fie clar continuarea de aici si in total admin”;
+  - „a 5-a optiune, ridicare personala agent cu plata chitanta … ducem factura in sibiu si printam si factura si chitanta ca sa le duca … si achita clientii cash”.
+
+  Făcut: bifa în coș și plata „Numerar – chitanță (livrare personală)”. Ales de Claude:
+  - plata cash bifează singură livrarea personală;
+  - la livrare personală nu se poate alege ramburs;
+  - chitanța se emite în Oblio odată cu factura (factura încasată).
+
+  **De la Marius:** seria chitanțelor din Oblio, apoi o verificare: apare chitanța în PDF-ul facturii din Oblio?

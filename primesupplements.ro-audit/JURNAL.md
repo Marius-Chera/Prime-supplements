@@ -3092,3 +3092,8 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Auditul pe 5 piloni e corectat: SXO 72, media 53/100.
   - 26 de checkout-uri abandonate cu contact în 16–29.11 (~10.900 lei); două mari, de verificat de Marius dacă sunt firme.
 - 30.11 (noaptea): **Regula de buget pe 2027 schimbată: 4.000 lei/lună pe toate reclamele, în tot anul** (Marius; înainte 7.000). Setată în Reclame Prime (D1 live): `caps_year["2027"] = {total 4000, Meta 1400, Google 2300, ChatGPT 300}`, plus ianuarie–martie setate explicit, trecută în Jurnalul aplicației și verificată cu `/claude/caps`. **Strategia pe ianuarie–martie 2027:** `reclame-prime/STRATEGIE-2027-Q1.md`, din datele sep–nov 2026: −36 % reclame în noiembrie au dus la doar −5 % vânzări în magazin; doar Search Prime Whey (ROAS 8,1) și Search Cremă de orez (6,2) trec de pragul 5,88; PMax pierde cel mai mult. Banii merg pe Google Search (Whey, cremă de orez, creatina micronizată), iar pe Meta pe crema de orez. ChatGPT ≤150. PMax se oprește dacă decembrie rămâne sub ROAS 1. Test Brand Protect în februarie; verificări pe 15.01, 15.02 și 15.03. CLAUDE.md actualizat.
+- 30.11 (seara): **10 propuneri pentru cei 5 piloni** (Marius: „da-mi propuneri sa fixam toate aspectele, 10 propuneri”), doar text: `seo/PROPUNERI-10-FIX-5-PILONI-2026-11-30.md`.
+  - Grupează planul de 20 de pași și ideile din 28.11.
+  - Noi: pachetul „entitate” (Wikidata, sameAs, `llms.txt`, Bing Places, Apple), reparațiile mărunte SXO, scorul lunar pe 5 piloni în Prime Vizibilitate.
+  - Ținta în 3 luni: media ~67/100 (de la 53).
+  - Nimic pornit; aștept „da”.

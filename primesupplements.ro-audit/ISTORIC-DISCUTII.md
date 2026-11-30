@@ -932,3 +932,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 ### 30.11.2026 – Bugetul de reclame pe 2027
 - **Marius:** „nu vreau să trecem peste 4000 lei pe lună pe tot 2027; întâi strategia pe primele 3 luni, cum e mai eficient după datele de până acum”. Înlocuiește regula din 23.11 (7.000 lei/lună). Plafoanele (1.400 Meta / 2.300 Google / 300 ChatGPT) sunt setate în aplicație. Strategia Q1 e în `reclame-prime/STRATEGIE-2027-Q1.md`. Deschis pentru Marius: testul pe public cald din martie (ar schimba regula „doar public nou”).
+- **30.11 – 10 propuneri pentru cei 5 piloni:** `seo/PROPUNERI-10-FIX-5-PILONI-2026-11-30.md`. Așteaptă alegerea lui Marius.

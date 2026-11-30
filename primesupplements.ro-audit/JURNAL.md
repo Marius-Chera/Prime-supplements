@@ -3120,3 +3120,9 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - „Customer Reviews”: vizibil e deja „Recenzii Clienți”, nimic de reparat.
   - Bounce-ul de 82 % pe desktop vine din boți (China `/blogs/news` 644, SUA homepage 445, `/password` 63); desktopul real din România e în regulă.
 - **Punctele 1 și 5:** ciornele (lotul 1 Prime Whey 2 kg + Creapure; ghidurile pentru întrebările AI) sunt în lucru, doar în repo, nimic live.
+- 1.12: **Punctul 5 – ghidurile pentru întrebările AI, ca ciorne** (`seo/ghiduri-ai-2026-12-01/`). Toate trei subiectele au deja articole, deci sunt propuse ca rescrieri pe aceleași adrese:
+  - **01 Cum alegi proteina whey:** înlocuiește articolul slab din martie;
+  - **02 Creapure® vs. monohidrat:** după măsurătoarea din 26.12;
+  - **03 Crema de orez:** articolul live contrazice eticheta (cratiță, 50 g, 200–250 ml, față de 45 g și 150–200 ml de lichid rece pe etichetă), de corectat.
+  - Nimic publicat.
+  - Constatat: studiul de preț live are 2 titluri cu „Prime” singur.

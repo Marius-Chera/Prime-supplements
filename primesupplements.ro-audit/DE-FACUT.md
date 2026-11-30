@@ -4,7 +4,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 - **[FĂCUT 30.11, revedere ~7.12] Reclame Meta după învățare (`reclame-prime/DE-CE-NU-VAND-RECLAMELE-2026-11-30.md` §7):** acceptă propunerile #17 (Whey 1 kg) și #18 (creatina micronizată), oprește reclamele vechi 2 kg/Creapure din aceleași ad set-uri, mută bugetul Meta spre crema de orez (27→40, Whey 21→14, Creatina 16→10; total 64 lei/zi), scoate Audience Network.
 
-- **[Reclame 2027, strategia Q1 – `reclame-prime/STRATEGIE-2027-Q1.md` §7]:** ~7.12 verificarea reclamelor din decembrie; ~20.12 propunerea Search Creatină spre micronizată + textele de ianuarie; 31.12 bugetele de ianuarie + PMax oprit dacă rămâne sub ROAS 1; verificări 15.01, 15.02, 15.03 (cu „da”).
+- **[Reclame 2027, strategia Q1 – `reclame-prime/STRATEGIE-2027-Q1.md` §7]:** ~7.12 verificarea reclamelor din decembrie; ~20.12 propunerea Search Creatină spre micronizată + textele de ianuarie; 31.12 bugetele de ianuarie + PMax oprit dacă rămâne sub ROAS 1; verificări 15.01, 15.02, 15.03 (cu „da”). ~25.02: audiențele calde și propunerea pentru testul pe public cald din martie (aprobat 1.12, max 5 lei/zi).
 
 ## Deschis
 - **Haine de sală (29.11, `seo/HAINE-SEO-AI-2026-11-29.md`):** LIVE. Tab-ul „Material” e în tema copie `194501050743` (o publică Marius). „Prime by MNX Sportswear” rămâne (decizie 29.11). De făcut: „raiați” → „reiați” în titlurile vechi.

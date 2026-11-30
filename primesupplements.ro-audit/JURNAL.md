@@ -3097,3 +3097,4 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Noi: pachetul „entitate” (Wikidata, sameAs, `llms.txt`, Bing Places, Apple), reparațiile mărunte SXO, scorul lunar pe 5 piloni în Prime Vizibilitate.
   - Ținta în 3 luni: media ~67/100 (de la 53).
   - Nimic pornit; aștept „da”.
+- 1.12: **Excepție la regula Meta „doar public nou”**, aprobată de Marius: în martie 2027, test pe public cald (vizitatori și coșuri abandonate), max 5 lei/zi, în plafonul Meta de 1.400. Trecută în CLAUDE.md, `meta-ads/REGULI-META-ADS.md` și `reclame-prime/STRATEGIE-2027-Q1.md`. Pregătirea audiențelor (website: vizitatori 30 de zile, AddToCart 14 zile) se face la sfârșitul lui februarie.

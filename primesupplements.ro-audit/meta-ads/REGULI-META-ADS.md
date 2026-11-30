@@ -42,3 +42,6 @@ Dacă folosim campanii Advantage+ pentru vânzări: definim „clienți existen�
 
 - Crema de orez a avut cel mai slab randament din clic (≈ 2,5 lei vânzări la 1 leu), iar „[CL] Supplements General” cel mai bun (≈ 10,8). Oprirea campaniei [CL] poate scădea vânzările atribuite Meta pe termen scurt. Marius a ales conștient clienții noi în locul randamentului imediat.
 - Prime Whey 2 kg este cel mai vândut produs (45.760 lei în 29 de zile), creatina vine a doua ca număr de comenzi (106).
+
+## Excepție (1.12.2026)
+Marius a aprobat pentru **martie 2027** un test pe public cald: vizitatori ai site-ului și coșuri abandonate, maximum 5 lei/zi, în plafonul Meta din 2027 (1.400 lei/lună). Pentru restul campaniilor rămâne regula „doar public nou”. Strategia: `reclame-prime/STRATEGIE-2027-Q1.md`.

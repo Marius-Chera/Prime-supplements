@@ -62,7 +62,7 @@ Banii merg pe **căutări cu intenție de cumpărare** (Google Search), unde dat
 
 **Martie – „forma pentru vară” (începe sezonul):**
 - bugetul se împarte după ROAS-ul real din ianuarie–februarie, în aceleași plafoane;
-- de decis de Marius: o campanie mică pe public cald (vizitatori, coșuri abandonate), max 5 lei/zi din cei 1.400 Meta. Datele arată că publicul cald vinde de până la 3,5 ori mai bine decât cel rece. Asta schimbă însă regula ta din 19.11 („doar public nou”).
+- **APROBAT de Marius pe 1.12.2026 („Da, în martie”):** o campanie mică pe public cald (vizitatori, coșuri abandonate), max 5 lei/zi din cei 1.400 Meta. Datele arată că publicul cald vinde de până la 3,5 ori mai bine decât cel rece. Asta schimbă însă regula ta din 19.11 („doar public nou”).
 
 ## 5. Regulile automate (deja în aplicație sau aplicate de Claude la verificări)
 - **Plafonul lunar e pe server:** 4.000 total, 1.400 / 2.300 / 300 pe platformă. Nimeni nu-l poate depăși din aplicație.

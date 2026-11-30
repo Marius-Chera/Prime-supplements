@@ -3055,3 +3055,9 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
     - la printare iese factura (PDF-ul din Oblio).
   - Reparat: numele din Oblio apăreau cu „&amp;” („Teo &amp; Co”). Importul le decodează, iar migrația 0008 le-a curățat pe live.
   - Verificat local pe telefon (bifa, lista de plată, confirmarea, comanda trimisă, payload-ul Shopify). Teste: Prime B2B 45, Total Admin 311. Ambele publicate.
+- 30.11: **Prime B2B: prima comandă reală (nr. 1, TEO & CO SRL) a dat „eroare la Shopify”.** Shopify a răspuns „Unable to reserve inventory”: Prime Whey Go Chocolate Coconut (cutia de 15) are stoc 0, iar comanda B2B rezervă stocul ca pe site. Reparat:
+  - coșul și serverul opresc cantitățile peste stoc; produsul apare cu roșu și „Continuă” e blocat;
+  - butonul nou **„Anulează și refă în coș”**, la comenzile care nu au intrat în Shopify: anulează comanda și pune produsele înapoi în coș, cu aceeași plată și livrare;
+  - la eroarea de stoc apare un mesaj clar, în română.
+
+  Comanda nr. 1 rămâne cu eroare până o anulează și o reface Trif sau Marius. Verificat local pe telefon; publicat.

@@ -46,3 +46,11 @@ Pe aceeași pagină, cine caută deja proteină pune în coș de 5–10 ori mai 
 
 ## 6. Instagram „Cumpără acum” (verificat de Marius pe telefon, 30.11)
 Pe profil nu apare și **nici nu poate apărea**: Instagram Shopping (butonul permanent pe profil) nu e disponibil în România (24.11). Bara „Cumpără acum” apare doar la cei cărora Instagram le arată postarea ca reclamă (#16, activă: 633 de afișări, 15 clicuri). Pe profil, cumpărarea merge prin cele 4 linkuri din bio. De îmbunătățit tot de pe telefon: descrierea profilului e în engleză și generală („Empowering champions…”). O descriere în română, cu ce vindem și „Livrare gratuită de la 300 lei”, ar ajuta mai mult.
+
+## 7. Pregătit pe 30.11 (Marius: „Da, pregătește”) – nimic pornit
+- **Propunerea #17** (tab-ul „Creare”): 2 reclame noi în ad set-ul [NOU] 2 Prime Whey, cu link spre **Prime Whey 1 kg (215 lei)**. Pozele `prime-whey-1kg-salted-caramel-sala-1/2.jpg` sunt din Files, deja verificate pe 15.11. Meta a validat (validate_only): OK.
+- **Propunerea #18**: 2 reclame noi în ad set-ul [NOU] 3 Creatina, cu link spre **creatina micronizată 300 g (69 lei)**. Pozele: `prime-creatina-micronizata-300g-sala-1/2.jpg`. Mențiunea de sănătate e cea autorizată, cu condiția de 3 g/zi. Meta: OK.
+- Specificația: `reclame-prime/propuneri/2026-11-30-meta-whey-1kg-creatina-micronizata.json` (în repo-ul aplicației).
+- **Când:** după ieșirea din învățare, ~5–7.12. O reclamă nouă într-un ad set aflat în învățare îl repornește în învățare. Marius apasă „Acceptă și pornește”. Când pornesc reclamele noi, reclamele vechi spre 2 kg și Creapure® se opresc în același ad set, cu „da”.
+- **Mutarea bugetului (tot ~5–7.12, cu „da”, din Campanii → Buget):** totalul Meta rămâne 64 lei/zi. Propunere: Cremă de orez 27→40, Prime Whey 21→14, Creatina 16→10. Cifrele finale se aleg în ziua respectivă, după comenzile reale.
+- **Audience Network:** aplicația nu schimbă plasamentele unui ad set existent. Se scoate din Ads Manager (ad set → Placements → debifezi Audience Network) de Marius, sau de Claude cu „da” prin Windsor.

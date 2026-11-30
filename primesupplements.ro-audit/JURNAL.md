@@ -3007,3 +3007,8 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Firmele din Oblio (persoane juridice, cu facturile din 2026) se importă în Clienți.
   - Potrivirea se face doar după SKU (gri = doar în Oblio).
   - Commit-uri: `88eca0d` (prime-expediere), plus cel din `prime-b2b`. Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §12.
+- 30.11 (noaptea): **Prime B2B, Faza 5 LIVE.**
+  - În Total Admin: comenzile B2B apar primele, în chenar albastru cu „B2B” și cu rândul de detalii (firmă, agent, livrare, plată, observații, avertizări); filtrele „B2B de azi” și „B2B”; fără confirmare și fără mesaj automat pe WhatsApp; la printare AWB + factura (PDF Oblio), fără packing slip.
+  - În Prime B2B: dropdown cu firme după 3 litere (237 de firme importate din Oblio, reîmprospătare automată la 2 ore), adrese de livrare multiple pe firmă (formular ca la Cargus), „Înapoi” între pași, lista verde „În coș” la produse.
+  - Trimiterea în Shopify rămâne OPRITĂ.
+  - Commit-uri: `ec9f707` (prime-expediere), `ed6cc6c` (prime-b2b). Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §13.

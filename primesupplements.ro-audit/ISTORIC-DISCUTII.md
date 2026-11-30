@@ -878,3 +878,11 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
     - comanda se creează prin Total Admin (are deja `write_orders`), fără aplicație Shopify nouă și fără chei noi;
     - trimiterea rămâne oprită până la Faza 5 și până la „PORNESC” de la Marius;
     - fără client Shopify pe comenzile B2B, ca să nu plece niciun e-mail.
+- **30.11 – Prime B2B, Faza 5 (Marius):**
+  - „la b2b nu mai trebuie confirmare whats app”;
+  - „la b2b nu mai exista paking slip si la print sa iasa factura + awb”;
+  - dropdown cu firme după 3 litere și adrese multiple pe firmă, alese de agent;
+  - butonul „Înapoi” între pași și lista verde cu ce s-a adăugat;
+  - adresa nouă introdusă „ca la Cargus”, ca AWB-ul și rambursul în contul colector să meargă ușor din Total Admin.
+
+  Toate sunt făcute și publicate.

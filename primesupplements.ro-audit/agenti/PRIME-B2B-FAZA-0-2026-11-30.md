@@ -247,3 +247,28 @@ Teste: 27, toate trec. Fluxul a fost verificat local pe telefon.
   - un singur buton pentru factură + AWB, cu factura printată și fără packing slip;
   - comenzile B2B scutite de confirmarea rambursului pe WhatsApp, care altfel blochează comenzile B2B cu ramburs („ramburs neconfirmat pe WhatsApp”);
 - apoi Marius se uită la previzualizarea unei comenzi reale și pornește trimiterea.
+
+## 13. Faza 5 – Total Admin + cererile din timpul lucrului (30.11, LIVE)
+
+**Total Admin** (commit `ec9f707` în prime-expediere; 302 teste):
+- Comenzile cu eticheta B2B apar **primele**, cu **chenar albastru gros, fundal albastru deschis și eticheta „B2B”**.
+- Sub fiecare comandă B2B e un rând cu: firma, CUI, agentul, data pregătirii (azi / întârziată), plata, nr. Prime B2B, observațiile pentru depozit și **avertizările de preț sub minim** (cu roșu).
+- Filtre noi: **„B2B de azi”** (data de pregătire azi sau mai devreme) și „B2B”. Sus apare și „B2B: N de pregătit azi”.
+- **Fără confirmare pe WhatsApp la B2B** (Marius: „la b2b nu mai trebuie confirmare whats app”):
+  - nu blochează butonul ⚡;
+  - nu intră la „De confirmat”;
+  - nu primește mesajul automat de confirmare.
+- **Printarea la B2B: AWB + factura, fără packing slip** (Marius: „nu mai exista paking slip si la print sa iasa factura + awb”). Factura e PDF-ul din Oblio, din linkul salvat la facturare. Butonul unic „⚡ Factură + AWB + Printare” scoate pentru B2B eticheta AWB urmată de factură.
+- Ramburs B2B: gateway „Cash on Delivery (COD)”, deci Total Admin pune automat suma pe AWB ca ramburs în contul colector (BankRepayment), ca la site. OP la termen: fără ramburs.
+
+**Prime B2B** (cereri Marius):
+- **Dropdown cu firme după 3 litere** (sau primele cifre din CUI), un click pentru alegere. Au fost importate **237 de firme** din Oblio (de ex. RESPECT CLUB SRL, 34 de facturi). Importul se reface automat la 2 ore, cu firmele nou facturate.
+- **Mai multe adrese de livrare pe aceeași firmă**:
+  - agentul alege la comandă;
+  - cele noi rămân salvate și sunt ordonate după ultima folosire;
+  - formularul e **ca la Cargus**: județ din listă, localitate, stradă, număr, bloc / scară / etaj / ap., cod poștal (6 cifre), contact și telefon obligatorii, verificate;
+  - adresa aleasă ajunge ca adresă de livrare în Shopify, iar AWB-ul o folosește.
+- **„‹ Înapoi” la fiecare pas** și pașii 1–4 apăsabili.
+- La **pasul 2**: **lista verde „În coș”** sus, cu +/-, rămâne vizibilă oricât cauți alte produse. Produsele din coș sunt verzi și în rezultate.
+
+**Trimiterea în Shopify rămâne OPRITĂ** până o pornește Marius din Setări („PORNESC”), după ce se uită la „Vezi exact ce se trimite” la prima comandă reală a lui Trif.

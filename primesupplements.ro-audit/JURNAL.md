@@ -3012,3 +3012,7 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - În Prime B2B: dropdown cu firme după 3 litere (237 de firme importate din Oblio, reîmprospătare automată la 2 ore), adrese de livrare multiple pe firmă (formular ca la Cargus), „Înapoi” între pași, lista verde „În coș” la produse.
   - Trimiterea în Shopify rămâne OPRITĂ.
   - Commit-uri: `ec9f707` (prime-expediere), `ed6cc6c` (prime-b2b). Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §13.
+- 30.11 (noaptea): B2B, plata (întrebarea lui Marius).
+  - „Ramburs” intră în Shopify cu plata „Cash on Delivery”, iar Total Admin pune pe AWB-ul Cargus ramburs = totalul comenzii, în contul colector.
+  - „OP la termen” are ramburs 0 pe AWB, iar factura nu e marcată încasată. În lista din Total Admin apare „OP la termen”.
+  - Ambele cazuri sunt verificate cu teste (Total Admin are 304 teste, toate trec). Commit în prime-expediere.

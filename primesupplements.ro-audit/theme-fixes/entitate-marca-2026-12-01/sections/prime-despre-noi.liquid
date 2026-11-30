@@ -1,0 +1,499 @@
+{%- comment -%}
+  Pagina „Despre noi” (2026-11-29, refacere completă cerută de Marius: design premium, SEO și GEO).
+  Un singur H1 (în antet). Textele sunt aici, pozele se aleg din setările secțiunii (Shopify Files).
+  FAQPage + Person (fondator) + Store (PrimeStore) ca JSON-LD, construite din textul vizibil.
+  Reguli: brandul se scrie „Prime Supplements”; fără numele fabricilor; doar mențiuni de sănătate autorizate în UE.
+  2026-12-01 (Marius: „să precizezi că suntem marcă înregistrată”): marca PRIME HARDCORE SPORTS NUTRITION, certificat OSIM nr. 212389 (clasa 5, protejată 13.12.2024–13.12.2034), în Pe scurt, cronologie, FAQ 3 și Date de identificare.
+{%- endcomment -%}
+{%- liquid
+  assign org_id = shop.url | append: '/#organization'
+  assign person_id = shop.url | append: '/#marius-chera'
+  assign page_url = shop.url | append: page.url
+-%}
+
+{%- capture faq_q1 -%}Cine a fondat Prime Supplements?{%- endcapture -%}
+{%- capture faq_a1 -%}Prime Supplements a fost fondat în 2022 de Marius Chera, antrenor de culturism din Sibiu, în culturism din 2009 și vicecampion la Mr. Olympia Amateur Spania 2016. Firma este PRIME SPORT SUPPLEMENTS SRL, cu sediul în Cisnădie, județul Sibiu.{%- endcapture -%}
+{%- capture faq_q2 -%}Unde sunt fabricate produsele Prime Supplements?{%- endcapture -%}
+{%- capture faq_a2 -%}Toate produsele sunt fabricate în Uniunea Europeană, în unități cu sistem de siguranță alimentară certificat ISO 22000 / FSSC 22000, care include HACCP, verificat prin audituri anuale. Fiecare produs este notificat la autoritățile competente din România înainte de a ajunge în magazin.{%- endcapture -%}
+{%- capture faq_q3 -%}Are Prime Supplements legătură cu băutura PRIME sau cu QNT Prime Whey?{%- endcapture -%}
+{%- capture faq_a3 -%}Nu. Prime Supplements este un brand românesc independent, fără legătură cu băutura PRIME Hydration sau cu marca QNT. Prime Whey este proteina din zer a mărcii Prime Supplements. Marca noastră, PRIME HARDCORE SPORTS NUTRITION, este înregistrată la OSIM (certificat nr. 212389).{%- endcapture -%}
+{%- capture faq_q4 -%}De unde pot cumpăra produsele Prime Supplements?{%- endcapture -%}
+{%- capture faq_a4 -%}Online, pe primesupplements.ro, cu livrare în toată România; în magazinul PrimeStore din Sibiu (Strada Rahovei nr. 45A); și la recepția a peste 200 de săli partenere din țară.{%- endcapture -%}
+{%- capture faq_q5 -%}Ce ingrediente cu marcă folosește Prime Supplements?{%- endcapture -%}
+{%- capture faq_a5 -%}Creapure® (Alzchem Trostberg GmbH, Germania) în Creatina Creapure®, Bergamonte® (licență HP Ingredients Corp.) în Citrus Bergamot, Cluster Dextrin™ (licență Glico Nutrition) în Cluster Bomb, KSM-66® (licență Ixoreal Biomed Inc.) în Ashwagandha KSM-66 și L-glutamină Kyowa® (Kyowa Hakko Bio Co., Ltd.) în Recovery Glutamin.{%- endcapture -%}
+{%- capture faq_q6 -%}Cum iau legătura cu echipa Prime Supplements?{%- endcapture -%}
+{%- capture faq_a6 -%}Prin e-mail la contact@primesupplements.ro, telefonic la +40 775 286 584 sau din pagina Contact a site-ului.{%- endcapture -%}
+
+<style>
+  #shopify-section-{{ section.id }} .psdn{--psdn-red:#ec1e24;--psdn-ink:#0b0b0b;--psdn-mute:#6b6b6b;--psdn-line:#e7e7e7;--psdn-soft:#f5f5f3;color:var(--psdn-ink);font-family:'Poppins',sans-serif;overflow-x:clip}
+  #shopify-section-{{ section.id }} .psdn *{box-sizing:border-box}
+  #shopify-section-{{ section.id }} .psdn-wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  #shopify-section-{{ section.id }} .psdn h1,#shopify-section-{{ section.id }} .psdn h2,#shopify-section-{{ section.id }} .psdn h3{font-family:'Bebas Neue',sans-serif !important;font-weight:400;letter-spacing:.01em;line-height:.95;margin:0;text-transform:uppercase}
+  #shopify-section-{{ section.id }} .psdn p{margin:0 0 1em;line-height:1.7;font-size:15px}
+  #shopify-section-{{ section.id }} .psdn a{color:inherit}
+  #shopify-section-{{ section.id }} .psdn-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px !important;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--psdn-red);margin:0 0 16px !important;line-height:1.4 !important}
+  #shopify-section-{{ section.id }} .psdn-eyebrow::before{content:"";width:28px;height:2px;background:var(--psdn-red);flex:none}
+  #shopify-section-{{ section.id }} .psdn-h2{font-size:clamp(40px,6vw,72px)}
+  #shopify-section-{{ section.id }} .psdn-sec{padding:72px 0}
+  #shopify-section-{{ section.id }} .psdn-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:2px solid var(--psdn-red);background:var(--psdn-red);color:#fff !important;transition:background .2s,color .2s,border-color .2s}
+  #shopify-section-{{ section.id }} .psdn-btn:hover{background:transparent;color:#fff !important}
+  #shopify-section-{{ section.id }} .psdn-btn--ghost{background:transparent;border-color:rgba(255,255,255,.55)}
+  #shopify-section-{{ section.id }} .psdn-btn--ghost:hover{border-color:#fff;background:#fff;color:var(--psdn-ink) !important}
+  #shopify-section-{{ section.id }} .psdn-link{font-weight:600;text-decoration:none;border-bottom:2px solid var(--psdn-red);padding-bottom:2px}
+
+  /* Antet */
+  #shopify-section-{{ section.id }} .psdn-hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;background:var(--psdn-ink);color:#fff;isolation:isolate}
+  #shopify-section-{{ section.id }} .psdn-hero__img{position:absolute;inset:0;z-index:-2}
+  #shopify-section-{{ section.id }} .psdn-hero__img img{width:100%;height:100%;object-fit:cover;object-position:72% 28%}
+  #shopify-section-{{ section.id }} .psdn-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.92) 100%)}
+  #shopify-section-{{ section.id }} .psdn-hero .psdn-wrap{width:100%;padding-top:120px;padding-bottom:56px}
+  #shopify-section-{{ section.id }} .psdn-hero .psdn-eyebrow{color:#fff}
+  #shopify-section-{{ section.id }} .psdn-hero h1{font-size:clamp(56px,11vw,132px);max-width:12ch;color:#fff}
+  #shopify-section-{{ section.id }} .psdn-hero__tag{font-family:'Bebas Neue',sans-serif;color:var(--psdn-red);font-size:clamp(26px,4.6vw,56px) !important;line-height:1 !important;letter-spacing:.04em;margin:.3em 0 0 !important;text-transform:uppercase}
+  #shopify-section-{{ section.id }} .psdn-hero__lead{max-width:600px;font-size:16px !important;color:rgba(255,255,255,.88);margin:22px 0 28px !important}
+  #shopify-section-{{ section.id }} .psdn-hero__ctas{display:flex;flex-wrap:wrap;gap:12px}
+
+  /* Cifre */
+  #shopify-section-{{ section.id }} .psdn-stats{background:var(--psdn-ink);color:#fff;border-top:1px solid rgba(255,255,255,.08)}
+  #shopify-section-{{ section.id }} .psdn-stats ul{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr)}
+  #shopify-section-{{ section.id }} .psdn-stats li{padding:30px 14px;border-right:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+  #shopify-section-{{ section.id }} .psdn-stats li:nth-child(2n){border-right:0}
+  #shopify-section-{{ section.id }} .psdn-stats b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(48px,7vw,76px);line-height:1;color:var(--psdn-red)}
+  #shopify-section-{{ section.id }} .psdn-stats span{display:block;margin-top:8px;font-size:13px;line-height:1.45;color:rgba(255,255,255,.75)}
+
+  /* Pe scurt */
+  #shopify-section-{{ section.id }} .psdn-brief{display:grid;gap:40px}
+  #shopify-section-{{ section.id }} .psdn-brief__text p{font-size:17px;line-height:1.75}
+  #shopify-section-{{ section.id }} .psdn-facts{margin:0;display:grid;grid-template-columns:1fr;border-top:2px solid var(--psdn-ink)}
+  #shopify-section-{{ section.id }} .psdn-facts div{padding:14px 0;border-bottom:1px solid var(--psdn-line)}
+  #shopify-section-{{ section.id }} .psdn-facts dt{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--psdn-mute);margin-bottom:4px}
+  #shopify-section-{{ section.id }} .psdn-facts dd{margin:0;font-size:15px;font-weight:500;line-height:1.5}
+
+  /* Poveste */
+  #shopify-section-{{ section.id }} .psdn-story{background:var(--psdn-soft)}
+  #shopify-section-{{ section.id }} .psdn-split{display:grid;gap:36px;align-items:center}
+  #shopify-section-{{ section.id }} .psdn-media{position:relative;margin:0 0 0 10px}
+  #shopify-section-{{ section.id }} .psdn-media img{display:block;width:100%;object-fit:cover;aspect-ratio:4/5}
+  #shopify-section-{{ section.id }} .psdn-media::before{content:"";position:absolute;left:-10px;top:-10px;width:72px;height:72px;border-left:4px solid var(--psdn-red);border-top:4px solid var(--psdn-red)}
+  #shopify-section-{{ section.id }} .psdn-media figcaption{position:absolute;left:0;bottom:0;background:var(--psdn-ink);color:#fff;font-size:12px;letter-spacing:.08em;padding:8px 14px}
+  #shopify-section-{{ section.id }} .psdn-story .psdn-h2{margin-bottom:24px}
+  #shopify-section-{{ section.id }} .psdn-quote{margin:28px 0 0 !important;padding:4px 0 4px 20px;border-left:4px solid var(--psdn-red);font-size:18px !important;font-weight:500;line-height:1.55 !important}
+
+  /* Fondator */
+  #shopify-section-{{ section.id }} .psdn-founder{background:var(--psdn-ink);color:#fff}
+  #shopify-section-{{ section.id }} .psdn-founder__grid{display:grid;gap:40px;align-items:center}
+  #shopify-section-{{ section.id }} .psdn-founder__img{margin:0;max-width:400px;width:calc(100% - 10px);justify-self:center;position:relative}
+  #shopify-section-{{ section.id }} .psdn-founder__img img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 10%;filter:grayscale(1) contrast(1.05)}
+  #shopify-section-{{ section.id }} .psdn-founder__img::after{content:"";position:absolute;right:-10px;bottom:-10px;width:72px;height:72px;border-right:4px solid var(--psdn-red);border-bottom:4px solid var(--psdn-red)}
+  #shopify-section-{{ section.id }} .psdn-founder h2{font-size:clamp(44px,6vw,76px);margin-bottom:8px;color:#fff}
+  #shopify-section-{{ section.id }} .psdn-founder__role{color:var(--psdn-red);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px !important;margin-bottom:24px !important}
+  #shopify-section-{{ section.id }} .psdn-founder ul{list-style:none;margin:0 0 28px;padding:0}
+  #shopify-section-{{ section.id }} .psdn-founder li{position:relative;padding:12px 0 12px 28px;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px;line-height:1.6;color:rgba(255,255,255,.88)}
+  #shopify-section-{{ section.id }} .psdn-founder li::before{content:"";position:absolute;left:0;top:23px;width:12px;height:2px;background:var(--psdn-red)}
+
+  /* Cronologie */
+  #shopify-section-{{ section.id }} .psdn-tl{list-style:none;margin:40px 0 0;padding:0}
+  #shopify-section-{{ section.id }} .psdn-tl li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--psdn-line)}
+  #shopify-section-{{ section.id }} .psdn-tl li:last-child{border-bottom:1px solid var(--psdn-line)}
+  #shopify-section-{{ section.id }} .psdn-tl b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:32px;line-height:1;color:var(--psdn-red)}
+  #shopify-section-{{ section.id }} .psdn-tl strong{display:block;font-size:16px;margin-bottom:4px}
+  #shopify-section-{{ section.id }} .psdn-tl p{margin:0;color:#3a3a3a;font-size:14px}
+
+  /* Calitate */
+  #shopify-section-{{ section.id }} .psdn-quality{background:var(--psdn-soft)}
+  #shopify-section-{{ section.id }} .psdn-cards{display:grid;gap:16px;margin-top:36px}
+  #shopify-section-{{ section.id }} .psdn-card{background:#fff;border:1px solid var(--psdn-line);padding:26px 24px;transition:transform .25s,box-shadow .25s}
+  #shopify-section-{{ section.id }} .psdn-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.08)}
+  #shopify-section-{{ section.id }} .psdn-card__n{font-family:'Bebas Neue',sans-serif;font-size:20px;color:var(--psdn-red);letter-spacing:.1em}
+  #shopify-section-{{ section.id }} .psdn-card h3{font-size:30px;margin:10px 0 12px}
+  #shopify-section-{{ section.id }} .psdn-card p{margin:0;font-size:14px;color:#3a3a3a}
+  #shopify-section-{{ section.id }} .psdn-wide{margin:40px 0 0}
+  #shopify-section-{{ section.id }} .psdn-wide img{display:block;width:100%;aspect-ratio:16/7;object-fit:cover}
+
+  /* Ingrediente cu marcă */
+  #shopify-section-{{ section.id }} .psdn-brands{display:grid;gap:16px;margin-top:36px}
+  #shopify-section-{{ section.id }} .psdn-brand{border-top:4px solid var(--psdn-ink);background:var(--psdn-soft);padding:26px 24px}
+  #shopify-section-{{ section.id }} .psdn-brand h3{font-size:36px}
+  #shopify-section-{{ section.id }} .psdn-brand__tag{display:block;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--psdn-red);margin:8px 0 14px}
+  #shopify-section-{{ section.id }} .psdn-brand p{font-size:14px;color:#2e2e2e;margin:0}
+  #shopify-section-{{ section.id }} .psdn-brand a{font-weight:600}
+
+  /* Unde ne găsești */
+  #shopify-section-{{ section.id }} .psdn-find{background:var(--psdn-ink);color:#fff}
+  #shopify-section-{{ section.id }} .psdn-find h2,#shopify-section-{{ section.id }} .psdn-find h3{color:#fff}
+  #shopify-section-{{ section.id }} .psdn-mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:36px}
+  #shopify-section-{{ section.id }} .psdn-mosaic figure{margin:0;position:relative;overflow:hidden}
+  #shopify-section-{{ section.id }} .psdn-mosaic img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .6s}
+  #shopify-section-{{ section.id }} .psdn-mosaic figure:hover img{transform:scale(1.04)}
+  #shopify-section-{{ section.id }} .psdn-mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82));font-size:12px;letter-spacing:.06em}
+  #shopify-section-{{ section.id }} .psdn-places{display:grid;gap:1px;background:rgba(255,255,255,.12);margin-top:36px;border:1px solid rgba(255,255,255,.12)}
+  #shopify-section-{{ section.id }} .psdn-place{background:var(--psdn-ink);padding:24px 22px}
+  #shopify-section-{{ section.id }} .psdn-place h3{font-size:30px;margin-bottom:10px}
+  #shopify-section-{{ section.id }} .psdn-place p{margin:0;font-size:14px;color:rgba(255,255,255,.8)}
+  #shopify-section-{{ section.id }} .psdn-place a{color:#fff;text-decoration-color:var(--psdn-red);text-underline-offset:3px}
+
+  /* Întrebări frecvente */
+  #shopify-section-{{ section.id }} .psdn-faq{max-width:880px;margin:36px auto 0}
+  #shopify-section-{{ section.id }} .psdn-faq details{border-top:1px solid var(--psdn-line)}
+  #shopify-section-{{ section.id }} .psdn-faq details:last-child{border-bottom:1px solid var(--psdn-line)}
+  #shopify-section-{{ section.id }} .psdn-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-weight:600;font-size:16px;line-height:1.45}
+  #shopify-section-{{ section.id }} .psdn-faq summary::-webkit-details-marker{display:none}
+  #shopify-section-{{ section.id }} .psdn-faq summary::after{content:"+";flex:none;width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--psdn-line);font-size:20px;font-weight:400;color:var(--psdn-red);transition:transform .2s}
+  #shopify-section-{{ section.id }} .psdn-faq details[open] summary::after{transform:rotate(45deg)}
+  #shopify-section-{{ section.id }} .psdn-faq details p{padding:0 44px 20px 0;color:#333}
+  #shopify-section-{{ section.id }} .psdn-center{text-align:center}
+
+  /* Date firmă */
+  #shopify-section-{{ section.id }} .psdn-legal{background:var(--psdn-soft);padding:48px 0}
+  #shopify-section-{{ section.id }} .psdn-legal__box{display:grid;gap:20px;border-left:4px solid var(--psdn-red);background:#fff;padding:28px 24px}
+  #shopify-section-{{ section.id }} .psdn-legal h2{font-size:36px}
+  #shopify-section-{{ section.id }} .psdn-legal p{margin:0;font-size:14px}
+
+  @media (min-width:700px){
+    #shopify-section-{{ section.id }} .psdn-wrap{padding:0 40px}
+    #shopify-section-{{ section.id }} .psdn-stats ul{grid-template-columns:repeat(4,1fr)}
+    #shopify-section-{{ section.id }} .psdn-stats li{border-bottom:0;padding:40px 26px}
+    #shopify-section-{{ section.id }} .psdn-stats li:nth-child(2n){border-right:1px solid rgba(255,255,255,.08)}
+    #shopify-section-{{ section.id }} .psdn-stats li:last-child{border-right:0}
+    #shopify-section-{{ section.id }} .psdn-facts{grid-template-columns:1fr 1fr;column-gap:32px}
+    #shopify-section-{{ section.id }} .psdn-cards,#shopify-section-{{ section.id }} .psdn-brands{grid-template-columns:1fr 1fr}
+    #shopify-section-{{ section.id }} .psdn-mosaic{grid-template-columns:repeat(4,1fr)}
+    #shopify-section-{{ section.id }} .psdn-places{grid-template-columns:1fr 1fr}
+    #shopify-section-{{ section.id }} .psdn-brand:last-child:nth-child(odd){grid-column:1 / -1}
+    #shopify-section-{{ section.id }} .psdn-tl li{grid-template-columns:190px 1fr;gap:28px}
+    #shopify-section-{{ section.id }} .psdn-tl b{font-size:44px}
+  }
+  @media (min-width:1000px){
+    #shopify-section-{{ section.id }} .psdn-sec{padding:112px 0}
+    #shopify-section-{{ section.id }} .psdn-hero{align-items:center}
+    #shopify-section-{{ section.id }} .psdn-hero .psdn-wrap{padding-bottom:88px}
+    #shopify-section-{{ section.id }} .psdn-hero::after{background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.05) 75%),linear-gradient(180deg,transparent 60%,rgba(0,0,0,.6) 100%)}
+    #shopify-section-{{ section.id }} .psdn-brief{grid-template-columns:1.1fr 1fr;gap:72px;align-items:start}
+    #shopify-section-{{ section.id }} .psdn-split{grid-template-columns:1fr 1fr;gap:80px}
+    #shopify-section-{{ section.id }} .psdn-founder__grid{grid-template-columns:400px 1fr;gap:88px}
+    #shopify-section-{{ section.id }} .psdn-founder__img{justify-self:start}
+    #shopify-section-{{ section.id }} .psdn-cards{grid-template-columns:repeat(4,1fr)}
+    #shopify-section-{{ section.id }} .psdn-places{grid-template-columns:repeat(3,1fr)}
+    #shopify-section-{{ section.id }} .psdn-place--wide{grid-column:span 3}
+    #shopify-section-{{ section.id }} .psdn-legal__box{grid-template-columns:280px 1fr;align-items:center;padding:36px 40px}
+  }
+  /* 29.11 telefon: mai mult loc pentru text (margini laterale 16 px, cronologie cu anul deasupra, carduri mai aerisite în interior) */
+  @media (max-width:699px){
+    #shopify-section-{{ section.id }} .psdn-wrap{padding:0 16px}
+    #shopify-section-{{ section.id }} .psdn-sec{padding:56px 0}
+    #shopify-section-{{ section.id }} .psdn-hero .psdn-wrap{padding-top:96px;padding-bottom:44px}
+    #shopify-section-{{ section.id }} .psdn-hero__ctas .psdn-btn{flex:1 1 100%}
+    #shopify-section-{{ section.id }} .psdn-brief__text p{font-size:16px}
+    #shopify-section-{{ section.id }} .psdn-tl li{grid-template-columns:1fr;gap:6px;padding:18px 0}
+    #shopify-section-{{ section.id }} .psdn-tl b{font-size:30px}
+    #shopify-section-{{ section.id }} .psdn-card,#shopify-section-{{ section.id }} .psdn-brand{padding:22px 18px}
+    #shopify-section-{{ section.id }} .psdn-place{padding:22px 18px}
+    #shopify-section-{{ section.id }} .psdn-legal__box{padding:24px 18px}
+    #shopify-section-{{ section.id }} .psdn-faq details p{padding-right:0}
+    #shopify-section-{{ section.id }} .psdn-quote{font-size:17px !important}
+  }
+  @media (prefers-reduced-motion:reduce){
+    #shopify-section-{{ section.id }} .psdn *{transition:none !important}
+  }
+</style>
+
+<div class="psdn">
+  {%- comment -%} 1. Antet cu H1 {%- endcomment -%}
+  <section class="psdn-hero" aria-labelledby="psdn-h1">
+    {%- if section.settings.hero_image != blank -%}
+      <div class="psdn-hero__img">
+        {{- section.settings.hero_image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 1920, 2400', alt: section.settings.hero_image.alt -}}
+      </div>
+    {%- endif -%}
+    <div class="psdn-wrap">
+      <p class="psdn-eyebrow">Cisnădie, Sibiu · din 2022</p>
+      <h1 id="psdn-h1">Despre Prime Supplements</h1>
+      <p class="psdn-hero__tag">Hardcore Sports Nutrition</p>
+      <p class="psdn-hero__lead">Suntem un brand românesc de nutriție sportivă, fondat în 2022 de antrenorul de culturism Marius Chera. Creăm suplimente pentru oamenii care se antrenează serios, le fabricăm în Uniunea Europeană, în unități certificate ISO 22000 / FSSC 22000, și le livrăm în toată România.</p>
+      <div class="psdn-hero__ctas">
+        <a class="psdn-btn" href="/collections/all">Descoperă produsele</a>
+        <a class="psdn-btn psdn-btn--ghost" href="#povestea">Povestea noastră</a>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 2. Cifre {%- endcomment -%}
+  <section class="psdn-stats" aria-label="Prime Supplements în cifre">
+    <ul class="psdn-wrap">
+      <li><b>2022</b><span>anul în care a fost fondat Prime Supplements, la Cisnădie (Sibiu)</span></li>
+      <li><b>200+</b><span>săli partenere din România, cu produsele noastre la recepție</span></li>
+      <li><b>10</b><span>carduri IFBB Pro obținute de sportivii pregătiți de fondatorul nostru</span></li>
+      <li><b>5</b><span>ingrediente cu marcă: Creapure®, Bergamonte®, Cluster Dextrin™, KSM-66®, Kyowa®</span></li>
+    </ul>
+  </section>
+
+  {%- comment -%} 3. Pe scurt (răspuns citabil) {%- endcomment -%}
+  <section class="psdn-sec" id="pe-scurt" aria-labelledby="psdn-pe-scurt">
+    <div class="psdn-wrap psdn-brief">
+      <div class="psdn-brief__text">
+        <p class="psdn-eyebrow">Pe scurt</p>
+        <h2 class="psdn-h2" id="psdn-pe-scurt" style="margin-bottom:24px">Cine suntem</h2>
+        <p><strong>Prime Supplements</strong> (PRIME SPORT SUPPLEMENTS SRL) este un brand românesc de suplimente nutritive pentru sport, cu sediul în Cisnădie, județul Sibiu. A fost fondat în 2022 de Marius Chera, antrenor de culturism și vicecampion la Mr. Olympia Amateur Spania 2016. Marca <strong>PRIME HARDCORE SPORTS NUTRITION</strong> este marcă înregistrată la OSIM (certificat nr. 212389).</p>
+        <p>Gama cuprinde proteine din zer (<a href="/products/prime-whey-2000g">Prime Whey</a>, Pure Isolate), <a href="/products/creatina-creapure">creatină Creapure®</a>, aminoacizi, pre-workout și intra-workout, cremă de orez, vitamine și minerale. Produsele se găsesc pe primesupplements.ro, în magazinul PrimeStore din Sibiu și la recepția a peste 200 de săli partenere din România.</p>
+      </div>
+      <dl class="psdn-facts">
+        <div><dt>Fondat</dt><dd>2022, Cisnădie, jud. Sibiu</dd></div>
+        <div><dt>Marcă înregistrată</dt><dd>PRIME HARDCORE SPORTS NUTRITION, OSIM nr. 212389</dd></div>
+        <div><dt>Fondator</dt><dd><a href="/pages/autor-marius-chera">Marius Chera</a>, antrenor de culturism</dd></div>
+        <div><dt>Fabricație</dt><dd>Uniunea Europeană, unități ISO 22000 / FSSC 22000</dd></div>
+        <div><dt>Ingrediente cu marcă</dt><dd>Creapure®, Bergamonte®, Cluster Dextrin™, KSM-66®, Kyowa®</dd></div>
+        <div><dt>Unde găsești produsele</dt><dd>Online, PrimeStore Sibiu, peste 200 de săli partenere</dd></div>
+        <div><dt>Distribuitor oficial în România</dt><dd><a href="/collections/haine-mnx">MNX Sportswear</a> și <a href="/collections/bauturi">Frutilu</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  {%- comment -%} 4. Povestea {%- endcomment -%}
+  <section class="psdn-sec psdn-story" id="povestea" aria-labelledby="psdn-povestea">
+    <div class="psdn-wrap psdn-split">
+      {%- if section.settings.story_image != blank -%}
+        <figure class="psdn-media">
+          {{- section.settings.story_image | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 1000px) 50vw, 100vw', widths: '600, 900, 1200, 1400', alt: section.settings.story_image.alt -}}
+          {%- if section.settings.story_caption != blank -%}<figcaption>{{ section.settings.story_caption }}</figcaption>{%- endif -%}
+        </figure>
+      {%- endif -%}
+      <div>
+        <p class="psdn-eyebrow">Povestea noastră</p>
+        <h2 class="psdn-h2" id="psdn-povestea">Născut în sala de forță</h2>
+        <p>Prime Supplements a pornit de la o întrebare pe care Marius Chera și-o punea ca antrenor: ce suplimente le-aș da, fără compromis, sportivilor pe care îi pregătesc pentru scenă? În culturism din 2009, întâi ca sportiv și apoi ca antrenor, a transformat răspunsul în rețete.</p>
+        <p>În 2022 a fondat Prime Supplements la Cisnădie, lângă Sibiu. De atunci, fiecare formulă trece prin aceeași filtrare: ingrediente cu rol clar, doze pe care le citești pe etichetă, cât mai puțini excipienți și un gust pe care îl iei cu plăcere zi de zi, înainte, în timpul și după antrenament.</p>
+        <p class="psdn-quote">Hardcore Sports Nutrition nu e doar un slogan. E disciplina pe care sportivii o pun în fiecare antrenament și pe care noi o punem în fiecare produs.</p>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 5. Fondatorul {%- endcomment -%}
+  <section class="psdn-sec psdn-founder" aria-labelledby="psdn-fondator">
+    <div class="psdn-wrap psdn-founder__grid">
+      {%- if section.settings.founder_image != blank -%}
+        <figure class="psdn-founder__img">
+          {{- section.settings.founder_image | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 1000px) 400px, 90vw', widths: '400, 640, 900', alt: 'Marius Chera, fondatorul Prime Supplements' -}}
+        </figure>
+      {%- endif -%}
+      <div>
+        <p class="psdn-eyebrow">Fondatorul</p>
+        <h2 id="psdn-fondator">Marius Chera</h2>
+        <p class="psdn-founder__role">Antrenor de culturism · fondator Prime Supplements</p>
+        <ul>
+          <li>În culturism din 2009. Ca sportiv: campion absolut Tiger Classic România (2014), locul 2 la Arnold Amateur Europe (2015, juniori) și vicecampion la Mr. Olympia Amateur Spania (2016, până la 90 kg).</li>
+          <li>Ca antrenor: sportivii pregătiți de el au obținut 10 carduri IFBB Pro, precum și titluri europene și mondiale.</li>
+          <li>Lector la cursurile de instructori ale Federației Române de Culturism și Fitness (FRCF).</li>
+          <li>Experiența lui din pregătirea sportivilor stă la baza formulelor Prime Supplements.</li>
+        </ul>
+        <a class="psdn-btn psdn-btn--ghost" href="/pages/autor-marius-chera">Profilul lui Marius Chera</a>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 6. Cronologie {%- endcomment -%}
+  <section class="psdn-sec" aria-labelledby="psdn-drum">
+    <div class="psdn-wrap">
+      <p class="psdn-eyebrow">Cronologie</p>
+      <h2 class="psdn-h2" id="psdn-drum">Drumul nostru</h2>
+      <ol class="psdn-tl">
+        <li><b>2009</b><div><strong>Primul antrenament de culturism</strong><p>Marius Chera începe culturismul, după câțiva ani de baschet.</p></div></li>
+        <li><b>2014–2016</b><div><strong>Rezultate pe scenă</strong><p>Campion absolut Tiger Classic România (2014), locul 2 la Arnold Amateur Europe (2015) și la Mr. Olympia Amateur Spania (2016).</p></div></li>
+        <li><b>Apoi</b><div><strong>Antrenor de campioni</strong><p>Se dedică pregătirii sportivilor, care obțin carduri IFBB Pro și titluri europene și mondiale.</p></div></li>
+        <li><b>2022</b><div><strong>Se naște Prime Supplements</strong><p>Firma PRIME SPORT SUPPLEMENTS SRL este înființată la Cisnădie, județul Sibiu.</p></div></li>
+        <li><b>2023</b><div><strong>Cluster Dextrin™</strong><p>Din octombrie, folosim Cluster Dextrin™ sub licență de la Glico Nutrition Co., Ltd. (Japonia), în <a href="/products/cluster-bomb-1000g">Cluster Bomb</a>.</p></div></li>
+        <li><b>2024</b><div><strong>Bergamonte® și KSM-66®</strong><p>Din ianuarie, folosim Bergamonte® sub licență de la HP Ingredients Corp. (SUA), în <a href="/products/citrus-bergamot">Citrus Bergamot</a>. Tot în 2024 semnăm acordul de licență pentru marca KSM-66 Ashwagandha® cu Ixoreal Biomed Inc., pentru <a href="/products/ashwagandha-ksm-66">Ashwagandha KSM-66</a>.</p></div></li>
+        <li><b>2026</b><div><strong>Marcă înregistrată la OSIM</strong><p>Marca PRIME HARDCORE SPORTS NUTRITION, depusă în decembrie 2024, primește certificatul de înregistrare OSIM nr. 212389 pentru suplimente alimentare și preparate dietetice (clasa 5), protejată până în 2034.</p></div></li>
+        <li><b>Azi</b><div><strong>Prezenți în toată țara</strong><p>Peste 200 de săli partenere, magazinul PrimeStore din Sibiu, parteneriate cu cluburi sportive și distribuția oficială MNX Sportswear și Frutilu în România.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  {%- comment -%} 7. Calitate {%- endcomment -%}
+  <section class="psdn-sec psdn-quality" aria-labelledby="psdn-calitate">
+    <div class="psdn-wrap">
+      <p class="psdn-eyebrow">Standardul Prime Supplements</p>
+      <h2 class="psdn-h2" id="psdn-calitate">Calitate pe care o poți verifica</h2>
+      <div class="psdn-cards">
+        <article class="psdn-card"><span class="psdn-card__n">01</span><h3>Fabricat în UE</h3><p>Toate produsele Prime Supplements sunt fabricate în Uniunea Europeană, în unități cu sistem de siguranță alimentară certificat ISO 22000 / FSSC 22000, care include HACCP.</p></article>
+        <article class="psdn-card"><span class="psdn-card__n">02</span><h3>Auditat anual</h3><p>Certificările sunt emise de un organism acreditat RENAR, membru al rețelei internaționale IQNET, și se verifică prin audituri anuale.</p></article>
+        <article class="psdn-card"><span class="psdn-card__n">03</span><h3>Notificat în România</h3><p>Fiecare produs este notificat la autoritățile competente din România înainte de a ajunge în magazin.</p></article>
+        <article class="psdn-card"><span class="psdn-card__n">04</span><h3>Etichete corecte</h3><p>Folosim doar mențiunile de sănătate autorizate în Uniunea Europeană și recomandăm doza de pe etichetă, fără promisiuni de slăbire sau vindecare.</p></article>
+      </div>
+      {%- if section.settings.quality_image != blank -%}
+        <figure class="psdn-wide">
+          {{- section.settings.quality_image | image_url: width: 2000 | image_tag: loading: 'lazy', sizes: '(min-width: 1240px) 1160px, 100vw', widths: '750, 1100, 1500, 2000', alt: section.settings.quality_image.alt -}}
+        </figure>
+      {%- endif -%}
+    </div>
+  </section>
+
+  {%- comment -%} 8. Ingrediente cu marcă (textul publicat pe 29.11, păstrat) {%- endcomment -%}
+  <section class="psdn-sec" id="ingrediente-cu-marca" aria-labelledby="psdn-marci">
+    <div class="psdn-wrap">
+      <p class="psdn-eyebrow">De la proprietarii mărcilor</p>
+      <h2 class="psdn-h2" id="psdn-marci">Ingrediente cu marcă</h2>
+      <p style="max-width:720px;margin-top:20px">Câteva produse Prime Supplements folosesc ingrediente cu marcă, de la producătorii care dețin aceste mărci:</p>
+      <div class="psdn-brands">
+        <article class="psdn-brand">
+          <h3>Creapure®</h3><span class="psdn-brand__tag">Germania · Nutrition Partner</span>
+          <p>Creatina monohidrată din <a href="/products/creatina-creapure">Creatina Creapure®</a> este produsă în Germania de Alzchem Trostberg GmbH. Suntem partener Creapure® (Nutrition Partner) și respectăm acordul de licență al mărcii. Creapure® este marcă înregistrată a Alzchem Trostberg GmbH. Mai multe pe <a href="https://www.creapure.com" target="_blank" rel="noopener">creapure.com</a>.</p>
+        </article>
+        <article class="psdn-brand">
+          <h3>Bergamonte®</h3><span class="psdn-brand__tag">SUA · licență din ianuarie 2024</span>
+          <p>Extractul de bergamotă din <a href="/products/citrus-bergamot">Citrus Bergamot</a> este folosit sub licență de marcă de la HP Ingredients Corp. (SUA), din ianuarie 2024. Bergamonte® este marcă înregistrată a HP Ingredients Corp.</p>
+        </article>
+        <article class="psdn-brand">
+          <h3>Cluster Dextrin™</h3><span class="psdn-brand__tag">Japonia · licență din octombrie 2023</span>
+          <p>Dextrina ciclică din <a href="/products/cluster-bomb-1000g">Cluster Bomb</a> este folosită sub licență de la Glico Nutrition Co., Ltd. (Japonia), din octombrie 2023. Cluster Dextrin™ este marcă a Ezaki Glico Co., Ltd.</p>
+        </article>
+        <article class="psdn-brand">
+          <h3>KSM-66®</h3><span class="psdn-brand__tag">licență din 2024</span>
+          <p>Extractul din rădăcină de ashwagandha din <a href="/products/ashwagandha-ksm-66">Ashwagandha KSM-66</a> este folosit sub licență de marcă de la Ixoreal Biomed Inc., din 2024. KSM-66 Ashwagandha® este marcă înregistrată a Ixoreal Biomed Inc.</p>
+        </article>
+        <article class="psdn-brand">
+          <h3>Kyowa®</h3><span class="psdn-brand__tag">Japonia</span>
+          <p>L-glutamina din <a href="/products/recovery-glutamin">Recovery Glutamin</a> este produsă de Kyowa Hakko Bio Co., Ltd. (Japonia). Kyowa® este marcă a Kyowa Hakko Bio Co., Ltd.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 9. Unde ne găsești + sportivi {%- endcomment -%}
+  <section class="psdn-sec psdn-find" aria-labelledby="psdn-unde">
+    <div class="psdn-wrap">
+      <p class="psdn-eyebrow">Comunitatea Prime Supplements</p>
+      <h2 class="psdn-h2" id="psdn-unde">Unde ne găsești</h2>
+      <div class="psdn-mosaic">
+        {%- for i in (1..4) -%}
+          {%- liquid
+            assign img_key = 'gallery_' | append: i
+            assign cap_key = 'gallery_' | append: i | append: '_caption'
+            assign img = section.settings[img_key]
+            assign cap = section.settings[cap_key]
+          -%}
+          {%- if img != blank -%}
+            <figure>
+              {{- img | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 700px) 25vw, 50vw', widths: '360, 600, 900', alt: img.alt -}}
+              {%- if cap != blank -%}<figcaption>{{ cap }}</figcaption>{%- endif -%}
+            </figure>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      <div class="psdn-places">
+        <div class="psdn-place"><h3>Online</h3><p>Pe <a href="/collections/all">primesupplements.ro</a>, cu livrare în toată România prin curier.</p></div>
+        <div class="psdn-place"><h3>PrimeStore Sibiu</h3><p>Magazinul nostru fizic: Strada Rahovei nr. 45A, Sibiu (Piața Rahovei).</p></div>
+        <div class="psdn-place"><h3>200+ săli partenere</h3><p>Produsele Prime Supplements se găsesc la recepția a peste 200 de săli de fitness din România.</p></div>
+        <div class="psdn-place psdn-place--wide"><h3>În sportul de performanță</h3><p>Partener oficial pentru suplimente al echipelor de baschet CSU Sibiu și Dinamo București și al Clubului Rapid București, căruia îi furnizăm suplimentele pentru toate secțiile. Sponsor Platinum la Valahia Warriors, concurs NPC Regional de culturism și fitness. Distribuitor oficial în România pentru hainele de sală <a href="/collections/haine-mnx">MNX Sportswear</a> și băuturile instant <a href="/collections/bauturi">Frutilu</a>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 10. Întrebări frecvente (sursa pentru FAQPage) {%- endcomment -%}
+  <section class="psdn-sec" id="intrebari-frecvente" aria-labelledby="psdn-faq">
+    <div class="psdn-wrap">
+      <div class="psdn-center">
+        <p class="psdn-eyebrow">Întrebări frecvente</p>
+        <h2 class="psdn-h2" id="psdn-faq">Ce ne întreabă oamenii</h2>
+      </div>
+      <div class="psdn-faq">
+        <details open><summary>{{ faq_q1 }}</summary><p>{{ faq_a1 }} <a class="psdn-link" href="/pages/autor-marius-chera">Despre Marius Chera</a></p></details>
+        <details><summary>{{ faq_q2 }}</summary><p>{{ faq_a2 }}</p></details>
+        <details><summary>{{ faq_q3 }}</summary><p>{{ faq_a3 }}</p></details>
+        <details><summary>{{ faq_q4 }}</summary><p>{{ faq_a4 }}</p></details>
+        <details><summary>{{ faq_q5 }}</summary><p>{{ faq_a5 }}</p></details>
+        <details><summary>{{ faq_q6 }}</summary><p>{{ faq_a6 | replace: 'contact@primesupplements.ro', '<a href="mailto:contact@primesupplements.ro">contact@primesupplements.ro</a>' | replace: '+40 775 286 584', '<a href="tel:+40775286584">+40 775 286 584</a>' | replace: 'pagina Contact', '<a href="/pages/contact">pagina Contact</a>' }}</p></details>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 11. Date de identificare {%- endcomment -%}
+  <section class="psdn-legal" aria-labelledby="psdn-date">
+    <div class="psdn-wrap">
+      <div class="psdn-legal__box">
+        <h2 id="psdn-date">Date de identificare</h2>
+        <div>
+          <p><strong>PRIME SPORT SUPPLEMENTS SRL</strong>, CUI 46260823, Nr. Reg. Com. J32/1155/2022, înființată în 2022, cu sediul social în Str. Ioan Virgil Ispas, Nr. 17A, Cisnădie 555300, jud. Sibiu, România. Titulara mărcii înregistrate PRIME HARDCORE SPORTS NUTRITION (OSIM, certificat nr. 212389, clasa 5).</p>
+          <p style="margin-top:8px">Telefon <a href="tel:+40775286584">+40 775 286 584</a> · e-mail <a href="mailto:contact@primesupplements.ro">contact@primesupplements.ro</a> · toate datele de contact sunt pe <a href="/pages/contact">pagina Contact</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": {{ page_url | append: '#intrebari-frecvente' | json }},
+      "isPartOf": { "@id": {{ page_url | append: '#webpage' | json }} },
+      "mainEntity": [
+        {"@type":"Question","name":{{ faq_q1 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a1 | json }}}},
+        {"@type":"Question","name":{{ faq_q2 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a2 | json }}}},
+        {"@type":"Question","name":{{ faq_q3 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a3 | json }}}},
+        {"@type":"Question","name":{{ faq_q4 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a4 | json }}}},
+        {"@type":"Question","name":{{ faq_q5 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a5 | json }}}},
+        {"@type":"Question","name":{{ faq_q6 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a6 | json }}}}
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": {{ person_id | json }},
+      "name": "Marius Chera",
+      "jobTitle": "Antrenor de culturism, fondator Prime Supplements",
+      "url": {{ shop.url | append: '/pages/autor-marius-chera' | json }},
+      {%- if section.settings.founder_image != blank %}
+      "image": {{ section.settings.founder_image | image_url: width: 900 | prepend: 'https:' | json }},
+      {%- endif %}
+      "worksFor": { "@id": {{ org_id | json }} },
+      "homeLocation": { "@type": "Place", "name": "Sibiu, România" },
+      "knowsAbout": ["culturism", "antrenament de forță", "nutriție sportivă", "suplimente alimentare pentru sport"],
+      "award": [
+        "Campion absolut, Tiger Classic România 2014",
+        "Locul 2, Arnold Amateur Europe 2015 (culturism juniori)",
+        "Locul 2, Mr. Olympia Amateur Spania 2016 (culturism până la 90 kg)"
+      ],
+      "sameAs": ["https://www.facebook.com/cheramariusilie/"]
+    },
+    {
+      "@type": "Store",
+      "@id": {{ shop.url | append: '/#primestore-sibiu' | json }},
+      "name": "PrimeStore – Prime Supplements Sibiu",
+      "url": {{ page_url | json }},
+      "telephone": "+40775286584",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Strada Rahovei nr. 45A",
+        "addressLocality": "Sibiu",
+        "addressRegion": "Sibiu",
+        "addressCountry": "RO"
+      },
+      "parentOrganization": { "@id": {{ org_id | json }} }
+    }
+  ]
+}
+</script>
+
+{% schema %}
+{
+  "name": "Prime – Despre noi",
+  "class": "shopify-section--prime-despre-noi",
+  "settings": [
+    { "type": "image_picker", "id": "hero_image", "label": "Poză antet" },
+    { "type": "image_picker", "id": "story_image", "label": "Poză poveste" },
+    { "type": "text", "id": "story_caption", "label": "Text pe poza poveștii" },
+    { "type": "image_picker", "id": "founder_image", "label": "Poză fondator" },
+    { "type": "image_picker", "id": "quality_image", "label": "Poză calitate (lată)" },
+    { "type": "image_picker", "id": "gallery_1", "label": "Galerie 1" },
+    { "type": "text", "id": "gallery_1_caption", "label": "Galerie 1 – text" },
+    { "type": "image_picker", "id": "gallery_2", "label": "Galerie 2" },
+    { "type": "text", "id": "gallery_2_caption", "label": "Galerie 2 – text" },
+    { "type": "image_picker", "id": "gallery_3", "label": "Galerie 3" },
+    { "type": "text", "id": "gallery_3_caption", "label": "Galerie 3 – text" },
+    { "type": "image_picker", "id": "gallery_4", "label": "Galerie 4" },
+    { "type": "text", "id": "gallery_4_caption", "label": "Galerie 4 – text" }
+  ],
+  "presets": [{ "name": "Prime – Despre noi" }]
+}
+{% endschema %}

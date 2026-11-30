@@ -139,3 +139,34 @@ Faza 1 (produse din Oblio + potrivirea cu Shopify) pe varianta aleasă. Comenzil
 - Prima sincronizare reală: **878 de produse** în gestiunea online, 797 de variante Shopify, **438 potrivite** după SKU/cod de bare. Din cele 440 nepotrivite, doar ~65 au stoc (cutii de Energy Pump Shot, Prime Whey Go la cutie, tricouri Washed Prime, shakere Frutilu, BW, MNX…). Un cod apare de două ori în Oblio (4001555924021), iar stocul lui s-a adunat.
 - Teste: Prime B2B 12, Total Admin 293 (+3 noi), toate trec. Pe adresa live nu s-a introdus niciun PIN. Ecranele au fost verificate local, pe telefon, cu o copie a datelor; contul de test de pe live a fost șters.
 - **Primul cont (proprietar)** îl creezi tu, cu cheia de pornire din `prime-b2b/CHEI.local.txt`. Apoi faci contul lui Trif din Conturi.
+
+## 10. Faza 2 – prețuri B2B din PDF (30.11, noaptea, LIVE)
+
+- **Un singur loc pentru toate listele** (cerut de Marius): tab-ul **Prețuri**, vizibil doar proprietarului.
+  - Un PDF fără CUI de client e **lista generală** (B2B standard).
+  - **CUI-ul unei firme scris în PDF** face lista să fie **preferențială pentru acea firmă**; numele firmei vine de la ANAF.
+  - CUI-ul Prime (46260823), care apare în antetul documentelor noastre, se ignoră.
+  - Se încarcă un PDF sau mai multe deodată.
+- **Citirea PDF-ului** se face în browser, cu pdf.js; un PDF scanat se citește cu OCR (Tesseract, română + engleză). Extractorul recunoaște singur:
+  - coloanele, după antet;
+  - literele cu diacritice rupte în bucăți separate;
+  - denumirile pe mai multe rânduri;
+  - paginile de prezentare, pe care le ignoră.
+- **Testat pe PDF-ul trimis de Marius ca „ultimele prețuri B2B standard”** (`PORTOFOLIU-B2B-2026-10-26.pdf`, identic cu cel din repo):
+  - au fost recunoscute **55 de produse**, doar din paginile 12–14;
+  - coloana „PREȚ B2B FĂRĂ TVA” a fost aleasă singură;
+  - **45 de rânduri sunt potrivite sigur, 9 sunt de verificat și 1 e negăsit** („Batoane proteice – cutie 12 x 55 g”, de ales manual).
+  - Un rând de listă se aplică la toate aromele produsului: Prime Whey 1 kg are 7 arome, toate la 142 lei fără TVA / 171,82 lei cu TVA; Cremă de orez are 6 produse separate în Shopify, toate la 50 / 55,50 lei (TVA 11 %).
+- **Ecranul de verificare:**
+  - rândurile sunt marcate verde / galben / roșu;
+  - le poți corecta cu „Alege”, „Adaugă produs” sau „Fără produs”;
+  - lista se salvează ca **ciornă**;
+  - **„Activează”** cere confirmare; abia după activare se aplică prețurile.
+  - Istoricul listelor rămâne: ciornă / activă / arhivată.
+- **Prețul valabil:**
+  - întâi lista firmei, apoi cea mai nouă listă generală activă;
+  - o listă cu dată de valabilitate viitoare se aplică abia de la acea dată.
+- **Agentul** vede la fiecare produs prețul B2B fără TVA și cu TVA, eticheta „preferențial” sau „fără preț B2B”, plus filtrul „Fără preț B2B”.
+- **Setări:** reducerea maximă față de prețul din listă; sub ea apare avertizare. Implicit e 0 %, adică orice preț sub listă primește avertizare. O coloană „preț minim” din PDF are prioritate.
+- **Cerut de Marius pe parcurs:** listele „Fără produs în Shopify” și cele din Potrivire sunt ordonate după stoc, cu cel mai mare stoc primul. E publicat.
+- Teste: 21 (extragerea pe ambele PDF-uri, potrivirea cu catalogul real, prețuri, TVA, prioritatea listelor, avertizarea, CUI). Fluxul complet (încărcare → verificare → ciornă → activare → preț la agent) a fost verificat local. **Pe live nu s-a încărcat nicio listă**: prima o încarci și o activezi tu, după ce îți faci contul.

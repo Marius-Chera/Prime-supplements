@@ -856,3 +856,9 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - conturi Trif + Marius, cu posibilitatea de a adăuga altele, iar proprietarul are „analize si statistici mai amanuntite, cu numar de sali/persoane juridice, rapoarte lunare, judete acoperite”.
   
   Etapa 1 (produse + potrivire + conturi) e făcută și publicată. Urmează Faza 2 (PDF-uri de prețuri).
+- **30.11 – Prime B2B, Faza 2 (cerințele lui Marius din timpul lucrului):**
+  - PDF-ul „PORTOFOLIU-B2B-2026-10-26.pdf”: „astea sunt ultimele preturi pentru B2B standard”;
+  - „fa un loc in aplicatie unde sa incarcam toate preturile si apoi daca avem lista de preturi spre exemplu pentru o anume firma o sa scriem CUIUL firmei in pdf-ul respectiv”;
+  - lista „fara produs in shopify” ordonată după stoc, cu cel mai mare primul.
+
+  Toate sunt făcute și publicate. Ales de Claude: CUI-ul Prime din antetul PDF-urilor noastre se ignoră; reducerea maximă implicită e 0 % (orice preț sub listă primește avertizare), iar Marius o poate schimba în Setări.

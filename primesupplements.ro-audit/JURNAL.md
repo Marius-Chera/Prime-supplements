@@ -2987,3 +2987,11 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Prima sincronizare: 878 de produse, 438 potrivite automat; ~65 nepotrivite au stoc și se leagă din pagina Potrivire.
   - Nimic scris în Oblio sau Shopify.
   - Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §8–9.
+- 30.11 (noaptea): **Prime B2B, Faza 2 LIVE: liste de prețuri din PDF.**
+  - Tab-ul „Prețuri” e un singur loc pentru toate listele: generală, sau preferențială când CUI-ul firmei e scris în PDF (CUI-ul Prime se ignoră).
+  - PDF-ul se citește cu pdf.js sau OCR, iar rândurile se potrivesc cu produsele (un rând = toate aromele).
+  - Ecranul de verificare are rânduri verzi / galbene / roșii; lista se salvează ca ciornă și se activează cu confirmare.
+  - Prețul B2B (fără și cu TVA) apare la agent; avertizarea folosește reducerea maximă din Setări.
+  - Pe portofoliul B2B din 26.10 (cel trimis de Marius ca prețuri standard): 55 de produse, 45 sigure, 9 de verificat, 1 negăsit.
+  - Tot acum: listele „fără Shopify” și cele din Potrivire sunt ordonate după stoc (cerere Marius).
+  - Commit `7ebe5c8` în `prime-b2b`. Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §10.

@@ -900,3 +900,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - comisionul intră în **luna încasării**, ca în contract (art. 5.6);
   - proprietarul poate pune de mână o încasare pe care Total Admin nu o vede.
 - **30.11 – Prime B2B, Fat Burning (Marius):** „modifica pretul la fat burning tot la 110 lei ca la energy si este ok”. Prețul B2B al cutiei de 20 a urcat de la 98 la 110 lei fără TVA în lista „B2B standard”, iar regula de comision e acceptată așa cum e (3 % / 1 leu pe bucată).
+
+### 30.11.2026 – Bugetul de reclame pe decembrie 2026
+- **Marius:** „vreau în total pe decembrie să nu depășim 4000 lei: 2000 lei Meta, 1500 lei Google, 500 lei ChatGPT”. Setat ca plafoane lunare în Reclame Prime (decembrie 2026). Regula pentru 2027 (7.000 lei/lună: 2.000 / 4.000 / 1.000) rămâne neschimbată.
+- **Marius:** „dacă reclamele încă sunt noi și în învățare, lasă-le așa, doar redu bugetele”. Deci în decembrie nu oprim campaniile noi (nici cele marcate „oprește” de Strategie); doar le tăiem bugetele zilnice ca să încapă în plafon.

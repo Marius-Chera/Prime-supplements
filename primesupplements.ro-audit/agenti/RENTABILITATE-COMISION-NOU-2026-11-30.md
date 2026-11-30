@@ -22,9 +22,9 @@ Cererea lui Marius (30.11): „tu aici separat să ne socotești dacă suntem re
   |---|---|---|---|
   | Batoane, cutia de 12 | 12 lei (9,92 fără TVA) | 4,90 lei | **40 %** |
   | Energy Pump Shot, cutia de 20 | 20 lei (16,53 fără TVA) | 5,50 lei | **39 %** |
-  | Fat Burning Booster Shot, cutia de 20 | 20 lei (16,53 fără TVA) | 4,90 lei | **33 %** |
+  | Fat Burning Booster Shot, cutia de 20 | 20 lei (16,53 fără TVA) | 5,50 lei | **40 %** (prețul B2B urcat la 110 lei, ca la Energy) |
 
-  La Fat Burning, comisionul ia ~17 % din prețul fără TVA. E produsul la care regula de 1 leu/shot costă cel mai mult. Dacă vrei o limită, 15 lei pe cutie ar fi echivalentul a ~12 %.
+  Fat Burning: prețul B2B a fost urcat de la 98 la **110 lei fără TVA** (Marius, 30.11), ca la Energy Pump Shot. Câștigul pe cutie crește de la 32,45 la **44,45 lei**; comisionul ia acum ~15 % din preț. Regula de comision rămâne cum e.
 - **Ce nu e în calcul** (scade marja reală): transportul Cargus la comenzile mici, care se refacturează sub 1.000 lei, conform contractului; decontul de combustibil; reducerile date de agent. Sub listă oricum nu primește comision.
 
 ## Cum s-a calculat
@@ -58,7 +58,7 @@ Cererea lui Marius (30.11): „tu aici separat să ne socotești dacă suntem re
 | Creatină Creapure® – 300 g | 67,00 | 21% | 81,07 | 44,24 | 2,43 (3% din cu TVA) | 2,01 | 3,35 | 20,75 | 31% |
 | Citrat de magneziu – 80 capsule | 40,00 | 21% | 48,40 | 25,91 | 1,45 (3% din cu TVA) | 1,20 | 2,00 | 12,89 | 32% |
 | Scorțișoară Ceylon bio – 200 g | 35,00 | 11% | 38,85 | 22,95 | 1,17 (3% din cu TVA) | 0,97 | 1,75 | 11,08 | 32% |
-| Fat Burning Booster Shot – cutie 20 x 25 ml | 98,00 | 21% | 118,58 | 49,02 | 20,00 (20 lei/cutie) | 16,53 | 4,90 | 32,45 | 33% |
+| Fat Burning Booster Shot – cutie 20 x 25 ml | 110,00 (era 98) | 21% | 133,10 | 49,02 | 20,00 (20 lei/cutie) | 16,53 | 5,50 | 44,45 | 40% |
 | L-carnitină 1000 – 80 capsule | 58,00 | 21% | 70,18 | 36,36 | 2,11 (3% din cu TVA) | 1,74 | 2,90 | 19,90 | 34% |
 | Silimarină – 80 capsule | 58,00 | 21% | 70,18 | 35,82 | 2,11 (3% din cu TVA) | 1,74 | 2,90 | 20,44 | 35% |
 | L-glutamină Kyowa® – 500 g | 101,00 | 21% | 122,21 | 61,22 | 3,67 (3% din cu TVA) | 3,03 | 5,05 | 36,75 | 36% |

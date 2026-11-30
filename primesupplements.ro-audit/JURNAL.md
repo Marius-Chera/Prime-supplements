@@ -3025,3 +3025,7 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Migrația D1 `0007_comision.sql`; teste: Prime B2B 41, Total Admin 307. Verificat local pe telefon (proprietar + agent).
   - Separat: `agenti/RENTABILITATE-COMISION-NOU-2026-11-30.md`: toate cele 55 de produse din lista standard rămân pe profit (marja minimă 22 %, media 38 %). Batoanele și shot-urile costă mai mult decât la 5 %, dar rămân la 33–40 %.
   - Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §14.
+- 30.11: **Prime B2B, lista „B2B standard” (activă): Fat Burning Booster Shot, cutia de 20, de la 98 la 110 lei fără TVA**, ca la Energy Pump Shot (Marius: „modifica pretul la fat burning tot la 110 lei ca la energy si este ok”).
+  - S-a modificat direct rândul din lista activă, cu însemnare în jurnalul aplicației; comenzile făcute deja își păstrează prețul.
+  - Câștigul pe cutie, după comisionul de 20 lei: 44,45 lei (40 %), față de 32,45 lei înainte.
+  - Regula de comision rămâne neschimbată; Marius o activează.

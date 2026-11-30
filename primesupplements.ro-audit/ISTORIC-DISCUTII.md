@@ -899,3 +899,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - aplicația scoate singură comisionul la sub listă sau la listă preferențială, nu doar agentul;
   - comisionul intră în **luna încasării**, ca în contract (art. 5.6);
   - proprietarul poate pune de mână o încasare pe care Total Admin nu o vede.
+- **30.11 – Prime B2B, Fat Burning (Marius):** „modifica pretul la fat burning tot la 110 lei ca la energy si este ok”. Prețul B2B al cutiei de 20 a urcat de la 98 la 110 lei fără TVA în lista „B2B standard”, iar regula de comision e acceptată așa cum e (3 % / 1 leu pe bucată).

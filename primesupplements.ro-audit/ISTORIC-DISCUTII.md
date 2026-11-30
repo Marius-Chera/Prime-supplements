@@ -918,3 +918,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - chitanța se emite în Oblio odată cu factura (factura încasată).
 
   **De la Marius:** seria chitanțelor din Oblio, apoi o verificare: apare chitanța în PDF-ul facturii din Oblio?
+- **30.11 – De ce nu vând reclamele:** analiza (`reclame-prime/DE-CE-NU-VAND-RECLAMELE-2026-11-30.md`) arată că problema e publicul Meta pentru Whey/creatină, nu bugetul. Propunerile așteaptă decizia lui Marius. Bara „Cumpără acum” pe profilul Instagram: Marius a verificat, nu apare (în RO apare doar pe reclamă).

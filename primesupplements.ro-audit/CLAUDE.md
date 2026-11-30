@@ -35,3 +35,6 @@ Aceste reguli vin de la proprietar și se aplică în fiecare sesiune și în fi
 ## Buget reclame 2027 (regulă cerută de proprietar pe 23.11.2026)
 - În **fiecare lună din 2027: maximum 7.000 lei pe toate reclamele** (implicit Meta 2.000, Google 4.000, ChatGPT 1.000). Regula e setată în Reclame Prime (plafon total + plafoane pe platformă, verificate pe server).
 - **Orice sugestie trebuie să încapă în limite.** O propunere nouă care nu încape vine cu oprirea campaniilor mai vechi cu cel mai slab ROAS real, nu cu buget în plus. Pornirea e tot doar cu „da”.
+
+## Buget reclame decembrie 2026 (regulă cerută de proprietar pe 30.11.2026)
+- În **decembrie 2026: maximum 4.000 lei pe toate reclamele**: Meta 2.000, Google 1.500, ChatGPT 500. Plafoanele sunt setate în Reclame Prime (verificate pe server). Campaniile noi aflate în învățare nu se opresc; doar li se reduc bugetele.

@@ -3061,3 +3061,9 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - la eroarea de stoc apare un mesaj clar, în română.
 
   Comanda nr. 1 rămâne cu eroare până o anulează și o reface Trif sau Marius. Verificat local pe telefon; publicat.
+- 30.11: **Prime B2B, stocul și anularea** (Marius: „fa sa nu mai lase sa puna comanda daca stocul este zero”, „fa aici optiunea sa putem sterge/anula comanda”):
+  - **Stocul:**
+    - cantitatea unui produs nu poate trece de stocul din gestiunea online; la stoc 0 produsul nu intră în coș, iar butonul + se dezactivează;
+    - în coș și pe server rămâne oprirea pentru orice cantitate peste stoc.
+  - **Anularea:** în lista Comenzi, butonul **„Anulează”** apare la comenzile care n-au intrat în Shopify (primite sau cu eroare). Comanda rămâne în istoric ca anulată și nu intră la comision. În pagina comenzii există și „Anulează și refă în coș”.
+  - Verificat local; publicat.

@@ -3031,3 +3031,4 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Regula de comision rămâne neschimbată; Marius o activează.
 - 30.11: **Prime B2B: Marius a activat regula de comision** „Prime Supplements 3 % · batoane și shot-uri 1 leu/buc.” (verificat pe live: activă, valabilă de la 01.11.2026). Testul aplicației cu Trif e programat pentru 1.12.
 - 30.11: raport trafic blog săptămâna 23.11–29.11.2026: 264 vizite pe blog, 0 din asistenți AI, 126 din Google organic; detalii în blog-automation/rapoarte-trafic-blog/2026-11-23.md
+- 30.11: recenzii Judge.me, verificarea săptămânală: 0 recenzii noi după 28.11 (17:30 UTC), 0 răspunsuri noi propuse; totaluri neschimbate (368 de produs + 125 de magazin). Cele 3 răspunsuri propuse pe 28.11 nu sunt încă publicate (textul pentru extensie e în raport). Detalii: recenzii/SAPTAMANAL-2026-11-30.md

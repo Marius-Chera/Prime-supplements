@@ -115,3 +115,27 @@ Faza 0 a fost doar citire. Nu s-a scris cod și nu s-a creat nimic.
 ## 7. Ce urmează după răspunsuri
 
 Faza 1 (produse din Oblio + potrivirea cu Shopify) pe varianta aleasă. Comenzile se fac doar pe dev store sau în mod ciornă până la aprobarea ta.
+
+## 8. Răspunsurile lui Marius (30.11, aceeași zi)
+
+1. Total Admin e aplicația noastră → **varianta A**.
+2. Comanda B2B intră **neplătită**: fie **OP la termen** (plătesc în bancă), fie **ramburs**. Colega de la depozit apasă **un singur buton** pentru factură + AWB. **Factura și AWB-ul se printează; la B2B nu trebuie packing slip, iar factura merge fizic în colet.**
+3. Stocul: **da**, comanda B2B rezervă stocul ca o comandă de pe site.
+4. Produs din Oblio fără corespondent în Shopify: **intră** (linie separată), iar **stocul scade din Oblio**.
+5. Stack: **A** (Cloudflare, ca până acum).
+6. Comisionul: **ecran în Prime B2B**, cu acces pe bază de PIN ca în Prime Store, un cont pentru agent și unul pentru proprietar.
+7. Sub prețul minim: **avertizare**, la agent și în Total Admin. Ulterior vom încărca PDF-uri cu **prețuri preferențiale pe persoană juridică**.
+8. Conturi: **Trif + Marius (proprietar)** deocamdată, plus posibilitatea de a adăuga altele. Proprietarul are **analize și statistici** detaliate: număr de săli / persoane juridice, rapoarte lunare, județe acoperite etc.
+
+## 9. Etapa 1 făcută (30.11, noaptea)
+
+- Aplicația `prime-b2b`, cu codul local în `D:\Proiecte Claude\Prime Supplements\prime-b2b` (git local, ca Prime Store): Worker + D1 `prime-b2b` pe Cloudflare Prime, adresa https://prime-b2b.prime-expediere.workers.dev.
+- Total Admin are o rută nouă, **doar de citire**, `ProdusePentruB2b`: produsele din gestiunea online din Oblio + variantele Shopify. Prime B2B nu ține chei Oblio sau Shopify. Commit `8971d93` în `prime-expediere`.
+- Conturi cu nume + PIN (proprietar minim 6 cifre, agent minim 4), cu blocare după 5 greșeli.
+- Ecranul Produse: căutare instant, filtru pe brand, „doar în stoc”, poză, preț site, cota TVA.
+- Butonul „Actualizează produse” + actualizare automată la 2 ore (se schimbă din Setări).
+- Ecranul Potrivire: negăsite cu sugestii, „Leagă”, „Confirmă”, „Fără corespondent în Shopify”, plus variantele Shopify fără produs în gestiunea online.
+- Jurnal de audit.
+- Prima sincronizare reală: **878 de produse** în gestiunea online, 797 de variante Shopify, **438 potrivite** după SKU/cod de bare. Din cele 440 nepotrivite, doar ~65 au stoc (cutii de Energy Pump Shot, Prime Whey Go la cutie, tricouri Washed Prime, shakere Frutilu, BW, MNX…). Un cod apare de două ori în Oblio (4001555924021), iar stocul lui s-a adunat.
+- Teste: Prime B2B 12, Total Admin 293 (+3 noi), toate trec. Pe adresa live nu s-a introdus niciun PIN. Ecranele au fost verificate local, pe telefon, cu o copie a datelor; contul de test de pe live a fost șters.
+- **Primul cont (proprietar)** îl creezi tu, cu cheia de pornire din `prime-b2b/CHEI.local.txt`. Apoi faci contul lui Trif din Conturi.

@@ -2980,3 +2980,10 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - codul Total Admin: CUI-ul se ia din atributele comenzii, factura și AWB-ul se emit doar la buton, stocul Oblio → Shopify se sincronizează la 30 de minute.
 
   Propus stack-ul Cloudflare Workers + D1 (0 lei în plus) în locul Next.js + Postgres. Opt întrebări la Marius. Nu s-a creat nimic nici în Oblio, nici în Shopify.
+- 30.11 (noaptea): **Prime B2B, etapa 1 LIVE** (răspunsurile lui Marius la Faza 0: Total Admin = varianta A; comanda neplătită OP la termen / ramburs, un singur buton factură + AWB cu factura printată în colet, fără packing slip; stocul rezervat ca pe site; produsele fără Shopify intră ca linie separată; Cloudflare; comisionul în Prime B2B; avertizare sub prețul minim, la agent și în Total Admin; conturi Trif + Marius, cu statistici pentru proprietar).
+  - Aplicația nouă `prime-b2b` (Worker + D1 pe Cloudflare Prime), https://prime-b2b.prime-expediere.workers.dev.
+  - Total Admin are rutele de citire `ProdusePentruB2b`: produse Oblio din gestiunea online + variante Shopify (commit `8971d93`).
+  - Făcut: conturi cu PIN, produse cu stoc și căutare, sincronizare la buton și automată (2 ore), pagina de potriviri Oblio ↔ Shopify, jurnal de audit, PWA.
+  - Prima sincronizare: 878 de produse, 438 potrivite automat; ~65 nepotrivite au stoc și se leagă din pagina Potrivire.
+  - Nimic scris în Oblio sau Shopify.
+  - Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §8–9.

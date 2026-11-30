@@ -845,3 +845,14 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - stocul e sincronizat de Total Admin din Oblio.
 
   Propunere: Cloudflare în loc de Next.js + Postgres. Așteaptă răspunsurile lui Marius la cele 8 întrebări din §6 înainte de orice cod.
+- **30.11 – Prime B2B, deciziile lui Marius la Faza 0:**
+  - „comanda b2b intra fie cu plata 0 adica vor platii achitand la termen in banca fie ramburs”;
+  - „1 buton sa apese colega de la depozit pentru factura awb si ele trebuie si printate … la b2b nu ne trebuie packing slip si ne trebuie factura fizic in colet”;
+  - stocul: da;
+  - produs fără Shopify: „il lasam sa intre si se scade stocul din oblio”;
+  - stack: „A ca si pana acum”;
+  - comisionul „intr-un ecran pe B2B … ca in Prime Store, cont pentru agent si cont pentru propietar cu PIN”;
+  - sub prețul minim „o avertizare si la el si in total admin”, iar ulterior PDF-uri cu prețuri preferențiale pe persoană juridică;
+  - conturi Trif + Marius, cu posibilitatea de a adăuga altele, iar proprietarul are „analize si statistici mai amanuntite, cu numar de sali/persoane juridice, rapoarte lunare, judete acoperite”.
+  
+  Etapa 1 (produse + potrivire + conturi) e făcută și publicată. Urmează Faza 2 (PDF-uri de prețuri).

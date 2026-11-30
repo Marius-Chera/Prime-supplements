@@ -2995,3 +2995,9 @@ Totul doar în tema copie 194502820215 („Prime – Despre noi premium (29.11)�
   - Pe portofoliul B2B din 26.10 (cel trimis de Marius ca prețuri standard): 55 de produse, 45 sigure, 9 de verificat, 1 negăsit.
   - Tot acum: listele „fără Shopify” și cele din Potrivire sunt ordonate după stoc (cerere Marius).
   - Commit `7ebe5c8` în `prime-b2b`. Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §10.
+- 30.11 (noaptea): **Prime B2B: Faza 2 refăcută + Faza 3 LIVE** (cerințele lui Marius: fără PDF, liste făcute din Claude pe codurile Oblio, agentul alege lista, preț precompletat editabil, TVA ca în Oblio).
+  - Scriptul `scripts/lista-preturi.mjs` creează listele ca ciornă; Marius le activează din tab-ul Prețuri.
+  - Lista „B2B standard” (portofoliul 26.10, 55 de produse pe 111 coduri Oblio) e pe live, ca ciornă.
+  - Comanda agentului e gata: clienți ANAF, coș, confirmare, offline fără dubluri, istoric. Comenzile nu merg încă în Shopify (Faza 4).
+  - Constatare: 5 grupe de produse au TVA 21 % în Oblio față de 11 % în portofoliu; se folosește Oblio.
+  - Commit `69fda5f` în `prime-b2b`. Detalii: `agenti/PRIME-B2B-FAZA-0-2026-11-30.md` §11.

@@ -862,3 +862,12 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - lista „fara produs in shopify” ordonată după stoc, cu cel mai mare primul.
 
   Toate sunt făcute și publicate. Ales de Claude: CUI-ul Prime din antetul PDF-urilor noastre se ignoră; reducerea maximă implicită e 0 % (orice preț sub listă primește avertizare), iar Marius o poate schimba în Setări.
+- **30.11 – Prime B2B, Faza 2 refăcută (Marius):**
+  - „la lista de preturi sa nu le mai punem pdf sa le creem noi de aici din claude, agentul doar sa selecteze ce preturi foloseste daca cele standard sau altele preferentiale … mai simplu sa lucram exact cu ce avem in Oblio” („ma refer la faza 2”);
+  - „cand agentul face comanda in sectiunea de pret sa se preselecteze pretul corect din lista de preturi selectata dar el sa poata sa il modifice”;
+  - „tva-ul ramane exact cum este in oblio”.
+
+  Făcute și publicate. Ales de Claude:
+  - produsele care lipsesc dintr-o listă preferențială iau prețul standard;
+  - la activarea unei liste standard noi, cea veche se arhivează;
+  - lista PDF activată deja de Marius rămâne neatinsă până o arhivează el.

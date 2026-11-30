@@ -170,3 +170,36 @@ Faza 1 (produse din Oblio + potrivirea cu Shopify) pe varianta aleasă. Comenzil
 - **Setări:** reducerea maximă față de prețul din listă; sub ea apare avertizare. Implicit e 0 %, adică orice preț sub listă primește avertizare. O coloană „preț minim” din PDF are prioritate.
 - **Cerut de Marius pe parcurs:** listele „Fără produs în Shopify” și cele din Potrivire sunt ordonate după stoc, cu cel mai mare stoc primul. E publicat.
 - Teste: 21 (extragerea pe ambele PDF-uri, potrivirea cu catalogul real, prețuri, TVA, prioritatea listelor, avertizarea, CUI). Fluxul complet (încărcare → verificare → ciornă → activare → preț la agent) a fost verificat local. **Pe live nu s-a încărcat nicio listă**: prima o încarci și o activezi tu, după ce îți faci contul.
+
+## 11. Faza 2 refăcută + Faza 3 (30.11, noaptea, LIVE)
+
+**Faza 2 refăcută.** Marius: „la lista de preturi sa nu le mai punem pdf sa le creem noi de aici din claude, agentul doar sa selecteze ce preturi foloseste … mai simplu sa lucram exact cu ce avem in Oblio”.
+- Listele se fac direct pe codurile și denumirile din Oblio (gestiunea online).
+- Claude le creează cu `prime-b2b/scripts/lista-preturi.mjs` (din `prime-b2b/liste/*.json`), ca **ciornă**.
+- Marius le vede în tab-ul Prețuri și le **activează**. Încărcarea PDF a fost scoasă din aplicație.
+- Lista **standard** e cea folosită implicit; celelalte sunt **preferențiale**.
+- **Agentul alege lista la fiecare comandă.** Produsele care lipsesc din lista aleasă iau prețul standard.
+- **Prețul din lista aleasă e precompletat în coș și se poate modifica** (cerut de Marius); apar eticheta „modificat” și un buton de revenire la prețul din listă.
+- **TVA-ul rămâne exact ca în Oblio** (Marius).
+
+**Lista standard „B2B standard”** (din portofoliul B2B 26.10):
+- 55 de produse puse pe **111 coduri Oblio** (toate aromele);
+- verificate de Claude rând cu rând în Oblio: batoanele proteice = cele 8 cutii Prime de 12 × 55 g; shot-urile = doar cutiile de 20 × 25 ml;
+- e pe live **ca ciornă**, valabilă de la 30.11, și **așteaptă activarea lui Marius**.
+
+**Constatare TVA (Oblio față de portofoliu):** Pure Isolate, Emperor Mass, Fiber, batoanele proteice și Instant Oat Cream au în Oblio **21 %**, iar în portofoliu apar cu **11 %**. Aplicația folosește Oblio (aceeași cotă ca pe factură); de lămurit cu contabila dacă 11 % era corect.
+
+**Lista veche.** Marius a încărcat și activat deja pe live portofoliul prin vechiul sistem PDF („PORTOFOLIU-B2B-2026-10-26”, 100 de coduri). În noul sistem nu e standard, deci agentul o vede ca preferențială. De arhivat după activarea listei „B2B standard” (sau o arhivez eu, la cerere).
+
+**Faza 3** (aplicația agentului):
+- clienți după CUI, cu datele de la ANAF (testat cu Nutrafit), plus adresă de livrare, contact și tip;
+- produse cu +/- și „Repetă ultima comandă” (cu prețurile de azi);
+- coș cu preț editabil, reducere pe linie și pe comandă, totaluri fără TVA / TVA / cu TVA;
+- data pregătirii (azi, iar după 15:00 mâine), plata „OP la termen” / „Ramburs” (lista se schimbă din Setări), observații pentru depozit, bifa „Înregistrează comision”;
+- ecran de confirmare, apoi Trimite;
+- **offline**: comanda rămâne pe telefon și pleacă singură, fără dubluri (cheie unică; testat: retrimiterea întoarce aceeași comandă);
+- istoric pe agent și pe client.
+
+Comenzile rămân „primite · așteaptă Shopify” până la Faza 4. **Nimic nu se trimite încă în Shopify.**
+
+Teste: 27, toate trec. Fluxul a fost verificat local pe telefon.

@@ -827,3 +827,21 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - 29.11 (seara) – Problemele rămase după „Despre noi” premium, rezolvate la cererea lui Marius: subsol fără ieșire din ecran la 1000–1439 px (custom_css în footer-group, tema copie), dateModified din metafieldul `custom.date_modified`, „Cluster Dextrin™” pe pagina pentru asistenți AI. Tema de publicat: 194502820215.
 - 29.11 (noaptea) – Spațiere pe telefon înainte de publicare (cerută de Marius): „Despre produs”/„Beneficii cheie” fără ramă în ramă, creatina nu mai iese din ecran, tabelul proteinelor devine carduri pe telefon, „Despre noi” cu margini de 16 px; verificat pe 61 de produse la 360 px. Tot în tema 194502820215.
 - 29.11 (seara) – KSM-66®: acordul de licență de marcă cu Ixoreal Biomed Inc. (Addendum A, semnat 2024) găsit în OneDriveDesktopNOTIFICARI; pe site „KSM-66 Ashwagandha® … folosită sub licență” pe produs, pagina AI, articol și (în așteptare, limita de 20 de teme) pe „Despre noi”. Fabrica din formular nu apare pe site.
+
+### 30.11.2026 – Prime B2B: aplicație pentru agentul de vânzări
+- Marius a cerut o aplicație B2B independentă (PWA pe telefon) pentru agent. Reguli:
+  - Oblio doar citire;
+  - Shopify doar comenzi noi marcate B2B;
+  - fără e-mail către client;
+  - prima comandă reală doar după confirmarea lui; până atunci dev store sau ciornă;
+  - cheile doar în `.env`;
+  - nu se ating alte aplicații de facturare;
+  - fără conturi sau hosting plătit fără întrebare.
+
+  În plus, butonul „Înregistrează comision” pentru agent, cu comisionul adunat lunar dintr-o listă PDF (% sau lei pe produs).
+- Faza 0 livrată (`agenti/PRIME-B2B-FAZA-0-2026-11-30.md`). Constatări:
+  - Total Admin e aplicația noastră, deci varianta A;
+  - Fluxsales și KEMO sunt dezinstalate din 17.11;
+  - stocul e sincronizat de Total Admin din Oblio.
+
+  Propunere: Cloudflare în loc de Next.js + Postgres. Așteaptă răspunsurile lui Marius la cele 8 întrebări din §6 înainte de orice cod.

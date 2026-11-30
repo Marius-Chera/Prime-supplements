@@ -1,0 +1,117 @@
+# Prime B2B – Faza 0: verificări înainte de cod (30.11.2026)
+
+Cererea lui Marius (30.11): o aplicație web independentă, „Prime B2B”, pentru agentul de vânzări. Agentul face comenzi pentru firme de pe telefon. Produsele vin din Oblio (gestiunea ONLINE), prețurile din listele B2B în PDF, iar comanda ajunge în Shopify și apare în Total Admin la Alexandra, în chenar albastru, cu sticker B2B. Pe lângă asta, agentul are butonul „Înregistrează comision”. Regulile de siguranță sunt cele 7 din cerere: Oblio doar citire; în Shopify doar comenzi noi B2B; prima comandă reală numai după confirmare; fără e-mail către client; cheile doar în variabile de mediu.
+
+Faza 0 a fost doar citire. Nu s-a scris cod și nu s-a creat nimic.
+
+## 1. Ce există deja în repo (verificat, nu se reface)
+
+| Subiect | Ce am găsit | Unde |
+|---|---|---|
+| Agentul | Trif E.E. Alexandru PFA, contract final cu 6 anexe (2.11). Comisionul e 5 % din produsele facturate clienților lui și se datorează **după încasarea facturii**. Lista B2B are un singur preț, iar „prețul minim” e doar intern. | `agenti/CONTRACT-AGENT-VANZARI-TRIF-2026-11-02.md`, `ISTORIC` 2.11 |
+| Prețuri B2B | Lista pentru săli (26.10), anexa 3 (B2B cu TVA + comision 5 %), profitul și rentabilitatea pe produs | `agenti/LISTA-PRETURI-B2B-SALI-2026-10-26.pdf`, `agenti/PROFIT-B2B-2026-10-26.md`, `agenti/RENTABILITATE-B2B-2026-10-26.md` |
+| Magazinul B2B vechi | `kuqr0h-en.myshopify.com` a fost închis (dezactivat pe 14.11). CNAME-ul `b2b` a fost șters de la Kemo, iar tema a fost curățată de BSS B2B. Subdomeniul **b2b.primesupplements.ro e liber**. | `ISTORIC` 26.10, `INCHIDERE-B2B-2026-10-26.md` |
+| Fluxsales + Primesupplements App (KEMO) | **Dezinstalate pe 17.11.** De atunci Total Admin face singur facturile, AWB-urile, expedierea și sincronizarea stocului. | `JURNAL` 17.11 |
+| Total Admin | E **aplicația noastră**: Worker `prime-expediere` + D1 pe Cloudflare Prime, codul e în `prime-expediere/` (repo privat). Deci se aplică **varianta A** din Faza 5. | memorie, `prime-expediere/README.md` |
+| Bifa agentului | Total Admin are deja, în Încasări, bifa „Plasată de agentul de vânzări” (cerută pe 15.11). | `ISTORIC` 15.11, `JURNAL` 15.11 |
+| SKU | SKU-ul din Shopify = EAN-13 = codul produsului din Oblio. Hainele au coduri interne 400… | memoria „Prime SKU = EAN-13” |
+
+## 2. Oblio API (documentația oficială, oblio.eu/api)
+
+- **Autentificare:** `POST /api/authorize/token`, form-urlencoded, cu `client_id` = e-mailul de login și `client_secret` = cheia din Setări → Date cont. Tokenul e valabil o oră (`expires_in` 3600) și se trimite ca `Authorization: Bearer …`. Nu există refresh, se cere un token nou. Cheia se schimbă dacă se resetează parola.
+- **Nomenclator (toate GET):**
+  - `/nomenclature/companies` → `cif`, `company`
+  - `/nomenclature/management?cif=` → `management`, `workStation`, `managementType`
+  - `/nomenclature/vat_rates?cif=` → `name`, `percent`, `default`
+  - `/nomenclature/products?cif=&name=&code=&management=&workStation=&offset=`
+- **Câmpurile unui produs:** `name`, `code`, `description`, `measuringUnit` (UM), `productType`, `price`, `currency`, `vatName`, `vatPercentage`, `vatIncluded`. Plus `stock[]`, cu câte un rând pe gestiune: `workStation`, `management`, `quantity`, `price`, `vatPercentage`…
+  - Nu există un câmp separat pentru EAN. La noi codul este EAN-ul.
+  - Brandul și categoria nu vin din Oblio, le luăm din Shopify (vendor / tip produs).
+- **Paginare:** doar `offset`, câte 250 de produse pe pagină. Total Admin citește deja așa, maximum 20 de pagini.
+- **Filtrul pe gestiune:** documentația spune că parametrul `management` listează produsele „ca servicii”. De aceea, ca și Total Admin, citim toate produsele și păstrăm doar rândurile din `stock[]` cu `management` = gestiunea online.
+- **Limite:** 30 de cereri la 10 secunde pentru citire și 30 la 100 de secunde pentru documente. Sincronizarea are câteva pagini, deci nu e o problemă. Facem cache în baza de date.
+- **Doar citire:** API-ul Oblio poate crea, anula și șterge documente (`/docs/invoice`, `/docs/*/cancel`, `DELETE /docs/*`, `/docs/invoice/collect`). Prime B2B nu va avea niciun cod pe aceste rute. Paza din cod va permite doar `GET /nomenclature/*` plus tokenul, ca `guardedFetch` din Total Admin, și va avea un test care pică dacă apare orice altă rută.
+- **Gestiunile din cont:**
+  - **PRIME SPORT SUPPLEMENTS ONLINE**: gestiunea online, aleasă în Total Admin; din ea se face sincronizarea stocului cu Shopify.
+  - **SHOP - PRIME SUPPLEMENTS**: magazinul fizic, gestiunea Prime Store. **Nu se folosește.**
+  - Firma din Oblio: PRIME SPORT SUPPLEMENTS S.R.L., CIF RO46260823, seria PRS.
+  - Cotele TVA din cont sunt 21 % (Normală), 11 % (Redusă), 0 % și cotele vechi.
+  - Lista completă a gestiunilor, live, o citesc la primul pas din Faza 1, cu cheia pusă în `.env`. Cheia salvată în Total Admin e criptată și nu o scot de acolo.
+
+## 3. Shopify – cum se creează comanda
+
+- **Planul magazinului: „Shopify” (Grow).** Funcția nativă B2B (Companies, liste de preț pe firmă) cere un plan cu B2B, adică Plus. Pe Grow obiectele `Company` nu sunt disponibile. **Nu ne bazăm pe ea.**
+- **Aplicația:** aplicațiile custom create din admin nu se mai pot face. Aplicația nouă se face în **Dev Dashboard** (ca Total Admin, Afiliați, Puncte), cu un singur scope, `write_orders`, plus citire de produse ca să potrivim variantele.
+  - Tokenul se obține prin **client credentials grant** (Client ID + secret → token de 24 h), fără nimic în admin. Merge doar pentru magazinele din aceeași organizație din Dev Dashboard.
+  - Instalarea și aprobarea permisiunilor le faci tu (Create version + Install), ca la celelalte aplicații.
+- **`orderCreate` – varianta recomandată.** Documentația o descrie chiar pentru comenzi en-gros („wholesale”).
+  - `options.sendReceipt` și `sendFulfillmentReceipt` sunt false implicit → **clientul nu primește niciun e-mail**. Le trimitem explicit `false`.
+  - `options.inventoryBehaviour` e implicit **BYPASS** (nu rezervă stocul!). Trimitem `DECREMENT_OBEYING_POLICY`: comanda rezervă stocul ca o comandă de pe site și e refuzată dacă nu e stoc.
+  - Fiecare linie are `variantId` + `priceSet` (prețul B2B exact), plus `taxesIncluded` și `taxLines` (21 % / 11 %, din cota Oblio a produsului). Calculăm noi TVA-ul, la ban.
+  - Mai trimitem: `tags`, `note`, `customAttributes`, `metafields`, `billingAddress`, `shippingAddress`, `customer`, `financialStatus: PENDING` (neplătită, plata vine prin OP / ramburs / termen) și `sourceIdentifier` = ID-ul Prime B2B.
+  - Limitări: o singură reducere pe comandă, iar reducerile automate nu se aplică. Pentru noi e bine, pentru că prețul final îl punem pe linie.
+  - Pe un dev store se pot crea maximum 5 comenzi pe minut.
+- **`draftOrderCreate` + `draftOrderComplete(paymentPending: true)`:**
+  - Shopify calculează singur taxele.
+  - Ciorna nu rezervă stocul și nu apare în Comenzi până la „Complete”.
+  - Ciorna e utilă ca **„mod ciornă”** înainte de prima comandă reală: comanda apare în Shopify la Ciorne, o verifici, dar nu ajunge la depozit.
+  - Pentru comenzile reale e un pas în plus, fără câștig.
+- **Fără dublare:** salvăm local cheia unică a comenzii (idempotency key). Înainte de orice retrimitere căutăm în Shopify comanda cu metafield-ul `b2b.prime_b2b_id` sau `sourceIdentifier` și nu creăm a doua comandă.
+- **Pe ce lucrăm până la aprobare:**
+  - un **development store** creat din Dev Dashboard, în aceeași organizație (gratuit, cu produse copiate de test);
+  - în magazinul real, doar **mod ciornă**;
+  - `orderCreate` pe magazinul real numai după ce îți arăt exact ce se trimite și confirmi.
+
+## 4. Cum o va trata Total Admin (din cod, `prime-expediere/src`)
+
+- **Facturare pe firmă:** Total Admin citește deja CUI-ul din atributele comenzii: `Factura pe firma`, `CUI`, `Denumire firma`, `Nr. Reg. Com.` (puse azi de coș). Sediul îl ia de la ANAF.
+  - Prime B2B pune exact aceleași atribute, deci **factura iese pe firmă, cu CUI, fără nicio schimbare** la facturare.
+  - O firmă fără CUI blochează factura și AWB-ul, ceea ce e corect.
+- **Nimic automat:** factura și AWB-ul se emit doar când Alexandra apasă butonul din Total Admin (`processOrder` e chemat doar din interfață; cronul de 5 minute nu procesează comenzi). Nu există riscul unui AWB generat singur, greșit.
+- **Stocul:**
+  - Total Admin sincronizează **Oblio (gestiunea online) → Shopify la 30 de minute**: on_hand = stocul Oblio + bucățile facturate, dar neexpediate.
+  - Comanda B2B rezervă stocul în Shopify la creare (`DECREMENT_OBEYING_POLICY`).
+  - Oblio scade stocul la facturare.
+  - Sincronizarea ține cont de rezervări, deci **o comandă B2B se poartă exact ca una de pe site**. Nu e nevoie de altă regulă.
+- **De verificat în Faza 5, nu acum:**
+  - cum construiește Total Admin factura când prețul liniei e B2B (azi folosește formatul „preț întreg + linie Discount”);
+  - cum marchează încasarea la plata prin OP sau la termen;
+  - cum pune suma de ramburs pe AWB la B2B cu ramburs.
+
+## 5. Tehnic și găzduire – propun o schimbare de stack
+
+**Motivul:** toate aplicațiile Prime sunt pe Cloudflare Workers + D1 (Total Admin, Afiliați, Puncte, Prime Store, eMAG, Reclame Prime), pe planul Workers Paid pe care **îl plătești deja** de pe 27.11. Clientul Oblio, ANAF-ul, autentificarea Shopify și paza de scriere există deja în Total Admin și se refolosesc, testate.
+
+| Variantă | Ce e | Cost lunar în plus |
+|---|---|---|
+| **A (recomandată)** | Worker + D1 pe contul Cloudflare Prime, TypeScript, PWA, PDF citit cu pdf.js; OCR pentru PDF-uri scanate (Tesseract în browser, gratuit). În loc de Postgres + Prisma: D1 (SQLite) cu migrații SQL, ca la celelalte aplicații. | **0 lei** (intră în Workers Paid, 5 $/lună, deja plătit) |
+| B (stack-ul cerut) | Next.js + Postgres (Prisma) pe Vercel Pro + Neon. Planul gratuit Vercel nu permite uz comercial. | ~20 $ Vercel + 0–19 $ Neon ≈ **90–180 lei** |
+| C | Next.js + Postgres pe un VPS (Hetzner CX22). Backup-urile și actualizările le facem noi. | ~5 € ≈ **25 lei** + întreținere |
+
+**Domeniul b2b.primesupplements.ro:**
+- Pe Cloudflare, un Worker poate primi un subdomeniu doar dacă DNS-ul domeniului e pe Cloudflare. Azi e la Kemo.
+- Pornim pe adresa `…workers.dev`, iar subdomeniul îl decidem separat:
+  - mutăm DNS-ul pe Cloudflare (gratuit, dar se mută și înregistrările Shopify și e-mail, cu grijă);
+  - sau folosim Cloudflare for SaaS, care cere o zonă Cloudflare.
+- La varianta B sau C e un simplu CNAME la Kemo.
+
+## 6. Întrebări pentru tine (aștept răspunsurile înainte de cod)
+
+1. **Total Admin:** din repo reiese că e aplicația noastră (`prime-expediere`), deci varianta A din Faza 5. Confirmi?
+2. **Fluxsales:** e dezinstalat din 17.11, iar facturile și AWB-urile le face Total Admin doar la buton. Propun ca o comandă B2B să intre în Shopify **neplătită (pending)**, cu tag B2B și CUI-ul în atribute, iar Alexandra să o factureze și să facă AWB-ul din Total Admin, ca pe orice comandă, după ce o pregătește. Alternative:
+   - (b) Prime B2B creează doar ciorne și Alexandra le finalizează;
+   - (c) comanda B2B nu se factureză din Total Admin, factura o faci tu manual în Oblio.
+
+   Ce alegi? Și la B2B există livrare **fără AWB** (o duce agentul)?
+3. **Stocul:** se sincronizează din Oblio (Total Admin, la 30 de minute), deci comanda B2B rezervă stocul în Shopify ca o comandă de pe site. Sunt de acord să fie așa? Toate comenzile B2B ies doar din gestiunea ONLINE, niciodată din SHOP?
+4. **Produs din Oblio fără corespondent în Shopify:** îl blocăm (recomandat, pentru că o linie custom fără SKU nu descarcă stocul la facturare) sau intră ca linie custom?
+5. **Stack și găzduire:** A (Cloudflare, 0 lei în plus), B sau C?
+6. **Comisionul:** contractul spune 5 % după încasarea facturii. Acum vrei procente pe produs sau lei pe produs, încărcate dintr-un PDF.
+   - „Altă aplicație” în care se adună comisionul înseamnă Total Admin (unde e deja bifa „Plasată de agentul de vânzări”), Prime Afiliați sau un ecran în Prime B2B?
+   - Comisionul se socotește la facturare sau, ca în contract, după încasare?
+7. **Prag de preț:** sub prețul minim apare avertizare sau blocare? Și care e prețul minim: cel intern din `PROFIT-B2B-2026-10-26.md` sau o reducere maximă în %?
+8. **Agenți:** acum e doar Trif. Vrei conturi pentru mai mulți de la început? Contul de admin e doar al tău sau și al Adelinei?
+
+## 7. Ce urmează după răspunsuri
+
+Faza 1 (produse din Oblio + potrivirea cu Shopify) pe varianta aleasă. Comenzile se fac doar pe dev store sau în mod ciornă până la aprobarea ta.

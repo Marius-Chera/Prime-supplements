@@ -1,5 +1,5 @@
 {
- "data": "2026-11-29",
+ "data": "2026-11-30",
  "produse_active": 213,
  "nota": "Produsele MNX/haine cu stoc mic (<=11) nu sunt listate individual; sunt excluse oricum din campanii. Produsele absente din snapshot sunt tratate ca stoc 0. Variantele pe arome nu mai sunt salvate (se compară doar totalInventory). Pachetele neindividualizate din snapshotul vechi (pachet-trio..., pachet-rutina-zilnica..., etc.) nu mai sunt active azi. Actualizat 21.11: valorile suplimentelor/cremelor reîmprospătate din Shopify; produsele cu stoc 0 neschimbate.",
  "produse": {
@@ -8,15 +8,15 @@
    "publishedAt": "2025-05-05"
   },
   "baton-proteic-caramel-sarat": {
-   "totalInventory": 55,
+   "totalInventory": 52,
    "publishedAt": "2026-03-09"
   },
   "citrus-bergamot": {
-   "totalInventory": 173,
+   "totalInventory": 172,
    "publishedAt": "2025-05-05"
   },
   "ashwagandha-ksm-66": {
-   "totalInventory": 412,
+   "totalInventory": 411,
    "publishedAt": "2025-05-05"
   },
   "vitamina-d3-k2": {
@@ -44,7 +44,7 @@
    "publishedAt": "2025-05-05"
   },
   "supliment-alimentar-chromium-picolinate-80-caps": {
-   "totalInventory": 5,
+   "totalInventory": 3,
    "publishedAt": "2025-05-05"
   },
   "l-carnitine-1000-80-caps": {
@@ -68,7 +68,7 @@
    "publishedAt": "2025-05-05"
   },
   "zinc-citrate-80-caps": {
-   "totalInventory": 121,
+   "totalInventory": 120,
    "publishedAt": "2025-05-05"
   },
   "vitamin-c-1000-80-caps": {
@@ -92,11 +92,11 @@
    "publishedAt": "2025-10-30"
   },
   "creatina-creapure": {
-   "totalInventory": 171,
+   "totalInventory": 169,
    "publishedAt": "2025-05-05"
   },
   "eaa-aminoacizi-esentiali": {
-   "totalInventory": 320,
+   "totalInventory": 319,
    "publishedAt": "2025-05-05"
   },
   "emperor-mass_3000g": {
@@ -260,19 +260,19 @@
    "publishedAt": "2026-03-29"
   },
   "crema-de-orez-blueberry-muffin": {
-   "totalInventory": 221,
-   "publishedAt": "2026-07-02"
-  },
-  "crema-de-orez-biscuiti-cu-crema": {
-   "totalInventory": 216,
-   "publishedAt": "2026-07-02"
-  },
-  "crema-de-orez-plactina-cu-cocos": {
    "totalInventory": 219,
    "publishedAt": "2026-07-02"
   },
+  "crema-de-orez-biscuiti-cu-crema": {
+   "totalInventory": 213,
+   "publishedAt": "2026-07-02"
+  },
+  "crema-de-orez-plactina-cu-cocos": {
+   "totalInventory": 211,
+   "publishedAt": "2026-07-02"
+  },
   "crema-de-orez-tort-de-ciocolata": {
-   "totalInventory": 198,
+   "totalInventory": 193,
    "publishedAt": "2026-07-02"
   },
   "instant-drink-frutilu-almond-10g": {
@@ -320,7 +320,7 @@
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-mango-10g": {
-   "totalInventory": 15,
+   "totalInventory": 12,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-orange-10g": {

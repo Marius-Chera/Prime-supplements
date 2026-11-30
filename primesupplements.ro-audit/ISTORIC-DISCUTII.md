@@ -904,3 +904,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ### 30.11.2026 – Bugetul de reclame pe decembrie 2026
 - **Marius:** „vreau în total pe decembrie să nu depășim 4000 lei: 2000 lei Meta, 1500 lei Google, 500 lei ChatGPT”. Setat ca plafoane lunare în Reclame Prime (decembrie 2026). Regula pentru 2027 (7.000 lei/lună: 2.000 / 4.000 / 1.000) rămâne neschimbată.
 - **Marius:** „dacă reclamele încă sunt noi și în învățare, lasă-le așa, doar redu bugetele”. Deci în decembrie nu oprim campaniile noi (nici cele marcate „oprește” de Strategie); doar le tăiem bugetele zilnice ca să încapă în plafon.
+- **30.11 – B2B, ridicare personală (Marius):** „la comenzile B2B, ridicare pesonala agent … acolo cand pune ramburs, plata OP etc sa fie si ridicare personala, iar colega de la depozit o poate pune finalizata, printand doar factura, pentru comenzile ce le ducem noi personal în Sibiu”. Făcut și publicat. Ales de Claude:
+  - opțiunea stă în aceeași listă cu plata;
+  - plata se tratează ca OP (agentul nu încasează bani, conform contractului art. 1.3);
+  - butonul ⚡ face factura + finalizarea, fără e-mail către client.

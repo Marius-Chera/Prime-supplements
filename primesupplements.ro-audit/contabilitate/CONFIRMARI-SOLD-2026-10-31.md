@@ -132,3 +132,18 @@ De pe contact@ (Gmail, în Chrome), cu CC Marius + Adelina, fiecare mail cu PDF-
 - **Cum se trimite:** Gmail cere „Check message content → Send anyway” (o regulă DLP din Workspace). Pe acesta îl apasă doar Marius; Claude nu are voie. Pe pagina de compunere, Send-ul din script nu merge, dar Ctrl+Enter da. Așteaptă „successfully uploaded” înainte de trimitere. Închide tab-urile unul câte unul. Nu refolosi un tab cu compunere netrimisă.
 - **Urmează:** răspunsurile până la 10.12, apoi punctajul pe fișele primite.
 - **Actualizare 01.12 (seara):** a plecat și Active Dee, din ciornă (Ctrl+Enter în compunerea din Gmail normal, fără fereastra DLP), verificat în Trimise. **Total: 35 din 35 de firme cu adresă au primit confirmarea cu PDF.** În Drafts a rămas o ciornă duplicat pentru Active Dee, care poate fi ștearsă.
+- **Muscle Shop (01.12):** retrimis pe contabilitate@muscle-shop.ro + edy@muscle-shop.ro (adrese găsite în contact@; de pe contabilitate@ ne-au trimis ei confirmarea de sold din august). Verificat în Trimise.
+
+## Firmele fără e-mail – de trimis de Claudia pe WhatsApp (01.12)
+Telefoanele sunt din Oblio (nomenclator clienți). PDF-urile sunt în `D:\Prime Supplements\contabilitate-saga\confirmari-sold-2026-10-31\eurotax-pdf\`.
+| Firmă | Telefon | Sold 31.10 | PDF |
+|---|---|---|---|
+| Mednatural Supliment SRL (Baia Mare) | 0747 690 979 | 686,00 | confirmare_sold_26112026_164625.pdf |
+| Olimpic Fitnes Star SRL (Bârla, Mărișelu) | 0741 525 048 (de verificat dacă nu e numărul lui Suci Lucian) | 10.923,80 | confirmare_sold_26112026_164707.pdf |
+| Ovi Gym Moto SRL (Pianu de Sus) | 0752 507 070 | 2.322,84 | confirmare_sold_26112026_164723.pdf |
+| Fitness Performer (Cluj-Napoca) | – nu există în Oblio și nu l-am găsit public | 238,00 | confirmare_sold_26112026_164054.pdf |
+| Kappa System SRL (Făgăraș) | – nu există în Oblio și nu l-am găsit public | 96,00 | (Eurotax) |
+| Level Max Instal SRL (Bărcănești) | – nu există în Oblio și nu l-am găsit public | 1.001,00 | (Eurotax) |
+
+Mesaj WhatsApp propus pentru Claudia (se atașează PDF-ul firmei):
+> Bună ziua, vă scriu din partea Prime Sport Supplements SRL. Vă trimitem atașat confirmarea de sold la 31.10.2026 pentru firma dumneavoastră. Vă rugăm să ne confirmați soldul și să ne trimiteți fișa de cont a Prime Sport Supplements SRL din contabilitatea dumneavoastră (01.01–31.10.2026), pe contact@primesupplements.ro, până la 10.12.2026. Mulțumim!

@@ -3141,3 +3141,8 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
     - categoria include „Magazin ecologic”;
     - e-mailul lipsește;
     - descrierea scrie „gama proprie Prime” (regula: „Prime Supplements”).
+- 1.12: **Google Business (PrimeStore), corecturi** (Marius: „Da, corectează”):
+  - **Descrierea:** „gama proprie Prime” → „Prime Supplements” peste tot, plus „cu marcă înregistrată la OSIM” (693/750 de caractere). Trimisă, în verificare la Google (până la ~10 minute); Bing o preia la sincronizare.
+  - **Categoria „Natural Foods Shop”** (în Bing apare „Magazin ecologic”) a fost lăsată: se potrivește cu alimentele sănătoase din magazin.
+  - **E-mail:** Google Business nu are câmp de e-mail; se poate pune doar direct în Bing.
+  - **Adresa „Piața Ravoha”:** NU am modificat-o. Schimbarea adresei poate cere o nouă verificare a profilului; aștept decizia lui Marius.

@@ -32,7 +32,7 @@ Toate cele 10 EAN-uri sunt SKU-urile variantelor din Shopify (verificat înainte
 
 ## Alte produse din gestiunea online cu cod cu litere (93 în total, după corectare rămân 83)
 - **În regulă (același cod text și în Shopify, se sincronizează):** hainele Prime (HR-HANORAC-…, MAI-STRINGER-…, TH-B-DROP-SHOULDER-…, PANTS-B-…, PANTALONI-LUNGI-HAMMER-…, SHORT-HAMMER-…, TRICOU-OVERSIZED-…, MAIEU-EDGE-…, SUFFER-…), ACC-PROSOP-PRIME, ACC-SAPCA, SHAKER-01, PRIME-SHAKER-CUSTOMISED, FRUTILU-18.
-- **Supliment cu cod text în Oblio, dar EAN în Shopify (nu se sincronizează, cod text încă din iulie):** `PP-PRIMEWHEY-WHITE-BOURBON-VANILLA-PLICURI-CUTIE` = Prime Whey Go Bourbon Vanilla cutie 15 plicuri (Oblio id 82586316, 9 buc în online) ↔ Shopify SKU `6421766063407` (8 buc). De pus EAN-ul în Oblio, cu acordul lui Marius.
+- **Supliment cu cod text în Oblio, dar EAN în Shopify (nu se sincronizează, cod text încă din iulie):** `PP-PRIMEWHEY-WHITE-BOURBON-VANILLA-PLICURI-CUTIE` = Prime Whey Go Bourbon Vanilla cutie 15 plicuri (Oblio id 82586316, 9 buc în online) ↔ Shopify SKU `6421766063407` (8 buc). **Corectat 1.12, 16:25 (cu „da”-ul lui Marius): codul din Oblio e acum 6421766063407.**
 - **Fără variantă în Shopify (doar în Oblio, nu contează pentru sincronizare):** BW1036, BW1078 (Born Winner), SCITEC-CREA-300G-VEGAN, SHAKER-02/03/04 (Frutilu), TRICOU-WASHED-PRIME-…, CITY-…, IRON-…, TH-B-BODY-TIGHT-…, MAI-BASIC-ALB-L/XL.
 - Separat (deja în DE-FACUT): Whey Go Chocolate Coconut și Toffee Chocolate au SKU de 12 cifre în Shopify și Oblio (642176606347, 642176606343).
 

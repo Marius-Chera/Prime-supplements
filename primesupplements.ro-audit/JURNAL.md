@@ -3157,3 +3157,4 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - „Piața Ravoha, Strada Rahovei 45A, 550…” → **„Strada Rahovei 45A, Piața Rahovei, 550340 Sibiu”**, cu orașul Sibiu ales; Marius a apăsat Save.
   - Profilul a rămas **Verified**.
   - Bing Places resincronizat: are adresa nouă și descrierea nouă. Publicarea în Bing: 7–12 zile.
+- 1.12 (02:37): **Prime B2B, platforma clienților:** prima actualizare automată după publicare a adus pe live descrierile și pozele din Shopify pentru **234 de produse** (verificat în D1). Firmele nu sunt invitate deocamdată (Marius: „firmele actuale nu le invitam”); prospectarea sălilor cu care nu colaborăm continuă în sesiunea separată.

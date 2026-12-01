@@ -3286,3 +3286,20 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
 - 01.12: Confirmări de sold – trimise de pe contact@ (CC Marius + Adelina), cu PDF: 35 din 35 verificate în Trimise (Active Dee trimis la final, din ciornă). 8 au fost retrimise cu documentul atașat. Bounce: Muscle Shop (inbox plin), Area 51 (adresa Gmail inexistentă; contact@areagym.ro a primit). 6 firme fără adresă. Detalii în `contabilitate/CONFIRMARI-SOLD-2026-10-31.md`.
 - 01.12: **Propunere pentru încasările la sălile cu raft în consignație** (Marius: „da-ne sugestie cum sa facem cu incasarea facturilor de la clientii unde avem raft … ca nu controlam exact si ne incurcam la incasari”, după discuția din grupul Eurotax despre Extrem Nicola, unde ~1.022 lei din soldul de ~1.891 e marfă la raft): `agenti/PROPUNERE-INCASARI-RAFTURI-CONSIGNATIE-2026-12-01.md` – raftul pleacă pe aviz într-o gestiune Oblio separată pe sală, inventar lunar, o factură de regularizare pe lună doar pentru vândut (14 zile), sălile deja facturate: storno pe partea nevândută (recomandat) sau notă în fișă. Nimic modificat în Oblio; de decis cu Marius și Eurotax.
 - 01.12: Confirmări de sold – Muscle Shop retrimis pe contabilitate@ și edy@muscle-shop.ro (verificat). Pentru firmele fără e-mail: telefoanele sunt găsite în Oblio pentru Mednatural, Olimpic (de verificat dacă nu e numărul lui Suci) și Ovi Gym Moto, cu mesajul WhatsApp pentru Claudia. Fitness Performer, Kappa System și Level Max sunt fără telefon.
+- 01.12: **Prime B2B – modulul „Rafturi” (consignație), LIVE** (Marius: „inca nu fa nimic la extrem nicola dar construieste modulul rafturi in Prime B2B”). Tab nou „Rafturi”, după propunerea din `agenti/PROPUNERE-INCASARI-RAFTURI-CONSIGNATIE-2026-12-01.md`:
+  - **Raft nou:** doar proprietarul.
+  - **Predare / completare / retur** pe aviz Oblio: o face agentul raftului; prețul B2B îl pune serverul.
+  - **Inventar lunar:** din el iese factura de regularizare, doar pentru ce s-a vândut, cu cota de TVA din Oblio. Are buton de Printează pentru Eurotax.
+  - **Factura și încasarea:** Marius trece numărul facturii PRS emise în Oblio, iar scadența vine din termen. Încasarea se verifică singură, din extras, prin Total Admin: RPC nou `platiFacturi`, doar citire, în prime-expediere `5fe767f`.
+  - **Pe ecran:** marfa de pe rafturi (a noastră), ce e de facturat, de încasat și restanțele.
+  - **Detalii:** agentul vede doar rafturile lui. Prime B2B nu scrie în Oblio.
+  - **Teste:** 67, plus proba locală cap-coadă (predare, completare, inventar 711,48 lei, factură, restanță, refuzurile).
+  - **Nu e inclus:** comisionul agentului pe regularizări (contract art. 5.3).
+  - **Extrem Nicola:** nu s-a atins nimic.
+  - Commit prime-b2b `c037895`.
+- 01.12: **Prime B2B și Prime Store se pot deschide din adminul Shopify** (Marius: „leaga aplicatiile de B2B sa apara in shopify … dar pentru trif si restul persoanelor sa le poata accesa pe link separat ca acum”, apoi „la fel si prime store”):
+  - Ambele au App Bridge (`src/shopify-embed.ts`). În Shopify, utilizatorul Shopify se leagă o singură dată de contul din aplicație, cu numele și PIN-ul. Linkurile separate rămân neschimbate.
+  - Migrațiile: B2B `0012`, Store `0007`.
+  - Teste: B2B 71, Store 27, plus proba locală cu token semnat (legare, refuz PIN greșit, token fals, iframe permis doar din Shopify, „Ieși” desface legătura).
+  - Ambele sunt publicate. Modul Shopify e **oprit** până se creează cele două aplicații în Dev Dashboard (Client ID + secret); până atunci nu se schimbă nimic pentru utilizatori.
+  - Commit-uri: prime-b2b `b624e73`, prime-store `ee984a0`.

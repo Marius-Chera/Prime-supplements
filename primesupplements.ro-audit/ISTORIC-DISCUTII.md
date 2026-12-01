@@ -1008,3 +1008,5 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ### 1.12.2026 – Kyowa® licență + produs cu enzime digestive
 - Marius vrea contract de licență Kyowa® prin Pro Nutrition, ca să putem afișa pe site licența (până atunci rămâne regula din 29.11: doar „Kyowa®”, fără licență/parteneriat).
 - Produs nou cu enzime digestive, cu contract de marcă Digezyme® (Sabinsa), țintă ~martie 2027, după produsele deja stabilite pe ianuarie și februarie. Mail: `furnizori/EMAIL-PETRONELA-MARTA-KYOWA-DIGEZYME-2026-12-01.md`.
+- 1.12 (seara): rafturile în consignație. Marius: „inca nu fa nimic la extrem nicola”, deci varianta A/B pentru Extrem Nicola rămâne nedecisă. A cerut modulul „Rafturi” în Prime B2B, construit pe regula din propunere: aviz, inventar lunar, factură de regularizare doar pentru vândut, plata în 14 zile.
+- 1.12 (seara): Marius vrea **Prime B2B și Prime Store în adminul Shopify** („e cost zero si e mai usor pentru mine sa navighez pe ele”), iar pentru Trif și ceilalți **linkurile separate rămân** ca acum.

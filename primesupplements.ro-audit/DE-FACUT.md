@@ -97,7 +97,16 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - [Marius, 1.11] **testul Etapei 1 pe telefon** (Expo Go, Wi-Fi „Chera 4”): poză din galerie + cameră, fișier PDF, mesaj vocal (înregistrare + redare), emoji, apăsare lungă (răspuns, reacție, editare, ștergere), căutare, filele Planul meu și Check-in; de pe telefonul Adelinei ca client, răspuns din inbox-ul lui. Serverul de dezvoltare se pornește din aplicația Claude („pornește serverul Expo”) sau manual: `powershell -ExecutionPolicy Bypass -File scripts\start-dev.ps1` în `chera-hub-app`.
 - [Claude, după test] Etapa 2: panoul lui Marius în aplicație (draftul AI cu Trimite/Regenerează/Șterge, modul Auto/Manual, fișa clientului, prelungirea accesului). Apoi Etapa 3 (push nativ) după contul Apple.
 20. **Ghidul recepției (2.11, `agenti/GHID-RECEPTII-2026-11-02.pdf`):** proprietarul verifică propozițiile de la recepție și aromele „preferate” din FAQ (sunt alegeri editoriale, nu date de vânzări), apoi îl dă agentului pentru sălile cu raft Prime; de tipărit A4 color, legat, câte un exemplar pe sală.
-- **Rafturi în consignație – încasări (1.12, `agenti/PROPUNERE-INCASARI-RAFTURI-CONSIGNATIE-2026-12-01.md`):** Marius alege regula (aviz + gestiune pe sală + factură lunară de regularizare) și varianta pentru sălile deja facturate (storno pe partea nevândută sau notă în fișă), confirmă cu Eurotax; începem cu Extrem Nicola.
+- **Rafturi în consignație – încasări (1.12, `agenti/PROPUNERE-INCASARI-RAFTURI-CONSIGNATIE-2026-12-01.md`):** modulul „Rafturi” din Prime B2B e LIVE (1.12). Rămân:
+  - Marius confirmă cu Eurotax gestiunile de consignație din Oblio;
+  - varianta pentru sălile deja facturate (storno pe partea nevândută sau notă în fișă); la Extrem Nicola **nu se face nimic** până nu spune Marius;
+  - rafturile reale se trec în aplicație;
+  - comisionul agentului pe facturile de regularizare (nu e construit).
+- **Prime B2B + Prime Store în adminul Shopify (1.12):** codul e LIVE, dar oprit. De făcut:
+  1. Se creează în Dev Dashboard două aplicații, „Prime B2B” și „Prime Store”, fiecare cu App URL = adresa workers.dev, încorporată, fără drepturi.
+  2. Client ID-ul fiecăreia intră în `vars`, iar secretul se pune cu `scripts/secret-din-clipboard.ps1 SHOPIFY_API_SECRET`.
+  3. Marius face Release + Install.
+  4. La prima deschidere din Shopify, intră o dată cu numele și PIN-ul.
 
 21. **Hanorac + pantaloni ediție limitată 2026 (9.11):** (a) proprietarul trimite producătorului `Prime-Limited-Edition-2026-labels.zip` (de pe desktop; PDF în engleză + coduri de bare) și cere o probă de cartonaș înainte de tiraj; (b) când sosesc hainele, creează cele două produse în Shopify (Draft până la poze) cu codurile `4002026100012…074` (hanorac) și `4002026200019…071` (pantaloni) în SKU și Barcode, titlurile și SEO-ul din `brand/sku-editie-limitata-2026/SKU-SI-SEO-EDITIE-LIMITATA-2026.md`; completează culoarea și materialul; stocul vine din Oblio.
 22. **Portofoliu distribuitori internaționali (10.11, `distribuitori/`):** gata de trimis (fără prețuri, fără spații de completat; verificat independent pe 10.11). Proprietarul îl trimite posibililor distribuitori; înainte de trimitere confirmă două afirmații din document: toate produsele sunt fabricate în UE (apare pe copertă și pe paginile 2, 3, 19; în magazin e scris explicit doar la o parte din produse) și certificările enumerate pe pagina 3 (TÜV, IFS, HALAL, Cologne List – preluate din pagina „Despre noi”). Documentele pe care le cere apoi un client se pregătesc după `distribuitori/LA-CERERE.md`.

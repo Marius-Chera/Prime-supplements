@@ -996,3 +996,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Marius vrea retururile urmărite în Total Admin, nu manual în Google Sheets (fila RETURURI). Propunerea e în `livrare/RETURURI-TOTAL-ADMIN-PROPUNERE-2026-12-01.md`. Construcția începe după răspunsul lui la cele 4 întrebări de la final.
 - 1.12 (seara): Marius a ales ca repararea codurilor să fie o **sarcină zilnică pe calculator** (Claude in Chrome în Oblio, 18:30), nu doar sincronizare tolerantă în Total Admin: API-ul Oblio nu permite editarea produselor.
 - 1.12 (Marius: „Da, construiește”): fila Retururi construită; implicit responsabil Claudia, istoricul se importă, „readus în stoc” rămâne bifă (aplicația nu scrie în Oblio).
+- **1.12.2026 – Ținta pe 2027 (Marius):** profit în fiecare lună de minimum 4.000–5.000 € (~20.000–25.000 lei înainte de impozit). Propunerea în 10 soluții e în `contabilitate/PLAN-PROFIT-2027.md`. Fiecare soluție se pornește doar cu „da”.

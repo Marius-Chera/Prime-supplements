@@ -957,6 +957,9 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - adresa de livrare trebuie să aibă telefon (curierul); data pregătirii = azi, după ora 15 mâine;
   - comenzile firmelor stau pe contul tehnic „Client online”, cu eticheta „comanda-client” în Shopify.
 
+- **Ordinea și fișa produsului (Marius, 1.12):** primele în catalog sunt top 10 produse facturate firmelor B2B (ultimele 6 luni), apoi produsele din Ghidul recepției în ordinea de expunere, apoi hainele Prime Supplements, apoi restul. Fiecare produs are o descriere scurtă și „puncte forte”, iar cele din ghid au și „La recepție”.
+- **Hainele în B2B (Marius: „profit ok și discount ok”):** se aplică regula din PROFIT-B2B (cel puțin 15% profit după comisionul de 5%): pantaloni Hammer −5%, tricoul oversized Hammer negru −10%, tricourile oversized colorate −15%. Hanoracul, maiourile, Drop Shoulder și Suffer to Dominate nu intră (prețul de pe site e sub sau la cost).
+
 ### 1.12.2026 – Prospectarea sălilor (e-mail de pe Yahoo)
 - Marius: „firmele actuale nu le invitam o sa cautam o baza de date cu toate salile din tara si le dam mail de la mine de pe adresa de pe yahoo la fiecare sala in parte si le propunem colaboarea…”.
 - Regula de excludere (Marius): „firmele la care am facturat deja in ultimele 90 zile in oblio nu le mai contactam”. Clienții mai vechi pot fi contactați, cu textul de reluare a colaborării.

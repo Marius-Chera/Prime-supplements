@@ -3158,6 +3158,7 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - Profilul a rămas **Verified**.
   - Bing Places resincronizat: are adresa nouă și descrierea nouă. Publicarea în Bing: 7–12 zile.
 - 1.12 (02:37): **Prime B2B, platforma clienților:** prima actualizare automată după publicare a adus pe live descrierile și pozele din Shopify pentru **234 de produse** (verificat în D1). Firmele nu sunt invitate deocamdată (Marius: „firmele actuale nu le invitam”); prospectarea sălilor cu care nu colaborăm continuă în sesiunea separată.
+- 1.12: **Prime B2B, platforma clienților – tur „cum vede o firmă”** (Marius: „vreau sa vad cum vede o firma”): parcurs local cu firma de test pe telefon (invitație → PIN → catalog 58 produse → fișă produs → coș 515,46 lei). Găsit și reparat: numele variantelor din Shopify apăreau cu entități HTML („Strawberry &amp;amp; Kiwi”, 41 de variante pe live); acum se decodează în catalog și la sincronizare. Teste 55/55, publicat (versiunea 0a780f36), commit prime-b2b fe1fe03.
 - 1.12: **Prospectarea sălilor prin e-mail de pe Yahoo** (`distribuitori/prospectare-sali/`):
   - Baza de date e generată de `build-baza-sali.mjs`, din OpenStreetMap, Nominatim și site-urile publice ale sălilor. Excluse: firmele facturate în Oblio în ultimele 90 de zile (80 de firme, citite din Prime B2B), studiourile de pilates, yoga și EMS, adresele duplicate.
   - Prioritatea 1 sunt cele 11 județe fără parteneri pe harta portofoliului: BT, CL, CS, CV, HR, HD, NT, SV, TR, TL, VS.

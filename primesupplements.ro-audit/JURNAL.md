@@ -3230,3 +3230,7 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
     - Dispărute: „82%”, „amino spiking”, sațietatea și efectul termic.
   - Copii: `backups/lot1-produse-2026-12-01/` (descrieri + SEO, FAQ-urile vechi) și `backups/articole-2026-12-01/proteina-cum-alegi-pudra-proteica-calitate.VECHI.md`.
 - 1.12: **Prime Whey 2 kg: „Fabricat pentru” → „Produs pentru”** și în fila „Detalii” (metafield-ul `custom.detalii_produs`, doar acel rând). Marius a confirmat că pe tub scrie „Produs pentru”. Live: 0 „Fabricat pentru”, 4 „Produs pentru” (descrierea și fila „Detalii”, pe telefon și pe calculator). Celelalte produse nu sunt atinse.
+- 1.12: **„Fabricat pentru:” → „Produs pentru:” pe tot site-ul** (Marius: „Da, la toate”).
+  - Căutare pe toate cele 209 produse (descrierea din `products.json` + pagina fiecărui produs): doar 5 mai aveau „Fabricat pentru”, în descriere și în fila „Detalii” (`custom.detalii_produs`): Prime Whey 1 kg, Nitrox No-Stim, Combat Pro 2.0, Glycerol Max Pump, Fiber Blood Orange.
+  - S-a schimbat doar acel rând, în ambele locuri. Restul textului e identic, deci revenirea se face cu înlocuirea inversă.
+  - Verificat live: 0 produse cu „Fabricat pentru”; 22 de pagini au „Produs pentru: Prime Sport Supplements SRL”.

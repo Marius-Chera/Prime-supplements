@@ -956,3 +956,15 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - descrierile vin din Shopify prin Total Admin (doar citire) și se afișează doar ca text;
   - adresa de livrare trebuie să aibă telefon (curierul); data pregătirii = azi, după ora 15 mâine;
   - comenzile firmelor stau pe contul tehnic „Client online”, cu eticheta „comanda-client” în Shopify.
+
+### 1.12.2026 – Prospectarea sălilor (e-mail de pe Yahoo)
+- Marius: „firmele actuale nu le invitam o sa cautam o baza de date cu toate salile din tara si le dam mail de la mine de pe adresa de pe yahoo la fiecare sala in parte si le propunem colaboarea…”.
+- Regula de excludere (Marius): „firmele la care am facturat deja in ultimele 90 zile in oblio nu le mai contactam”. Clienții mai vechi pot fi contactați, cu textul de reluare a colaborării.
+- Ordinea (Marius, prin sesiunea Portal B2B): „acceseaza prima data judetele unde NU SUNTEM apoi cauta in toata tara unde NU SUNTEM”.
+- Ales de Claude, de confirmat de Marius:
+  - un e-mail separat pentru fiecare sală;
+  - loturi de 20–25 pe zi;
+  - PDF de 4 pagini atașat, fără prețuri în e-mail;
+  - rând de dezabonare („răspundeți cu NU”);
+  - lanțurile mari primesc un singur e-mail;
+  - studiourile de pilates, yoga și EMS rămân pe dinafară.

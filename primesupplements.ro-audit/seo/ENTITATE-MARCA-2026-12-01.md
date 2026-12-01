@@ -84,7 +84,7 @@ LAST	P3836	"primesupplementsro"
 - **Regulă:** text neutru, fără laude, doar fapte cu sursă. Elementele promoționale sunt șterse de voluntari. Înregistrarea OSIM și registrul comerțului sunt sursele care ne țin în Wikidata.
 
 ## 4. Bing Places – FĂCUT 1.12: importat din Google, verificat, publicare în 7–12 zile
-De corectat în profilul Google (se propagă în Bing): „Piața Ravoha” → „Piața Rahovei”, categoria „Magazin ecologic”, e-mailul lipsă, „gama proprie Prime” → „Prime Supplements”.
+Corectat în Google pe 1.12 și resincronizat în Bing: adresa („Strada Rahovei 45A, Piața Rahovei, 550340 Sibiu”, profilul rămâne Verified) și descrierea („Prime Supplements” + marca OSIM). Lăsate intenționat: categoria „Natural Foods Shop” (în Bing apare „Magazin ecologic”) și e-mailul (Google nu are câmp de e-mail).
 
 1. https://www.bingplaces.com → Sign in cu contul Microsoft (cel de la Bing Webmaster).
 2. „Import from Google Business Profile” → contul Google primesupplementsro@gmail.com → importă „Magazin Suplimente - PrimeStore”.

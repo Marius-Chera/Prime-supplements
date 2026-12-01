@@ -3133,3 +3133,11 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
 - 1.12: **Marius a publicat tema „Prime – marca OSIM + sameAs (1.12)”** (`194519990647`). Verificat live: `/llms.txt` nou, marca pe „Despre noi”, MD5 identic.
 - 1.12: Wikidata Q142345326 adăugat în sameAs (Organization + Brand) și în `llms.txt`, pe copia nouă „Prime – Wikidata în schemă (1.12)” (`194520121719`). MD5 verificat, JSON-LD valid în previzualizare. **De publicat de Marius.**
 - 1.12: **Marius a publicat „Prime – Wikidata în schemă (1.12)”** (`194520121719`). Verificat live: Q142345326 în JSON-LD (Organization + Brand, JSON valid) și în `/llms.txt`; MD5 identic cu repo-ul. Punctul 3 e gata; rămân Bing Places și Apple Business (la Marius, pașii în `seo/ENTITATE-MARCA-2026-12-01.md`).
+- 1.12: **Bing Places: fișa PrimeStore importată din Google Business** (Chrome, contul primesupplementsro@gmail.com, la cererea lui Marius „preia tu controlul în Chrome”).
+  - Verificarea s-a făcut automat; fișa e în „Publicare în așteptare”, publicată în 7–12 zile; sincronizată cu Google.
+  - Prima încercare, din browserul aplicației cu contact@, a găsit 0 profiluri (contact@ nu administrează profilul Google).
+  - **Vin din profilul Google, de corectat acolo** (Bing preia la sincronizare):
+    - adresa scrie „Piața Ravoha” în loc de „Piața Rahovei”;
+    - categoria include „Magazin ecologic”;
+    - e-mailul lipsește;
+    - descrierea scrie „gama proprie Prime” (regula: „Prime Supplements”).

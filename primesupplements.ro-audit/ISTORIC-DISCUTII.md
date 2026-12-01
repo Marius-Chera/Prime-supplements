@@ -988,3 +988,6 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Ghidul 02 rămâne pentru după 26.12.
 - 1.12: Pe tubul Prime Whey 2 kg scrie „Produs pentru:” (Marius). Formularea folosită pe site pentru acest produs e „Produs pentru”.
 - 1.12: Pe toate produsele Prime Supplements, adresa firmei se scrie „Produs pentru: Prime Sport Supplements SRL…”, ca pe etichete, niciodată „Fabricat pentru” (Marius: „Da, la toate”).
+
+## 1.12.2026 – Coduri Oblio rescrise de stornări
+- Cauza „Coduri schimbate” din Total Admin: stornarea în Oblio a unei facturi emise înainte de iulie 2026 pune înapoi pe fișa produsului codul text de pe factura veche. Cele 10 coduri au fost refăcute la EAN pe 1.12 (cerut de Marius). Orice stornare viitoare a unei facturi vechi trebuie urmată de verificarea codurilor (sau reparare automată în Total Admin, dacă Marius aprobă). Detalii: `livrare/CODURI-OBLIO-SCHIMBATE-DE-STORNO-2026-12-01.md`.

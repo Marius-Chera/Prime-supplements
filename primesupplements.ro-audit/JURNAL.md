@@ -3207,3 +3207,4 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - **Recenzii:** 4,8★ / **25** (pe 24.11 erau 26; una nu mai apare). Fără răspuns: doar cele 3 lăsate intenționat (Alexandru Trif, Marius Chera, Adelina Chera). Nicio recenzie nouă, deci niciun răspuns de propus.
   - Adresa apare corect: „Piața Rahovei, Strada Rahovei 45A, 550340 Sibiu”; programul de 1 Decembrie e afișat (închide la 16). 485 de interacțiuni cu clienții.
   - Nimic modificat în profil.
+- 1.12: Lotul 1, decizia lui Marius: prețurile în lei rămân în ciornele Prime Whey 2 kg și Creapure® (marcat în §5 din ambele fișiere). Ciornele nu s-au schimbat; publicarea așteaptă răspunsurile la celelalte puncte din §5.

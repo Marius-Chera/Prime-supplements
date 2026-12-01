@@ -977,3 +977,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Aprobat: corectura articolului despre crema de orez după etichetă (45 g + 150–200 ml rece, fără foc), cele 2 titluri cu „Prime” singur din studiul de preț și bio-urile pe Facebook, YouTube și Pinterest cu fraza OSIM din `seo/ENTITATE-MARCA-2026-12-01.md` §6. Toate sunt făcute.
 - Pe Facebook și YouTube intră fraza întreagă, cu „Prime Supplements ·” la început (limita Facebook e 255 de caractere). Pe YouTube se adaugă și textul lung.
 - Lotul 1 (Prime Whey 2 kg, Creapure®) și ghidul 01 așteaptă răspunsurile lui Marius la listele de verificat. Abia apoi se publică.
+- 1.12, lotul 1: **prețurile în lei rămân în textele produselor** (Marius: „pastreaza preturile”, după ce a ales întâi „Fără sume în lei” și a cerut lămuriri). La orice schimbare de preț la Prime Whey 2 kg sau Creapure® se actualizează și sumele din descriere, din FAQ și din meta.

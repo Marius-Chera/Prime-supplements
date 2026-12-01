@@ -143,7 +143,7 @@ Numărul de cuvinte al fiecărui răspuns (verificat cu script): vezi tabelul di
 ## 5. Ce trebuie verificat de Marius
 
 1. **Prețul pe porție:** tabelul comun „Care proteină Prime ți se potrivește” (snippetul de temă) afișează **5,90 lei**, iar meta descrierea și ciorna **5,91 lei** (390 ÷ 66 = 5,909). Propun 5,91 peste tot; snippetul se corectează separat (e fișier de temă, cu aprobare).
-2. **Prețul de 390 de lei** din ultima întrebare și din „Ce primești pentru preț” se învechește la orice schimbare de preț. Alternativa: scoatem suma în lei și păstrăm doar „66 de porții” (prețul pe 100 g îl arată oricum Shopify lângă preț). Spune ce preferi.
+2. **[DECIS 1.12: Marius – „pastreaza preturile”; sumele în lei rămân, se actualizează la orice schimbare de preț]** **Prețul de 390 de lei** din ultima întrebare și din „Ce primești pentru preț” se învechește la orice schimbare de preț. Alternativa: scoatem suma în lei și păstrăm doar „66 de porții” (prețul pe 100 g îl arată oricum Shopify lângă preț). Spune ce preferi.
 3. **„din 2022”, „Cisnădie”** în răspunsul despre QNT: sunt din schema Organization și din `DEZAMBIGUIZARE-NUME-2026-11-16.md` (aprobat 16.11). Confirmă că vrei anul în text.
 4. **„Produs pentru”** în loc de „Fabricat pentru”: eticheta (blocul comun din `top50/label_facts.md`, citat în `seo/creatina/legal_creatina.md` §1.1) scrie „Produs pentru:”; descrierea live scrie „Fabricat pentru:”. Am pus formularea de pe etichetă; confirmă pe tubul de 2 kg.
 5. **Intervalul 23,7–24,4 g** pe arome vine din secțiunea SEO live, nu dintr-un tabel salvat în repo pentru fiecare aromă. Dacă ai pozele etichetelor celorlalte 6 arome, le verific; altfel rămâne „în jur de 24 g”.

@@ -116,3 +116,9 @@ Marius a trimis capturi din Excel-ul de verificare, cu coloanele „Sold azi în
 Marius: „Da, trimite testul”. Testul a plecat de pe contact@ (Gmail, în Chrome, `/u/1/`) doar către marius.chera@yahoo.com și adelina.chera@gmail.com. Subiect: „[TEST] Confirmare sold la 31.10.2026 – SC ACTIVE DEE SRL / PRIME SPORT SUPPLEMENTS SRL”. Atașament: PDF-ul Eurotax redenumit `Confirmare-sold-31.10.2026-ACTIVE-DEE.pdf` (copia e în `de-trimis\`). E verificat în Trimise.
 Cum se trimite: URL de compunere, apoi atașamentul prin file_upload pe inputul ascuns. Clicul de „Send” prin tool nu a trimis mailul, l-a lăsat ciornă. A mers cu mousedown/mouseup/click din JS. Trebuie verificat de fiecare dată în Trimise.
 Următorul pas: Marius verifică testul. Celelalte 25 de mailuri pleacă doar după „da”-ul lui.
+
+## Trimiterea (01.12.2026) – oprită la al doilea mail
+Marius a trimis o captură cu lista finală (41 de firme „Gata de trimis”; restul s-au clarificat la contabilitate) și a cerut: „trimite la aceste firme email de pe contact@ cu mine in CC si Adelina in CC”. Din cele 41, 35 au adresă și 6 nu au (Fitness Performer, Kappa System, Mednatural, Olimpic Fitnes Star, Ovi Gym Moto, Level Max Instal). PDF-urile cu nume clar sunt în `de-trimis\`.
+- **Trimis:** 1 Anaeli Food (verificat în Trimise, o singură dată).
+- **Oprit:** la 2 Area 51 Gym, Gmail afișează „Check message content – 1 organization policy applies… Message may be sensitive” (o regulă DLP din Google Workspace, probabil IBAN-ul din PDF) cu butonul „Send anyway”. Claude nu are voie să treacă peste această regulă de securitate a contului. Hotărăște Marius: fie apasă el „Send anyway” la fiecare mail, fie schimbă regula din Google Admin.
+- Mailurile 2–35 NU au plecat.

@@ -1002,5 +1002,5 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - **1.12 – Regulă (Marius):** de acum, Claudia ține evidența retururilor și a coletelor refuzate **doar în Total Admin → Depozit → Retururi**. Fila RETURURI din Google Sheets nu se mai completează (rămâne arhivă).
 
 ### 1.12.2026 – Amortizările pe magazin / online
-- Marius: amortizările de magazin (aparat shake, mobilier showroom, mobilier recepție) intră în profitul magazinului din Prime Store; cele online (cele 2 BMW-uri, cele 2 iPhone 17 Pro) se țin în Total Admin. Toate sunt fără TVA, pe lună, până la data dată.
+- Marius: amortizările de magazin (mobilier showroom, mobilier recepție) intră în profitul magazinului din Prime Store; cele online (cele 2 BMW-uri, cele 2 iPhone 17 Pro, aparatul de shake – mutat pe online la cererea lui) se țin în Total Admin. Toate sunt fără TVA, pe lună, până la data dată.
 - Descărcarea / manipularea mărfii e a online-ului (depozitul), chiar dacă se plătește din casa magazinului; nu scade din profitul magazinului.

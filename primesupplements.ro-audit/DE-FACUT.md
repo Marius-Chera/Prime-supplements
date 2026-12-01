@@ -8,7 +8,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 ## Deschis
 
-- **Audit 5 piloni (1.12, `seo/PROPUNERI-10-FIX-5-PILONI-2026-11-30.md`):** ~~corectura cremei de orez~~, ~~titlurile din studiul de preț~~ și ~~bio-urile FB/YouTube/Pinterest~~ făcute pe 1.12. **La Marius:** răspunsurile la listele §5 din `seo/lot1-texte-produse-2026-12-01/PRIME-WHEY-2KG.md` și `CREAPURE.md` și revizuirea ghidului 01 (`seo/ghiduri-ai-2026-12-01/01-…`); apoi le publicăm (titlul SEO și meta trimise împreună). Ghidul 02 după 26.12. Instagram și TikTok: bio-ul îl schimbă Marius. Calendar: SupliScout 4.12, panelul AI Mode 13.12, refacerea auditului 30.12.
+- **Audit 5 piloni (1.12, `seo/PROPUNERI-10-FIX-5-PILONI-2026-11-30.md`):** ~~crema de orez~~, ~~titlurile din studiul de preț~~, ~~bio-urile FB/YouTube/Pinterest~~, ~~lotul 1 (Prime Whey 2 kg, Creapure®)~~ și ~~ghidul 01~~ făcute pe 1.12. Rămân: ghidul 02 după 26.12; la Marius, „Produs pentru” sau „Fabricat pentru” pe tubul de 2 kg (descrierea și fila Detalii diferă), bio-ul pe Instagram și TikTok, Apple Business; calendar: SupliScout 4.12, panelul AI Mode 13.12, refacerea auditului 30.12. Prețurile din textele lotului 1 și din ghidul 01 se actualizează la orice schimbare de preț.
 - **[Marius] Apple Business (PrimeStore în Apple Maps / Siri), amânat 1.12:**
   - crearea contului pe contact@ se blochează la „Confirmați numărul de telefon”: „Continuați” se încarcă și revine, fără eroare;
   - datele firmei sunt trimise;

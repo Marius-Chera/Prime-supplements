@@ -978,3 +978,11 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Pe Facebook și YouTube intră fraza întreagă, cu „Prime Supplements ·” la început (limita Facebook e 255 de caractere). Pe YouTube se adaugă și textul lung.
 - Lotul 1 (Prime Whey 2 kg, Creapure®) și ghidul 01 așteaptă răspunsurile lui Marius la listele de verificat. Abia apoi se publică.
 - 1.12, lotul 1: **prețurile în lei rămân în textele produselor** (Marius: „pastreaza preturile”, după ce a ales întâi „Fără sume în lei” și a cerut lămuriri). La orice schimbare de preț la Prime Whey 2 kg sau Creapure® se actualizează și sumele din descriere, din FAQ și din meta.
+- 1.12: Marius: „da, contia tot ce aveai de facut in sesiunea asta”. Lotul 1 (Prime Whey 2 kg, Creapure®) și ghidul 01 s-au publicat pe variantele propuse:
+  - prețurile rămân;
+  - 5,91 lei pe porție;
+  - „din 2022, Cisnădie” rămân în răspunsul despre QNT;
+  - întrebarea despre slăbit rămâne, fără promisiuni;
+  - întrebarea despre retenția de apă rămâne, formulată neutru;
+  - ghidul 01 e pe adresa articolului vechi.
+- Ghidul 02 rămâne pentru după 26.12.

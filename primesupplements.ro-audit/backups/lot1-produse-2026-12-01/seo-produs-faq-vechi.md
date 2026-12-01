@@ -1,0 +1,19 @@
+# custom.seo_produs – întrebările frecvente vechi (înainte de 1.12.2026)
+
+Partea de deasupra titlului „Întrebări frecvente” NU s-a schimbat pe 1.12; s-au înlocuit doar nodurile de după el. Pentru revenire: în valoarea live, nodurile de după heading-ul „Întrebări frecvente” se înlocuiesc cu acestea (format rich_text: paragraf cu text bold = întrebarea, paragraf = răspunsul).
+
+## prime-whey-2000g (4 întrebări)
+- **Ce conține Prime Whey în afară de proteina din zer?** Ingredientul principal este concentratul proteic din zer; rețeta mai conține glicină și L-lizină adăugate, arome și îndulcitori. De aceea, 100 g de pudră au aproximativ 79–81,5 g de proteine, în funcție de aromă.
+- **Când se ia proteina whey?** Eticheta nu fixează un moment al zilei: recomandă 1–4 porții pe zi, în funcție de necesarul proteic. O poți lua când îți este comod, de exemplu după antrenament sau între mese, fără să depășești 4 porții pe zi.
+- **Ce diferență este între tubul de 2 kg și cel de 1 kg?** Cantitatea: 2000 g și 66 de porții, față de 1000 g și 33 de porții. Porția de 30 g, ingredientele de bază și cele șapte arome sunt aceleași.
+- **Ce alergeni conține?** Conține lapte (zer), iar eticheta tubului de 2 kg precizează că poate conține urme de ou, soia și gluten. Produsul nu se recomandă copiilor și femeilor în perioada de sarcină sau alăptare.
+
+## creatina-creapure (7 întrebări + rândul de surse)
+- **Creapure® sau creatină monohidrată: care e diferența?** Creapure® este o marcă înregistrată de creatină monohidrată. Ambele pudre Prime, creatina Creapure® și pudra micronizată fără aromă de 300 g, sunt creatină monohidrată, cu 5 g pe porție. Pe tubul de creatină Creapure® scrie „made of Creapure®”; eticheta celeilalte pudre declară creatină monohidrată (100%), 5000 mg pe porție, o fază de încărcare și una de menținere. Alegi după marca declarată pe etichetă, mărimea tubului și modul de administrare.
+- **Câte grame de creatină Creapure® iei pe zi?** Doza zilnică recomandată este de 3–5 g de creatină; o porție are 5 g. Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate. Efectul benefic se obține în condițiile unui consum zilnic de 3 g de creatină. Nu depăși doza zilnică recomandată.
+- **Trebuie să faci fază de încărcare cu creatina Creapure®?** Informațiile produsului indică doza zilnică recomandată de 3–5 g de creatină pe zi. Nu depăși doza zilnică recomandată.
+- **Când iei creatina Creapure®: înainte sau după antrenament?** Informațiile produsului nu precizează un moment anume al zilei; doza zilnică recomandată este de 3–5 g de creatină pe zi. Nu depăși doza zilnică recomandată.
+- **Creatina Creapure® 300 g sau 500 g: ce diferă?** Doar numărul de porții: 60 la tubul de 300 g, 100 la cel de 500 g; ingredientul, porția de 5 g și doza sunt aceleași.
+- **Este creatina Creapure® și pentru femei?** Da: produsul este pentru adulți, femei sau bărbați, care fac antrenamente de mare intensitate. Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate. Efectul benefic se obține în condițiile unui consum zilnic de 3 g de creatină. Nu se recomandă femeilor în perioada de sarcină și alăptare.
+- **Cine nu ar trebui să folosească creatina Creapure®?** Produsul este destinat adulților. Nu se recomandă persoanelor cu vârsta sub 18 ani, femeilor în perioada de sarcină și alăptare. Dacă ai o afecțiune medicală sau urmezi un tratament, consultă medicul înainte de utilizare. Nu depăși doza zilnică recomandată. Pentru întrebări medicale, medicul este persoana potrivită.
+- Rândul final: „Surse: Regulamentul (UE) nr. 432/2012, mențiunea de sănătate pentru creatină (EFSA Journal 2011;9(7):2303); fața tubului și datele produsului; creapure.com. Actualizat: octombrie 2026.”

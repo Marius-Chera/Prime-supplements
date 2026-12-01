@@ -3210,3 +3210,22 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - Adresa apare corect: „Piața Rahovei, Strada Rahovei 45A, 550340 Sibiu”; programul de 1 Decembrie e afișat (închide la 16). 485 de interacțiuni cu clienții.
   - Nimic modificat în profil.
 - 1.12: Lotul 1, decizia lui Marius: prețurile în lei rămân în ciornele Prime Whey 2 kg și Creapure® (marcat în §5 din ambele fișiere). Ciornele nu s-au schimbat; publicarea așteaptă răspunsurile la celelalte puncte din §5.
+- 1.12: **Lotul 1 și ghidul 01 publicate** (Marius: „da, contia tot ce aveai de facut in sesiunea asta”). Toate trei verificate live.
+  - **Prime Whey 2 kg** (`prime-whey-2000g`), după ciorna `seo/lot1-texte-produse-2026-12-01/PRIME-WHEY-2KG.md`:
+    - descrierea nouă: tabelul nutrițional, „Ce primești pentru preț” (5,91 lei/porție), „Produs pentru”;
+    - titlul SEO (neschimbat) și meta nouă, trimise împreună;
+    - în `custom.seo_produs`, cele 4 întrebări vechi înlocuite cu 7 (QNT, proteine, apă/lapte, lactoză, câte porții, slăbit fără promisiuni, cât ține și cât costă), restul secțiunii neatins.
+    - Live: FAQPage cu 7 întrebări, „Citește și” o singură dată.
+    - **De lămurit:** fila „Detalii” (metafield-ul `custom.detalii_produs`, neatins) scrie „Fabricat pentru”, iar descrierea „Produs pentru”.
+  - **Creapure®** (`creatina-creapure`), după `CREAPURE.md`:
+    - descrierea nouă: tabel cu ce scrie pe etichetă, tabel cu prețuri, tabel cu cele 3 formate;
+    - meta nouă („de la 1,80 lei/porție”), trimisă împreună cu titlul SEO;
+    - 7 întrebări noi + „Actualizat: decembrie 2026”.
+    - Faza de încărcare („Nu este nevoie”) e verificată pe transcrierea etichetei (metafield-urile din 15.11: doar 3–5 g/zi).
+    - Live: FAQPage cu 7 întrebări.
+  - **Ghidul 01** („Cum alegi o proteină whey bună: 5 criterii și prețul pe 100 g”), rescris pe aceeași adresă `/blogs/news/proteina-cum-alegi-pudra-proteica-calitate`, cu aceeași dată și aceeași imagine:
+    - prețurile verificate azi în Admin (390 / 215 / 510 / 150 lei);
+    - scos rândul despre livrarea gratuită peste 300 de lei (neverificat);
+    - FAQPage cu 5 întrebări, 7 surse; etichetele `hub:proteine`, `intent:cum-alegi:proteina-whey`.
+    - Dispărute: „82%”, „amino spiking”, sațietatea și efectul termic.
+  - Copii: `backups/lot1-produse-2026-12-01/` (descrieri + SEO, FAQ-urile vechi) și `backups/articole-2026-12-01/proteina-cum-alegi-pudra-proteica-calitate.VECHI.md`.

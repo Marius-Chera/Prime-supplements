@@ -3229,3 +3229,4 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
     - FAQPage cu 5 întrebări, 7 surse; etichetele `hub:proteine`, `intent:cum-alegi:proteina-whey`.
     - Dispărute: „82%”, „amino spiking”, sațietatea și efectul termic.
   - Copii: `backups/lot1-produse-2026-12-01/` (descrieri + SEO, FAQ-urile vechi) și `backups/articole-2026-12-01/proteina-cum-alegi-pudra-proteica-calitate.VECHI.md`.
+- 1.12: **Prime Whey 2 kg: „Fabricat pentru” → „Produs pentru”** și în fila „Detalii” (metafield-ul `custom.detalii_produs`, doar acel rând). Marius a confirmat că pe tub scrie „Produs pentru”. Live: 0 „Fabricat pentru”, 4 „Produs pentru” (descrierea și fila „Detalii”, pe telefon și pe calculator). Celelalte produse nu sunt atinse.

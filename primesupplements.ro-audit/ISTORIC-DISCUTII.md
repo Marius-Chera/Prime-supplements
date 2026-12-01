@@ -986,3 +986,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - întrebarea despre retenția de apă rămâne, formulată neutru;
   - ghidul 01 e pe adresa articolului vechi.
 - Ghidul 02 rămâne pentru după 26.12.
+- 1.12: Pe tubul Prime Whey 2 kg scrie „Produs pentru:” (Marius). Formularea folosită pe site pentru acest produs e „Produs pentru”.

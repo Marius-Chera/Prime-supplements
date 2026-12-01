@@ -994,3 +994,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 ## 1.12.2026 – Evidența retururilor în Total Admin
 - Marius vrea retururile urmărite în Total Admin, nu manual în Google Sheets (fila RETURURI). Propunerea e în `livrare/RETURURI-TOTAL-ADMIN-PROPUNERE-2026-12-01.md`. Construcția începe după răspunsul lui la cele 4 întrebări de la final.
+- 1.12 (seara): Marius a ales ca repararea codurilor să fie o **sarcină zilnică pe calculator** (Claude in Chrome în Oblio, 18:30), nu doar sincronizare tolerantă în Total Admin: API-ul Oblio nu permite editarea produselor.

@@ -38,3 +38,6 @@ Toate cele 10 EAN-uri sunt SKU-urile variantelor din Shopify (verificat înainte
 
 ## Cum se evită pe viitor
 Orice stornare a unei facturi emise înainte de trecerea la EAN (iulie 2026) va rescrie din nou codul. Variante: (a) cine face stornarea pune codul EAN la loc pe fișă imediat după; (b) Total Admin repară singur codul (pune înapoi EAN-ul când vede „Codul s-a schimbat în Oblio”) – de construit doar cu acordul lui Marius.
+
+## Reparare automată (1.12, aprobat de Marius)
+API-ul Oblio nu poate edita produse, deci repararea nu se poate face din Total Admin. Marius a ales sarcina zilnică pe calculator: **`oblio-coduri-ean-reparare`** (aplicația Claude → Scheduled, zilnic la 18:30). Folosește lista de referință `oblio-ean-referinta.txt` (`produs_id:EAN`, 492 de fișe) și repară doar codurile devenite text. Când apar produse noi cu EAN, trebuie adăugate în listă (altfel sarcina nu le păzește).

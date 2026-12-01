@@ -3177,3 +3177,18 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - **blocat la „Confirmați numărul de telefon”:** codul SMS e introdus, „Continuați” se încarcă și revine la același ecran. Consola nu arată nicio eroare.
   - De reluat: cod nou, din telefon (Safari) sau mai târziu.
 - 1.12: **Prospectare săli – firma din spatele fiecărei săli** (Marius: „si ce sala reprezinta fiecare firma”): `distribuitori/prospectare-sali/firme-sali.mjs` caută pe site-ul sălii (contact, termeni, ANPC) denumirea firmei și CUI-ul și le verifică la ANAF (serviciul public PlatitorTvaRest). Din cele 42 de săli cu e-mail, firma e confirmată la 7 (coloana `firma` din `BAZA-SALI.csv`). Celelalte nu își publică firma pe site, iar căutarea pe web n-a găsit-o: o aflăm din răspunsul sălii, când o adăugăm ca client în Prime B2B.
+- 1.12: **Audit 5 piloni – corecturi live și bio-uri** (Marius a aprobat: „Crema de orez, Titluri studiu preț, Bio-uri FB/YT/Pinterest, Ciornele lot 1 și ghid 01”):
+  - **`/blogs/news/cum-se-prepara-crema-de-orez` rescris după etichetă** (aceeași adresă și dată de publicare), din ciorna `seo/ghiduri-ai-2026-12-01/03-…`:
+    - 45 g + 150–200 ml de lichid rece, fără fierbere (înainte: 50 g, 200–250 ml, cratiță, „la foc mic”);
+    - răspuns direct sus, „Pe scurt”, tabel cu proporții, H2 „instant sau făină obișnuită”, „mai proteică” (cu Prime Whey), FAQ cu 5 întrebări, 4 surse, disclaimer, caseta de autor, 2 casete de produs cu titlurile actuale (brioșă cu afine, tort de ciocolată);
+    - „20–30 de secunde” scos (nu e pe etichetă);
+    - titlu, titlu SEO și meta trimise împreună; rezumat; etichetele `hub:crema-de-orez`, `intent:cum-se-prepara:crema-de-orez`.
+    - Verificat live: titlu și meta noi, schemele FAQPage și Article prezente, fără „50 g”.
+    - Corpul vechi: `backups/articole-2026-12-01/cum-se-prepara-crema-de-orez.VECHI.html`; corpul nou: `seo/ghiduri-ai-2026-12-01/publicat/03-crema-de-orez-body.html`.
+  - **Studiul de preț** (`/blogs/news/cat-costa-proteina-din-zer-romania`): cele 2 titluri H2 cu „Prime” singur și intrările lor din cuprins, schimbate în „Unde ies în evidență Prime Whey și Pure Isolate…” și „Produsele Prime Supplements în comparație”. Restul corpului e neschimbat. Verificat live.
+  - **Bio-uri cu fraza din `seo/ENTITATE-MARCA-2026-12-01.md` §6** (Chrome):
+    - **Pinterest**, câmpul „Despre”: fraza scurtă + textul vechi despre produse;
+    - **Facebook**, bio-ul paginii: fraza scurtă (119/255). Înlocuiește „PRIME SUPPLEMENTS este o firmă nouă de suplimente…”, deci se închide și corectura „firmă nouă” din DE-FACUT 9. Pentru editare am trecut contul în profilul paginii („Switch”);
+    - **YouTube** (@primesupplementsro), descrierea canalului era goală: fraza scurtă + textul lung din §6.
+    - Toate trei verificate după reîncărcare.
+  - **Lotul 1 și ghidul 01** trimise lui Marius la revizuit (listele de verificat din §5 ale fișierelor).

@@ -971,3 +971,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - rând de dezabonare („răspundeți cu NU”);
   - lanțurile mari primesc un singur e-mail;
   - studiourile de pilates, yoga și EMS rămân pe dinafară.
+
+## 1.12.2026 – Audit 5 piloni: ce a aprobat Marius
+- Aprobat: corectura articolului despre crema de orez după etichetă (45 g + 150–200 ml rece, fără foc), cele 2 titluri cu „Prime” singur din studiul de preț și bio-urile pe Facebook, YouTube și Pinterest cu fraza OSIM din `seo/ENTITATE-MARCA-2026-12-01.md` §6. Toate sunt făcute.
+- Pe Facebook și YouTube intră fraza întreagă, cu „Prime Supplements ·” la început (limita Facebook e 255 de caractere). Pe YouTube se adaugă și textul lung.
+- Lotul 1 (Prime Whey 2 kg, Creapure®) și ghidul 01 așteaptă răspunsurile lui Marius la listele de verificat. Abia apoi se publică.

@@ -65,3 +65,24 @@ Cerut de Marius: „gândește un sistem în Total Admin să avem evidența la r
 2. Responsabilul implicit e Claudia?
 3. Import istoricul?
 4. „Readus în stoc” rămâne o bifă (memento), sau aplicația face singură documentul în Oblio? Recomandare: deocamdată bifă, ca să nu scriem în gestiune fără verificare.
+
+## Construit și LIVE (1.12.2026, după „Da, construiește”)
+- Total Admin → Depozit → **Retururi** (prime-expediere `8eb8657`; migrarea 0024, tabelul `return_cases`; codul în `src/returns.ts`).
+- La primul pas s-au deschis **10 cazuri din refuzurile Cargus**, cu responsabil implicit Claudia.
+- Cazurile apar singure:
+  - refuzurile Cargus, la fiecare jumătate de oră;
+  - rambursările integrale sau retururile din Shopify după expediere, la 3 ore.
+- Fiecare caz are:
+  - responsabil, status, motiv din listă și notă;
+  - butoanele WhatsApp (mesaj gata scris), Sună, Cargus și Comanda;
+  - „Nu răspunde”, o încercare pe zi; după 3 încercări cazul se închide singur;
+  - bifele „Primit înapoi în depozit” și „Readus în stoc în Oblio” (doar memento, aplicația nu scrie în Oblio);
+  - costul transportului dus-întors, estimat la 2 × 20 lei (tariful Cargus din documente) sau completat de mână.
+- **Riscul la comenzi:** clientul care a mai refuzat un colet apare cu „risc ridicat” și motivul, cu recomandarea de plată cu cardul sau confirmare la telefon.
+- **Raport lunar:**
+  - rata de refuz din coletele ramburs urmărite (din 15.11);
+  - repartiția pe motive, tip, responsabil și status;
+  - transportul pierdut și valoarea coletelor refuzate;
+  - clienții cu 2 sau mai multe refuzuri.
+- **Import din tabelul vechi:** casetă în fila Retururi (lipești rândurile din Sheets → „Importă”). Rândurile se leagă de comanda Shopify după nume. Pentru cazurile deja deschise de Cargus se completează starea și motivul trecute de Claudia.
+- Decizii luate implicit (Marius n-a ales altfel): responsabil Claudia; istoricul se importă; „readus în stoc” rămâne bifă.

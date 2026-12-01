@@ -122,3 +122,12 @@ Marius a trimis o captură cu lista finală (41 de firme „Gata de trimis”; r
 - **Trimis:** 1 Anaeli Food (verificat în Trimise, o singură dată).
 - **Oprit:** la 2 Area 51 Gym, Gmail afișează „Check message content – 1 organization policy applies… Message may be sensitive” (o regulă DLP din Google Workspace, probabil IBAN-ul din PDF) cu butonul „Send anyway”. Claude nu are voie să treacă peste această regulă de securitate a contului. Hotărăște Marius: fie apasă el „Send anyway” la fiecare mail, fie schimbă regula din Google Admin.
 - Mailurile 2–35 NU au plecat.
+
+## Trimiterea finalizată (01.12.2026)
+De pe contact@ (Gmail, în Chrome), cu CC Marius + Adelina, fiecare mail cu PDF-ul firmei atașat (`de-trimis\Confirmare-sold-31.10.2026-<FIRMA>.pdf`).
+- **Trimise cu PDF și verificate în Trimise: 34 din 35.** Pentru 8 firme (CS Comunal 1599, Rapid, CSU Sibiu, Comay, Cybex, Downtown, Emsimpuls, Enjoy It) primul mail a plecat fără PDF. Le-am retrimis un mail cu subiectul „… (documentul atașat)”, cu PDF-ul, verificat.
+- **Active Dee:** compunerea s-a pierdut la prima rundă (din greșeala mea, am refolosit tab-ul). Am refăcut-o, iar la 01.12 aștepta „Send anyway”.
+- **Bounce-uri:** Muscle Shop (sales@muscle-shop.ro – „Recipient inbox full”, de retrimis sau de dat altă adresă) și Area 51 (corinaflorentina@gmail.com – „Address not found”; contact@areagym.ro a primit).
+- **Nu s-a trimis (fără adresă):** Fitness Performer, Kappa System, Mednatural, Olimpic Fitnes Star, Ovi Gym Moto, Level Max Instal.
+- **Cum se trimite:** Gmail cere „Check message content → Send anyway” (o regulă DLP din Workspace). Pe acesta îl apasă doar Marius; Claude nu are voie. Pe pagina de compunere, Send-ul din script nu merge, dar Ctrl+Enter da. Așteaptă „successfully uploaded” înainte de trimitere. Închide tab-urile unul câte unul. Nu refolosi un tab cu compunere netrimisă.
+- **Urmează:** răspunsurile până la 10.12, apoi punctajul pe fișele primite.

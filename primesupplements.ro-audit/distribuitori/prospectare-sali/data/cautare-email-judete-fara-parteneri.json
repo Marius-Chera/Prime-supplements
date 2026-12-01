@@ -1,0 +1,2454 @@
+{
+ "_data": "2026-12-01",
+ "_metoda": "cautare web (4 agenti), ~110 din 272 cautate",
+ "rez": {
+  "3176037": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "3953184": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "8710941": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "13894522": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "15588040": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "15968278": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "16589981": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "16614996": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "17084073": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "18249773": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "18898894": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "23503540": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "23549963": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "23751848": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "24029420": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "24416582": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "26050908": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "26785748": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "27279196": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "27746097": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "28042758": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "28093239": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "28481680": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "pilates/yoga/dans",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "28889869": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "29139679": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "29583344": {
+   "sala": "G & B Gold Gym Center",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "listat in gymnavigator (Octav Bancila 18 Botosani); fara email gasit"
+  },
+  "30097054": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "30910636": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "31210690": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "31571120": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "31703817": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "31916688": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "32058817": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "32295899": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "32390580": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "32428502": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "32520818": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "32872172": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "32899500": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "32947313": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "33062883": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "33446140": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "33602517": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "34102994": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "34436188": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "35341736": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "35367680": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "35514144": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "35710558": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "35849115": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "35966433": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "36123403": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "36123411": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "36129872": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "36223992": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "36231391": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "36315433": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "36388591": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "36419361": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "36459935": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "36511758": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "36669937": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "36735992": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "36748615": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "37163236": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "37170896": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "37228947": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "37441170": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "37491578": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "37494493": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "37502880": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "37566468": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "37572311": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "37574665": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "37768610": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "37787221": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "37790782": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "37849839": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "37885335": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "37999950": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "38140184": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "38213529": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "38237471": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "38363143": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "38428510": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "38464695": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "38764480": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "38838560": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "39101507": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "39284404": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "39466872": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "39506462": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "39592200": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "39888478": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "39901135": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "39944403": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "39958417": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "39996232": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "40065564": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "40132019": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "40145078": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "40208281": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "40322900": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "40426235": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "40458865": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "40484031": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "40534539": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "40581360": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "40597090": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "40670506": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "40770858": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "40855741": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "40893842": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "41001682": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "41053215": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "41110744": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "41158130": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "41207420": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "41217172": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "41245580": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "41315219": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "41316923": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "pilates/yoga/dans",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "41469439": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "41633093": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "41676647": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "41751471": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "41826752": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "41833644": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "41932044": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "42060555": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "42196345": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic"
+  },
+  "42222720": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "42603694": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "42617134": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "42719789": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "42737459": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "42968526": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "43457554": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "43609210": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "43745832": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "44023057": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "44293921": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "44295515": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "44347169": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "44520048": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "44650625": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "44657259": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "44847024": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "45238100": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "45554146": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "45768859": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "45820884": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "45828039": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "45843241": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "46025224": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "46056298": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "46167229": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "46302368": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "46508695": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "46567314": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic"
+  },
+  "46677996": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "46790064": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "46850913": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "46861300": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "46926680": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "46942618": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "47015270": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "47200463": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "47297405": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "47535515": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "47987090": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "48075210": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "48256179": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "48355989": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "48595078": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "48671515": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "48779500": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "48789511": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "48964000": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "49115569": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "49224019": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "49241745": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "49243584": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "49285903": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "49324735": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "49364713": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "49419932": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "49462355": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "49604123": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "49732998": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "49812191": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "49989925": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "50006603": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "50136832": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "50286066": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "50314530": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "50473897": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "50499102": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "50654508": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "50656720": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "50657067": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "50665280": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "50697541": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "50824874": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "50920952": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "50965733": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "50972005": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "51062873": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "51092343": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "pilates/yoga/dans",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "51121341": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "51197668": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "51279881": {
+   "sala": "",
+   "email": "",
+   "site": "https://pilateshouse.ro/",
+   "sursa": "",
+   "tip": "pilates/yoga/dans",
+   "incredere": "",
+   "nota": "posibil pilateshouse.ro (nesigur ca e Suceava, site blocat la fetch); fara email"
+  },
+  "51298751": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "51672421": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "51676075": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "51814925": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "51990751": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "51994362": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "52012334": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "52038784": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "52090529": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "52109826": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "52122680": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "52126355": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "pilates/yoga/dans",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "52130020": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "52157459": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52181864": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52192111": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "52292250": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52320288": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52352549": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52374768": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52374776": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52392934": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52445842": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "52561596": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52599221": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "pilates/yoga/dans",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "52631888": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "52709510": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "52737065": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "52807519": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "52818763": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "52838140": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "52853337": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "pilates/yoga/dans",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "52855915": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "52897538": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "53069479": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "53070023": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "53146989": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "53223437": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "53386361": {
+   "sala": "Roots Pilates Studio",
+   "email": "hello@rootspilates.ro",
+   "site": "https://client-pilates-roots-website.pages.dev/en/",
+   "sursa": "https://client-pilates-roots-website.pages.dev/en/terms/",
+   "tip": "pilates/yoga/dans",
+   "incredere": "mare",
+   "nota": "Pagina de termeni numeste Superstar Studio SRL CUI 53386361, Bogdan Voda 124 Radauti; domeniu pages.dev (site posibil nefinalizat)"
+  },
+  "53954844": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "53975103": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "54132540": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "pilates/yoga/dans",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "54208311": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "54291855": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "54366451": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "necautat (motor de cautare fara rezultate pentru sali similare)"
+  },
+  "54381052": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "54426189": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "54427885": {
+   "sala": "Impact Fitness Studio",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "studiu fitness grup/dance (Wellhub); fara email gasit"
+  },
+  "54427923": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "54436549": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "54455966": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "54491098": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "54503397": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "54574398": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "54775472": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarea web"
+  },
+  "55005447": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "cautat web (1 cautare), nicio pagina/email gasit; motorul de cautare nu indexeaza sala"
+  },
+  "55261534": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "sala",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  },
+  "55464709": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "55496522": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "cautare web: nicio sursa publica gasita (motorul de cautare nu indexeaza sala)"
+  },
+  "55623413": {
+   "sala": "",
+   "email": "",
+   "site": "",
+   "sursa": "",
+   "tip": "necunoscut",
+   "incredere": "",
+   "nota": "nu s-a gasit nimic in cautarile web (rezultate irelevante)"
+  }
+ }
+}

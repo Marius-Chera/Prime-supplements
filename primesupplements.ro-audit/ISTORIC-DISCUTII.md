@@ -971,6 +971,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - rând de dezabonare („răspundeți cu NU”);
   - lanțurile mari primesc un singur e-mail;
   - studiourile de pilates, yoga și EMS rămân pe dinafară.
+- Sursa listei (Marius, 1.12): „nu poti cauta in liste firme sa gasesti o baza de date cu sali ?” → „Da, descarcă” → „fa intai baza de date totala din romania cu firmele care au sala de fitness apoi le luam pe rand”. Folosim datele publice gratuite ONRC (data.gov.ro) + ANAF, nu listafirme/termene (export plătit, fără copiere automată). Rezultat: 2.544 de firme active cu fitnessul ca activitate principală (10.349 cu CAEN 9313 autorizat). PFA-urile nu intră în listă.
 
 ## 1.12.2026 – Audit 5 piloni: ce a aprobat Marius
 - Aprobat: corectura articolului despre crema de orez după etichetă (45 g + 150–200 ml rece, fără foc), cele 2 titluri cu „Prime” singur din studiul de preț și bio-urile pe Facebook, YouTube și Pinterest cu fraza OSIM din `seo/ENTITATE-MARCA-2026-12-01.md` §6. Toate sunt făcute.

@@ -9,6 +9,7 @@ Cererea lui Marius (1.12): „o sa cautam o baza de date cu toate salile din tar
 | `STATISTICI.md` | Numerele de la ultima rulare. |
 | `build-prezentare-sali.mjs` → `PREZENTARE-COLABORARE-SALI-2026-12-01.html/.pdf` | Prezentarea de 4 pagini, atașată la e-mail. Nu conține numele clienților. |
 | `EMAIL-PROPUNERE-SALI-2026-12-01.md` | Textul e-mailului (varianta A pentru săli noi, varianta B pentru clienți mai vechi) și regulile de trimitere. |
+| `onrc-sali.mjs` → `FIRME-FITNESS-ONRC.csv`, `STATISTICI-ONRC.md` | Baza totală (1.12): toate firmele active din România autorizate pe CAEN 9313, din datele publice ONRC (data.gov.ro) verificate la ANAF (activitate principală, stare, telefon). Fără PFA/II/IF și fără e-mail (registrul nu le are). Fișierele ONRC (~1,2 GB) se descarcă în `data/onrc/` (nu intră în repo); serverul nu reia descărcările întrerupte, deci se reîncearcă de la zero. |
 | `data/baza-sali.json` | Aceeași listă, în JSON. Cache-urile (OSM, Nominatim, site-uri, clienți) nu intră în repo (`.gitignore`). |
 
 ## Rulare

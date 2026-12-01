@@ -2,3 +2,5 @@ data/clienti-b2b.json
 data/site-cache.json
 data/nominatim-cache.json
 data/osm.json
+data/onrc/
+data/firme-fitness-onrc.json

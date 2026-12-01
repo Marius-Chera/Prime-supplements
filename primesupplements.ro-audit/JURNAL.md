@@ -3169,3 +3169,4 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - pagina contului: Marius a completat numele, parola, telefonul și codul din imagine;
   - **blocat la „Confirmați numărul de telefon”:** codul SMS e introdus, „Continuați” se încarcă și revine la același ecran. Consola nu arată nicio eroare.
   - De reluat: cod nou, din telefon (Safari) sau mai târziu.
+- 1.12: **Prospectare săli – firma din spatele fiecărei săli** (Marius: „si ce sala reprezinta fiecare firma”): `distribuitori/prospectare-sali/firme-sali.mjs` caută pe site-ul sălii (contact, termeni, ANPC) denumirea firmei și CUI-ul și le verifică la ANAF (serviciul public PlatitorTvaRest). Din cele 42 de săli cu e-mail, firma e confirmată la 7 (coloana `firma` din `BAZA-SALI.csv`). Celelalte nu își publică firma pe site, iar căutarea pe web n-a găsit-o: o aflăm din răspunsul sălii, când o adăugăm ca client în Prime B2B.

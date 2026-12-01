@@ -1,0 +1,502 @@
+{
+ "13": {
+  "id": 13,
+  "sala": "Fitpoint",
+  "oras": "Gheorgheni",
+  "site": "https://www.fitpoint.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "18": {
+  "id": 18,
+  "sala": "Q Fitt",
+  "oras": "Piatra-Neamț",
+  "site": "https://www.qfitt.ro/qfitt-piatra-neamt",
+  "firme": [
+   "SC CREDIT GRUP SRL",
+   "Deşi SC CREDIT GRUP SRL",
+   "SC CREDIT GRUP SRL.",
+   "Siteul SC CREDIT GRUP SRL"
+  ],
+  "cui": [],
+  "anaf": []
+ },
+ "27": {
+  "id": 27,
+  "sala": "Pilates House Suceava",
+  "oras": "Suceava",
+  "site": "https://pilates-house.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "48": {
+  "id": 48,
+  "sala": "Lifestyle Gym",
+  "oras": "Arad",
+  "site": "https://lifestyle-gym.ro",
+  "firme": [
+   "Lifestyle Gym Arad Lifestyle Gym SRL",
+   "Aplicația Lifestyle Gym Arad Lifestyle Gym SRL"
+  ],
+  "cui": [
+   "41333800"
+  ],
+  "anaf": [
+   {
+    "cui": "41333800",
+    "denumire": "LIFESTYLE GYM S.R.L.",
+    "adresa": "JUD. ARAD, ORŞ. PECICA, PECICA, NR.32, STR . 1",
+    "stare": "INREGISTRAT din data 01.07.2019",
+    "caen": "9313",
+    "inactiv": false
+   }
+  ]
+ },
+ "52": {
+  "id": 52,
+  "sala": "ALEXA FITT",
+  "oras": "București",
+  "site": "http://www.alexafitt.com/index.html",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "53": {
+  "id": 53,
+  "sala": "Alexandreea Club Fitness & SPA",
+  "oras": "București",
+  "site": "",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "55": {
+  "id": 55,
+  "sala": "Be Live Fitness",
+  "oras": "București",
+  "site": "https://belivefitness.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "68": {
+  "id": 68,
+  "sala": "Daimon Wellness",
+  "oras": "București",
+  "site": "https://daimonclub.ro/",
+  "firme": [
+   "DAIMON CLUB S.R.L.",
+   "Facebook Instagram TikTok Daimon Intermed 96 S.R.L.",
+   "Club Sportiv Luni-Vineri",
+   "0 Facebook Instagram TikTok Daimon Intermed 96 S.R.L."
+  ],
+  "cui": [
+   "9013195"
+  ],
+  "anaf": [
+   {
+    "cui": "9013195",
+    "denumire": "DAIMON INTERMED 96 SRL",
+    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 2, STR. BARBU VACARESCU, NR.4, BL.1, SC.4, ET.4, AP.113",
+    "stare": "INREGISTRAT din data 16.10.1996",
+    "caen": "9311",
+    "inactiv": false
+   }
+  ]
+ },
+ "76": {
+  "id": 76,
+  "sala": "FitMotion Gym",
+  "oras": "București",
+  "site": "https://fitmotiongym.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "91": {
+  "id": 91,
+  "sala": "Magic Dance",
+  "oras": "București",
+  "site": "https://www.magicdance.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "94": {
+  "id": 94,
+  "sala": "My Motric",
+  "oras": "București",
+  "site": "https://mymotric.ro/",
+  "firme": [
+   "MYMOTRIC GYM SRL",
+   "BATTLEGROUP SRL",
+   "Sub nicio circumstanță MYMOTRIC GYM SRL",
+   "Suntem MYMOTRIC GYM SRL"
+  ],
+  "cui": [
+   "46610350"
+  ],
+  "anaf": [
+   {
+    "cui": "46610350",
+    "denumire": "MYMOTRIC GYM S.R.L.",
+    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 1, STR DR. IACOB FELIX, NR.28, BIROUL 11, ET.1",
+    "stare": "INREGISTRAT din data 08.08.2022",
+    "caen": "9313",
+    "inactiv": false
+   }
+  ]
+ },
+ "111": {
+  "id": 111,
+  "sala": "The Block Gym",
+  "oras": "București",
+  "site": "https://www.theblockgym.ro",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "131": {
+  "id": 131,
+  "sala": "RM FItness Hub",
+  "oras": "Răcăuți",
+  "site": "",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "132": {
+  "id": 132,
+  "sala": "Balance Fit",
+  "oras": "Oradea",
+  "site": "https://balancefit.ro",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "150": {
+  "id": 150,
+  "sala": "SanGym Fitness Club",
+  "oras": "Bistrița",
+  "site": "https://sangym.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "152": {
+  "id": 152,
+  "sala": "Belaqva Active Wellness",
+  "oras": "Brașov",
+  "site": "https://belaqva.com/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "153": {
+  "id": 153,
+  "sala": "Big Gym",
+  "oras": "Brașov",
+  "site": "",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "162": {
+  "id": 162,
+  "sala": "RedGym Fitness",
+  "oras": "Brașov",
+  "site": "https://redgymbrasov.com/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "167": {
+  "id": 167,
+  "sala": "Complex APOLLO",
+  "oras": "Hărman",
+  "site": "https://www.facebook.com/Apollo-622401314487122/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "168": {
+  "id": 168,
+  "sala": "MAX International Fitness",
+  "oras": "Râșnov",
+  "site": "https://www.maxinternational.ro/sala-fitness",
+  "firme": [
+   "TikTok YouTube Pinterest LinkedIn MAX INT RO S.R.L.",
+   "SC MAX INT RO SRL",
+   "V. Dispoziții finale - SC MAX INT RO SRL"
+  ],
+  "cui": [
+   "15778737"
+  ],
+  "anaf": [
+   {
+    "cui": "15778737",
+    "denumire": "MAX INT RO SRL",
+    "adresa": "JUD. BRAŞOV, ORŞ. RÂŞNOV, STR. BRÂNDUŞELOR, NR.32",
+    "stare": "INREGISTRAT din data 30.09.2003",
+    "caen": "5510",
+    "inactiv": false
+   }
+  ]
+ },
+ "176": {
+  "id": 176,
+  "sala": "Alverna Spa",
+  "oras": "Cluj-Napoca",
+  "site": "http://alvernaspa.ro",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "180": {
+  "id": 180,
+  "sala": "Big Fitness",
+  "oras": "Cluj-Napoca",
+  "site": "https://bigfitness.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "185": {
+  "id": 185,
+  "sala": "Burn Fitness",
+  "oras": "Cluj-Napoca",
+  "site": "https://burncluj.ro/",
+  "firme": [
+   "Burn Fitness SRL",
+   "Confidentialitate Subscrisa SC BURN FITNESS SRL",
+   "SC BURN FITNESS SRL",
+   "Informaţii despre companie SC BURN FITNESS SRL"
+  ],
+  "cui": [
+   "33184520"
+  ],
+  "anaf": [
+   {
+    "cui": "33184520",
+    "denumire": "BURN FITNESS SRL",
+    "adresa": "JUD. CLUJ, MUN. TURDA, CAL. VICTORIEI, NR.106, SC.A, ET.4, AP.10",
+    "stare": "INREGISTRAT din data 20.05.2014",
+    "caen": "9313",
+    "inactiv": false
+   }
+  ]
+ },
+ "188": {
+  "id": 188,
+  "sala": "CBC Fitness Corner",
+  "oras": "Cluj-Napoca",
+  "site": "https://fitnesscorner.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "195": {
+  "id": 195,
+  "sala": "Granata Gym",
+  "oras": "Cluj-Napoca",
+  "site": "http://granatagym.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "197": {
+  "id": 197,
+  "sala": "Liberty Fitness",
+  "oras": "Cluj-Napoca",
+  "site": "http://www.libertyfitnesscluj.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "239": {
+  "id": 239,
+  "sala": "Body Time",
+  "oras": "Galați",
+  "site": "https://body-time.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "240": {
+  "id": 240,
+  "sala": "BUDO DRAGONS GYM",
+  "oras": "Galați",
+  "site": "http://www.facebook.com/#BUDODRAGONS",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "242": {
+  "id": 242,
+  "sala": "EliteGym",
+  "oras": "Galați",
+  "site": "https://www.elitegym.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "245": {
+  "id": 245,
+  "sala": "BeYou@Gym",
+  "oras": "Giurgiu",
+  "site": "",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "251": {
+  "id": 251,
+  "sala": "ARA Fitness Club",
+  "oras": "Corbeanca",
+  "site": "https://arafitness.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "291": {
+  "id": 291,
+  "sala": "Agora Fitness Center",
+  "oras": "Târgu Mureș",
+  "site": "",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "299": {
+  "id": 299,
+  "sala": "Procardia Gymnastic Club",
+  "oras": "Târgu Mureș",
+  "site": "https://www.procardia.org/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "301": {
+  "id": 301,
+  "sala": "Max Gym",
+  "oras": "Scornicești",
+  "site": "",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "308": {
+  "id": 308,
+  "sala": "Titan Academy",
+  "oras": "Ploiești",
+  "site": "https://titanacademy.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "321": {
+  "id": 321,
+  "sala": "Dbo BodyLand",
+  "oras": "Negrești-Oaș",
+  "site": "",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "328": {
+  "id": 328,
+  "sala": "DHP Gym",
+  "oras": "Moșnița Nouă",
+  "site": "https://dhpgym.ro",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "333": {
+  "id": 333,
+  "sala": "Fit Force One Gym",
+  "oras": "Timișoara",
+  "site": "",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "336": {
+  "id": 336,
+  "sala": "Gym One 4",
+  "oras": "Timișoara",
+  "site": "https://gymone4spa.ro",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "352": {
+  "id": 352,
+  "sala": "Stay Fit Gym (sediul central)",
+  "oras": "București, Galați, Iași, Piatra-Neamț, Alba Iulia, Moșnița Nouă",
+  "site": "https://www.stayfit.ro/",
+  "firme": [
+   "STAY FIT IRIDE SA",
+   "Datele noastre de contact. STAY FIT IRIDE SA",
+   "Operatorul de date este STAY FIT IRIDE SA"
+  ],
+  "cui": [
+   "41700478"
+  ],
+  "anaf": [
+   {
+    "cui": "41700478",
+    "denumire": "STAY FIT IRIDE S.A.",
+    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 2, BLD DIMITRIE POMPEI, NR.9-9A, CLĂDIREA 14. PARTER. IRIDE BUSINESS PARK",
+    "stare": "TRANSFER(SOSIRE) din data 02.03.2020",
+    "caen": "9313",
+    "inactiv": false
+   }
+  ]
+ },
+ "354": {
+  "id": 354,
+  "sala": "World Class (sediul central)",
+  "oras": "Cluj-Napoca, Ploiești, București, Florești, Timișoara, Voluntari",
+  "site": "https://www.worldclass.ro/",
+  "firme": [
+   "Societatea World Class România SA",
+   "World Class Romania S.A",
+   "WORLD CLASS ROMANIA S.A.",
+   "Chatbotul este operat de World Class România S.A."
+  ],
+  "cui": [
+   "16128511"
+  ],
+  "anaf": [
+   {
+    "cui": "16128511",
+    "denumire": "WORLD CLASS ROMANIA S.A.",
+    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 1, STR JIULUI, NR.8, ET.1",
+    "stare": "INREGISTRAT din data 31.03.2005",
+    "caen": "9313",
+    "inactiv": false
+   }
+  ]
+ },
+ "355": {
+  "id": 355,
+  "sala": "18GYM (sediul central)",
+  "oras": "Cluj-Napoca, Târgu Mureș, Iernut, Florești, Chiajna, Arad",
+  "site": "https://18gym.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ },
+ "356": {
+  "id": 356,
+  "sala": "SmartFit (sediul central)",
+  "oras": "Timișoara",
+  "site": "https://www.smartfitstudio.ro/",
+  "firme": [],
+  "cui": [],
+  "anaf": []
+ }
+}

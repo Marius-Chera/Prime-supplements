@@ -217,12 +217,22 @@ async function main() {
   const cuParteneri = new Set(Object.keys(readJson(path.resolve(DIR, '../../agenti/data/parteneri-pj-2026-11-26.json')).firme_pe_judet));
   for (const r of randuri) r.prioritate = r.tip === 'lanț' ? 3 : r.judet && !cuParteneri.has(r.judet) ? 1 : 2;
   randuri.sort((a, b) => a.prioritate - b.prioritate || (a.judet || 'ZZ').localeCompare(b.judet || 'ZZ') || (a.oras || '').localeCompare(b.oras || '') || a.nume.localeCompare(b.nume));
+  // firma care operează sala (firme-sali.mjs: site + ANAF), dacă a fost căutată
+  const FIRME = readJson(path.join(DATA, 'firme-sali.json'), {});
+  for (const r of randuri) {
+    const f = Object.values(FIRME).find(x => x.sala === r.nume && (x.oras || '') === (r.oras || ''));
+    if (!f) continue;
+    const a = (f.anaf || []).find(x => x.denumire);
+    r.firma = a ? a.denumire : (f.firme[0] || '').replace(/^.*?(SC |S.C. )/i, '$1');
+    if (a) { r.cui = a.cui; r.sediu_firma = a.adresa; }
+    if (r.cui && cuiRec.has(String(r.cui))) r.relatie = 'facturat <90 zile (exclus)';
+  }
   const vazut = new Map();
   for (const r of randuri) { if (!r.email) continue; const v = vazut.get(r.email); if (v) { v.filiale = (v.filiale || 1) + 1; r.duplicat_email = v.nume; } else vazut.set(r.email, r); }
   randuri.forEach((r, i) => (r.id = i + 1));
 
   const deTrimis = r => r.email && !r.duplicat_email && r.tip !== 'studio (exclus)' && !/exclus|de verificat/.test(r.relatie);
-  const COL = ['id', 'prioritate', 'nume', 'filiale', 'duplicat_email', 'tip', 'relatie', 'oras', 'judet', 'adresa', 'email', 'telefon', 'site', 'facebook', 'cui', 'operator', 'sursa', 'osm'];
+  const COL = ['id', 'prioritate', 'nume', 'firma', 'filiale', 'duplicat_email', 'tip', 'relatie', 'oras', 'judet', 'adresa', 'email', 'telefon', 'site', 'facebook', 'cui', 'sediu_firma', 'operator', 'sursa', 'osm'];
   const esc = v => { const s = String(v ?? ''); return /[",;\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   fs.writeFileSync(path.join(DIR, 'BAZA-SALI.csv'), '﻿' + [[...COL, 'de_trimis', 'stare_trimitere', 'data_trimiterii', 'raspuns'].join(';'), ...randuri.map(r => [...COL.map(c => esc(r[c])), deTrimis(r) ? 'da' : 'nu', '', '', ''].join(';'))].join('\n'));
   writeJson(path.join(DATA, 'baza-sali.json'), { _generat: AZI.toISOString(), _prag_excludere: PRAG_90, sali: randuri });

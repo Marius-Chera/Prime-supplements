@@ -1,5 +1,5 @@
 {
- "_generat": "2026-12-01T00:56:36.783Z",
+ "_generat": "2026-12-01T01:16:41.988Z",
  "_prag_excludere": "2026-09-02",
  "sali": [
   {
@@ -286,6 +286,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 1,
+   "firma": "",
    "id": 13
   },
   {
@@ -398,6 +399,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 1,
+   "firma": "SC CREDIT GRUP SRL",
    "id": 18
   },
   {
@@ -596,6 +598,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 1,
+   "firma": "",
    "id": 27
   },
   {
@@ -1060,6 +1063,8 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "LIFESTYLE GYM S.R.L.",
+   "sediu_firma": "JUD. ARAD, ORŞ. PECICA, PECICA, NR.32, STR . 1",
    "id": 48
   },
   {
@@ -1148,6 +1153,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 52
   },
   {
@@ -1170,6 +1176,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 53
   },
   {
@@ -1216,6 +1223,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "filiale": 2,
    "id": 55
   },
@@ -1511,6 +1519,8 @@
    "lant": "",
    "relatie": "client mai vechi (fără factură în 90 de zile)",
    "prioritate": 2,
+   "firma": "DAIMON INTERMED 96 SRL",
+   "sediu_firma": "MUNICIPIUL BUCUREŞTI, SECTOR 2, STR. BARBU VACARESCU, NR.4, BL.1, SC.4, ET.4, AP.113",
    "id": 68
   },
   {
@@ -1687,6 +1697,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 76
   },
   {
@@ -2017,6 +2028,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 91
   },
   {
@@ -2088,6 +2100,8 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "MYMOTRIC GYM S.R.L.",
+   "sediu_firma": "MUNICIPIUL BUCUREŞTI, SECTOR 1, STR DR. IACOB FELIX, NR.28, BIROUL 11, ET.1",
    "id": 94
   },
   {
@@ -2462,6 +2476,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 111
   },
   {
@@ -2902,6 +2917,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 131
   },
   {
@@ -2924,6 +2940,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 132
   },
   {
@@ -3320,6 +3337,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 150
   },
   {
@@ -3364,6 +3382,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 152
   },
   {
@@ -3386,6 +3405,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 153
   },
   {
@@ -3584,6 +3604,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 162
   },
   {
@@ -3694,6 +3715,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 167
   },
   {
@@ -3718,6 +3740,8 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "MAX INT RO SRL",
+   "sediu_firma": "JUD. BRAŞOV, ORŞ. RÂŞNOV, STR. BRÂNDUŞELOR, NR.32",
    "id": 168
   },
   {
@@ -3894,6 +3918,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 176
   },
   {
@@ -3982,6 +4007,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 180
   },
   {
@@ -4064,12 +4090,14 @@
    "facebook": "",
    "operator": "",
    "emailuri_site": [],
-   "cui": "",
+   "cui": "33184520",
    "sursa": "OSM",
    "tip": "sală",
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "BURN FITNESS SRL",
+   "sediu_firma": "JUD. CLUJ, MUN. TURDA, CAL. VICTORIEI, NR.106, SC.A, ET.4, AP.10",
    "id": 184
   },
   {
@@ -4094,6 +4122,8 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "BURN FITNESS SRL",
+   "sediu_firma": "JUD. CLUJ, MUN. TURDA, CAL. VICTORIEI, NR.106, SC.A, ET.4, AP.10",
    "filiale": 3,
    "id": 185
   },
@@ -4163,6 +4193,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 188
   },
   {
@@ -4317,6 +4348,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 195
   },
   {
@@ -4361,6 +4393,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 197
   },
   {
@@ -5285,6 +5318,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 239
   },
   {
@@ -5307,6 +5341,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 240
   },
   {
@@ -5351,6 +5386,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "filiale": 2,
    "id": 242
   },
@@ -5374,6 +5410,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "duplicat_email": "EliteGym",
    "id": 243
   },
@@ -5419,6 +5456,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 245
   },
   {
@@ -5551,6 +5589,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 251
   },
   {
@@ -6431,6 +6470,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 291
   },
   {
@@ -6607,6 +6647,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 299
   },
   {
@@ -6651,6 +6692,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 301
   },
   {
@@ -6808,6 +6850,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 308
   },
   {
@@ -7094,6 +7137,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 321
   },
   {
@@ -7248,6 +7292,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 328
   },
   {
@@ -7358,6 +7403,7 @@
    "lant": "",
    "relatie": "nou",
    "prioritate": 2,
+   "firma": "",
    "id": 333
   },
   {
@@ -7426,6 +7472,7 @@
    "lant": "",
    "relatie": "posibil partener (portofoliu) – de verificat",
    "prioritate": 2,
+   "firma": "",
    "id": 336
   },
   {
@@ -7860,12 +7907,14 @@
     "craiova.mercur@stayfit.ro",
     "timisoara.mosnita@stayfit.ro"
    ],
-   "cui": "",
+   "cui": "41700478",
    "sursa": "OSM + site",
    "tip": "lanț",
    "lant": "Stay Fit Gym",
    "relatie": "facturat <90 zile (exclus)",
    "prioritate": 3,
+   "firma": "STAY FIT IRIDE S.A.",
+   "sediu_firma": "MUNICIPIUL BUCUREŞTI, SECTOR 2, BLD DIMITRIE POMPEI, NR.9-9A, CLĂDIREA 14. PARTER. IRIDE BUSINESS PARK",
    "id": 352
   },
   {
@@ -7907,12 +7956,14 @@
     "dpo@worldclass.ro",
     "anspdcp@dataprotection.ro"
    ],
-   "cui": "",
+   "cui": "16128511",
    "sursa": "OSM + site",
    "tip": "lanț",
    "lant": "World Class",
    "relatie": "nou",
    "prioritate": 3,
+   "firma": "WORLD CLASS ROMANIA S.A.",
+   "sediu_firma": "MUNICIPIUL BUCUREŞTI, SECTOR 1, STR JIULUI, NR.8, ET.1",
    "id": 354
   },
   {
@@ -7935,6 +7986,7 @@
    "lant": "18GYM",
    "relatie": "client mai vechi (fără factură în 90 de zile)",
    "prioritate": 3,
+   "firma": "",
    "id": 355
   },
   {
@@ -7960,6 +8012,7 @@
    "lant": "SmartFit",
    "relatie": "nou",
    "prioritate": 3,
+   "firma": "",
    "id": 356
   }
  ]

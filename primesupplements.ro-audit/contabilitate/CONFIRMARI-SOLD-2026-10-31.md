@@ -131,3 +131,4 @@ De pe contact@ (Gmail, în Chrome), cu CC Marius + Adelina, fiecare mail cu PDF-
 - **Nu s-a trimis (fără adresă):** Fitness Performer, Kappa System, Mednatural, Olimpic Fitnes Star, Ovi Gym Moto, Level Max Instal.
 - **Cum se trimite:** Gmail cere „Check message content → Send anyway” (o regulă DLP din Workspace). Pe acesta îl apasă doar Marius; Claude nu are voie. Pe pagina de compunere, Send-ul din script nu merge, dar Ctrl+Enter da. Așteaptă „successfully uploaded” înainte de trimitere. Închide tab-urile unul câte unul. Nu refolosi un tab cu compunere netrimisă.
 - **Urmează:** răspunsurile până la 10.12, apoi punctajul pe fișele primite.
+- **Actualizare 01.12 (seara):** a plecat și Active Dee, din ciornă (Ctrl+Enter în compunerea din Gmail normal, fără fereastra DLP), verificat în Trimise. **Total: 35 din 35 de firme cu adresă au primit confirmarea cu PDF.** În Drafts a rămas o ciornă duplicat pentru Active Dee, care poate fi ștearsă.

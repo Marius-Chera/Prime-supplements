@@ -3193,3 +3193,10 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
     - **YouTube** (@primesupplementsro), descrierea canalului era goală: fraza scurtă + textul lung din §6.
     - Toate trei verificate după reîncărcare.
   - **Lotul 1 și ghidul 01** trimise lui Marius la revizuit (listele de verificat din §5 ale fișierelor).
+
+## 2026-12-01 – Poze lunare AI pentru afiliați (decembrie 2026)
+
+- **10 poze noi** (5 feed 4:5 la 1080×1350 + 5 story 9:16 la 1080×1920), toate din **OpenArt** (nano-banana-2, image2image, 2K, poza oficială a produsului ca referință); 19 generări, 570 de credite, rămase 1.205. Gemini nefolosit (0 apeluri).
+- **Produse:** feed – Magneziu bisglicinat, EAA, Cluster Bomb, Vitamina C 1000, Unt de migdale; story – Vitamina D3 + K2, Nitrox 3D, Cremă de orez plăcintă cu cocos, Daily Vitamin Formula, Combat Pro. Niciun pachet, nicio haină; diferite de luna noiembrie (creatină, cremă de orez, izolat, omega-3, whey), cu excepția cremei de orez (altă aromă, cel mai vândut produs după Whey).
+- **Respinse la verificarea de la zoom:** prima variantă la Magneziu, Cluster Bomb, Vitamina C și Unt de migdale (text mic greșit pe etichetă), la D3 + K2, Cremă de orez și Combat Pro (benzi artificiale sus/jos); **Recovery Glutamin** respins după 2 generări (text mic greșit) și înlocuit cu Nitrox 3D.
+- Urcate în Shopify Files (`afiliati-2026-12-ai-NN-*.jpg`, cu text alternativ); lista pentru aplicația Prime Afiliați: `afiliati/materiale/2026-12.json`.

@@ -7,7 +7,7 @@
   2026-11-29: Brand nodes for MNX and Frutilu (official distributor in Romania), referenced by product and collection schema; see seo/MNX-FRUTILU-DISTRIBUITOR-OFICIAL-2026-11-29.md.
   2026-12-01: entity package (seo/ENTITATE-MARCA-2026-12-01.md): own Brand node for the registered trademark
   "PRIME HARDCORE SPORTS NUTRITION" (OSIM reg. no. 212389, application M 2024 10922, class 5, valid until 2034-12-13),
-  slogan, and sameAs completed with Pinterest, Trustpilot and the Google Business Profile of the Sibiu shop.
+  slogan, and sameAs completed with Pinterest, Trustpilot, the Google Business Profile of the Sibiu shop and Wikidata (Q142345326).
 {%- endcomment -%}
 {%- liquid
   assign org_id = shop.url | append: '/#organization'
@@ -75,7 +75,8 @@
         "https://www.youtube.com/@primesupplementsro",
         "https://ro.pinterest.com/primesupplementsro/",
         "https://www.trustpilot.com/review/primesupplements.ro",
-        "https://maps.google.com/?cid=10602409785099465959"
+        "https://maps.google.com/?cid=10602409785099465959",
+        "https://www.wikidata.org/wiki/Q142345326"
       ]
     },
     {
@@ -87,6 +88,7 @@
       "description": "Marca proprie de suplimente alimentare a PRIME SPORT SUPPLEMENTS SRL (Sibiu, România). Marcă înregistrată la OSIM: PRIME HARDCORE SPORTS NUTRITION, nr. 212389, clasa 5 (suplimente alimentare și preparate dietetice).",
       "url": {{ shop.url | append: '/' | json }},
       "logo": "https://primesupplements.ro/cdn/shop/files/logo-prime-negru.svg",
+      "sameAs": ["https://www.wikidata.org/wiki/Q142345326"],
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "OSIM",

@@ -10,7 +10,7 @@ Context din repo:
 
 - Către: petronelarosca@pronutrition.ro · CC: nagymarta@pronutrition.ro
 - Trimis din: Yahoo (ca la mailurile anterioare către Pro Nutrition)
-- Stare: **netrimis**, așteaptă „da”-ul lui Marius.
+- Stare: **TRIMIS** 1.12.2026 din Yahoo (cu „da, trimite” de la Marius), verificat în Trimise. Semnătura: „Cu stimă, Marius Chera, Prime Supplements, Tel: +40 747866049”.
 
 ## Subiect
 Contract de licență Kyowa® și produsul nou cu enzime digestive Digezyme®

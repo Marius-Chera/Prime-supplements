@@ -28,7 +28,7 @@ Vă rog să ne spuneți cum putem iniția contractul, prin voi sau direct cu rep
 Am vrea să începem lucrul la produsul cu enzime digestive discutat anterior. Și aici ne dorim un contract de licență cu cei de la Digezyme® (Sabinsa), ca să putem folosi marca pe etichetă și pe site.
 Ca termen, ne-ar plăcea să avem produsul în jurul lunii martie, după ce terminăm produsele deja stabilite pentru ianuarie și februarie.
 Vă rog să ne trimiteți:
-- propunerea de formulă, forma de prezentare (capsule sau pulbere) și doza recomandată;
+- propunerea de formulă și doza recomandată (forma de prezentare dorită: flacon cu 80 de capsule);
 - prețul estimat și cantitatea minimă de producție;
 - pașii pentru notificare și cât durează;
 - cum procedăm pentru contractul cu Sabinsa / Digezyme®.

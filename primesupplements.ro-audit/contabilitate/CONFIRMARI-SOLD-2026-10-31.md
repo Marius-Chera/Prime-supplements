@@ -139,11 +139,11 @@ Telefoanele sunt din Oblio (nomenclator clienți). PDF-urile sunt în `D:\Prime 
 | Firmă | Telefon | Sold 31.10 | PDF |
 |---|---|---|---|
 | Mednatural Supliment SRL (Baia Mare) | 0747 690 979 | 686,00 | confirmare_sold_26112026_164625.pdf |
-| Olimpic Fitnes Star SRL (Bârla, Mărișelu) | 0741 525 048 (de verificat dacă nu e numărul lui Suci Lucian) | 10.923,80 | confirmare_sold_26112026_164707.pdf |
+| Olimpic Fitnes Star SRL (Bârla, Mărișelu) | 0741 525 048 (de verificat dacă nu e numărul lui Suci Lucian) | 10.923,80 | confirmare_sold_26112026_164715.pdf |
 | Ovi Gym Moto SRL (Pianu de Sus) | 0752 507 070 | 2.322,84 | confirmare_sold_26112026_164723.pdf |
 | Fitness Performer (Cluj-Napoca) | – nu există în Oblio și nu l-am găsit public | 238,00 | confirmare_sold_26112026_164054.pdf |
-| Kappa System SRL (Făgăraș) | – nu există în Oblio și nu l-am găsit public | 96,00 | (Eurotax) |
-| Level Max Instal SRL (Bărcănești) | – nu există în Oblio și nu l-am găsit public | 1.001,00 | (Eurotax) |
+| Kappa System SRL (Făgăraș) | – nu există în Oblio și nu l-am găsit public | 96,00 | confirmare_sold_26112026_164521.pdf |
+| Level Max Instal SRL (Bărcănești) | – nu există în Oblio și nu l-am găsit public | 1.001,00 | confirmare_sold_26112026_164956.pdf |
 
 Mesaj WhatsApp propus pentru Claudia (se atașează PDF-ul firmei):
 > Bună ziua, vă scriu din partea Prime Sport Supplements SRL. Vă trimitem atașat confirmarea de sold la 31.10.2026 pentru firma dumneavoastră. Vă rugăm să ne confirmați soldul și să ne trimiteți fișa de cont a Prime Sport Supplements SRL din contabilitatea dumneavoastră (01.01–31.10.2026), pe contact@primesupplements.ro, până la 10.12.2026. Mulțumim!

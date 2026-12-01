@@ -3234,3 +3234,4 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - Căutare pe toate cele 209 produse (descrierea din `products.json` + pagina fiecărui produs): doar 5 mai aveau „Fabricat pentru”, în descriere și în fila „Detalii” (`custom.detalii_produs`): Prime Whey 1 kg, Nitrox No-Stim, Combat Pro 2.0, Glycerol Max Pump, Fiber Blood Orange.
   - S-a schimbat doar acel rând, în ambele locuri. Restul textului e identic, deci revenirea se face cu înlocuirea inversă.
   - Verificat live: 0 produse cu „Fabricat pentru”; 22 de pagini au „Produs pentru: Prime Sport Supplements SRL”.
+- 1.12: **Ghidul „Cum alegi o proteină whey bună” are poză nouă** (Marius: „schimba si poza de la ghidul whey”): `sedinta-foto-sala-produse-prime-whey-1.jpg` din ședința foto (tuburi Prime Whey în mai multe arome, în sală, fără persoane), cu alt nou. Înainte era imaginea generată veche, despre gătit. Verificat live: imaginea articolului și og:image.

@@ -999,3 +999,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - **1.12.2026 – Ținta pe 2027 (Marius):** profit în fiecare lună de minimum 4.000–5.000 € (~20.000–25.000 lei înainte de impozit). Propunerea în 10 soluții e în `contabilitate/PLAN-PROFIT-2027.md`. Fiecare soluție se pornește doar cu „da”.
 
 - 1.12.2026: Marius a aprobat textul e-mailului către săli (`distribuitori/prospectare-sali/EMAIL-PROPUNERE-SALI-2026-12-01.md`, varianta A/B) și prezentarea PDF de 4 pagini („da”). Trimiterea tot pe loturi, fiecare cu „da”.
+- **1.12 – Regulă (Marius):** de acum, Claudia ține evidența retururilor și a coletelor refuzate **doar în Total Admin → Depozit → Retururi**. Fila RETURURI din Google Sheets nu se mai completează (rămâne arhivă).

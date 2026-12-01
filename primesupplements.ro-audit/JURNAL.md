@@ -3309,3 +3309,4 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - Prime Store: https://prime-store.prime-expediere.workers.dev/
 
   Client ID-urile (publice) sunt în `vars` și ambele aplicații sunt publicate. Mai rămân: secretul fiecăreia (Marius, cu `scripts\secret-din-clipboard.ps1 SHOPIFY_API_SECRET`) și Install în magazin.
+- 01.12: **Prime B2B și Prime Store instalate în magazin și funcționale în adminul Shopify** (cu „Da, instalează” de la Marius). Shopify cere la instalare doar „View staff and contributor data”, ca aplicația să știe cine o deschide; nimic din comenzi, produse sau clienți. Marius a pus secretele cu `secret-din-clipboard.ps1`. Verificat: ambele se deschid în admin cu ecranul „Deschisă din Shopify”, iar la prima intrare se cer numele și PIN-ul. Linkurile separate rămân neschimbate.

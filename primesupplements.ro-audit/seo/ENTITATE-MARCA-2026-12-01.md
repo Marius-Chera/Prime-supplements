@@ -39,7 +39,9 @@ Verificat în previzualizare:
 
 **Publicarea:** o face Marius (API-ul nu are voie să publice teme). Online Store → Themes → „Prime – marca OSIM + sameAs (1.12)” → Publish. După publicare: verificare pe site fără previzualizare + cerere de indexare pentru `/pages/despre-noi` și `/pages/pentru-asistenti-ai`.
 
-## 3. Wikidata (de făcut de Marius, ~10 minute)
+## 3. Wikidata – FĂCUT 1.12: Q142345326 (https://www.wikidata.org/wiki/Q142345326)
+Creat cu contul „Prime Supplements” al lui Marius, după „da”-ul lui. Declarația de conflict de interese e pe User:Prime Supplements. Q-ul e în sameAs și în `llms.txt` (tema „Prime – Wikidata în schemă (1.12)”, `194520121719`, de publicat). Mai jos rămâne blocul folosit, ca referință.
+
 Nu pot crea contul. Pașii:
 1. Cont pe https://www.wikidata.org (Create account), cu e-mailul contact@.
 2. https://quickstatements.toolforge.org → Log in (cu contul Wikidata) → „New batch” → lipești blocul de mai jos → „Import V1 commands” → „Run”.

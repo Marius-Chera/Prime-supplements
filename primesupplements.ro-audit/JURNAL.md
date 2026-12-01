@@ -3126,3 +3126,9 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - **03 Crema de orez:** articolul live contrazice eticheta (cratiță, 50 g, 200–250 ml, față de 45 g și 150–200 ml de lichid rece pe etichetă), de corectat.
   - Nimic publicat.
   - Constatat: studiul de preț live are 2 titluri cu „Prime” singur.
+- 1.12: **Wikidata creat** (Marius: „Da, publică”), cu contul „Prime Supplements” al lui Marius:
+  - elementul **Q142345326** (https://www.wikidata.org/wiki/Q142345326), cu etichete RO/EN și 11 proprietăți cu surse (site-ul + TMview OSIM);
+  - declarația de conflict de interese pe `User:Prime Supplements`;
+  - de făcut de Marius: confirmarea e-mailului contului (banner pe Wikidata).
+- 1.12: **Marius a publicat tema „Prime – marca OSIM + sameAs (1.12)”** (`194519990647`). Verificat live: `/llms.txt` nou, marca pe „Despre noi”, MD5 identic.
+- 1.12: Wikidata Q142345326 adăugat în sameAs (Organization + Brand) și în `llms.txt`, pe copia nouă „Prime – Wikidata în schemă (1.12)” (`194520121719`). MD5 verificat, JSON-LD valid în previzualizare. **De publicat de Marius.**

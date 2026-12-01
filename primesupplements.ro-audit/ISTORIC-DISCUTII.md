@@ -1004,3 +1004,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ### 1.12.2026 – Amortizările pe magazin / online
 - Marius: amortizările de magazin (mobilier showroom, mobilier recepție) intră în profitul magazinului din Prime Store; cele online (cele 2 BMW-uri, cele 2 iPhone 17 Pro, aparatul de shake – mutat pe online la cererea lui) se țin în Total Admin. Toate sunt fără TVA, pe lună, până la data dată.
 - Descărcarea / manipularea mărfii e a online-ului (depozitul), chiar dacă se plătește din casa magazinului; nu scade din profitul magazinului.
+
+### 1.12.2026 – Kyowa® licență + produs cu enzime digestive
+- Marius vrea contract de licență Kyowa® prin Pro Nutrition, ca să putem afișa pe site licența (până atunci rămâne regula din 29.11: doar „Kyowa®”, fără licență/parteneriat).
+- Produs nou cu enzime digestive, cu contract de marcă Digezyme® (Sabinsa), țintă ~martie 2027, după produsele deja stabilite pe ianuarie și februarie. Mail: `furnizori/EMAIL-PETRONELA-MARTA-KYOWA-DIGEZYME-2026-12-01.md`.

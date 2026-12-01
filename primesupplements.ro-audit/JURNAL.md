@@ -3164,3 +3164,8 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - Prima rulare: 356 de rânduri, din care 37 de săli cu e-mail de trimis; doar 2 sunt din județele prioritare.
   - Prezentare nouă, de 4 pagini, fără numele clienților: `PREZENTARE-COLABORARE-SALI-2026-12-01.pdf` (generată de `build-prezentare-sali.mjs`, PDF cu Chrome headless). Conține marca OSIM 212389, notificările MS, avizele IBA, ISO 22000 / FSSC 22000, ingredientele sub licență și platforma B2B.
   - Textul e-mailului: `EMAIL-PROPUNERE-SALI-2026-12-01.md`. Nimic trimis; aștept aprobarea lui Marius.
+- 1.12 (noaptea): **Apple Business**, contul nou pe contact@ (Business Connect s-a mutat în business.apple.com):
+  - datele firmei au trecut: PRIME SPORT SUPPLEMENTS SRL, sediul din Cisnădie, site, fără e-mailuri de marketing;
+  - pagina contului: Marius a completat numele, parola, telefonul și codul din imagine;
+  - **blocat la „Confirmați numărul de telefon”:** codul SMS e introdus, „Continuați” se încarcă și revine la același ecran. Consola nu arată nicio eroare.
+  - De reluat: cod nou, din telefon (Safari) sau mai târziu.

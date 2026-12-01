@@ -939,3 +939,20 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - Marius pornește 1, 3, 5 și 9. Punctul 2 (recenziile) e făcut, după Marius; la 4 a trimis e-mailurile și așteaptă răspunsuri.
   - Marca OSIM PRIME HARDCORE SPORTS NUTRITION nr. 212389. Decizie: sloganul „Hardcore Sports Nutrition” rămâne peste tot (e marcă înregistrată), deci H1-ul homepage-ului nu se schimbă.
   - „Despre noi” trebuie să spună că suntem marcă înregistrată (cererea lui Marius; făcut pe tema nepublicată).
+
+### 1.12.2026 – Prime B2B: platforma pentru clienți
+- Marius: „fa o noua sesiune unde o sa construim platforma B2B in aceiasi aplicatie pentru clienti ca sa poata singuri sa isi puna comenzile, aici va trebui sa faci site-ul cu poze, produse si descrieri ca sa fie friendly pentru clienti”.
+- **Deciziile lui Marius** (la întrebările dinainte de cod):
+  - logarea: **link de invitație + PIN** (firma își alege PIN-ul, apoi intră cu CUI + PIN);
+  - prețurile: **lista standard sau lista preferențială legată de firmă**;
+  - plata: **doar ramburs, comanda minimă 500 lei** (cu TVA);
+  - comanda: **direct în Shopify** (fără aprobare);
+  - comisionul: **nimănui** la comenzile puse de firmă;
+  - domeniul: **workers.dev acum**; b2b.primesupplements.ro separat (DNS-ul e la Kemo).
+- Ales de Claude:
+  - aceeași aplicație și același flux de comandă ca la agent (o singură funcție de salvare), pagina firmelor separată, la `/magazin`;
+  - linkul de invitație valabil 7 zile, servește și la PIN uitat; PIN-ul firmei minim 6 cifre, blocare 15 minute după 5 greșeli;
+  - doar produsele cu preț B2B apar în catalog; stocul se arată „în stoc” / „ultimele N buc.” (≤ 10) / „stoc epuizat”;
+  - descrierile vin din Shopify prin Total Admin (doar citire) și se afișează doar ca text;
+  - adresa de livrare trebuie să aibă telefon (curierul); data pregătirii = azi, după ora 15 mâine;
+  - comenzile firmelor stau pe contul tehnic „Client online”, cu eticheta „comanda-client” în Shopify.

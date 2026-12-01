@@ -306,3 +306,17 @@ Teste: 27, toate trec. Fluxul a fost verificat local pe telefon.
 **Teste:** Prime B2B 41 (8 noi), Total Admin 307 (3 noi). Verificat local pe telefon, ca proprietar și ca agent. Commit-uri: `a736ff0` (prime-expediere), plus cel din `prime-b2b`.
 
 **Pe live:** pe live nu există încă nicio comandă. Regula e ciornă (id 1) și **o activează Marius**.
+
+## 15. Platforma pentru clienți (1.12.2026, LIVE)
+
+Cererea lui Marius: firmele își pun singure comenzile, în aceeași aplicație, într-un site prietenos, cu poze, produse și descrieri. Adresa: **https://prime-b2b.prime-expediere.workers.dev/magazin**.
+
+**Deciziile lui Marius:** link de invitație + PIN (apoi CUI + PIN); lista standard sau lista preferențială legată de firmă; doar ramburs, comanda minimă 500 lei cu TVA; direct în Shopify; fără comision; workers.dev deocamdată.
+
+**Cum merge:**
+- Agentul sau proprietarul: Clienți → firma → „Platforma B2B” → „Invită firma” → trimite linkul (7 zile) pe WhatsApp. Firma își alege PIN-ul și intră. Tot de acolo: oprirea contului și, pentru proprietar, lista de prețuri a firmei. Comanda minimă se schimbă din Setări.
+- Firma: catalog (poze, brand, categorii, căutare, stoc, preț fără / cu TVA), pagina produsului cu descrierea din Shopify, coș, confirmare (adresa de livrare, ramburs, observații), „Comenzile mele” cu starea și „Repetă comanda”.
+- Comanda trece prin aceeași funcție ca la agent (prețul din listă recalculat pe server, stoc, TVA din Oblio, fără dubluri) și pleacă în Shopify prin Total Admin, pe calea păzită, cu eticheta `comanda-client`. Contul tehnic „Client online” ține comenzile firmelor; nu are comision.
+- Total Admin dă descrierile prin `descrieriShopify` (doar citire), luate la fiecare actualizare a produselor.
+
+Teste: Prime B2B 54, Total Admin 314. Commit-uri: `d229ba7` (prime-b2b), `6bfe1ce` (prime-expediere).

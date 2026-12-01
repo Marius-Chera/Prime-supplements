@@ -991,3 +991,6 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 ## 1.12.2026 – Coduri Oblio rescrise de stornări
 - Cauza „Coduri schimbate” din Total Admin: stornarea în Oblio a unei facturi emise înainte de iulie 2026 pune înapoi pe fișa produsului codul text de pe factura veche. Cele 10 coduri au fost refăcute la EAN pe 1.12 (cerut de Marius). Orice stornare viitoare a unei facturi vechi trebuie urmată de verificarea codurilor (sau reparare automată în Total Admin, dacă Marius aprobă). Detalii: `livrare/CODURI-OBLIO-SCHIMBATE-DE-STORNO-2026-12-01.md`.
+
+## 1.12.2026 – Evidența retururilor în Total Admin
+- Marius vrea retururile urmărite în Total Admin, nu manual în Google Sheets (fila RETURURI). Propunerea e în `livrare/RETURURI-TOTAL-ADMIN-PROPUNERE-2026-12-01.md`. Construcția începe după răspunsul lui la cele 4 întrebări de la final.

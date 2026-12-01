@@ -4,7 +4,7 @@ Cerut de Marius pe 1.12 („scrie si un mail pentru pronutrition pentru petronel
 
 Context din repo:
 - 29.11: pe „Despre noi” și la glutamină scriem doar „Kyowa®” ca marcă, **fără licență/parteneriat până nu există un document** (ISTORIC-DISCUTII.md). Acest mail cere documentul.
-- Modelul urmat: Bergamonte® (HP Ingredients), Cluster Dextrin™ (Glico), KSM-66® (Ixoreal), unde contractul de licență ne permite mențiunea „ingredient licențiat”.
+- Modelul urmat: Creapure® și Cluster Dextrin™ (produse la Pro Nutrition; Bergamonte® și KSM-66® NU se pomenesc, nu se fac la ei – Marius, 1.12), unde contractul de licență ne permite mențiunea „ingredient licențiat”.
 - Digezyme® (marcă Sabinsa) e deja în Prime Whey (40,5 mg/porție); produsul nou ar fi unul separat, cu enzime digestive.
 - Produsele stabilite pentru ianuarie și februarie nu sunt notate în repo, așa că mailul nu le enumeră.
 
@@ -21,7 +21,7 @@ Bună ziua, Petronela, bună ziua, Marta,
 Vă scriu pentru două subiecte legate de ingredientele cu marcă.
 
 **1. Contract de licență pentru Kyowa®**
-Pe site prezentăm L-glutamina Recovery Glutamin ca fiind făcută cu Kyowa®. Am vrea să semnăm un contract (sau un acord de utilizare a mărcii) cu Kyowa, ca să putem afișa pe site că ingredientul este folosit sub licență, cu documentul care o confirmă. Pentru clienți contează mult și crește credibilitatea produsului. Am făcut deja la fel pentru Creapure®, Cluster Dextrin™, Bergamonte® și KSM-66®.
+Pe site prezentăm L-glutamina Recovery Glutamin ca fiind făcută cu Kyowa®. Am vrea să semnăm un contract (sau un acord de utilizare a mărcii) cu Kyowa, ca să putem afișa pe site că ingredientul este folosit sub licență, cu documentul care o confirmă. Pentru clienți contează mult și crește credibilitatea produsului. Am făcut deja la fel pentru Creapure® și Cluster Dextrin™.
 Vă rog să ne spuneți cum putem iniția contractul, prin voi sau direct cu reprezentanța Kyowa, și ce documente aveți nevoie de la noi.
 
 **2. Produsul nou cu enzime digestive (Digezyme®)**

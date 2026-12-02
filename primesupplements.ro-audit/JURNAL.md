@@ -3348,3 +3348,5 @@ Nimic modificat; aștept decizia lui Marius pentru corecturi.
   - plată cash nouă #2: 13.11, 217,80 lei, PLEXI-MET (ramburs Sameday AWB 1ONB24556052817), cu chitanța, legată de factura SPV SV PLE 20590;
   - plată cash nouă #3: 20.11, 152,00 lei, DEDEMAN (ramburs GLS colet 6256642992), cu chitanța, legată de factura SPV 39001489052, marcată „plătită cash”.
   - Plăți cash noiembrie acum: 3, total 769,65 lei (înainte 1, 399,85).
+
+- 2.12: **Prime B2B – avertizare pentru coduri schimbate în Oblio** (cerut de Marius după cazul Energy Pump Shot / Whey GO Bourbon Vanilla). La fiecare actualizare de produse, aplicația caută codurile din listele de prețuri (active și ciorne) care nu mai sunt în gestiunea Oblio și propune produsul activ cu aceeași denumire. Apare: în mesajul sincronizării, ca bulină roșie pe tab-ul Prețuri și ca tabel în tab cu butonul „Leagă codul nou” (prețul nu se schimbă, intră în jurnal ca cod_nou_legat). Nimic nu se leagă singur. Testat local (simulare + legare), 83 teste OK, deploy versiunea 32bede7a. Live acum: 0 coduri schimbate.

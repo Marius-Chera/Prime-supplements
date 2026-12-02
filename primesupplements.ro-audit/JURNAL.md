@@ -3339,3 +3339,5 @@ Marius a trimis 9 documente (chitanțe ramburs Cargus/GLS/Sameday/FAN, facturi C
 - Sameday ramburs 13.11, 217,80 lei, pentru PLEXI-MET → factura SPV SV PLE 20590 (12.11) e marcată „plătită cash”, dar plata NU e în tabelul Cheltuieli (nu există plată cash 217,80) și chitanța nu e încărcată.
 - GLS ramburs 20.11, 152,00 lei, pentru DEDEMAN → factura SPV 39001489052 (19.11) e acolo, dar NEMARCATĂ ca plătită; plata lipsește din Cheltuieli.
 Nimic modificat; aștept decizia lui Marius pentru corecturi.
+
+- 2.12: **Total Admin – „iar eroarea ramburs numerar”?** (poză de la depozit, comenzile Nr.10403–10419 cu „Acest tarif nu accepta serviciul de ramburs numerar”). Verificat în D1 (doar citire): rândurile din poză sunt **vechi, din 17.11**, de dinaintea reparației (BankRepayment); toate 8 comenzile au azi AWB și factură (stare shipped, AWB-uri 12132…, PRS 16948–16958). Codul trimite tot BankRepayment; în baza de date nu există nicio comandă cu eroare. Azi (2.12) s-au emis fără eroare ~30 de comenzi (Nr.10575–10624, PRS 17211–17239). Pagina din poză era veche sau nereîmprospătată. Nimic modificat.

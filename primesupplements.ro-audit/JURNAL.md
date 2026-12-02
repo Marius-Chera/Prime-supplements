@@ -3318,3 +3318,10 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
   - Teste: 72. Proba locală: completare, inventar săptămânal 227,36 lei, De facturat, factura pe toată sala.
   - **Neverificat pe un aviz real:** nu știm sigur dacă Oblio dă produsele la citirea avizului. Prima încercare reală o face Marius; dacă produsele nu vin, aplicația spune „adaugă manual”.
   - Prime-b2b `6ad0378`.
+
+## 2026-12-02 – Prime B2B: previzualizarea platformei pentru clienți
+- **Cerut de Marius:** o secțiune în Prime B2B din care să vadă și platforma pentru firme (`/magazin`).
+- **Tab nou „Platforma clienți”** (doar pentru proprietar). Cauți firma (după nume, CUI sau oraș) și se deschide `/magazin` într-o filă nouă, exact cum o vede firma: catalogul, prețurile din lista ei (sau standard), adresele și comenzile ei. Mai sunt două butoane: „Vezi cu lista standard (fără firmă)” și „Pagina de logare a firmelor”. În fișa clientului, la „Platforma B2B”, apare butonul „Vezi platforma ca această firmă”.
+- **Doar citire, verificat pe server:** antetul `X-Previzualizare` e acceptat doar cu sesiunea de proprietar (agentul și cererile fără sesiune primesc 403). Orice POST e refuzat: nici comandă, nici adresă nouă. Adresa din fișă se arată, dar nu se salvează. Coșul de previzualizare e separat de al firmei. Sus apare o bandă galbenă „Previzualizare ca … · nu se trimit comenzi”, cu „Închide”.
+- **Teste:** 75 (3 noi). Proba locală: firma de test, lista standard, POST comenzi/adrese → 403, agent → 403, fără sesiune → pagina „doar pentru proprietar”. Deploy: versiunea `1d88ba1d`. Prime-b2b `f54e4e3`.
+- **Limită:** din adminul Shopify (când se pornește încorporarea) previzualizarea se deschide în filă nouă și cere să fii logat în Prime B2B pe linkul direct.

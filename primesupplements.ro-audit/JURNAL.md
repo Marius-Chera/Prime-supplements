@@ -3332,3 +3332,10 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
 - Făcut în `prime-b2b` (commit 7860066, publicat live, migrația 0013 aplicată): „În așteptare” = toate comenzile neplătite din orice lună, grupate pe luna comenzii, cu „așteaptă plata de N zile” (galben peste 30, roșu peste 60); „De facturat” = plătite de firme în luna aleasă, cu „comandă din <luna>, plătită pe <data> după N zile” și suma venită din lunile trecute; click pe carduri duce la comenzi, cu produsele deschise.
 - Nou: agentul își încarcă factura de comision (PDF / poză, max 1,5 MB) din ultima zi a lunii; proprietarul o vede în Comision, o deschide și o marchează „Am plătit”; facturile neplătite din alte luni apar separat. Avertizare dacă suma de pe factură diferă de „de facturat”.
 - Testat local (77 de teste, comandă de test din octombrie plătită pe 1.12, încărcare + plată factură, refuz pentru decembrie înainte de 31.12); datele de test locale șterse.
+
+## 2026-12-02 – Total Admin Cheltuieli noiembrie: verificarea chitanțelor primite de Marius
+Marius a trimis 9 documente (chitanțe ramburs Cargus/GLS/Sameday/FAN, facturi Cafe AZ și Office Direct, bon Rompetrol). Doar 3 sunt din noiembrie; restul (9–29.10) țin de octombrie. Verificat direct în D1 prime-expediere (doar citire):
+- Bon Rompetrol motorină 25.11, 399,85 lei, cash → EXISTĂ ca plată cash #1 (cu poza bonului, 01.12), dar cu data 13.11 în loc de 25.11 și beneficiar „PRIME ONLINE” în loc de Rompetrol.
+- Sameday ramburs 13.11, 217,80 lei, pentru PLEXI-MET → factura SPV SV PLE 20590 (12.11) e marcată „plătită cash”, dar plata NU e în tabelul Cheltuieli (nu există plată cash 217,80) și chitanța nu e încărcată.
+- GLS ramburs 20.11, 152,00 lei, pentru DEDEMAN → factura SPV 39001489052 (19.11) e acolo, dar NEMARCATĂ ca plătită; plata lipsește din Cheltuieli.
+Nimic modificat; aștept decizia lui Marius pentru corecturi.

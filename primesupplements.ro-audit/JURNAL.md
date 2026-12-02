@@ -3325,3 +3325,10 @@ Marius: „porneste punctul 1, punctul 2 s-a facut, punctul 4 am dat mail la tot
 - **Doar citire, verificat pe server:** antetul `X-Previzualizare` e acceptat doar cu sesiunea de proprietar (agentul și cererile fără sesiune primesc 403). Orice POST e refuzat: nici comandă, nici adresă nouă. Adresa din fișă se arată, dar nu se salvează. Coșul de previzualizare e separat de al firmei. Sus apare o bandă galbenă „Previzualizare ca … · nu se trimit comenzi”, cu „Închide”.
 - **Teste:** 75 (3 noi). Proba locală: firma de test, lista standard, POST comenzi/adrese → 403, agent → 403, fără sesiune → pagina „doar pentru proprietar”. Deploy: versiunea `1d88ba1d`. Prime-b2b `f54e4e3`.
 - **Limită:** din adminul Shopify (când se pornește încorporarea) previzualizarea se deschide în filă nouă și cere să fii logat în Prime B2B pe linkul direct.
+
+## 2026-12-02 – Prime B2B: comisionul în așteptare din orice lună + factura de comision a agentului
+
+- Cerut de Marius: comisionul „în așteptare” rămâne până plătește firma, indiferent de lună (și 3–4 luni), trece la „de facturat” în luna plății, și să fie clar de unde provine.
+- Făcut în `prime-b2b` (commit 7860066, publicat live, migrația 0013 aplicată): „În așteptare” = toate comenzile neplătite din orice lună, grupate pe luna comenzii, cu „așteaptă plata de N zile” (galben peste 30, roșu peste 60); „De facturat” = plătite de firme în luna aleasă, cu „comandă din <luna>, plătită pe <data> după N zile” și suma venită din lunile trecute; click pe carduri duce la comenzi, cu produsele deschise.
+- Nou: agentul își încarcă factura de comision (PDF / poză, max 1,5 MB) din ultima zi a lunii; proprietarul o vede în Comision, o deschide și o marchează „Am plătit”; facturile neplătite din alte luni apar separat. Avertizare dacă suma de pe factură diferă de „de facturat”.
+- Testat local (77 de teste, comandă de test din octombrie plătită pe 1.12, încărcare + plată factură, refuz pentru decembrie înainte de 31.12); datele de test locale șterse.

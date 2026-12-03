@@ -203,5 +203,60 @@
   "data": "2026-11-26",
   "pagina": "Pagini de creatină (verificat în Shopify)",
   "ce": "Shopify arată „actualizat” pe 25–26.11 la Creapure® (26.11), micronizată (26.11), plicuri (25.11) și colecție (26.11). Verificat în aceeași zi: titlurile SEO, meta descrierile, textele alternative, șabloanele și datele câmpurilor de conținut sunt neschimbate (ultimele modificări de conținut: Creapure® 16.11, micronizată și colecție 15–23.10); la Creapure® s-au actualizat doar câmpurile de recenzii (26.11). Prețuri normale: Creapure® 500 g 180 lei, 300 g 115 lei, micronizată 98 lei, cutia de plicuri 110 lei. Stoc: Creapure® 500 g 6 buc. (11 pe 19.11), 300 g 170, micronizată 196; plicuri Blue Moon cutie 2, Pink Madness cutie 0. Niciun articol despre creatină publicat sau modificat în 19–26.11."
+ },
+ {
+  "data": "2026-11-28",
+  "pagina": "Articole despre creatină",
+  "ce": "Articolul „La ce ajută creatina: mențiunea autorizată în UE, explicată” (publicat pe 18.10) a fost ascuns și are redirecționare 301 spre „Ce este creatina”, ca să nu concureze cu el pe aceleași căutări; a fost scos din ghidurile colecției, iar 5 articole care trimiteau spre el trimit acum direct la țintă. „Ce este creatina” a primit titlu nou, mențiunea UE și întrebări frecvente (JURNAL.md, 28–29.11; în Admin API articolul apare nepublicat, actualizat pe 28.11)."
+ },
+ {
+  "data": "2026-11-28",
+  "pagina": "Creatină Creapure® și micronizată",
+  "ce": "Câmp nou „Citește și” (custom.ghiduri, 2–3 ghiduri de blog) pe ambele produse și „Pentru cine” (custom.pentru_cine) pe micronizată; se afișează sub textul SEO prin tema „Prime – Citește și + Pentru cine (28.11)”, publicată de proprietar (JURNAL.md, 28–29.11; Admin API: câmpurile au data 28.11)."
+ },
+ {
+  "data": "2026-11-29",
+  "pagina": "Colecția Creatină",
+  "ce": "Câmp nou custom.ghid_hub (lista de ghiduri a colecției), afișat de tema „Prime – ghid din colecții (29.11)”. Titlul SEO, meta descrierea și textul colecției sunt neschimbate (JURNAL.md, 29.11; Admin API: câmp scris pe 28.11, 22:29 UTC)."
+ },
+ {
+  "data": "2026-11-29",
+  "pagina": "Creatină Creapure® și micronizată",
+  "ce": "Pe ambele produse: linia de notificare în „Detalii produs” și „Beneficii cheie” și câmpul nou custom.aviz_notificare. La Creapure®, în plus, mențiunea „Partener Creapure® (Nutrition Partner); marcă înregistrată a Alzchem Trostberg GmbH” în detalii, beneficii și pagina vizuală (JURNAL.md, 29.11; Admin API: câmpuri actualizate pe 29.11). Titlurile SEO sunt neschimbate."
+ },
+ {
+  "data": "2026-11-29",
+  "pagina": "Creatină micronizată 300 g (preț)",
+  "ce": "Preț redus de la 98 la 69 lei, cu 98 tăiat (JURNAL.md, 29.11; Admin API pe 03.12: 69 / 98; în vânzări, prețul pe bucată fără TVA scade de la 80,98 la 57,02 lei din 01.12). Produsul a fost scos din colecția codurilor de reducere, deci codurile de afiliat și WELCOME5 nu se mai aplică la el. Tot din 29.11: preț pe 100 g afișat sub preț la toate cele 3 produse de creatină și ofertă automată la Creapure® (−3 % la 2 bucăți, −5 % la 3). Factori perturbatori pentru comenzi, nu schimbări de text SEO."
+ },
+ {
+  "data": "2026-11-29",
+  "pagina": "Plicuri Creatine Ready to Go (newsletter)",
+  "ce": "Newsletterul „Creatina în plicuri” a fost programat pentru 29.11, ora 18:00, către circa 2.343 de abonați (JURNAL.md, 28.11). Factor perturbator pentru plicuri în 29.11 și în săptămâna 30.11–06.12."
+ },
+ {
+  "data": "2026-11-29",
+  "pagina": "Creatină Creapure® 500 g (stoc)",
+  "ce": "Varianta de 500 g a rămas fără stoc: Admin API arată 0 bucăți pe 03.12 (6 pe 26.11), varianta a fost actualizată ultima dată pe 29.11, iar ultima vânzare de 500 g din date e pe 29.11; din 30.11 s-a vândut doar tubul de 300 g (161 de bucăți în stoc). Factor perturbator pentru comenzile și încasările Creapure® din săptămânile următoare."
+ },
+ {
+  "data": "2026-11-30",
+  "pagina": "Creatină (reclame)",
+  "ce": "Bugete reduse pentru plafonul din decembrie (JURNAL.md, 30.11): campania Meta de creatină de la 24 la 10 lei/zi, cu cele 2 reclame Creapure® oprite și înlocuite cu 2 reclame pentru creatina micronizată la 69 lei; Google Search Creatină de la 15 la 5 lei/zi. Factor perturbator pentru vizitele plătite și din rețele sociale, nu o schimbare pe pagină."
+ },
+ {
+  "data": "2026-11-29",
+  "pagina": "Toate paginile de creatină (măsurare)",
+  "ce": "Săptămâna 23–29.11 (a șasea „după”): 4 vizite din Google fără etichetă de reclamă pe cele 4 pagini (în intervalul „înainte” 2–16, aproape de minim), din care una pe Creapure®; micronizata nu a avut nicio vizită din căutare. Reclamele Google Shopping au adus 15 vizite pe Creapure® (interval 6–23). Comenzi cu creatină 17 (interval 12–27), din căutare 4 (minimul intervalului 4–14). Toate vizitele pe cele 4 pagini: 58, sub minimul „înainte” (61). Săptămâna a inclus Late Black Friday (cod de 20 %, 25–28.11). Încă nicio schimbare confirmată din SEO."
+ },
+ {
+  "data": "2026-12-01",
+  "pagina": "Creatină Creapure®",
+  "ce": "Text nou pe pagina de produs (lotul 1): descriere cu tabel după etichetă, tabel de prețuri și tabel cu cele 3 formate; meta descriere nouă, cu „de la 1,80 lei/porție”; 7 întrebări frecvente noi în „SEO produs”, cu „Actualizat: decembrie 2026”. Titlul SEO a rămas același (JURNAL.md, 01.12; Admin API: description_tag și custom.seo_produs actualizate pe 01.12; textele vechi în backups/lot1-produse-2026-12-01). Este prima rescriere de conținut pe Creapure® după 15.10, deci fereastra de 2–6 săptămâni în care Google preia schimbarea pornește din nou de la 01.12."
+ },
+ {
+  "data": "2026-12-03",
+  "pagina": "Pagini de creatină (verificat în Shopify)",
+  "ce": "Verificat pe 03.12: titlurile SEO ale celor 3 pagini sunt neschimbate; la micronizată și la colecție meta descrierile și textele alternative sunt cele din 15–16.10. Prețuri: Creapure® 500 g 180 lei (stoc 0), 300 g 115 lei (stoc 161), micronizată 69 lei cu 98 tăiat (stoc 186), cutia de plicuri 110 lei (stoc 48 și 50, după ce Pink Madness fusese pe 0). Niciun articol despre creatină publicat în 26.11–03.12. De verificat de proprietar: meta descrierea Creapure® spune „de la 1,80 lei/porție”, preț valabil doar la tubul de 500 g, care nu e în stoc (la 300 g ies 1,92 lei/porție)."
  }
 ]

@@ -26,3 +26,8 @@ Verificat doar prin citire (API-ul aplicației cu CLAUDE_TOKEN + codul din `prim
 6. **Confuzii**: listă cu întrebările și sursele confuze (drinkprime.com etc.).
 7. **Întrebări locale Sibiu** în bancă (deschis sâmbăta, magazin fizic, ridicare personală).
 8. Fazele 2–4 din propunere (produse, conținut + semnale externe, atribuire) așteaptă OK-ul lui Marius. Perplexity rămâne exclus (decizia din 28.11).
+
+## Făcut pe 04.12 (punctele 1–3)
+- Fișa de adevăr: 14 → 8 greșeli în runda 30.11, toate reale. Scor fără marcă: 9,8 (23/232 numiți). Paginile citate apar lângă fiecare greșeală.
+- Site (Shopify, doar citire): „700 RON” și „Netopia” nu mai există în pagini/politici → index vechi. ChatGPT citează `/pages/termeni-și-condiții` (cu diacritice), care nu există și nu are redirecționare. „09:00–17:00” e în `politica-de-livrare`; „08:00–18:00” nu e în pagini.
+- De decis de Marius: (a) redirecționare 301 `/pages/termeni-și-condiții` → `/pages/termeni-si-conditii`; (b) ce program de procesare e corect în Politica de livrare (09–17 sau „până la 15:00 pleacă în aceeași zi”).

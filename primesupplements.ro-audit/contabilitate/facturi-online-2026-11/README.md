@@ -12,6 +12,7 @@ Toate sunt pe PRIME SPORT SUPPLEMENTS SRL (cu excepția celei marcate), plătite
 | 2026-11-12_Shopify_621547496.pdf | Shopify | 12.11.2026 | 493,95 USD | abonament + aplicații + comision tranzacții |
 | 2026-11-13_Google-Cloud-Gemini_5745504395.pdf | Google Cloud (Gemini API) | 13.11.2026 | 20,00 USD | credit preplătit pentru poze AI |
 | 2026-11-16_OpenAI-API_6TCQAJEJ-0001.pdf | OpenAI (API) | 16.11.2026 | 10,00 USD | credit API – **pe organizația „Personal”, verificați dacă are datele firmei** |
+| 2026-11-29_OpenAI-API_6TCQAJEJ-0002.pdf | OpenAI (API) | 28.11.2026 | 25,00 USD | credit API – numele firmei corect (PRIME SPORT SUPPLEMENTS S.R.L.), CUI RO46260823; plata BT din 30.11, 124,78 lei |
 | 2026-11-17_OpenAI-Ads_INV-R38I1AAN-000004.pdf | OpenAI (ChatGPT Ads) | 17.11.2026 | 160,00 RON | idem Ads |
 
 ## Încă de adăugat până la sfârșitul lunii

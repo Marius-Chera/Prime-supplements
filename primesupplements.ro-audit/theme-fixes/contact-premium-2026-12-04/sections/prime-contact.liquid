@@ -1,0 +1,426 @@
+{%- comment -%}
+  Pagina „Contact” (2026-12-04, cerută de Marius: „asemănătoare cu pagina Despre noi” + accesul la platforma B2B prin e-mail la contact@).
+  Același stil ca sections/prime-despre-noi.liquid (negru, roșu #ec1e24, Poppins, titluri Bebas). Un singur H1 (în antet).
+  Formularul e formularul standard Shopify (form 'contact'), deci mesajele ajung tot în contact@, ca până acum.
+  FAQPage + Organization.contactPoint + Store (PrimeStore) ca JSON-LD, construite din textul vizibil.
+  Platforma B2B: accesul se dă doar prin invitație (link + PIN), după un e-mail la contact@; adresa platformei NU apare pe pagină.
+{%- endcomment -%}
+{%- liquid
+  assign org_id = shop.url | append: '/#organization'
+  assign page_url = shop.url | append: page.url
+  assign b2b_subject = 'Acces platforma B2B Prime Supplements' | url_encode
+  assign b2b_body = 'Bună ziua,%0A%0AVă rog să îmi dați acces la platforma B2B Prime Supplements.%0A%0ADenumirea firmei: %0ACUI: %0AOraș / județ: %0ATipul afacerii (sală, magazin, distribuitor, club): %0APersoana de contact: %0ATelefon: '
+  assign b2b_mailto = 'mailto:contact@primesupplements.ro?subject=' | append: b2b_subject | append: '&body=' | append: b2b_body
+-%}
+
+{%- capture faq_q1 -%}În cât timp primesc un răspuns?{%- endcapture -%}
+{%- capture faq_a1 -%}Răspundem de luni până vineri, între 8:00 și 18:00, iar timpul mediu de răspuns este de o oră. Mesajele primite seara sau în weekend primesc răspuns în următoarea zi lucrătoare.{%- endcapture -%}
+{%- capture faq_q2 -%}Cum obțin acces la platforma B2B Prime Supplements?{%- endcapture -%}
+{%- capture faq_a2 -%}Trimite un e-mail la contact@primesupplements.ro cu denumirea firmei, CUI-ul, orașul și tipul afacerii (sală, magazin, distribuitor sau club). Verificăm datele și îți trimitem un link de invitație; îți alegi un PIN și intri în platformă cu CUI-ul firmei și PIN-ul.{%- endcapture -%}
+{%- capture faq_q3 -%}Ce găsesc în platforma B2B?{%- endcapture -%}
+{%- capture faq_a3 -%}Catalogul Prime Supplements cu prețuri pentru parteneri, stocul la zi și comanda online direct din platformă, cu livrare prin curier și plata ramburs. Comanda minimă este de 500 de lei cu TVA.{%- endcapture -%}
+{%- capture faq_q4 -%}Pot cumpăra produsele dintr-un magazin fizic?{%- endcapture -%}
+{%- capture faq_a4 -%}Da, în magazinul PrimeStore din Sibiu, pe Strada Rahovei nr. 45A (Piața Rahovei), și la recepția a peste 200 de săli partenere din România.{%- endcapture -%}
+{%- capture faq_q5 -%}Livrați și în afara României?{%- endcapture -%}
+{%- capture faq_a5 -%}Nu. Livrăm prin curier doar în România. Detaliile sunt în politica de livrare, iar pentru retururi găsești pașii în politica de retur.{%- endcapture -%}
+
+<style>
+  #shopify-section-{{ section.id }} .psct{--psct-red:#ec1e24;--psct-ink:#0b0b0b;--psct-mute:#6b6b6b;--psct-line:#e7e7e7;--psct-soft:#f5f5f3;color:var(--psct-ink);font-family:'Poppins',sans-serif;overflow-x:clip}
+  #shopify-section-{{ section.id }} .psct *{box-sizing:border-box}
+  #shopify-section-{{ section.id }} .psct-wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  #shopify-section-{{ section.id }} .psct h1,#shopify-section-{{ section.id }} .psct h2,#shopify-section-{{ section.id }} .psct h3{font-family:'Bebas Neue',sans-serif !important;font-weight:400;letter-spacing:.01em;line-height:.95;margin:0;text-transform:uppercase}
+  #shopify-section-{{ section.id }} .psct p{margin:0 0 1em;line-height:1.7;font-size:15px}
+  #shopify-section-{{ section.id }} .psct a{color:inherit}
+  #shopify-section-{{ section.id }} .psct-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px !important;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--psct-red);margin:0 0 16px !important;line-height:1.4 !important}
+  #shopify-section-{{ section.id }} .psct-eyebrow::before{content:"";width:28px;height:2px;background:var(--psct-red);flex:none}
+  #shopify-section-{{ section.id }} .psct-h2{font-size:clamp(40px,6vw,72px)}
+  #shopify-section-{{ section.id }} .psct-sec{padding:72px 0}
+  #shopify-section-{{ section.id }} .psct-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:2px solid var(--psct-red);background:var(--psct-red);color:#fff !important;cursor:pointer;font-family:'Poppins',sans-serif;transition:background .2s,color .2s,border-color .2s}
+  #shopify-section-{{ section.id }} .psct-btn:hover{background:transparent;color:#fff !important}
+  #shopify-section-{{ section.id }} .psct-btn--ghost{background:transparent;border-color:rgba(255,255,255,.55)}
+  #shopify-section-{{ section.id }} .psct-btn--ghost:hover{border-color:#fff;background:#fff;color:var(--psct-ink) !important}
+
+  /* Antet */
+  #shopify-section-{{ section.id }} .psct-hero{position:relative;min-height:min(72vh,640px);display:flex;align-items:flex-end;background:var(--psct-ink);color:#fff;isolation:isolate}
+  #shopify-section-{{ section.id }} .psct-hero__img{position:absolute;inset:0;z-index:-2}
+  #shopify-section-{{ section.id }} .psct-hero__img img{width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+  #shopify-section-{{ section.id }} .psct-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.2) 0%,rgba(0,0,0,.4) 40%,rgba(0,0,0,.92) 100%)}
+  #shopify-section-{{ section.id }} .psct-hero .psct-wrap{width:100%;padding-top:120px;padding-bottom:56px}
+  #shopify-section-{{ section.id }} .psct-hero .psct-eyebrow{color:#fff}
+  #shopify-section-{{ section.id }} .psct-hero h1{font-size:clamp(56px,10vw,120px);max-width:12ch;color:#fff}
+  #shopify-section-{{ section.id }} .psct-hero__lead{max-width:600px;font-size:16px !important;color:rgba(255,255,255,.88);margin:22px 0 28px !important}
+  #shopify-section-{{ section.id }} .psct-hero__ctas{display:flex;flex-wrap:wrap;gap:12px}
+
+  /* Bandă cu repere */
+  #shopify-section-{{ section.id }} .psct-stats{background:var(--psct-ink);color:#fff;border-top:1px solid rgba(255,255,255,.08)}
+  #shopify-section-{{ section.id }} .psct-stats ul{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr)}
+  #shopify-section-{{ section.id }} .psct-stats li{padding:28px 14px;border-right:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+  #shopify-section-{{ section.id }} .psct-stats li:nth-child(2n){border-right:0}
+  #shopify-section-{{ section.id }} .psct-stats b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:1;color:var(--psct-red)}
+  #shopify-section-{{ section.id }} .psct-stats span{display:block;margin-top:8px;font-size:13px;line-height:1.45;color:rgba(255,255,255,.75)}
+
+  /* Canale */
+  #shopify-section-{{ section.id }} .psct-cards{display:grid;gap:16px;margin-top:36px}
+  #shopify-section-{{ section.id }} .psct-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--psct-line);border-top:4px solid var(--psct-ink);padding:26px 24px;text-decoration:none;transition:transform .25s,box-shadow .25s,border-color .25s}
+  #shopify-section-{{ section.id }} a.psct-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.08);border-top-color:var(--psct-red)}
+  #shopify-section-{{ section.id }} .psct-card__ico{width:44px;height:44px;display:grid;place-items:center;background:var(--psct-ink);color:#fff;margin-bottom:18px}
+  #shopify-section-{{ section.id }} .psct-card__ico svg{width:22px;height:22px}
+  #shopify-section-{{ section.id }} .psct-card h3{font-size:30px;margin-bottom:8px}
+  #shopify-section-{{ section.id }} .psct-card__val{font-size:16px;font-weight:600;margin:0 0 6px !important;word-break:break-word}
+  #shopify-section-{{ section.id }} .psct-card p{font-size:14px;color:#3a3a3a;margin:0}
+  #shopify-section-{{ section.id }} .psct-card__go{margin-top:auto;padding-top:16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--psct-red)}
+
+  /* Formular */
+  #shopify-section-{{ section.id }} .psct-formsec{background:var(--psct-soft)}
+  #shopify-section-{{ section.id }} .psct-split{display:grid;gap:40px;align-items:center}
+  #shopify-section-{{ section.id }} .psct-media{position:relative;margin:0 0 0 10px}
+  #shopify-section-{{ section.id }} .psct-media img{display:block;width:100%;object-fit:cover;aspect-ratio:4/5}
+  #shopify-section-{{ section.id }} .psct-media::before{content:"";position:absolute;left:-10px;top:-10px;width:72px;height:72px;border-left:4px solid var(--psct-red);border-top:4px solid var(--psct-red)}
+  #shopify-section-{{ section.id }} .psct-media figcaption{position:absolute;left:0;bottom:0;background:var(--psct-ink);color:#fff;font-size:12px;letter-spacing:.08em;padding:8px 14px}
+  #shopify-section-{{ section.id }} .psct-form{background:#fff;border:1px solid var(--psct-line);padding:28px 24px}
+  #shopify-section-{{ section.id }} .psct-form .psct-h2{margin-bottom:12px}
+  #shopify-section-{{ section.id }} .psct-fields{display:grid;gap:14px;margin-top:20px}
+  #shopify-section-{{ section.id }} .psct-field label{display:block;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--psct-mute);margin-bottom:6px}
+  #shopify-section-{{ section.id }} .psct-field input,#shopify-section-{{ section.id }} .psct-field select,#shopify-section-{{ section.id }} .psct-field textarea{width:100%;min-height:50px;border:1px solid #cfcfcf;border-radius:0;background:#fff;padding:12px 14px;font:15px/1.4 'Poppins',sans-serif;color:var(--psct-ink);-webkit-appearance:none;appearance:none}
+  #shopify-section-{{ section.id }} .psct-field select{background-image:linear-gradient(45deg,transparent 50%,var(--psct-ink) 50%),linear-gradient(135deg,var(--psct-ink) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px;background-repeat:no-repeat;padding-right:40px}
+  #shopify-section-{{ section.id }} .psct-field textarea{min-height:150px;resize:vertical}
+  #shopify-section-{{ section.id }} .psct-field input:focus,#shopify-section-{{ section.id }} .psct-field select:focus,#shopify-section-{{ section.id }} .psct-field textarea:focus{outline:2px solid var(--psct-red);outline-offset:0;border-color:var(--psct-red)}
+  #shopify-section-{{ section.id }} .psct-form .psct-btn{width:100%;margin-top:20px}
+  #shopify-section-{{ section.id }} .psct-form .psct-btn:hover{color:var(--psct-red) !important}
+  #shopify-section-{{ section.id }} .psct-note{font-size:12px !important;color:var(--psct-mute);margin:12px 0 0 !important;line-height:1.55 !important}
+  #shopify-section-{{ section.id }} .psct-alert{padding:14px 16px;margin:16px 0 0;font-size:14px;line-height:1.5;border-left:4px solid}
+  #shopify-section-{{ section.id }} .psct-alert--ok{background:#eef8f0;border-color:#1f8a3b}
+  #shopify-section-{{ section.id }} .psct-alert--err{background:#fdeeee;border-color:var(--psct-red)}
+
+  /* B2B */
+  #shopify-section-{{ section.id }} .psct-b2b{background:var(--psct-ink);color:#fff}
+  #shopify-section-{{ section.id }} .psct-b2b h2,#shopify-section-{{ section.id }} .psct-b2b h3{color:#fff}
+  #shopify-section-{{ section.id }} .psct-b2b__grid{display:grid;gap:40px;align-items:center}
+  #shopify-section-{{ section.id }} .psct-b2b__img{margin:0;max-width:440px;width:calc(100% - 10px);justify-self:center;position:relative}
+  #shopify-section-{{ section.id }} .psct-b2b__img img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+  #shopify-section-{{ section.id }} .psct-b2b__img::after{content:"";position:absolute;right:-10px;bottom:-10px;width:72px;height:72px;border-right:4px solid var(--psct-red);border-bottom:4px solid var(--psct-red)}
+  #shopify-section-{{ section.id }} .psct-b2b__lead{font-size:16px !important;color:rgba(255,255,255,.85);max-width:620px;margin-top:20px !important}
+  #shopify-section-{{ section.id }} .psct-perks{list-style:none;margin:0 0 28px;padding:0}
+  #shopify-section-{{ section.id }} .psct-perks li{position:relative;padding:12px 0 12px 28px;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px;line-height:1.6;color:rgba(255,255,255,.88)}
+  #shopify-section-{{ section.id }} .psct-perks li::before{content:"";position:absolute;left:0;top:23px;width:12px;height:2px;background:var(--psct-red)}
+  #shopify-section-{{ section.id }} .psct-steps{list-style:none;margin:0 0 32px;padding:0;display:grid;gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)}
+  #shopify-section-{{ section.id }} .psct-steps li{background:var(--psct-ink);padding:20px 20px 20px 72px;position:relative;font-size:14px;line-height:1.6;color:rgba(255,255,255,.82)}
+  #shopify-section-{{ section.id }} .psct-steps b{position:absolute;left:22px;top:16px;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:40px;line-height:1;color:var(--psct-red)}
+  #shopify-section-{{ section.id }} .psct-steps strong{display:block;color:#fff;font-size:15px;margin-bottom:2px}
+  #shopify-section-{{ section.id }} .psct-b2b__mail{display:block;margin-top:14px;font-size:13px;color:rgba(255,255,255,.7)}
+  #shopify-section-{{ section.id }} .psct-b2b__mail a{color:#fff;text-decoration-color:var(--psct-red);text-underline-offset:3px}
+
+  /* Întrebări frecvente */
+  #shopify-section-{{ section.id }} .psct-faq{max-width:880px;margin:36px auto 0}
+  #shopify-section-{{ section.id }} .psct-faq details{border-top:1px solid var(--psct-line)}
+  #shopify-section-{{ section.id }} .psct-faq details:last-child{border-bottom:1px solid var(--psct-line)}
+  #shopify-section-{{ section.id }} .psct-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-weight:600;font-size:16px;line-height:1.45}
+  #shopify-section-{{ section.id }} .psct-faq summary::-webkit-details-marker{display:none}
+  #shopify-section-{{ section.id }} .psct-faq summary::after{content:"+";flex:none;width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--psct-line);font-size:20px;font-weight:400;color:var(--psct-red);transition:transform .2s}
+  #shopify-section-{{ section.id }} .psct-faq details[open] summary::after{transform:rotate(45deg)}
+  #shopify-section-{{ section.id }} .psct-faq details p{padding:0 44px 20px 0;color:#333}
+  #shopify-section-{{ section.id }} .psct-center{text-align:center}
+
+  /* Date firmă */
+  #shopify-section-{{ section.id }} .psct-legal{background:var(--psct-soft);padding:48px 0}
+  #shopify-section-{{ section.id }} .psct-legal__box{display:grid;gap:20px;border-left:4px solid var(--psct-red);background:#fff;padding:28px 24px}
+  #shopify-section-{{ section.id }} .psct-legal h2{font-size:36px}
+  #shopify-section-{{ section.id }} .psct-legal p{margin:0 0 8px;font-size:14px}
+  #shopify-section-{{ section.id }} .psct-legal p:last-child{margin:0}
+
+  @media (min-width:700px){
+    #shopify-section-{{ section.id }} .psct-wrap{padding:0 40px}
+    #shopify-section-{{ section.id }} .psct-stats ul{grid-template-columns:repeat(4,1fr)}
+    #shopify-section-{{ section.id }} .psct-stats li{border-bottom:0;padding:36px 26px}
+    #shopify-section-{{ section.id }} .psct-stats li:nth-child(2n){border-right:1px solid rgba(255,255,255,.08)}
+    #shopify-section-{{ section.id }} .psct-stats li:last-child{border-right:0}
+    #shopify-section-{{ section.id }} .psct-cards{grid-template-columns:1fr 1fr}
+    #shopify-section-{{ section.id }} .psct-form{padding:40px 36px}
+    #shopify-section-{{ section.id }} .psct-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  }
+  @media (min-width:1000px){
+    #shopify-section-{{ section.id }} .psct-sec{padding:112px 0}
+    #shopify-section-{{ section.id }} .psct-hero{align-items:center}
+    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-bottom:72px}
+    #shopify-section-{{ section.id }} .psct-hero::after{background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.05) 75%),linear-gradient(180deg,transparent 60%,rgba(0,0,0,.6) 100%)}
+    #shopify-section-{{ section.id }} .psct-cards{grid-template-columns:repeat(4,1fr)}
+    #shopify-section-{{ section.id }} .psct-split{grid-template-columns:1fr 1.15fr;gap:80px}
+    #shopify-section-{{ section.id }} .psct-b2b__grid{grid-template-columns:1fr 440px;gap:88px}
+    #shopify-section-{{ section.id }} .psct-b2b__img{justify-self:end}
+    #shopify-section-{{ section.id }} .psct-legal__box{grid-template-columns:280px 1fr;align-items:center;padding:36px 40px}
+  }
+  @media (max-width:699px){
+    #shopify-section-{{ section.id }} .psct-wrap{padding:0 16px}
+    #shopify-section-{{ section.id }} .psct-sec{padding:56px 0}
+    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-top:96px;padding-bottom:44px}
+    #shopify-section-{{ section.id }} .psct-hero__ctas .psct-btn{flex:1 1 100%}
+    #shopify-section-{{ section.id }} .psct-row{display:grid;gap:14px}
+    #shopify-section-{{ section.id }} .psct-card{padding:22px 18px}
+    #shopify-section-{{ section.id }} .psct-form{padding:24px 18px}
+    #shopify-section-{{ section.id }} .psct-b2b .psct-btn{width:100%}
+    #shopify-section-{{ section.id }} .psct-steps li{padding:18px 16px 18px 60px}
+    #shopify-section-{{ section.id }} .psct-steps b{left:18px}
+    #shopify-section-{{ section.id }} .psct-legal__box{padding:24px 18px}
+    #shopify-section-{{ section.id }} .psct-faq details p{padding-right:0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    #shopify-section-{{ section.id }} .psct *{transition:none !important}
+  }
+</style>
+
+<div class="psct">
+  {%- comment -%} 1. Antet cu H1 {%- endcomment -%}
+  <section class="psct-hero" aria-labelledby="psct-h1">
+    {%- if section.settings.hero_image != blank -%}
+      <div class="psct-hero__img">
+        {{- section.settings.hero_image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 1920, 2400', alt: section.settings.hero_image.alt -}}
+      </div>
+    {%- endif -%}
+    <div class="psct-wrap">
+      <p class="psct-eyebrow">Suntem aici pentru tine</p>
+      <h1 id="psct-h1">Contact Prime Supplements</h1>
+      <p class="psct-hero__lead">Ai o întrebare despre un produs, o comandă sau un retur? Ai o sală, un magazin sau un club și vrei produsele noastre? Scrie-ne sau sună-ne: îți răspundem de luni până vineri, între 8:00 și 18:00, de obicei în mai puțin de o oră.</p>
+      <div class="psct-hero__ctas">
+        <a class="psct-btn" href="tel:+40775286584">Sună acum</a>
+        <a class="psct-btn psct-btn--ghost" href="#formular">Trimite un mesaj</a>
+        <a class="psct-btn psct-btn--ghost" href="#platforma-b2b">Acces B2B</a>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 2. Repere {%- endcomment -%}
+  <section class="psct-stats" aria-label="Pe scurt despre relațiile cu clienții">
+    <ul class="psct-wrap">
+      <li><b>1 oră</b><span>timpul mediu de răspuns, în zilele lucrătoare</span></li>
+      <li><b>L–V 8–18</b><span>programul echipei de relații cu clienții</span></li>
+      <li><b>România</b><span>livrare prin curier în toată țara</span></li>
+      <li><b>200+</b><span>săli partenere cu produsele noastre la recepție</span></li>
+    </ul>
+  </section>
+
+  {%- comment -%} 3. Canale de contact {%- endcomment -%}
+  <section class="psct-sec" id="canale" aria-labelledby="psct-canale">
+    <div class="psct-wrap">
+      <p class="psct-eyebrow">Alege cum vrei să vorbim</p>
+      <h2 class="psct-h2" id="psct-canale">Date de contact</h2>
+      <div class="psct-cards">
+        <a class="psct-card" href="tel:+40775286584">
+          <span class="psct-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <h3>Telefon</h3>
+          <p class="psct-card__val">+40 775 286 584</p>
+          <p>Luni – vineri, 8:00 – 18:00.</p>
+          <span class="psct-card__go">Sună acum</span>
+        </a>
+        <a class="psct-card" href="https://wa.me/40775286584" target="_blank" rel="noopener">
+          <span class="psct-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
+          <h3>WhatsApp</h3>
+          <p class="psct-card__val">+40 775 286 584</p>
+          <p>Scrie-ne oricând; răspundem în programul de lucru.</p>
+          <span class="psct-card__go">Deschide WhatsApp</span>
+        </a>
+        <a class="psct-card" href="mailto:contact@primesupplements.ro">
+          <span class="psct-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="1"/><path d="m22 6-10 7L2 6"/></svg></span>
+          <h3>E-mail</h3>
+          <p class="psct-card__val">contact@primesupplements.ro</p>
+          <p>Pentru comenzi, retururi, facturi și acces B2B.</p>
+          <span class="psct-card__go">Scrie un e-mail</span>
+        </a>
+        <a class="psct-card" href="https://www.google.com/maps/search/?api=1&query=PrimeStore+Strada+Rahovei+45A+Sibiu" target="_blank" rel="noopener">
+          <span class="psct-card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <h3>PrimeStore Sibiu</h3>
+          <p class="psct-card__val">Strada Rahovei nr. 45A</p>
+          <p>Magazinul nostru fizic, în Piața Rahovei, Sibiu.</p>
+          <span class="psct-card__go">Vezi pe hartă</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 4. Formular (formularul standard Shopify, ajunge în contact@) {%- endcomment -%}
+  <section class="psct-sec psct-formsec" id="formular" aria-labelledby="psct-formular">
+    <div class="psct-wrap psct-split">
+      {%- if section.settings.form_image != blank -%}
+        <figure class="psct-media">
+          {{- section.settings.form_image | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 1000px) 45vw, 100vw', widths: '600, 900, 1200, 1400', alt: section.settings.form_image.alt -}}
+          {%- if section.settings.form_caption != blank -%}<figcaption>{{ section.settings.form_caption }}</figcaption>{%- endif -%}
+        </figure>
+      {%- endif -%}
+      <div class="psct-form">
+        <p class="psct-eyebrow">Formular de contact</p>
+        <h2 class="psct-h2" id="psct-formular">Trimite-ne un mesaj</h2>
+        <p>Completează formularul și îți răspundem pe e-mail. Dacă ne scrii despre o comandă, adaugă numărul ei.</p>
+        {%- form 'contact', id: 'psct-contact-form' -%}
+          {%- if form.posted_successfully? -%}
+            <p class="psct-alert psct-alert--ok" role="status">Mulțumim! Am primit mesajul tău și îți răspundem cât mai repede, în programul de lucru.</p>
+          {%- elsif form.errors -%}
+            <div class="psct-alert psct-alert--err" role="alert">Mesajul nu a fost trimis: {{ form.errors | default_errors }}</div>
+          {%- endif -%}
+          <div class="psct-fields">
+            <div class="psct-row">
+              <div class="psct-field">
+                <label for="psct-name">Nume</label>
+                <input id="psct-name" type="text" name="contact[name]" autocomplete="name" value="{{ form.name | default: customer.name }}" required>
+              </div>
+              <div class="psct-field">
+                <label for="psct-email">E-mail</label>
+                <input id="psct-email" type="email" name="contact[email]" autocomplete="email" value="{{ form.email | default: customer.email }}" required>
+              </div>
+            </div>
+            <div class="psct-row">
+              <div class="psct-field">
+                <label for="psct-phone">Telefon</label>
+                <input id="psct-phone" type="tel" name="contact[Telefon]" autocomplete="tel">
+              </div>
+              <div class="psct-field">
+                <label for="psct-topic">Subiect</label>
+                <select id="psct-topic" name="contact[Subiect]">
+                  <option>Întrebare despre un produs</option>
+                  <option>Comandă sau livrare</option>
+                  <option>Retur</option>
+                  <option>Acces platforma B2B (săli, magazine, firme)</option>
+                  <option>Altceva</option>
+                </select>
+              </div>
+            </div>
+            <div class="psct-field">
+              <label for="psct-body">Mesaj</label>
+              <textarea id="psct-body" name="contact[body]" required>{{ form.body }}</textarea>
+            </div>
+          </div>
+          <button type="submit" class="psct-btn">Trimite mesajul</button>
+          <p class="psct-note">Folosim datele doar ca să îți răspundem. Detalii în <a href="/policies/privacy-policy">politica de confidențialitate</a>.</p>
+        {%- endform -%}
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 5. Platforma B2B {%- endcomment -%}
+  <section class="psct-sec psct-b2b" id="platforma-b2b" aria-labelledby="psct-b2b">
+    <div class="psct-wrap psct-b2b__grid">
+      <div>
+        <p class="psct-eyebrow">Pentru săli, magazine și firme</p>
+        <h2 class="psct-h2" id="psct-b2b">Platforma B2B Prime Supplements</h2>
+        <p class="psct-b2b__lead">Ai o sală, un magazin, un club sau o firmă de distribuție? Îți putem da acces la platforma noastră B2B, unde îți pui singur comenzile, oricând, cu prețuri pentru parteneri.</p>
+        <ul class="psct-perks">
+          <li>Catalogul Prime Supplements cu prețuri pentru parteneri și stocul la zi.</li>
+          <li>Comanda se pune direct din platformă, de pe telefon sau de pe calculator.</li>
+          <li>Livrare prin curier în toată România, cu plata ramburs; comanda minimă este de 500 de lei cu TVA.</li>
+        </ul>
+        <ol class="psct-steps">
+          <li><b>1</b><strong>Trimite-ne un e-mail</strong>La contact@primesupplements.ro, cu denumirea firmei, CUI-ul, orașul și tipul afacerii.</li>
+          <li><b>2</b><strong>Primești invitația</strong>Verificăm datele și îți trimitem pe e-mail linkul de acces.</li>
+          <li><b>3</b><strong>Comanzi când vrei</strong>Îți alegi un PIN și intri în platformă cu CUI-ul firmei și PIN-ul.</li>
+        </ol>
+        <a class="psct-btn" href="{{ b2b_mailto }}">Cere acces B2B</a>
+        <span class="psct-b2b__mail">Sau scrie direct la <a href="mailto:contact@primesupplements.ro">contact@primesupplements.ro</a>, cu subiectul „Acces platforma B2B”.</span>
+      </div>
+      {%- if section.settings.b2b_image != blank -%}
+        <figure class="psct-b2b__img">
+          {{- section.settings.b2b_image | image_url: width: 1000 | image_tag: loading: 'lazy', sizes: '(min-width: 1000px) 440px, 90vw', widths: '440, 700, 1000', alt: section.settings.b2b_image.alt -}}
+        </figure>
+      {%- endif -%}
+    </div>
+  </section>
+
+  {%- comment -%} 6. Întrebări frecvente (sursa pentru FAQPage) {%- endcomment -%}
+  <section class="psct-sec" id="intrebari-frecvente" aria-labelledby="psct-faq">
+    <div class="psct-wrap">
+      <div class="psct-center">
+        <p class="psct-eyebrow">Întrebări frecvente</p>
+        <h2 class="psct-h2" id="psct-faq">Înainte să ne scrii</h2>
+      </div>
+      <div class="psct-faq">
+        <details open><summary>{{ faq_q1 }}</summary><p>{{ faq_a1 }}</p></details>
+        <details><summary>{{ faq_q2 }}</summary><p>{{ faq_a2 | replace: 'contact@primesupplements.ro', '<a href="mailto:contact@primesupplements.ro">contact@primesupplements.ro</a>' }}</p></details>
+        <details><summary>{{ faq_q3 }}</summary><p>{{ faq_a3 }}</p></details>
+        <details><summary>{{ faq_q4 }}</summary><p>{{ faq_a4 }}</p></details>
+        <details><summary>{{ faq_q5 }}</summary><p>{{ faq_a5 | replace: 'politica de livrare', '<a href="/pages/politica-de-livrare">politica de livrare</a>' | replace: 'politica de retur', '<a href="/pages/politica-de-retur">politica de retur</a>' }}</p></details>
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} 7. Date de identificare (păstrate din vechea pagină Contact, inclusiv ANPC – SAL) {%- endcomment -%}
+  <section class="psct-legal" aria-labelledby="psct-date">
+    <div class="psct-wrap">
+      <div class="psct-legal__box">
+        <h2 id="psct-date">Date de identificare</h2>
+        <div>
+          <p><strong>PRIME SPORT SUPPLEMENTS SRL</strong>, CUI 46260823, Nr. Reg. Com. J32/1155/2022, cu sediul social în Str. Ioan Virgil Ispas, Nr. 17A, Cisnădie 555300, jud. Sibiu, România.</p>
+          <p>Livrăm prin curier, doar în România: <a href="/pages/politica-de-livrare">Politica de livrare</a> · <a href="/pages/politica-de-retur">Politica de retur</a> · <a href="/pages/despre-noi">Despre noi</a></p>
+          <p>Soluționarea alternativă a litigiilor: <a href="https://anpc.ro/ce-este-sal/" target="_blank" rel="noopener">ANPC – SAL</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": {{ page_url | append: '#intrebari-frecvente' | json }},
+      "isPartOf": { "@id": {{ page_url | append: '#webpage' | json }} },
+      "mainEntity": [
+        {"@type":"Question","name":{{ faq_q1 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a1 | json }}}},
+        {"@type":"Question","name":{{ faq_q2 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a2 | json }}}},
+        {"@type":"Question","name":{{ faq_q3 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a3 | json }}}},
+        {"@type":"Question","name":{{ faq_q4 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a4 | json }}}},
+        {"@type":"Question","name":{{ faq_q5 | json }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_a5 | json }}}}
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": {{ org_id | json }},
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+40775286584",
+          "email": "contact@primesupplements.ro",
+          "areaServed": "RO",
+          "availableLanguage": ["ro"],
+          "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" }
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "name": "Platforma B2B Prime Supplements (săli, magazine, firme)",
+          "email": "contact@primesupplements.ro",
+          "areaServed": "RO",
+          "availableLanguage": ["ro"]
+        }
+      ]
+    },
+    {
+      "@type": "Store",
+      "@id": {{ shop.url | append: '/#primestore-sibiu' | json }},
+      "name": "PrimeStore – Prime Supplements Sibiu",
+      "telephone": "+40775286584",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Strada Rahovei nr. 45A",
+        "addressLocality": "Sibiu",
+        "addressRegion": "Sibiu",
+        "addressCountry": "RO"
+      },
+      "parentOrganization": { "@id": {{ org_id | json }} }
+    }
+  ]
+}
+</script>
+
+{% schema %}
+{
+  "name": "Prime – Contact",
+  "class": "shopify-section--prime-contact",
+  "settings": [
+    { "type": "image_picker", "id": "hero_image", "label": "Poză antet" },
+    { "type": "image_picker", "id": "form_image", "label": "Poză lângă formular" },
+    { "type": "text", "id": "form_caption", "label": "Text pe poza de lângă formular" },
+    { "type": "image_picker", "id": "b2b_image", "label": "Poză B2B" }
+  ],
+  "presets": [{ "name": "Prime – Contact" }]
+}
+{% endschema %}

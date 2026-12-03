@@ -3376,3 +3376,5 @@ Nimic modificat; aștept decizia lui Marius pentru corecturi.
 
 ## 2026-12-03 – Raport creatină săptămânal
 - Raport creatină săptămânal rulat pe 03.12.2026 (săptămâna 23–29.11, a șasea „după”): `seo/creatina/raport-saptamanal/saptamani/2026-11-23/comparatie.md`. Încă nicio schimbare confirmată din SEO: 4 vizite din Google fără etichetă de reclamă pe cele 4 pagini (interval „înainte” 2–16), 17 comenzi cu creatină (12–27), toate vizitele pe cele 4 pagini 58 (sub minimul 61). Controlul lunar de drift: perioada „înainte” e neschimbată. Jurnalul modificărilor (`jurnal.json`) completat cu 11 intrări și încărcat în raportul live. De verificat: meta descrierea Creapure® spune „de la 1,80 lei/porție”, iar tubul de 500 g e fără stoc.
+
+- 3.12: **WhatsApp App Review (Meta) – tot fără răspuns.** Meta for Developers (Chrome, contul lui Marius): trimiterea Prime Total Admin (28828799866802107) e tot **Review in progress** (whatsapp_business_messaging, whatsapp_business_management, public_profile). Ziua 10 din ~20 (termen orientativ ~13.12). Pașii G–M așteaptă.

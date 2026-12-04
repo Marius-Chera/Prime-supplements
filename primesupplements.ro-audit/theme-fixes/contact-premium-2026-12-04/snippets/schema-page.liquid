@@ -51,7 +51,7 @@
   "description": {{ page.metafields.global.description_tag | default: page_description | json }},
   "mainEntity": { "@id": {{ org_id | json }} },
   "mentions": [{ "@id": {{ shop.url | append: '/#primestore-sibiu' | json }} }],
-  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://primesupplements.ro/cdn/shop/files/colaj-sportivi-prime-supplements-contact.jpg" },
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://primesupplements.ro/cdn/shop/files/colaj-sportivi-prime-supplements-contact-v2.jpg" },
   "significantLink": [{{ shop.url | append: '/pages/despre-noi' | json }}, {{ shop.url | append: '/pages/politica-de-livrare' | json }}, {{ shop.url | append: '/pages/politica-de-retur' | json }}, {{ shop.url | append: '/collections/all' | json }}],
   {%- endif %}
   {%- comment -%} 2026-11-29: Liquid nu expune page.updated_at; data reală a ultimei modificări vine din metafieldul paginii custom.date_modified (date_time), altfel data publicării {%- endcomment -%}

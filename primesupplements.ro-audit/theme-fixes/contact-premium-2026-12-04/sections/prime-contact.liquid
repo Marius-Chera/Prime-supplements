@@ -151,17 +151,17 @@
   @media (max-width:1279px){
     /* 4.12: pe telefon și tabletă colajul se vede întreg deasupra, textul vine sub el */
     #shopify-section-{{ section.id }} .psct-hero{display:block;min-height:0}
-    #shopify-section-{{ section.id }} .psct-hero__img{position:relative;inset:auto;z-index:0;aspect-ratio:4/3}
+    #shopify-section-{{ section.id }} .psct-hero__img{position:relative;inset:auto;z-index:0;aspect-ratio:2/1}
     #shopify-section-{{ section.id }} .psct-hero::after{display:none}
     #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-top:32px}
   }
   @media (min-width:1280px){
-    /* 4.12: colajul cu pozele de concurs (4:3) stă în dreapta, întreg; textul stă pe negru în stânga, fără să acopere sportivii */
-    #shopify-section-{{ section.id }} .psct-hero{min-height:49.5vw;align-items:center}
+    /* 4.12: colajul cu pozele de concurs (2:1, două rânduri) stă în dreapta, întreg (contain, pe negru); textul stă pe negru în stânga, fără să acopere sportivii */
+    #shopify-section-{{ section.id }} .psct-hero{min-height:33vw;align-items:center}
     #shopify-section-{{ section.id }} .psct-hero__img{left:34vw}
-    #shopify-section-{{ section.id }} .psct-hero__img img{object-position:50% 50%}
+    #shopify-section-{{ section.id }} .psct-hero__img img{object-fit:contain;object-position:50% 50%}
     #shopify-section-{{ section.id }} .psct-hero::after{background:linear-gradient(90deg,#0b0b0b 0%,#0b0b0b 33%,rgba(11,11,11,0) 37%)}
-    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{max-width:none;padding:96px 0 56px 4vw}
+    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{max-width:none;padding:48px 0 48px 4vw}
     #shopify-section-{{ section.id }} .psct-hero .psct-wrap > *{max-width:29vw}
     #shopify-section-{{ section.id }} .psct-hero h1{font-size:4.6vw;max-width:29vw}
     #shopify-section-{{ section.id }} .psct-hero__lead{font-size:15px !important;margin:18px 0 22px !important}

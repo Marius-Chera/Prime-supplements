@@ -1021,3 +1021,5 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 ## 2026-12-04 – E-mailurile pentru sportivi (afiliați) oprite
 - Marius: mailurile pentru sportivi trebuie oprite și revizuite, ajung la persoane greșite (GEO10 = Moroșan George, nu Georgian Drăgoi; codul lui Mădălin Nuică e ZEUS, madalin10 e cod de reducere simplu, fără afiliat). Rutina a fost dezactivată; sursa corectă a codurilor e aplicația Prime Afiliați.
+
+- 04.12.2026 – **Decizie Marius (repetată):** poza simplă de produs (packshot pe fond alb) nu se mai folosește NICIODATĂ ca imagine principală la articolele de blog; doar imagini generate (OpenArt, apoi Gemini) sau, ca ultimă variantă, poze din ședințele foto. Fără poză potrivită → articolul nu se programează.

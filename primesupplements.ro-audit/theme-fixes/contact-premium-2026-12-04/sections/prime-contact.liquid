@@ -142,8 +142,22 @@
     #shopify-section-{{ section.id }} .psct-sec{padding:112px 0}
     #shopify-section-{{ section.id }} .psct-hero{align-items:center}
     #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-bottom:72px}
+    #shopify-section-{{ section.id }} .psct-cards{grid-template-columns:repeat(4,1fr)}
+    #shopify-section-{{ section.id }} .psct-split{grid-template-columns:1fr 1.15fr;gap:80px}
+    #shopify-section-{{ section.id }} .psct-b2b__grid{grid-template-columns:1fr 440px;gap:88px}
+    #shopify-section-{{ section.id }} .psct-b2b__img{justify-self:end}
+    #shopify-section-{{ section.id }} .psct-legal__box{grid-template-columns:280px 1fr;align-items:center;padding:36px 40px}
+  }
+  @media (max-width:1279px){
+    /* 4.12: pe telefon și tabletă colajul se vede întreg deasupra, textul vine sub el */
+    #shopify-section-{{ section.id }} .psct-hero{display:block;min-height:0}
+    #shopify-section-{{ section.id }} .psct-hero__img{position:relative;inset:auto;z-index:0;aspect-ratio:4/3}
+    #shopify-section-{{ section.id }} .psct-hero::after{display:none}
+    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-top:32px}
+  }
+  @media (min-width:1280px){
     /* 4.12: colajul cu pozele de concurs (4:3) stă în dreapta, întreg; textul stă pe negru în stânga, fără să acopere sportivii */
-    #shopify-section-{{ section.id }} .psct-hero{min-height:0;aspect-ratio:2.02/1;align-items:center}
+    #shopify-section-{{ section.id }} .psct-hero{min-height:49.5vw;align-items:center}
     #shopify-section-{{ section.id }} .psct-hero__img{left:34vw}
     #shopify-section-{{ section.id }} .psct-hero__img img{object-position:50% 50%}
     #shopify-section-{{ section.id }} .psct-hero::after{background:linear-gradient(90deg,#0b0b0b 0%,#0b0b0b 33%,rgba(11,11,11,0) 37%)}
@@ -153,18 +167,6 @@
     #shopify-section-{{ section.id }} .psct-hero__lead{font-size:15px !important;margin:18px 0 22px !important}
     #shopify-section-{{ section.id }} .psct-hero__ctas{gap:10px}
     #shopify-section-{{ section.id }} .psct-hero__ctas .psct-btn{min-height:46px;padding:0 20px;font-size:12px}
-    #shopify-section-{{ section.id }} .psct-cards{grid-template-columns:repeat(4,1fr)}
-    #shopify-section-{{ section.id }} .psct-split{grid-template-columns:1fr 1.15fr;gap:80px}
-    #shopify-section-{{ section.id }} .psct-b2b__grid{grid-template-columns:1fr 440px;gap:88px}
-    #shopify-section-{{ section.id }} .psct-b2b__img{justify-self:end}
-    #shopify-section-{{ section.id }} .psct-legal__box{grid-template-columns:280px 1fr;align-items:center;padding:36px 40px}
-  }
-  @media (max-width:999px){
-    /* 4.12: pe telefon colajul se vede întreg deasupra, textul vine sub el */
-    #shopify-section-{{ section.id }} .psct-hero{display:block;min-height:0}
-    #shopify-section-{{ section.id }} .psct-hero__img{position:relative;inset:auto;z-index:0;aspect-ratio:4/3}
-    #shopify-section-{{ section.id }} .psct-hero::after{display:none}
-    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-top:32px}
   }
   @media (max-width:699px){
     #shopify-section-{{ section.id }} .psct-wrap{padding:0 16px}

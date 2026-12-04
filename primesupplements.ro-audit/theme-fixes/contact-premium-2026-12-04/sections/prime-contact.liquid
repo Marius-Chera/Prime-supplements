@@ -142,11 +142,11 @@
     #shopify-section-{{ section.id }} .psct-sec{padding:112px 0}
     #shopify-section-{{ section.id }} .psct-hero{align-items:center}
     #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-bottom:72px}
-    /* 4.12: poza de grup se vede întreagă (16:9), mutată spre dreapta; textul stă în zona goală din stânga pozei, ca să nu acopere sportivii */
-    #shopify-section-{{ section.id }} .psct-hero{min-height:0;aspect-ratio:2.04/1;align-items:center}
-    #shopify-section-{{ section.id }} .psct-hero__img{left:12vw}
-    #shopify-section-{{ section.id }} .psct-hero__img img{object-position:100% 50%}
-    #shopify-section-{{ section.id }} .psct-hero::after{background:linear-gradient(90deg,#0b0b0b 0%,#0b0b0b 12%,rgba(11,11,11,.55) 22%,rgba(11,11,11,0) 34%),linear-gradient(180deg,transparent 75%,rgba(0,0,0,.5) 100%)}
+    /* 4.12: colajul cu pozele de concurs (4:3) stă în dreapta, întreg; textul stă pe negru în stânga, fără să acopere sportivii */
+    #shopify-section-{{ section.id }} .psct-hero{min-height:0;aspect-ratio:2.02/1;align-items:center}
+    #shopify-section-{{ section.id }} .psct-hero__img{left:34vw}
+    #shopify-section-{{ section.id }} .psct-hero__img img{object-position:50% 50%}
+    #shopify-section-{{ section.id }} .psct-hero::after{background:linear-gradient(90deg,#0b0b0b 0%,#0b0b0b 33%,rgba(11,11,11,0) 37%)}
     #shopify-section-{{ section.id }} .psct-hero .psct-wrap{max-width:none;padding:96px 0 56px 4vw}
     #shopify-section-{{ section.id }} .psct-hero .psct-wrap > *{max-width:29vw}
     #shopify-section-{{ section.id }} .psct-hero h1{font-size:4.6vw;max-width:29vw}
@@ -159,10 +159,17 @@
     #shopify-section-{{ section.id }} .psct-b2b__img{justify-self:end}
     #shopify-section-{{ section.id }} .psct-legal__box{grid-template-columns:280px 1fr;align-items:center;padding:36px 40px}
   }
+  @media (max-width:999px){
+    /* 4.12: pe telefon colajul se vede întreg deasupra, textul vine sub el */
+    #shopify-section-{{ section.id }} .psct-hero{display:block;min-height:0}
+    #shopify-section-{{ section.id }} .psct-hero__img{position:relative;inset:auto;z-index:0;aspect-ratio:4/3}
+    #shopify-section-{{ section.id }} .psct-hero::after{display:none}
+    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-top:32px}
+  }
   @media (max-width:699px){
     #shopify-section-{{ section.id }} .psct-wrap{padding:0 16px}
     #shopify-section-{{ section.id }} .psct-sec{padding:56px 0}
-    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-top:96px;padding-bottom:44px}
+    #shopify-section-{{ section.id }} .psct-hero .psct-wrap{padding-top:28px;padding-bottom:44px}
     #shopify-section-{{ section.id }} .psct-hero__ctas .psct-btn{flex:1 1 100%}
     #shopify-section-{{ section.id }} .psct-row{display:grid;gap:14px}
     #shopify-section-{{ section.id }} .psct-card{padding:22px 18px}

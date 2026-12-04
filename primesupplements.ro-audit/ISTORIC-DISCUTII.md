@@ -1018,3 +1018,6 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ### 4.12.2026 – Pagina Contact și pozele din temă
 - Marius: „vreau sa facem un update la pozele din tema de pe shopify, ce sugestii ai?” → propunere în `theme-fixes/poze-tema-2026-12-04/PROPUNERE-POZE.md` (așteaptă alegerea lui).
 - Marius: pagina Contact „asemănătoare cu pagina Despre noi” și cu precizarea că se poate primi acces la platforma B2B prin e-mail la contact@. Decizii luate de Claude: adresa platformei nu se publică (acces doar prin invitație + PIN, cum s-a decis pe 1.12); condițiile scrise pe pagină sunt cele decise pe 1.12 (ramburs, minim 500 lei cu TVA); formularul rămâne cel Shopify (mesajele tot în contact@). Făcut pe tema copie 194561245559; Marius o publică.
+
+## 2026-12-04 – E-mailurile pentru sportivi (afiliați) oprite
+- Marius: mailurile pentru sportivi trebuie oprite și revizuite, ajung la persoane greșite (GEO10 = Moroșan George, nu Georgian Drăgoi; codul lui Mădălin Nuică e ZEUS, madalin10 e cod de reducere simplu, fără afiliat). Rutina a fost dezactivată; sursa corectă a codurilor e aplicația Prime Afiliați.

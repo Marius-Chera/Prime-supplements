@@ -236,3 +236,5 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 55. ~~**Retururi în Total Admin (1.12)**~~ – FĂCUT: LIVE în Depozit → Retururi, istoricul importat (64 de rânduri). Claudia lucrează la retururi doar în aplicație; fila RETURURI din Sheets e doar arhivă.
 56. **Pagina Contact premium + B2B (4.12, `theme-fixes/contact-premium-2026-12-04/`):** **Marius:** publică tema „Prime – Contact premium + B2B (4.12)” (194561245559) dacă îți place (previzualizare: https://primesupplements.ro/pages/contact?preview_theme_id=194561245559). **Pozele din temă:** alege din `theme-fixes/poze-tema-2026-12-04/PROPUNERE-POZE.md` ce se schimbă (Claude le face pe o temă copie).
+
+- **(4.12) E-mailurile lunare către afiliați – OPRITE până la reparare.** Rutina `trig_01Bhur1tumHTnu32bfqgYSwg` e dezactivată; Sheet-ul corectat după aplicație (detalii în JURNAL 4.12). De decis: (1) scoaterea codului madalin10 de la Mădălin în aplicația Prime Afiliați; (2) e-mail de corectare către Georgian/Mădălin și planul trimis lui Moroșan George; (3) ca rutina să ia lista direct din aplicație (sau o verificare cod–persoană înainte de trimitere), apoi repornirea.

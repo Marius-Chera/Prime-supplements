@@ -8,9 +8,9 @@
 {%- liquid
   assign org_id = shop.url | append: '/#organization'
   assign page_url = shop.url | append: page.url
-  assign b2b_subject = 'Acces platforma B2B Prime Supplements' | url_encode
+  assign b2b_subject = 'Acces platforma B2B Prime Supplements' | url_encode | replace: '+', '%20'
   assign b2b_body = 'Bună ziua,%0A%0AVă rog să îmi dați acces la platforma B2B Prime Supplements.%0A%0ADenumirea firmei: %0ACUI: %0AOraș / județ: %0ATipul afacerii (sală, magazin, distribuitor, club): %0APersoana de contact: %0ATelefon: '
-  assign b2b_mailto = 'mailto:contact@primesupplements.ro?subject=' | append: b2b_subject | append: '&body=' | append: b2b_body
+  assign b2b_mailto = 'mailto:contact@primesupplements.ro?subject=' | append: b2b_subject | append: '&body=' | append: b2b_body | replace: ' ', '%20'
 -%}
 
 {%- capture faq_q1 -%}În cât timp primesc un răspuns?{%- endcapture -%}

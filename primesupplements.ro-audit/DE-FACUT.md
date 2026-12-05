@@ -8,7 +8,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 ## Deschis
 
-- **Noutăți Google AI (6.12, `google/PLAN-NOUTATI-GOOGLE-AI-2026-12-06.md`):** pasul 0 = Marius se autentifică pe contact@ în browserul aplicației; apoi Claude citește clicurile din AI în GSC (pasul 1) și Favorites (pasul 2); butonul „Adaugă la favorite” se aprobă pe captură (pasul 3); rețelele legate în GSC (pasul 4, Marius); pe 13.12 panelul AI + temele din GSC; captură înainte de core update-ul din decembrie.
+- **Noutăți Google AI (6.12, `google/PLAN-NOUTATI-GOOGLE-AI-2026-12-06.md`):** ~~pașii 0–2~~ făcuți 6.12 (`google/GSC-AI-CLICURI-2026-12.md`: 261 de clicuri din AI în 28 de zile = 12 % din Google, setarea AI pe Include, eligibili în Favorites, cardul cu teme AI încă inactiv); butonul „Adaugă la favorite” se aprobă pe captură (pasul 3); rețelele legate în GSC (pasul 4, Marius); pe 13.12 panelul AI + temele din GSC; captură înainte de core update-ul din decembrie.
 - **Audit 5 piloni (1.12, `seo/PROPUNERI-10-FIX-5-PILONI-2026-11-30.md`):** ~~crema de orez~~, ~~titlurile din studiul de preț~~, ~~bio-urile FB/YouTube/Pinterest~~, ~~lotul 1 (Prime Whey 2 kg, Creapure®)~~ și ~~ghidul 01~~ făcute pe 1.12. Rămân: ghidul 02 după 26.12; la Marius, bio-ul pe Instagram și TikTok, Apple Business; calendar: SupliScout 4.12, panelul AI Mode 13.12, refacerea auditului 30.12. Prețurile din textele lotului 1 și din ghidul 01 se actualizează la orice schimbare de preț.
 - **[Marius] Apple Business (PrimeStore în Apple Maps / Siri), amânat 1.12:**
   - crearea contului pe contact@ se blochează la „Confirmați numărul de telefon”: „Continuați” se încarcă și revine, fără eroare;

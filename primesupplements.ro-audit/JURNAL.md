@@ -67,6 +67,9 @@ Fiecare sesiune adaugă aici, pe scurt, ce a schimbat (data, zona, ce s-a făcut
 - Repo-ul de lucru s-a mutat pe contul GitHub Marius-Chera: https://github.com/Marius-Chera/Prime-supplements (fork al vechiului mariuschera/Prime-supplements, același branch claude/install-claude-seo-ttv3h6, tot istoricul). Contul mariuschera (creat 12.10, cu e-mail necunoscut) nu mai e folosit; vechiul repo rămâne doar ca arhivă. Rutinele care scriu în repo (raport lunar „Ce am lucrat”, raport creatină, curățenia reactivării, Edu20) au fost actualizate cu noul repo.
 - GitHub conectat în claude.ai cu contul Marius-Chera și aplicația Claude instalată pe noul repo; o rulare de probă din cloud a confirmat citirea și scrierea (push de probă fără modificări).
 
+### E-mail (theMarketer) – 05.12
+- Rutina „stoc revenit”: reveniri cremă de orez fără aromă (0→50) și caramel sărat (0→199); 2 segmente + 2 ciorne (06.12 10:00, neprogramate, teste trimise). Detalii în data/stoc-revenit/jurnal.md.
+
 ### E-mail (theMarketer) – 03.12
 - Rutina „stoc revenit”: reveniri cremă de orez sirop de arțar (0→200), picolinat de crom (3→104) și spirulină (7→109); 3 segmente + 3 ciorne (04.12 10:00, neprogramate, teste trimise). Creatina Ready To Go (5→101) nepregătită, limita de 3/zi. Detalii în data/stoc-revenit/jurnal.md.
 

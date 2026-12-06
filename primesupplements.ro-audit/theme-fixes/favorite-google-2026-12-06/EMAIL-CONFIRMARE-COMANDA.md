@@ -1,6 +1,6 @@
 # Rândul „preferate în Google” în e-mailul de confirmare a comenzii (Shopify)
 
-Pregătit pe 6.12.2026, pasul 3 din `google/PLAN-NOUTATI-GOOGLE-AI-2026-12-06.md`. **Aplicat pe 6.12** (Marius: „Da, pune-l”), cu rândul în varianta cu `class="container"` (aceeași lățime ca subsolul). Copia de dinainte: `original/order-confirmation.liquid`.
+Pregătit pe 6.12.2026, pasul 3 din `google/PLAN-NOUTATI-GOOGLE-AI-2026-12-06.md`. **Aplicat pe 6.12** (Marius: „Da, pune-l”), cu rândul în varianta cu `class="container"` (aceeași lățime ca subsolul). Copia de dinainte: `original/order-confirmation.liquid`. Tot pe 6.12 s-a adăugat iconița „G” ca PNG (`email-google-g-72.png` din Shopify Files, 18 px) în fața textului din buton.
 
 ## Unde se pune
 În șablonul „Order confirmation”, imediat **înaintea** blocului de subsol (`<table class="row footer">`), ca rând separat.

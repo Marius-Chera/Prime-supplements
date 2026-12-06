@@ -33,3 +33,39 @@ for (const stil of ['buton', 'link']) {
   console.log(stil, 'footer md5', md5(f), 'article md5', md5(a));
 }
 console.log('section md5', md5(read('prime-favorite-google.liquid')));
+console.log('snippet md5', md5(read('prime-preferate-google.liquid')));
+
+// 6.12, a doua rundă (Marius a ales LINK + „mai la vedere”): doar pentru tema LINK.
+const FAV = 'https://www.google.com/preferences/favorites?q=primesupplements.ro';
+const patch = (name, src, from, to) => {
+  const out = src.replace(from, to);
+  if (out === src) throw new Error('replace failed: ' + name);
+  writeFileSync(new URL(`link/${name}`, dir), out);
+  console.log('link', name, md5(out));
+  return out;
+};
+// 1. sub titlul articolului (după data și autor)
+patch('article-banner.liquid', read('original/article-banner.liquid'),
+  '        </a>\n      {%- endif -%}\n    </div>\n  </div>',
+  "        </a>\n      {%- endif -%}\n    </div>\n\n    {%- render 'prime-preferate-google', loc: 'titlu' -%}\n  </div>");
+// 2. pagina de produs: al 4-lea rând, pe toată lățimea, în lista de garanții
+patch('prime-livrare.liquid', read('original/prime-livrare.liquid'),
+  "      {%- endif -%}\n    </ul>",
+  "      {%- endif -%}\n      {%- render 'prime-preferate-google', loc: 'produs' -%}\n    </ul>");
+// 3. pagina blogului: un paragraf nou în textul antetului + secțiunea care îl stilizează
+let blog = read('original/blog.json')
+  .replace('batoane proteice</a></p>",', `batoane proteice</a></p><p><a href=\\"${FAV}\\" target=\\"_blank\\" title=\\"Adaugă Prime Supplements la sursele preferate în Google\\">Adaugă Prime Supplements la preferate în Google</a></p>",`)
+  .replace('  "order": [\n    "main"\n  ]', '  "order": [\n    "main",\n    "favorite_google"\n  ]')
+  .replace('  "sections": {\n', '  "sections": {\n' + section('link', 'blog'));
+JSON.parse(blog.replace(/^\/\*[\s\S]*?\*\/\s*/, ''));
+if (!blog.includes('favorite_google') || !blog.includes('preferences/favorites')) throw new Error('blog patch failed');
+writeFileSync(new URL('link/blog.json', dir), blog);
+console.log('link blog.json', md5(blog));
+// 4. bara de anunțuri: al doilea mesaj (temporar, ~2 săptămâni după publicare)
+let header = read('original/header-group.json')
+  .replace('        "message_zhFtUB": {', `        "message_preferate": {\n          "type": "message",\n          "settings": {\n            "text": "Adaugă Prime Supplements la preferate în Google",\n            "url": "${FAV}"\n          }\n        },\n        "message_zhFtUB": {`)
+  .replace('        "message",\n        "message_zhFtUB",', '        "message",\n        "message_preferate",\n        "message_zhFtUB",');
+JSON.parse(header.replace(/^\/\*[\s\S]*?\*\/\s*/, ''));
+if ((header.match(/message_preferate/g) || []).length !== 2) throw new Error('header patch failed');
+writeFileSync(new URL('link/header-group.json', dir), header);
+console.log('link header-group.json', md5(header));

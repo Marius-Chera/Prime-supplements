@@ -1,0 +1,33 @@
+{%- comment -%}
+  Prime Coș – estimarea livrării (înlocuiește aplicația Delivery Estimator), 15.11.2026.
+  Data se calculează în browser (ora României, predare la Cargus până la 14:00, luni–vineri, fără sărbătorile legale).
+  Parametri: product (pe pagina de produs) | compact: true (în coș)
+{%- endcomment -%}
+{{ 'prime-cos.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'prime-cos.js' | asset_url }}" defer></script>
+{%- if compact -%}
+  <div class="pc-livrare pc-livrare--compact" data-pc-pending>
+    <span class="pc-livrare__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span>
+    <span data-pc-main>Livrare prin Cargus în 1–2 zile lucrătoare.</span>
+  </div>
+{%- else -%}
+  <div class="pc-livrare" data-pc-product data-pc-pending {% unless product.selected_or_first_available_variant.available %}hidden{% endunless %}>
+    <span class="pc-livrare__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span>
+    <div>
+      <div class="pc-livrare__main" data-pc-main>Livrare în 1–2 zile lucrătoare</div>
+      <div class="pc-livrare__sub" data-pc-sub>Coletele pleacă zilnic, de luni până vineri, la 14:00.</div>
+      <div class="pc-livrare__meta">Cargus · gratuit de la {{ settings.cart_free_shipping_threshold }} lei, altfel 20 lei</div>
+    </div>
+  </div>
+  {%- comment -%}Garanții: pe mobil stau aici; pe desktop JS le mută sub poza produsului (umple golul din stânga){%- endcomment -%}
+  <div data-pc-garantii-home>
+    <ul class="pc-garantii" aria-label="Comanzi fără griji">
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><div><b>Expediere în aceeași zi</b><span>comenzile de până la 14:00, luni–vineri</span></div></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg><div><b>Plătești cum vrei</b><span>card, ramburs sau transfer</span></div></li>
+      {%- if settings.social_whatsapp != blank -%}
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><div><b>Întrebări? Scrie-ne</b><span><a href="{{ settings.social_whatsapp }}" target="_blank" rel="noopener">pe WhatsApp</a>, răspundem repede</span></div></li>
+      {%- endif -%}
+      {%- render 'prime-preferate-google', loc: 'produs' -%}
+    </ul>
+  </div>
+{%- endif -%}

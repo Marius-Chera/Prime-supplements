@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-blog",
+      "settings": {
+        "allow_transparent_header": false,
+        "content": "<p>Ghiduri complete: <a href=\"/pages/ghid-creatina\" title=\"Ghid complet: creatină\">creatină</a> · <a href=\"/pages/ghid-proteine\" title=\"Ghid complet: proteine\">proteine</a> · <a href=\"/pages/ghid-aminoacizi\" title=\"Ghid complet: aminoacizi\">aminoacizi</a> · <a href=\"/pages/ghid-vitamine-si-minerale\" title=\"Ghid complet: vitamine și minerale\">vitamine și minerale</a> · <a href=\"/pages/ghid-pre-workout\" title=\"Ghid complet: pre-workout\">pre-workout</a> · <a href=\"/pages/ghid-arzatoare-de-grasimi\" title=\"Ghid complet: arzătoare de grăsimi\">arzătoare de grăsimi</a> · <a href=\"/pages/ghid-crema-de-orez\" title=\"Ghid complet: cremă de orez\">cremă de orez</a> · <a href=\"/pages/ghid-sanatate\" title=\"Ghid complet: Prime Health\">Prime Health</a> · <a href=\"/pages/ghid-gainer\" title=\"Ghid complet: gainer\">gainer</a> · <a href=\"/pages/ghid-alimente\" title=\"Ghid complet: unturi, ovăz și fibre\">unturi, ovăz și fibre</a> · <a href=\"/pages/ghid-batoane-proteice\" title=\"Ghid complet: batoane proteice\">batoane proteice</a></p>",
+        "show_newsletter_form": false,
+        "show_tags": true,
+        "banner_background": "",
+        "banner_text_color": "",
+        "button_background": "",
+        "button_text_color": "",
+        "articles_per_page": 13,
+        "feature_first_article": true,
+        "feature_article_background": "",
+        "feature_article_text_color": "",
+        "show_excerpt": true,
+        "show_date": true,
+        "show_author": false,
+        "show_comments_count": false,
+        "show_category": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

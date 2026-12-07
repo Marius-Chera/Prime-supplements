@@ -35,7 +35,7 @@ Toate sunt pe PRIME SPORT SUPPLEMENTS SRL (cu excepția celei marcate), plătite
 | 519,38 | Google Ads | 2026-10-31_Google-Ads-octombrie_5737108595.pdf (factura lunii octombrie, 6.519,38; plata de 1.11 închide soldul) |
 | 80,00 / 80,00 / 160,00 / 160,00 | OpenAI (ChatGPT Ads) | INV-R38I1AAN-000001 / 000002 / 000003 / 000004 |
 | 1.653,46 | Facebook (Meta Ads) | 2026-11-03_Facebook-Ads_FBADS-363-106842783.pdf |
-| 2.000,00 | Google Ads | factura lunii noiembrie – o emite Google pe 30.11 (în noiembrie s-au plătit 519,38 + 2 × 2.000) |
+| 2.000,00 (×2) | Google Ads | 2026-11-30_Google-Ads_5773675688.pdf (factura lunii noiembrie, 5.512,80 = 2 × 2.000 din noiembrie + 1.512,80 încasați pe 1.12) |
 | 69,76 | OpenArt | 2026-11-10_OpenArt-Starter_14USD.pdf |
 | 990,39 | Anthropic (abonament Claude) | **lipsește** – se descarcă de Marius din claude.ai → Setări → Billing |
 | 98,83 | Google Cloud 8VHRVG | **două facturi pe aceeași plată de 20 USD (13.11)**: 5739496712 = 0,82 USD (3,92 lei, consumul din octombrie peste credit, plătit din cei 20 USD) + 5745504395 = 19,18 USD (credit preplătit). Factura de 0,82 nu are plată separată pe card. |

@@ -3446,3 +3446,6 @@ Nimic modificat; aștept decizia lui Marius pentru corecturi.
 
 ## 2026-12-07 – Pinterest: sarcina săptămânală OPRITĂ (Chrome logat pe alt cont)
 - 07.12: Pinterest – sarcina săptămânală nu a urcat niciun pin: în Google Chrome, Pinterest era logat pe contul personal „adelinachera”, nu pe **primesupplementsro** (contul de business nu apare nici în lista de conturi din Chrome). Nimic încărcat, nimic editat, lista.json neschimbat. Profil public: 142 de pinuri, 0 urmăritori, 96 de vizualizări lunare; numărul de pinuri programate nu se poate citi fără login. Coada: 190 (57 articole, 64 produse, 69 haine). De făcut: Marius se loghează în Chrome pe Pinterest cu contact@ și sarcina se rulează din nou.
+
+## 2026-12-07 – Recenzii Judge.me, verificarea săptămânală
+- 07.12: 13 recenzii noi după 28.11 (12 × 5★, 1 × 4★; 6 verificate, 7 neverificate; media 4,92★), 5 răspunsuri propuse (Combat Pro 4★, două tricouri, Cardio Calm și Testo Revive cu delimitare de afirmațiile de sănătate). Totaluri: 381 de produs + 125 de magazin. Semnalat: 6 recenzii neverificate în 8 minute pe 04.12, sub 6 nume, cu conturi noi fără comenzi (decizia de a le ascunde e a lui Marius). Cele 3 răspunsuri din 28.11 tot nu sunt publicate. Detalii: recenzii/SAPTAMANAL-2026-12-07.md

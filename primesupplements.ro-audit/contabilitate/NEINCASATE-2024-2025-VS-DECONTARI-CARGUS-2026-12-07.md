@@ -105,3 +105,19 @@ Cerut de Marius: un singur tabel cu toate facturile. Am căutat în SAGA perechi
 | **Total** | **133** | **68.656,41** |
 
 Fișierul cu nume e pe Desktop: `FACTURI NEINCASATE 2024-2025 - VERIFICARE COMPLETA.xlsx` (foaia Sumar + tabelul cu filtre, colorat pe categorii). Înlocuiește cele două tabele de mai devreme.
+
+## Frisbo + Shopify Payments (7.12.2026, seara)
+Surse noi:
+- Decontările Frisbo (fulfillment, aprilie–septembrie 2025). Eva Burcin (Frisbo) le-a trimis Adelinei pe 24.11.2025, iar Adelina le-a trimis lui Marius pe 7.12. Sunt 6 arhive, 26 de borderouri, 1.528 de rambursuri (Sameday, Cargus, FAN), 561.691,91 lei.
+- Comenzile Shopify plătite prin Shopify Payments (Stripe) înainte de 1.11.2026: 402 comenzi, din 13.06.2025 încolo. Conectorul Shopify nu are acces la payout-uri, așa că am căutat pe comenzi: clientul și suma, cu gateway-ul plății.
+
+Ce s-a schimbat față de tabelul anterior:
+- **12 facturi încasate parțial prin Frisbo (sold 2.155,94):** SAGA are deja plata Frisbo, iar soldul e exact diferența dintre factură și rambursul încasat. Clientul a plătit mai puțin decât factura: reducere sau preț diferit. Facturile: PRS6661, 6687, 7085, 7089, 7163, 7422, 7664, 7791, 7796, 8305, 8403, 8748.
+- **1 factură plătită cu cardul prin Shopify Payments:** PRS8769 (492,15), comanda Nr.4026.
+- **2 rambursuri marcate plătite în Shopify, dar care lipsesc din decontările Frisbo (938 lei):** PRS8274 (Nr.3613, 275,60) și PRS8237 (Nr.3575, 662,40). De cerut la Frisbo.
+- **2 comenzi anulate sau rămase neplătite în Shopify (654 lei) → stornare:** PRS8747 (Nr.3872, anulată) și PRS8563 (Nr.3855, ramburs rămas neîncasat).
+- PRS7603 (485,25): Frisbo are exact suma, livrată pe 3.06.2025, pe numele unei firme. E posibil să fie același client.
+- PRS9695 și PRS9880 (posibile dubluri): comanda Shopify a fost plătită o singură dată, cu cardul (Netopia). Asta întărește concluzia că sunt dubluri.
+- Persoane fizice rămase negăsite: 35 de facturi, 11.875,03 lei.
+
+Fișierul cu nume e pe Desktop: `FACTURI NEINCASATE 2024-2025 - VERIFICARE COMPLETA v2 (Cargus+Frisbo+Shopify).xlsx`. Înlocuiește versiunea anterioară.

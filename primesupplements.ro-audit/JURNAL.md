@@ -3536,3 +3536,11 @@ Nimic modificat; aștept decizia lui Marius pentru corecturi.
 - Raport fără nume: `contabilitate/NEINCASATE-2024-2025-VS-DECONTARI-CARGUS-2026-12-07.md`; cu nume pentru contabilă: `VERIFICARE NEINCASATE 2024-2025 vs CARGUS.xlsx` pe Desktop. Nimic modificat în Oblio sau SAGA.
 - 7.12 (seara, continuare): la cererea lui Marius, verificate dublurile la cele 20 de facturi găsite la Cargus. Sursa: backup-ul SAGA din 1.12 (Oblio are facturi abia din 2025). **10 sunt dubluri (2.773,23 lei, de stornat)**: încasarea Cargus e pusă pe factura pereche. **10 sunt încasate, dar fără încasare în SAGA (2.312,97 lei)**; 9 dintre ele sunt din decontul Cargus de 20.11.2024 (2.442,99 lei), care pare neînregistrat. Tabelul cu nume e pe Desktop: `FACTURI GASITE LA CARGUS - DUBLURI vs DE INCASAT.xlsx`. Detalii în raportul din `contabilitate/` de mai sus.
 - 7.12 (seara, continuare 2): tabelul refăcut cu **toate cele 133 de facturi neîncasate din 2024–2025**. Fișierul e pe Desktop: `FACTURI NEINCASATE 2024-2025 - VERIFICARE COMPLETA.xlsx`. Perechile au fost căutate în SAGA pentru toate. În plus față de verificarea anterioară: 9 posibile dubluri (2.374,91 lei) și 10 sume negative necompensate (−4.116,68 lei), dintre care 5 au factura originală încasată. Restul e împărțit pe categorii: firme cu OP, persoane fizice negăsite, client găsit cu altă sumă, alt destinatar. Sumarul e în raportul din `contabilitate/`.
+- 7.12 (seara, continuare 3): facturile neîncasate din 2024–2025 au fost verificate și cu **decontările Frisbo** (apr–sep 2025, 1.528 de rambursuri, trimise de Frisbo pe 24.11.2025) și cu **comenzile Shopify Payments / Netopia**. Rezultate:
+  - 12 facturi încasate parțial prin Frisbo, cu diferența rămasă (2.155,94 lei);
+  - 1 plătită cu cardul prin Shopify Payments (PRS8769);
+  - **2 rambursuri marcate plătite în Shopify, dar lipsă din decontările Frisbo (938 lei), de cerut la Frisbo**;
+  - 2 comenzi anulate sau neîncasate → stornare;
+  - 2 posibile dubluri confirmate prin plata unică cu Netopia.
+
+  Tabelul v2 e pe Desktop. Conectorul Shopify nu are scope pe payout-urile Shopify Payments, așa că plățile s-au căutat pe comenzi.

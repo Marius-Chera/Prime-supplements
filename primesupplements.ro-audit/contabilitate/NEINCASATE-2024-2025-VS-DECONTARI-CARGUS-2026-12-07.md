@@ -1,0 +1,77 @@
+# Facturi neîncasate 2024–2025 vs. decontările Cargus (verificare 7.12.2026)
+
+Surse (doar citire, nimic modificat):
+- `SITUATIE CLIENTI - FACTURI NEINCASATE 07122026 1434.xls` din SAGA (contabila): 390 de facturi, sold 246.923,71 lei; din ele **133 sunt din 2024–2025 (68.656,41 lei)**: 59 din 2024 (17.158,64) și 74 din 2025 (51.497,77).
+- Decontările Cargus trimise de Alina Tomescu (Cargus) Adelinei pe 7.12.2026, la cererea ei din 4.12 (pentru auditul contabil): `prime 2024.xls` și `prime 2025-2026.xls` (6.793 de AWB-uri cu ramburs, 4.01.2024–4.12.2026; toate au dată de decont în afară de unul). Salvate pe Desktop-ul lui Marius.
+- Potrivire: numele clientului de pe factură = destinatarul AWB, suma = rambursul, AWB emis între 5 zile înainte și 20 de zile după factură.
+- Rezultatul cu nume: `VERIFICARE NEINCASATE 2024-2025 vs CARGUS.xlsx` pe Desktop (numele clienților nu se pun în repo).
+
+## Pe scurt
+| Grup | Facturi | Lei | Ce înseamnă |
+|---|---|---|---|
+| A. Găsite încasate la Cargus | 20 | 5.086,20 | același client, aceeași sumă, aceeași zi/săptămână, decontate → contabila trebuie doar să lege încasarea de factură |
+| C. Client găsit, altă sumă | 24 | 4.868,01 | ramburs pe același nume, dar cu altă valoare (comandă comasată, reducere, transport) → de verificat |
+| D. Aceeași sumă, alt destinatar | 7 | 1.934,00 | probabil livrat altei persoane decât cea de pe factură → de verificat |
+| E. Nimic la Cargus | 82 | 56.768,20 | firme (OP în bancă), stornări/sume negative, facturi pe Marius Chera, cash → nu au cum să fie în contul colector; trebuie extrasul bancar |
+
+Atenție la grupul A: dacă există a doua factură pentru aceeași comandă (ca la dublurile din 2026, vezi `PF-NEINCASATE-2026-VERIFICARE-2026-12-01.md`), banii pot fi deja puși pe cealaltă, iar aceasta e dublura de stornat. La PRS5992 același client avea un ramburs de 432 lei aproape în fiecare săptămână (comenzi repetate), deci AWB-ul potrivit e cel din aceeași zi.
+
+## A. Găsite încasate (factura → AWB Cargus)
+- PRS4249 (28.10.2024, 227.0 lei): AWB 1126172888 din 28.10.2024, 227.0 lei, decont 29.10.2024
+- PRS4693 (19.11.2024, 314.41 lei): AWB 1129061851 din 19.11.2024, 314.41 lei, decont 20.11.2024
+- PRS1819 (04.04.2024, 304.4 lei): AWB 1086789973 din 08.04.2024, 304.4 lei, decont 10.04.2024
+- PRS2420 (16.06.2024, 75.0 lei): AWB 1101747560 din 17.06.2024, 75.0 lei, decont 19.06.2024
+- PRS4710 (19.11.2024, 310.7 lei): AWB 1129097150 din 19.11.2024, 310.7 lei, decont 20.11.2024
+- PRS2997 (02.08.2024, 201.0 lei): AWB 1112476148 din 07.08.2024, 201.0 lei, decont 12.08.2024
+- PRS4020 (10.10.2024, 175.0 lei): AWB 1124751100 din 14.10.2024, 175.0 lei, decont 15.10.2024
+- PRS3541 (11.09.2024, 235.1 lei): AWB 1118922650 din 11.09.2024, 235.1 lei, decont 12.09.2024
+- PRS4681 (18.11.2024, 264.8 lei): AWB 1128891403 din 18.11.2024, 264.8 lei, decont 20.11.2024
+- PRS5432 (15.01.2025, 330.0 lei): AWB 1134768243 din 15.01.2025, 330.0 lei, decont 16.01.2025
+- PRS4653 (18.11.2024, 127.1 lei): AWB 1128868502 din 18.11.2024, 127.1 lei, decont 20.11.2024
+- PRS5992 (24.02.2025, 432.0 lei): AWB 1138324572 din 19.02.2025, 432.0 lei, decont 21.02.2025; AWB 1138702776 din 24.02.2025, 432.0 lei, decont 26.02.2025; AWB 1139226241 din 28.02.2025, 432.0 lei, decont 04.03.2025
+- PRS4673 (18.11.2024, 279.34 lei): AWB 1128885904 din 18.11.2024, 279.34 lei, decont 20.11.2024
+- PRS4664 (18.11.2024, 168.75 lei): AWB 1128879699 din 18.11.2024, 168.75 lei, decont 20.11.2024
+- PRS4695 (19.11.2024, 111.8 lei): AWB 1129055887 din 19.11.2024, 111.8 lei, decont 20.11.2024
+- PRS4614 (14.11.2024, 457.47 lei): AWB 1128456859 din 14.11.2024, 457.47 lei, decont 20.11.2024
+- PRS4663 (18.11.2024, 203.6 lei): AWB 1128879364 din 18.11.2024, 203.6 lei, decont 20.11.2024
+- PRS4773 (25.11.2024, 368.73 lei): AWB 1129697882 din 25.11.2024, 368.73 lei, decont 26.11.2024
+- PRS5476 (17.01.2025, 140.0 lei): AWB 1135026186 din 17.01.2025, 140.0 lei, decont 20.01.2025
+- PRS6194 (10.03.2025, 360.0 lei): AWB 1140118202 din 10.03.2025, 360.0 lei, decont 11.03.2025
+
+## C. Client găsit, altă sumă (AWB-urile din jurul facturii)
+- PRS5024 (11.12.2024, 423.75 lei): AWB 1133126054 din 23.12.2024, 607.5 lei, decont 24.12.2024
+- PRS4660 (18.11.2024, 612.0 lei): AWB 1128877201 din 18.11.2024, 205.02 lei, decont 20.11.2024
+- PRS4308 (30.10.2024, 82.97 lei): AWB 1126501889 din 30.10.2024, 20.03 lei, decont 04.11.2024; AWB 1128618864 din 15.11.2024, 439.88 lei, decont 16.11.2024
+- PRS3686 (18.09.2024, 181.68 lei): AWB 1120094007 din 17.09.2024, 459.0 lei, decont 18.09.2024; AWB 1120326835 din 18.09.2024, 167.25 lei, decont 19.09.2024
+- PRS4437 (07.11.2024, 539.0 lei): AWB 1127263160 din 07.11.2024, 458.15 lei, decont 08.11.2024
+- PRS2540 (27.06.2024, 291.5 lei): AWB 1106444114 din 09.07.2024, 151.25 lei, decont 10.07.2024
+- PRS4921 (02.12.2024, 188.75 lei): AWB 1130072039 din 27.11.2024, 215.08 lei, decont 28.11.2024
+- PRS6268 (12.03.2025, 127.91 lei): AWB 1140412400 din 12.03.2025, 430.09 lei, decont 13.03.2025
+- PRS4847 (27.11.2024, 202.96 lei): AWB 1130057161 din 27.11.2024, 861.92 lei, decont 29.11.2024
+- PRS5103 (18.12.2024, 142.91 lei): AWB 1132624157 din 18.12.2024, 574.84 lei, decont 20.12.2024; AWB 1133302735 din 27.12.2024, 513.75 lei, decont 31.12.2024
+- PRS2501 (24.06.2024, 185.0 lei): AWB 1103414377 din 25.06.2024, 143.75 lei, decont 26.06.2024
+- PRS4962 (04.12.2024, 341.5 lei): AWB 1130834050 din 04.12.2024, 133.5 lei, decont 06.12.2024; AWB 1132946715 din 20.12.2024, 310.5 lei, decont 24.12.2024
+- PRS5054 (16.12.2024, 287.7 lei): AWB 1132213332 din 16.12.2024, 196.05 lei, decont 17.12.2024
+- PRS5172 (27.12.2024, 176.58 lei): AWB 1133297911 din 27.12.2024, 269.67 lei, decont 31.12.2024; AWB 1133466785 din 30.12.2024, 381.0 lei, decont 31.12.2024
+- PRS4965 (05.12.2024, 502.56 lei): AWB 1130524934 din 02.12.2024, 631.5 lei, decont 03.12.2024; AWB 1130944759 din 05.12.2024, 236.19 lei, decont 07.12.2024
+- PRS3772 (23.09.2024, 130.0 lei): AWB 1123959296 din 07.10.2024, 335.0 lei, decont 09.10.2024
+- PRS5747 (04.02.2025, 301.5 lei): AWB 1138310830 din 19.02.2025, 390.0 lei, decont 20.02.2025
+- PRS3864 (30.09.2024, 105.5 lei): AWB 1123247027 din 03.10.2024, 276.5 lei, decont 04.10.2024
+- PRS3696 (18.09.2024, 141.5 lei): AWB 1121326768 din 23.09.2024, 364.5 lei, decont 25.09.2024
+- PRS4856 (28.11.2024, 448.89 lei): AWB 1130131921 din 28.11.2024, 381.14 lei, decont 29.11.2024
+- Z00088 (03.01.2025, -1647.5 lei): AWB 1135222592 din 20.01.2025, 414.0 lei, decont 21.01.2025
+- PRS4656 (18.11.2024, 153.45 lei): AWB 1128873449 din 18.11.2024, 115.2 lei, decont 21.11.2024
+- PRS4586 (13.11.2024, 235.9 lei): AWB 1128298427 din 13.11.2024, 214.31 lei, decont 15.11.2024
+- PRS5260 (03.01.2025, 712.0 lei): AWB 1133653964 din 08.01.2025, 640.8 lei, decont 09.01.2025
+
+## D. Aceeași sumă, alt destinatar
+- PRS4598 (13.11.2024, 511.0 lei): AWB 1128096297 din 12.11.2024, 511.02 lei, decont 13.11.2024
+- PRS2325 (09.06.2024, 227.0 lei): AWB 1101027642 din 14.06.2024, 227.0 lei, decont 17.06.2024; AWB 1101313462 din 14.06.2024, 227.0 lei, decont 18.06.2024
+- PRS1836 (08.04.2024, 312.5 lei): AWB 1088417844 din 15.04.2024, 312.5 lei, decont 17.04.2024
+- PRS3371 (30.08.2024, 315.0 lei): AWB 1116476719 din 29.08.2024, 315.0 lei, decont 02.09.2024
+- PRS3474 (09.09.2024, 250.0 lei): AWB 1118918652 din 11.09.2024, 250.0 lei, decont 12.09.2024; AWB 1119229767 din 12.09.2024, 250.0 lei, decont 13.09.2024
+- PRS3908 (03.10.2024, 168.5 lei): AWB 1122900038 din 01.10.2024, 168.5 lei, decont 03.10.2024
+- PRS6252 (11.03.2025, 150.0 lei): AWB 1140100638 din 10.03.2025, 150.0 lei, decont 11.03.2025
+
+## E. Negăsite la Cargus (factura, sold)
+PRS6934 (280.95), PRS7664 (75.2), PRS6995 (201.6), PRS7814 (-290.0), PRS6644 (455.0), PRS7201 (292.61), PRS7422 (204.95), PRS7085 (389.93), PRS4906 (35.37), PRS5314 (39.88), PRS6935 (68.22), PRS10741 (1484.0), PRS6380 (240.0), PRS5270 (-129.99), PRS7832 (-423.49), PRS6845 (20.0), PRS3530 (615.0), PRS3534 (776.25), PRS8305 (158.4), PRS6390 (28.5), PRS6979 (52.5), PRS6699 (241.16), PRS3653 (977.55), PRS9254 (292.5), PRS5489 (506.25), PRS7603 (485.25), PRS1615 (985.0), PRS1703 (238.0), PRS5060 (123.5), PRS8689 (45.0), PRS2061 (305.0), PRS2096 (-0.2), PRS9992 (17.0), PRS2146 (109.1), PRS9300 (409.76), PRS2562 (195.0), PRS7089 (40.8), PRS5170 (408.75), PRS4820 (138.58), PRS4621 (353.43), PRS7082 (382.5), PRS6687 (362.66), PRS7474 (415.9), PRS7207 (137.93), PRS7791 (211.21), PRS3529 (247.5), PRS4605 (548.51), PRS3533 (120.0), PRS10474 (2844.0), PRS10475 (2844.0), PRS10476 (2844.0), PRS8237 (662.4), PRS8602 (680.0), PRS8274 (275.6), PRS6483 (399.0), PRS6661 (156.57), PRS7163 (411.24), PRS7796 (22.38), PRS5981 (1001.0), PRS6299 (-260.0), PRS8563 (414.0), PRS8403 (102.6), PRS6379 (240.0), PRS6494 (-117.0), PRS6760 (310.5), PRS6795 (1884.4), PRS7062 (-382.5), PRS8549 (57.0), PRS7775 (70.0), PRS7667 (120.0), PRS8769 (492.15), PRS8748 (20.0), PRS8458 (-296.0), PRS8747 (240.0), PRS9200 (-570.0), PRS10785 (15033.84), PRS10813 (2530.0), PRS9880 (231.5), PRS9479 (6515.0), PRS9695 (375.0), PRS10464 (266.0), PRS10660 (4479.0)

@@ -20,7 +20,7 @@ const P = { handle: 'eaa-aminoacizi-esentiali', title: 'Aminoacizi esențiali EA
 
 const SHORT = shortBox([
   'Pe eticheta unei pudre EAA verifici cinci lucruri: câți dintre cei 9 aminoacizi esențiali are, gramele de EAA și de leucină pe porție, cantitatea fiecărui aminoacid, îndulcitorii și aromele, porțiile din cutie.',
-  'EAA de la Prime Supplements are 8 aminoacizi esențiali (fără histidină), 5350 mg pe porția de 6 g, din care 1070 mg L-leucină, și 83 de porții.',
+  'EAA de la Prime Supplements are 5350 mg de aminoacizi esențiali pe porția de 6 g, din care 1070 mg L-leucină, și 83 de porții.',
   'Dacă mănânci destulă proteină completă, EAA adaugă puțin.',
   'În UE, EAA nu au nicio mențiune de sănătate autorizată.',
 ]);
@@ -46,14 +46,14 @@ const BODY = `<p><strong>O pudră EAA bună se alege după cinci lucruri de pe e
 <h2 id="eticheta">Cele 5 lucruri de verificat pe eticheta unei pudre EAA</h2>
 <p>Pe eticheta unei pudre EAA verifici, în ordine: numărul de aminoacizi esențiali, gramele de EAA și de leucină pe porție, cantitatea declarată pentru fiecare aminoacid, îndulcitorii și aromele și numărul de porții.</p>
 ${table(['Ce verifici', 'De ce contează', 'La EAA de la Prime Supplements'], [
-  ['1. Câți dintre cei 9 aminoacizi esențiali', 'unele formule îi au pe toți 9, altele 8', '8 din 9: histidina nu este în formulă'],
+  ['1. Câți dintre cei 9 aminoacizi esențiali', 'unele formule îi au pe toți 9, altele 8', '8 din 9 (detalii sub tabel)'],
   ['2. Gramele de EAA și de leucină pe porție', 'sunt cifrele cu care compari două produse', '5350 mg EAA la porția de 6 g, din care 1070 mg L-leucină'],
   ['3. Cantitatea fiecărui aminoacid', 'un amestec cu un singur total nu îți arată proporțiile', 'toți cei 8 au miligramele declarate (vezi mai jos)'],
   ['4. Îndulcitori și arome', 'arată dacă pudra are zahăr și ce îndulcitori folosește', 'sucraloză și acesulfam de potasiu; 0,00 g zaharuri; 4 arome'],
   ['5. Porții pe cutie', 'arată cât ține cutia la doza ta zilnică', '83 de porții în tubul de 500 g'],
 ])}
 <p>Proporțiile declarate pe tubul nostru, per porție de 6 g: L-leucină 1070 mg, L-valină 856 mg, L-izoleucină 803 mg, L-lizină HCl 749 mg, L-fenilalanină 700 mg, L-treonină 589 mg, L-metionină 375 mg și L-triptofan 214 mg. Cei trei aminoacizi ramificați (BCAA) însumează 2729 mg, aproximativ jumătate din amestec.</p>
-<p>Despre histidină, deschis: <a href="/products/eaa-aminoacizi-esentiali">EAA de la Prime Supplements</a> nu o conține, deci formula acoperă opt din cei nouă aminoacizi esențiali. Histidina o iei din alimentele cu proteine. Dacă vrei toți cei nouă într-o singură pudră, verifică rândul acesta pe orice etichetă.</p>
+<p><a href="/products/eaa-aminoacizi-esentiali">EAA de la Prime Supplements</a> are opt din cei nouă aminoacizi esențiali: histidina nu este în formulă, iar pe aceasta o iei ușor din alimentația obișnuită (carne, ouă, lactate).</p>
 
 ${productBox(P, 'Opt aminoacizi esențiali, 5350 mg pe porția de 6 g, din care 1070 mg L-leucină. 0,00 g zaharuri, 21,4 kcal pe porție. Tub de 500 g, 83 de porții, 4 arome.', 'Vezi EAA pudră')}
 
@@ -88,7 +88,7 @@ ${productBox(P, 'Pudră EAA cu cantitatea fiecărui aminoacid declarată pe tub:
 <h3>Ce aminoacizi EAA sunt buni și se găsesc în România?</h3>
 <p>Buni sunt cei cu etichetă completă: numărul de aminoacizi esențiali, miligramele fiecăruia, gramele de EAA și de leucină pe porție și numărul de porții. Un exemplu vândut în România este EAA de la Prime Supplements: 8 aminoacizi esențiali, 5350 mg pe porția de 6 g, 83 de porții, produs notificat la Ministerul Sănătății ca supliment alimentar.</p>
 <h3>Aminoacizi esențiali EAA pudră, ce recomanzi?</h3>
-<p>Recomandăm o pudră cu fiecare aminoacid declarat în miligrame, cu leucina trecută separat și fără zahăr. Verifică și dacă are toți cei 9 aminoacizi sau 8; a noastră are 8, fără histidină. Dacă nu mănânci destulă proteină, începe cu o proteină completă.</p>
+<p>Recomandăm o pudră cu fiecare aminoacid declarat în miligrame, cu leucina trecută separat și fără zahăr. Dacă nu mănânci destulă proteină, începe cu o proteină completă.</p>
 <h3>Când se iau aminoacizii EAA?</h3>
 <p>După eticheta produsului. La EAA de la Prime Supplements: între mese, cu 30–45 de minute înainte de antrenament sau imediat după, de 1–3 ori pe zi. Studiile mici de până acum nu arată un moment net mai bun.</p>
 

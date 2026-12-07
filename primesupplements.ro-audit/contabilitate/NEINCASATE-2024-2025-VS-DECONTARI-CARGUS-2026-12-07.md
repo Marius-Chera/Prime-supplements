@@ -87,3 +87,21 @@ PRS2420 · PRS4614 · PRS4653 · PRS4663 · PRS4664 · PRS4673 · PRS4681 · PRS
 9 dintre ele sunt în același decont Cargus din **20.11.2024**: 10 colete, 2.442,99 lei. Al zecelea colet (205,02 lei) e tot al unui client din grupul C. Concluzia: OP-ul Cargus din acea zi pare neînregistrat sau nealocat în SAGA.
 
 Tabel cu nume pentru contabilă: `FACTURI GASITE LA CARGUS - DUBLURI vs DE INCASAT.xlsx` pe Desktop.
+
+## Tabelul complet: toate cele 133 de facturi (7.12.2026, seara)
+Cerut de Marius: un singur tabel cu toate facturile. Am căutat în SAGA perechi (același client, aceeași sumă, maximum 45 de zile) și pentru celelalte 113 facturi.
+
+| Concluzie | Facturi | Lei (sold) |
+|---|---|---|
+| Dublură, încasată pe factura pereche → stornare | 10 | 2.773,23 |
+| Încasată la Cargus, lipsește încasarea în SAGA | 10 | 2.312,97 |
+| Posibilă dublură: pereche încasată în SAGA, fără colet Cargus (PRS3696, 3772, 5489, 6699, 6979, 8602, 9695, 9880, 9992) | 9 | 2.374,91 |
+| Sumă negativă (storno/discount) necompensată; 5 au factura originală încasată (PRS6299↔6218, 7062↔6909, 7814↔7234, 7832↔7146, 9200↔8960) | 10 | −4.116,68 |
+| Client găsit la Cargus, altă sumă | 21 | 6.244,01 |
+| Aceeași sumă la Cargus, alt destinatar | 7 | 1.934,00 |
+| Firmă/club, plată prin OP | 12 | 39.667,00 |
+| Factură pe numele Marius Chera | 1 | 1.484,00 |
+| Persoană fizică, negăsită la Cargus | 53 | 15.982,97 |
+| **Total** | **133** | **68.656,41** |
+
+Fișierul cu nume e pe Desktop: `FACTURI NEINCASATE 2024-2025 - VERIFICARE COMPLETA.xlsx` (foaia Sumar + tabelul cu filtre, colorat pe categorii). Înlocuiește cele două tabele de mai devreme.

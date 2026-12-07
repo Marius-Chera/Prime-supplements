@@ -3485,3 +3485,10 @@ Nimic modificat; aștept decizia lui Marius pentru corecturi.
   - **Canalul YouTube:** Dan Ucenic (Manager) a fost scos la cererea lui Marius; contact@ a fost invitat ca Manager (invitație neacceptată, nu mai e necesară).
   - **Canalul gol:** un canal gol „Prime Supplements” a fost creat din greșeală pe contact@ (UC3l9YzVI0Go_1V6qoDDnWDQ) și apoi șters (confirmat „Channel already deleted”).
   - **Rămâne:** TikTok. Datele de la rețele apar în GSC în ~48 de ore.
+- 07.12: **Pasul 6, lotul 1 – pregătit, nepublicat** (Marius: „fa cu poze in ai in openart ai” și „in rest incepe sa faci ce ai zis”):
+  - **Poze OpenArt** (Nano Banana 2, 1K, ~100 de credite din 439), urcate în Shopify Files:
+    - `blog-d3-k2-mic-dejun-cu-grasimi.png`: flaconul real, la mic-dejun cu ouă și avocado, cu capsule albe; prima variantă avea capsule gelatinoase și a fost refăcută.
+    - `blog-scortisoara-ceylon-vs-cassia-betisoare.png`: comparația bețișoarelor, fără pungă, pentru că AI-ul stâlcea logo-ul de două ori.
+  - **Ce există deja:** ambele articole au deja caseta „Pe scurt”. Lotul adaugă poza, mută cardul de produs sus și adaugă tabelele cu date proprii: „Cât îți ține un flacon”, 160 de zile ≈ 14 lei pe lună; cât ține punga de Ceylon în funcție de cantitate.
+  - **Colecția:** descrierea apare în bannerul de sus, iar `custom.seo_text` (rich text) nu acceptă tabele sau poze. De aceea tabelul cu cele 4 proteine și 2 poze din ședință cere o secțiune nouă de temă sub produse (decizie de design).
+  - **Fișiere:** `google/pas6-lot1/` (SNIPPETS.html, build-preview.mjs = previzualizare locală pe portul 8797, pozele).

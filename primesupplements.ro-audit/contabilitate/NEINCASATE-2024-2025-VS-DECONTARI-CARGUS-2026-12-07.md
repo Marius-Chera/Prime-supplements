@@ -75,3 +75,15 @@ Atenție la grupul A: dacă există a doua factură pentru aceeași comandă (ca
 
 ## E. Negăsite la Cargus (factura, sold)
 PRS6934 (280.95), PRS7664 (75.2), PRS6995 (201.6), PRS7814 (-290.0), PRS6644 (455.0), PRS7201 (292.61), PRS7422 (204.95), PRS7085 (389.93), PRS4906 (35.37), PRS5314 (39.88), PRS6935 (68.22), PRS10741 (1484.0), PRS6380 (240.0), PRS5270 (-129.99), PRS7832 (-423.49), PRS6845 (20.0), PRS3530 (615.0), PRS3534 (776.25), PRS8305 (158.4), PRS6390 (28.5), PRS6979 (52.5), PRS6699 (241.16), PRS3653 (977.55), PRS9254 (292.5), PRS5489 (506.25), PRS7603 (485.25), PRS1615 (985.0), PRS1703 (238.0), PRS5060 (123.5), PRS8689 (45.0), PRS2061 (305.0), PRS2096 (-0.2), PRS9992 (17.0), PRS2146 (109.1), PRS9300 (409.76), PRS2562 (195.0), PRS7089 (40.8), PRS5170 (408.75), PRS4820 (138.58), PRS4621 (353.43), PRS7082 (382.5), PRS6687 (362.66), PRS7474 (415.9), PRS7207 (137.93), PRS7791 (211.21), PRS3529 (247.5), PRS4605 (548.51), PRS3533 (120.0), PRS10474 (2844.0), PRS10475 (2844.0), PRS10476 (2844.0), PRS8237 (662.4), PRS8602 (680.0), PRS8274 (275.6), PRS6483 (399.0), PRS6661 (156.57), PRS7163 (411.24), PRS7796 (22.38), PRS5981 (1001.0), PRS6299 (-260.0), PRS8563 (414.0), PRS8403 (102.6), PRS6379 (240.0), PRS6494 (-117.0), PRS6760 (310.5), PRS6795 (1884.4), PRS7062 (-382.5), PRS8549 (57.0), PRS7775 (70.0), PRS7667 (120.0), PRS8769 (492.15), PRS8748 (20.0), PRS8458 (-296.0), PRS8747 (240.0), PRS9200 (-570.0), PRS10785 (15033.84), PRS10813 (2530.0), PRS9880 (231.5), PRS9479 (6515.0), PRS9695 (375.0), PRS10464 (266.0), PRS10660 (4479.0)
+## Verificare dubluri la grupul A (7.12.2026, seara)
+Cerut de Marius: la cele 20 de facturi găsite la Cargus, caut în SAGA (backup 1.12.2026, tabelele IESIRI + REGISTRU) facturi ale aceluiași client cu aceeași sumă, încasate. Oblio nu ajută aici: are facturi abia din 2025.
+
+**10 sunt dubluri (2.773,23 lei), de stornat, nu de încasat.** Comanda a fost facturată de două ori. Există un singur colet (AWB), iar contabila a pus încasarea Cargus pe factura pereche:
+PRS1819↔PRS1841 · PRS2997↔PRS3039 · PRS3541↔PRS3547 · PRS4020↔PRS4067 · PRS4249↔PRS4250 · PRS4773↔PRS4772 · PRS5432↔PRS5428 · PRS5476↔PRS5475 · PRS5992↔PRS5991 · PRS6194↔PRS6211.
+La PRS5992, clientul avea comenzi de 432 lei aproape în fiecare săptămână. Fiecare AWB are factura lui încasată, iar PRS5992 e a doua factură din 24.02.2025 (PRS5991 e cea încasată).
+
+**10 sunt încasate, dar încasarea lipsește în SAGA (2.312,97 lei).** Nu există altă factură cu aceeași sumă și nici vreo încasare pe ele:
+PRS2420 · PRS4614 · PRS4653 · PRS4663 · PRS4664 · PRS4673 · PRS4681 · PRS4693 · PRS4695 · PRS4710.
+9 dintre ele sunt în același decont Cargus din **20.11.2024**: 10 colete, 2.442,99 lei. Al zecelea colet (205,02 lei) e tot al unui client din grupul C. Concluzia: OP-ul Cargus din acea zi pare neînregistrat sau nealocat în SAGA.
+
+Tabel cu nume pentru contabilă: `FACTURI GASITE LA CARGUS - DUBLURI vs DE INCASAT.xlsx` pe Desktop.

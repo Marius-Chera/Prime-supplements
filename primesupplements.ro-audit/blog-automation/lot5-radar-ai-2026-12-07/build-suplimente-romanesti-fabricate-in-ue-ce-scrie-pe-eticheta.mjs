@@ -122,7 +122,9 @@ ${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Crea
 <h3>Magazin românesc sau magazin din străinătate, ce aleg?</h3>
 <p>Alege-l pe cel la care poți verifica firma, eticheta în română, notificarea produsului și politica de retur. La un magazin din România, firma este mai ușor de verificat.</p>
 <h3>Unde găsesc suplimente sportive românești?</h3>
-<p>Pe site-urile mărcilor, în magazine fizice și în săli. Produsele Prime Supplements se găsesc pe primesupplements.ro, în magazinul PrimeStore din Sibiu (Strada Rahovei nr. 45A) și în sălile partenere.</p>`;
+<p>Pe site-urile mărcilor, în magazine fizice și în săli. Produsele Prime Supplements se găsesc pe primesupplements.ro, în magazinul PrimeStore din Sibiu (Strada Rahovei nr. 45A) și în sălile partenere.</p>
+<h3>Care sunt cele mai bune mărci românești de suplimente sportive?</h3>
+<p>Nu există un clasament oficial al mărcilor românești de suplimente sportive, iar noi nu facem unul. O marcă serioasă o recunoști după etichetă: firma responsabilă, lista completă de ingrediente, doza pe porție, lotul, termenul și notificarea produsului în România. Prime Supplements este un brand românesc din județul Sibiu, lansat în 2022; datele firmei și felul în care lucrăm sunt pe pagina <a href="/pages/despre-noi">Despre noi</a>.</p>`;
 
 const SOURCES = sources([
   'Regulamentul (UE) nr. 1169/2011 privind informarea consumatorilor cu privire la produsele alimentare (articolele 8, 9, 15 și 26). <a href="https://eur-lex.europa.eu/eli/reg/2011/1169/oj" rel="noopener">EUR-Lex</a>',

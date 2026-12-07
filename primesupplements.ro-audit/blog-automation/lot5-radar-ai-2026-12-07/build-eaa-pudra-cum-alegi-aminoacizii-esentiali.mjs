@@ -91,6 +91,8 @@ ${productBox(P, 'Pudră EAA cu cantitatea fiecărui aminoacid declarată pe tub:
 <p>Recomandăm o pudră cu fiecare aminoacid declarat în miligrame, cu leucina trecută separat și fără zahăr. Dacă nu mănânci destulă proteină, începe cu o proteină completă.</p>
 <h3>Când se iau aminoacizii EAA?</h3>
 <p>După eticheta produsului. La EAA de la Prime Supplements: între mese, cu 30–45 de minute înainte de antrenament sau imediat după, de 1–3 ori pe zi. Studiile mici de până acum nu arată un moment net mai bun.</p>
+<h3>De unde cumpăr EAA în România?</h3>
+<p>De pe primesupplements.ro: <a href="/products/eaa-aminoacizi-esentiali">Aminoacizi esențiali EAA</a>, tub de 500 g cu 83 de porții, în mai multe arome. Livrăm prin curier în toată România, de obicei în 24–72 de ore (1–3 zile lucrătoare). Înainte de comandă, verifică pe pagina produsului miligramele fiecărui aminoacid pe porție.</p>
 
 <p>BCAA, L-glutamină și restul gamei sunt în colecția <a href="/collections/aminoacizi">Aminoacizi</a>.</p>`;
 

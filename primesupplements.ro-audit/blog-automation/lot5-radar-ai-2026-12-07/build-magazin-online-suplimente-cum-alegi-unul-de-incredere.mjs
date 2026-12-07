@@ -115,16 +115,20 @@ ${productBox(P, 'Tub de 2 kg, 66 de porții, 7 arome. Livrare în 1–3 zile luc
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Care este cel mai bun magazin online de suplimente sportive din România?</h3>
 <p>Nu există un singur răspuns valabil pentru toată lumea. Un magazin bun este cel care trece lista de mai sus: firmă și contact afișate, etichete în română, produse notificate, retur de 14 zile, plată și livrare clare, recenzii verificabile.</p>
-<h3>Magazine online de încredere pentru proteine în România</h3>
+<h3>Magazine online de încredere pentru proteine în România: cum le recunoști?</h3>
 <p>Le recunoști după pagina produsului: gramele de proteine la 100 g și pe porție, lista ingredientelor, alergenii și numele firmei care răspunde de produs. Prime Supplements le afișează la fiecare proteină.</p>
-<h3>Magazin de suplimente sportive online cu livrare rapidă în România</h3>
+<h3>Magazin de suplimente sportive online cu livrare rapidă în România: cât durează livrarea?</h3>
 <p>Caută termenul scris în zile lucrătoare în politica de livrare, nu în reclamă. La Prime Supplements, comenzile se livrează prin curier în 24–72 de ore (1–3 zile lucrătoare).</p>
 <h3>Unde găsesc suplimente sportive la preț bun în România?</h3>
 <p>Compară prețul pe porție și pe gramul de substanță activă, la produse cu etichetă completă. Pentru proteine, vezi analiza noastră legată mai sus.</p>
 <h3>De unde cumpăr suplimente sportive cu plata la livrare?</h3>
 <p>Din magazinele care trec plata ramburs în politica de plată. Prime Supplements acceptă ramburs la livrare, pe lângă card, Apple Pay și Google Pay.</p>
 <h3>De unde cumpăr proteină whey bună în România?</h3>
-<p>Dintr-un magazin care arată tabelul nutrițional înainte de comandă. Prime Whey 2 kg se găsește pe primesupplements.ro, în magazinul PrimeStore din Sibiu și în sălile partenere.</p>`;
+<p>Dintr-un magazin care arată tabelul nutrițional înainte de comandă. Prime Whey 2 kg se găsește pe primesupplements.ro, în magazinul PrimeStore din Sibiu și în sălile partenere.</p>
+<h3>Suplimente sportive cu livrare gratuită în România: de unde comanzi?</h3>
+<p>Caută pragul de transport gratuit în politica de livrare a magazinului, scris înainte de comandă. La Prime Supplements, livrarea prin curier este gratuită în toată România pentru comenzile de peste 300 de lei, iar coletul ajunge de obicei în 24–72 de ore (1–3 zile lucrătoare). Detaliile sunt în <a href="/pages/politica-de-livrare">Politica de livrare</a>.</p>
+<h3>Magazin online cu proteine și livrare în aceeași zi: există?</h3>
+<p>Verifică termenul scris în politica de livrare, nu în reclamă. Prime Supplements nu promite livrare în aceeași zi: comenzile se livrează prin curier în 24–72 de ore (1–3 zile lucrătoare), iar sâmbăta și duminica nu sunt zile lucrătoare. Dacă ești în Sibiu și vrei proteina în aceeași zi, o poți cumpăra direct din magazinul PrimeStore, pe Strada Rahovei nr. 45A; adresa și programul sunt pe pagina <a href="/pages/magazin-suplimente-sibiu">magazinului din Sibiu</a>.</p>`;
 
 const SOURCES = sources([
   'Regulamentul (UE) nr. 1169/2011 privind informarea consumatorilor cu privire la produsele alimentare (articolele 8, 9, 14 și 15). <a href="https://eur-lex.europa.eu/eli/reg/2011/1169/oj" rel="noopener">EUR-Lex</a>',

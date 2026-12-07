@@ -3506,3 +3506,10 @@ Nimic modificat; aștept decizia lui Marius pentru corecturi.
     - șablonul `collection.pudre-proteice` (doar această colecție) primește o secțiune Custom Liquid sub produse, pe tema-copie **194588082551 „Prime – Comparatie proteine (7.12)”** (checksum identic cu `google/pas6-lot1/collection.pudre-proteice.json`);
     - verificat în previzualizare pe calculator și pe telefon (375 px, tabelul se derulează în chenar);
     - **apare pe site după ce Marius publică tema-copie.**
+
+## 2026-12-07 – Instagramul personal al Adelinei readus la normal
+- Contul personal al Adelinei fusese trecut (într-o sesiune anterioară, negăsită în transcrieri) pe cont business. Un cont business e obligatoriu public, așa că Instagram a acceptat automat, în loturi de ~25, cererile de urmărire în așteptare.
+- La cererea lui Marius: cont trecut înapoi pe **personal** (Business tools → Switch to personal account), apoi **privat** (Account privacy → Private account, „Settings saved”).
+- Eliminați **535** de urmăritori acceptați automat (toți cei de deasupra urmăritorilor vechi din listă; 28 se dezabonaseră singuri între timp). Urmăritori: 1.030 → 489, adică urmăritorii vechi, neatinși. Lista e păstrată DOAR local, în `D:\Proiecte Claude\Prime Supplements\privat\instagram-adelina-eliminati-2026-12-07.md` (date personale, nu intră în repo).
+- Log out din browserul din aplicație și profilul șters din „profile salvate” ale browserului. Chrome era logat doar pe primesupplements_ro.
+- Regulă nouă: **nicio sesiune nu se mai loghează pe Instagramul Adelinei**.

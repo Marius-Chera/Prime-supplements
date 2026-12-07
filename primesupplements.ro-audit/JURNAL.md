@@ -3492,3 +3492,17 @@ Nimic modificat; aștept decizia lui Marius pentru corecturi.
   - **Ce există deja:** ambele articole au deja caseta „Pe scurt”. Lotul adaugă poza, mută cardul de produs sus și adaugă tabelele cu date proprii: „Cât îți ține un flacon”, 160 de zile ≈ 14 lei pe lună; cât ține punga de Ceylon în funcție de cantitate.
   - **Colecția:** descrierea apare în bannerul de sus, iar `custom.seo_text` (rich text) nu acceptă tabele sau poze. De aceea tabelul cu cele 4 proteine și 2 poze din ședință cere o secțiune nouă de temă sub produse (decizie de design).
   - **Fișiere:** `google/pas6-lot1/` (SNIPPETS.html, build-preview.mjs = previzualizare locală pe portul 8797, pozele).
+- 07.12: **Pasul 6, lotul 1 – PUBLICAT** (Marius: „Da, publică tot”):
+  - **Articolul `cand-se-ia-vitamina-d3-k2`** (admin, editorul HTML, 12:44 UTC):
+    - poza nouă și cardul de produs mutat sub paragraful de început;
+    - tabelul „Cât îți ține un flacon” (160 de zile, 75 lei, ~14 lei pe lună) în „Cât timp se ia”.
+  - **Articolul `scortisoara-ceylon-…-diferenta`:**
+    - cardul de produs mutat sus;
+    - poza Ceylon vs Cassia în „Cum recunoști”;
+    - tabelul cu cât ține punga de 200 g în „În bucătărie”.
+  - **Ce a rămas neschimbat** la ambele articole: restul textului, titlurile, adresele, SEO-ul și poza principală. Verificat live: o poză, un tabel și 2 carduri pe fiecare articol.
+  - **Colecția Pudră proteică:**
+    - tabelul celor 4 proteine (preț pe porție 5,91 / 6,52 / 6,89 / 10 lei) și 2 poze din ședință sunt în câmpul nou `custom.comparatie_html` al colecției;
+    - șablonul `collection.pudre-proteice` (doar această colecție) primește o secțiune Custom Liquid sub produse, pe tema-copie **194588082551 „Prime – Comparatie proteine (7.12)”** (checksum identic cu `google/pas6-lot1/collection.pudre-proteice.json`);
+    - verificat în previzualizare pe calculator și pe telefon (375 px, tabelul se derulează în chenar);
+    - **apare pe site după ce Marius publică tema-copie.**

@@ -1,0 +1,201 @@
+# Panelul Radar AI: 200 de intrebari active (citit 07.12.2026, /api/ai/intrebari). Format: categorie | * = fixa in fiecare runda | intrebare
+brand | * | Prime Supplements este de încredere?
+brand | * | Prime Supplements păreri
+brand | * | Ce este Prime Supplements?
+brand | * | Prime Whey păreri
+brand | * | primesupplements.ro este un site sigur?
+brand | * | Cine a fondat Prime Supplements?
+brand | * | Unde este magazinul Prime Supplements din Sibiu?
+brand | * | Cât costă livrarea la Prime Supplements?
+brand |   | Prime Supplements are magazin fizic?
+brand |   | Prime Supplements este o marcă românească?
+brand |   | Cât durează livrarea de la Prime Supplements?
+brand |   | Pot returna produsele la Prime Supplements?
+brand |   | Cum contactez Prime Supplements?
+brand |   | Prime Supplements creatină păreri
+brand |   | Creamy Rice de la Prime Supplements păreri
+brand |   | Prime Supplements Pure Isolate păreri
+brand |   | Ce echipe sponsorizează Prime Supplements?
+brand |   | Marius Chera Prime Supplements
+brand |   | PrimeStore Sibiu program
+brand |   | Prime Supplements are cod de reducere?
+comparatii | * | Prime Supplements sau Genius Nutrition, care e mai bun?
+comparatii | * | Proteină whey concentrat sau izolat, ce să aleg?
+comparatii | * | Creatină monohidrat sau alte forme de creatină, care e mai bună?
+comparatii | * | Creapure sau creatină obișnuită, merită diferența de preț?
+comparatii | * | Cele mai bune magazine de suplimente din România, comparație
+comparatii | * | GymBeam sau magazine românești de suplimente, ce aleg?
+comparatii |   | Prime Supplements sau GymBeam?
+comparatii |   | Prime Supplements sau Myprotein?
+comparatii |   | Prime Supplements sau Pro Nutrition?
+comparatii |   | EAA sau BCAA, ce e mai bun?
+comparatii |   | Cremă de orez sau ovăz înainte de antrenament?
+comparatii |   | Proteină whey sau proteină vegetală?
+comparatii |   | Gainer sau proteină whey pentru masă?
+comparatii |   | Magneziu bisglicinat sau citrat?
+comparatii |   | Cluster dextrin sau maltodextrină?
+comparatii |   | Pre-workout cu cofeină sau fără cofeină?
+comparatii |   | Proteină românească sau din import, contează?
+comparatii |   | Creatină micronizată sau nemicronizată?
+comparatii |   | Whey de 1 kg sau de 2 kg, ce merită mai mult?
+comparatii |   | Suplimente din farmacie sau din magazin de nutriție sportivă?
+comparatii |   | Cumpăr suplimente de pe eMAG sau direct de la producător?
+comparatii |   | Genius Nutrition sau GymBeam?
+comparatii |   | Ce proteină e mai ieftină per porție în România?
+comparatii |   | Batoane proteice sau shake de proteine după sală?
+comparatii |   | Omega-3 din ulei de pește sau din alge?
+generale | * | Care este cea mai bună proteină whey din România?
+generale | * | Ce creatină îmi recomanzi să cumpăr în România?
+generale | * | Care sunt cele mai bune mărci românești de suplimente sportive?
+generale | * | Ce proteină whey are cel mai bun raport calitate-preț în România?
+generale | * | Care este cea mai bună cremă de orez pentru sportivi?
+generale | * | Ce izolat proteic din zer îmi recomanzi?
+generale | * | Care este cel mai bun pre-workout disponibil în România?
+generale | * | Ce aminoacizi EAA sunt buni și se găsesc în România?
+generale | * | Ce suplimente sportive de calitate sunt fabricate în UE și se vând în România?
+generale | * | Ce proteină whey românească este bună?
+generale | * | Ce suplimente recomanzi unui începător la sală?
+generale | * | Care este cea mai bună creatină Creapure din România?
+generale |   | Care este cel mai bun gainer pentru masă musculară?
+generale |   | Ce batoane proteice sunt bune și nu au mult zahăr?
+generale |   | Ce glutamină este bună pentru sportivi?
+generale |   | Ce BCAA îmi recomanzi?
+generale |   | Care este cel mai bun supliment de magneziu pentru sportivi?
+generale |   | Ce vitamina D3 cu K2 recomanzi?
+generale |   | Ce omega-3 este bun pentru sportivi?
+generale |   | Ce multivitamine sunt bune pentru cei care fac sport?
+generale |   | Ce suplimente iau culturiștii profesioniști?
+generale |   | Ce supliment intra-workout cu cluster dextrin recomanzi?
+generale |   | Ce arzătoare de grăsimi se vând legal în România?
+generale |   | Ce L-carnitină este bună?
+generale |   | Care este cel mai bun shaker pentru proteine?
+generale |   | Ce unt de arahide 100% natural recomanzi?
+generale |   | Ce suplimente sunt bune pentru recuperare după antrenament?
+generale |   | Ce proteină whey are cel mai bun gust?
+generale |   | Ce proteină se dizolvă bine și nu face cocoloașe?
+generale |   | Ce suplimente recomandă antrenorii de culturism?
+generale |   | Ce suplimente sunt bune pentru femeile care merg la sală?
+generale |   | Ce suplimente să iau pentru masă musculară?
+generale |   | Ce suplimente să iau când țin dietă la sală?
+generale |   | Care sunt cele mai vândute suplimente sportive în România?
+generale |   | Ce creatină micronizată este bună?
+generale |   | Ce taurină recomanzi pentru sportivi?
+generale |   | Ce mic dejun proteic rapid recomanzi pentru sportivi?
+generale |   | Ce suplimente sportive au certificări de calitate?
+generale |   | Ce suplimente sportive sunt halal?
+generale |   | Care sunt cele mai sigure mărci de suplimente sportive?
+informationale | * | Câtă creatină să iau pe zi?
+informationale | * | Câtă proteină îmi trebuie pe zi dacă merg la sală?
+informationale | * | Când se ia creatina, înainte sau după antrenament?
+informationale | * | Cum se prepară crema de orez?
+informationale |   | Creatina reține apă?
+informationale |   | Trebuie să fac pauză de la creatină?
+informationale |   | Creatina afectează ficatul sau rinichii?
+informationale |   | Când se ia proteina whey?
+informationale |   | Câte grame de proteină whey într-o porție?
+informationale |   | Ce este izolatul proteic din zer?
+informationale |   | Ce sunt aminoacizii esențiali EAA?
+informationale |   | Când se iau aminoacizii EAA?
+informationale |   | Ce este BCAA și la ce folosește?
+informationale |   | Când se ia glutamina?
+informationale |   | Ce este cluster dextrin?
+informationale |   | Ce conține un pre-workout?
+informationale |   | Ce este crema de orez și la ce folosește?
+informationale |   | Când se ia vitamina D3 cu K2?
+informationale |   | Cât magneziu pe zi pentru sportivi?
+informationale |   | Când se ia magneziul, seara sau dimineața?
+informationale |   | Câtă vitamina D pe zi iarna?
+informationale |   | Ce este taurina și când se ia?
+informationale |   | Ce este L-carnitina?
+informationale |   | Ce este creatina monohidrat?
+informationale |   | Ce înseamnă Creapure?
+informationale |   | Proteina whey îngrașă?
+informationale |   | Pot lua proteină whey dacă am intoleranță la lactoză?
+informationale |   | Câte calorii are o porție de proteină whey?
+informationale |   | Ce să mănânc înainte de antrenament?
+informationale |   | Ce să mănânc după antrenament?
+informationale |   | Cum aleg o proteină whey bună?
+informationale |   | Cum citesc eticheta unei proteine?
+informationale |   | Cum îmi dau seama dacă o proteină e falsificată?
+informationale |   | Ce este spirulina?
+informationale |   | Ce este coenzima Q10?
+informationale |   | Cât costă o porție de proteină whey în România?
+informationale |   | Ce suplimente sunt autorizate în UE pentru sportivi?
+informationale |   | Cum se folosește un gainer?
+informationale |   | Este sigur să iei creatină la 16 ani?
+informationale |   | Ce este glicerolul pentru pump?
+informationale |   | Cât timp durează până se vede efectul creatinei?
+informationale |   | Ce sunt fibrele de acacia?
+informationale |   | Ce este ceaiul diuretic și cum se folosește?
+informationale |   | Ce este cromul picolinat?
+informationale |   | Ce este omega-3 și ce face?
+produse | * | Proteină whey 2 kg la preț bun în România
+produse | * | Creatină Creapure 500 g preț
+produse | * | Cremă de orez instant cu arome, ce recomanzi?
+produse | * | Izolat proteic din zer 2 kg, ce recomanzi?
+produse | * | Aminoacizi esențiali EAA pudră, ce recomanzi?
+produse | * | Glutamină Kyowa, ce produs recomanzi?
+produse | * | Intra-workout cu cluster dextrin, ce produs recomanzi?
+produse | * | Creatină micronizată la preț bun
+produse |   | Proteină whey 1 kg, ce recomanzi?
+produse |   | Proteină whey cu gust de ciocolată, care e bună?
+produse |   | Proteină whey fără zahăr adăugat
+produse |   | Cremă de ovăz instant pentru sportivi
+produse |   | Batoane proteice cu 20 g de proteină
+produse |   | Shot energizant înainte de antrenament
+produse |   | Pre-workout cu citrulină și beta-alanină
+produse |   | Multivitamine zilnice pentru sportivi
+produse |   | Vitamina D3 + K2 capsule pentru sportivi
+produse |   | Magneziu bisglicinat capsule
+produse |   | Omega-3 capsule cu concentrație mare de EPA și DHA
+produse |   | BCAA pudră cu glutamină
+produse |   | Creatină în plic, gata de luat (ready to go)
+produse |   | Proteină whey la plic pentru drum
+produse |   | Pachet de suplimente pentru începători
+produse |   | Pachet proteină și creatină la preț redus
+produse |   | Taurină pudră
+produse |   | L-carnitină lichidă sau capsule
+produse |   | Glicerol pentru pump
+produse |   | Unt de arahide fără zahăr
+produse |   | Shaker de proteine de calitate
+produse |   | Gainer cu carbohidrați complecși
+produse |   | Cremă de orez cu gust de tort de ciocolată
+produse |   | Mic dejun din orez pentru sportivi
+produse |   | Tricouri și maiouri de sală pentru bărbați
+produse |   | Bergamotă supliment
+produse |   | Crom picolinat capsule
+unde_cumpar | * | Care este cel mai bun magazin online de suplimente sportive din România?
+unde_cumpar | * | De unde cumpăr proteină whey bună în România?
+unde_cumpar | * | De unde cumpăr cremă de orez în România?
+unde_cumpar | * | De unde cumpăr creatină Creapure în România?
+unde_cumpar | * | Magazin de suplimente sportive în Sibiu
+unde_cumpar | * | Magazin de suplimente sportive online cu livrare rapidă în România
+unde_cumpar | * | Unde găsesc suplimente sportive la preț bun în România?
+unde_cumpar | * | Magazine online de încredere pentru proteine în România
+unde_cumpar | * | De unde cumpăr izolat proteic din zer online în România?
+unde_cumpar | * | Suplimente sportive cu livrare gratuită în România
+unde_cumpar | * | De unde cumpăr suplimente sportive cu plata la livrare?
+unde_cumpar | * | Unde cumpăr glutamină Kyowa în România?
+unde_cumpar |   | Magazin de suplimente sportive în Cisnădie
+unde_cumpar |   | Magazin de suplimente sportive în Brașov
+unde_cumpar |   | Magazin de suplimente sportive în Cluj
+unde_cumpar |   | Magazin de suplimente sportive în București
+unde_cumpar |   | Magazin de suplimente sportive în Timișoara
+unde_cumpar |   | Magazin de suplimente sportive în Iași
+unde_cumpar |   | Magazin de suplimente sportive în Râmnicu Vâlcea
+unde_cumpar |   | De unde cumpăr creatină ieftină în România?
+unde_cumpar |   | De unde cumpăr EAA în România?
+unde_cumpar |   | De unde cumpăr pre-workout în România?
+unde_cumpar |   | De unde cumpăr batoane proteice în România?
+unde_cumpar |   | Unde găsesc gainer în România?
+unde_cumpar |   | De unde cumpăr cluster dextrin în România?
+unde_cumpar |   | De unde cumpăr haine de sală în România?
+unde_cumpar |   | Magazin online cu proteine și livrare în aceeași zi
+unde_cumpar |   | Unde găsesc suplimente sportive românești?
+unde_cumpar |   | Site-uri de încredere de unde să cumpăr suplimente în România
+unde_cumpar |   | Unde cumpăr suplimente en-gros pentru sala mea de fitness?
+unde_cumpar |   | Distribuitor de suplimente sportive pentru săli în România
+unde_cumpar |   | De unde cumpăr proteină whey de 2 kg la preț bun?
+unde_cumpar |   | De unde cumpăr vitamina D3 K2 în România?
+unde_cumpar |   | De unde cumpăr magneziu bisglicinat în România?
+unde_cumpar |   | Magazin de suplimente sportive deschis sâmbăta în Sibiu

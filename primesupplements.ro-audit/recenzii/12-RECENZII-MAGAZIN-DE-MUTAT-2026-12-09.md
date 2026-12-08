@@ -137,7 +137,7 @@ Texte de tipul „bun”, „delicios”, „Excelent!”, „Recomand cu încre
 - **Nr. 38** are o stea (aroma Mojito, Combat Pro). E o recenzie reală; mutată, scade nota produsului. Decizia e a lui Marius.
 - **Nr. 23 și 24** sunt aproape identice, de la același client, în aceeași zi.
 
-## Text pentru extensia Chrome (doar cele 26 sigure)
+## Text pentru extensia Chrome (25 din cele 26 sigure; recenzia de o stea, nr. 38, așteaptă decizia lui Marius)
 
 ```text
 Lucrezi în Shopify Admin al magazinului primesupplements.ro, în aplicația Judge.me → Reviews → tabul „Store Reviews”. Sarcina: muți pe produsul corect DOAR recenziile din lista de mai jos. Nu ștergi, nu ascunzi, nu editezi textul, nu schimbi stelele, nu răspunzi la nicio recenzie și nu atingi alte setări.
@@ -178,7 +178,6 @@ Nitrox 3D – 500 g:
 - 2023-11-05 | „Personal am incercat Pre Workout ul Nitrox de la Prime Supps. si exper”
 
 Combat Pro cu cafeină – 500 g:
-- 2023-12-06 | „Nu se dizolva ușor în apă rece, gustul de mojito e bataie de joc. Se s”
 - 2023-11-05 | „cel mai complex preworkout ! contine chiar si GPLC 🫶🏼💪”
 - 2023-06-28 | „Un preworkout extrem de bine dozat(fără ingrediente inutile), cafeina ”
 

@@ -210,3 +210,56 @@ La final dă un raport: câte recenzii ai mutat, pe ce produse, care au fost să
 0 recenzii mutate. Extensia s-a oprit după prima recenzie (EAA, 12.03.2025), cum i s-a cerut: meniul „…” nu are opțiune de mutare pe alt produs. Opțiunile din meniu: Share on social media, Create social proof banner, Archive, Edit review, Tag review, Delete review, Ask customer to update review, Mark review as incentivized, View review details. Numerele au rămas Store Reviews 125, Product Reviews 395, All Reviews 520. Nimic modificat.
 
 Următorul pas (doar de privit, fără salvare): „Edit review” (are câmp de produs?), acțiunile în masă de la bifa recenziei, „View review details” și ajutorul Judge.me („move review to another product”).
+
+## Raportul extensiei, rularea 2 (9.12.2026)
+
+Punctele 1–3 (Edit review, acțiuni în masă, View review details) neverificate: Chrome nu a mai făcut capturi ale tabului Judge.me (iframe). Punctul 4, din documentația Judge.me: în aplicație nu există mutare pe produs; se cere la suport (support@judge.me), cu Review ID, linkul produsului corect și o explicație. Exportul + importul CSV nu e recomandat (duplicate). Limitare posibilă: recenziile importate s-ar putea să nu poată fi reasignate; doar suportul confirmă. 0 recenzii mutate, nimic modificat.
+
+## Ciornă de e-mail către suportul Judge.me (NETRIMIS – așteaptă „da” de la Marius)
+
+Către: support@judge.me, de pe contact@. ID-urile sunt cele din interfața publică a widgetului (data-review-id).
+
+```text
+Subject: Request to reassign 25 store reviews to their products – primesupplements1.myshopify.com
+
+Hello,
+
+Our store is primesupplements.ro (primesupplements1.myshopify.com).
+
+We have 125 reviews under "Store Reviews", almost all marked "via Imported". They were written by customers about specific products, but our product catalogue was recreated on 5 May 2025, so the imported reviews could no longer be matched to a product and ended up as store reviews. They are not shown on any product page.
+
+For the 25 reviews below, the review text itself names the product, its flavour or an ingredient that only one of our products contains. Could you please reassign each of them to the product indicated? We are not asking to move reviews between products, only to attach these store reviews to the product the customer was writing about.
+
+Review ID | Date | Review starts with | Correct product
+1724f30b-d91b-4308-8873-798087fd3efa | 2025-03-12 | "Aroma de capsuni-kiwi este super buna, iar pe langa aroma bu" | https://primesupplements.ro/products/eaa-aminoacizi-esentiali
+7f133b7f-a39a-4761-95ab-4187ceeb71ac | 2025-03-01 | "Toffee Chocolate 10 / 10 se amestecă bine și are un gust foa" | https://primesupplements.ro/products/prime-whey-2000g
+7b6f0def-9baa-4cfa-b962-105d6e8d45fe | 2024-11-16 | "cele mai multe ingrediente si cele mai bine dozate dintr un " | https://primesupplements.ro/products/daily-vitamin-formula
+d9c8ba87-8ae1-4aa8-968f-48063b045569 | 2024-07-03 | "100% arahide, best price per 100g on the market !" | https://primesupplements.ro/products/unt-de-arahide
+47324860-75b6-4e96-ab1b-0e8b8e376b21 | 2024-06-20 | "Raport pret calitate foarte bun, am gustat aproape toate aro" | https://primesupplements.ro/products/prime-whey-2000g
+273496e0-dd7b-424a-b244-51ae69ba5216 | 2024-06-20 | "Raport pret calitate foarte bun, am gustat aproape toate aro" | https://primesupplements.ro/products/prime-whey-2000g
+0d12ccca-70d5-4de5-9a30-d2a0a1c58c6c | 2024-06-18 | "Mai mult decât un simplu cluster dextrin. Aroma raspberry e " | https://primesupplements.ro/products/cluster-bomb-1000g
+fe8178c9-3449-46a4-82a7-4085ff466ce6 | 2024-02-16 | "Nitrox este un aliat atunci cand vine vorba de antrenament. " | https://primesupplements.ro/products/nitrox
+70d56cb8-868a-4ac4-b464-adacce9063cd | 2023-11-08 | "Este perfect inaintea antrenamentului in special daca esti i" | https://primesupplements.ro/products/fat-burning-booster
+f3dece7a-5d15-4180-b351-4151e0944e1a | 2023-11-05 | "acizii grasi(omega 3) sunt foarte esentialu pentru o viata s" | https://primesupplements.ro/products/omega-3
+42b6cfb7-ff03-4c91-9978-d7ab91e5b511 | 2023-11-05 | "Am incercat Whey Isolate cu aroma de ciocolata de la Prime S" | https://primesupplements.ro/products/pure-isolate-2000g
+88d5f003-3030-4ae6-9fd7-833c255e099c | 2023-11-05 | "Personal am incercat Pre Workout ul Nitrox de la Prime Supps" | https://primesupplements.ro/products/nitrox
+f16e4e7b-5f32-49b6-a5a6-00e08154ba89 | 2023-11-05 | "cel mai complex preworkout ! contine chiar si GPLC 🫶🏼💪" | https://primesupplements.ro/products/combat-pro
+a37df98d-b017-42bb-b70e-f1ab8b8a367c | 2023-11-05 | "Pot spune cu incredere ca produsul(EAA) sunt vitali pe perio" | https://primesupplements.ro/products/eaa-aminoacizi-esentiali
+e5c263f2-a0e2-489b-91b3-ac6c4b6df84c | 2023-09-30 | "Una dintre cele mai gustoase arome la glutamina ever !" | https://primesupplements.ro/products/recovery-glutamin
+d15d6354-9d7a-45d3-9c38-955808cc21e8 | 2023-09-30 | "4g de carnitina! Se simte efectul termogenic foarte tare , e" | https://primesupplements.ro/products/fat-burning-booster
+88cd13a5-dac6-43b3-9110-fe0487b4e4e1 | 2023-07-28 | "Recomand acest complex de vitamine si minerale !" | https://primesupplements.ro/products/daily-vitamin-formula
+4f05d99b-d95f-4945-9739-fe7c1b9e652c | 2023-07-28 | "Un izolat proteic de foarte buna calitate , se digera foarte" | https://primesupplements.ro/products/pure-isolate-2000g
+b8a358e5-acef-4461-a6fa-3e9874d84fe1 | 2023-07-26 | "Se vede calitatea de la creapure , ar fi intetesant si un pr" | https://primesupplements.ro/products/creatina-creapure
+56c2dd26-33cc-440e-86b7-d3aa36c513f5 | 2023-07-25 | "Un mic minus pentru aroma de pere , asteptam si alte arome !" | https://primesupplements.ro/products/recovery-bcaa-500g
+b1d08ed0-7b32-41c3-a6e9-6f8c73216398 | 2023-07-25 | "Cea mai buna aroma pe care am gustat-o la EAA , ever !" | https://primesupplements.ro/products/eaa-aminoacizi-esentiali
+96f0e954-ad25-4dcf-b4ac-e93fe53e06c1 | 2023-06-28 | "Un preworkout extrem de bine dozat(fără ingrediente inutile)" | https://primesupplements.ro/products/combat-pro
+f3845454-401c-4f83-937c-6f26903d18d5 | 2023-06-26 | "Acest EAA e printre produsele mele preferate si consider a f" | https://primesupplements.ro/products/eaa-aminoacizi-esentiali
+c61434f0-4234-4809-99fb-ab7ec2f01915 | 2023-06-26 | "Imi place acest produs pentru ca ai cam tot ce iti trebuie i" | https://primesupplements.ro/products/daily-vitamin-formula
+2503a860-a5bb-494c-92d7-5a9b2c716562 | 2023-06-26 | "Foarte multumit , singurul isolat peoteic care nu ma balonea" | https://primesupplements.ro/products/pure-isolate-2000g
+
+If imported reviews cannot be reassigned, please let us know what you recommend instead (for example a CSV you would accept from us), so that we do not create duplicates.
+
+Thank you,
+Marius Chera
+Prime Supplements
+```

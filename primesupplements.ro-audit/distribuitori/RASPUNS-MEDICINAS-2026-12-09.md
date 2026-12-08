@@ -4,14 +4,18 @@ Cererea lor (08.12.2026, pe contact@, de la office@ Medicinas, Gabriel Nicolaev)
 
 Marius (09.12): „Da, pregătește”. Nu am dat procente sau prețuri în text: prețurile pentru revânzători le decide Marius (regula din `EMAIL-RETAILERI-MULTIBRAND-2026-11-29.md`).
 
-## Ce trebuie să hotărască Marius înainte de trimitere
-1. **Discountul.** Ei cer minimum 30 % față de prețul recomandat. Îl acceptăm, oferim altul sau trimitem lista „B2B standard”, așa cum e? În textul de mai jos e locul `[DISCOUNT]`.
-2. **Comenzile la bucată.** Condițiile noastre standard sunt comandă minimă de 500 lei fără TVA și transport gratuit de la 1.000 lei fără TVA (contractul agentului, art. 8.3). Pe pagina Contact scrie însă „minim 500 lei cu TVA”, așa că trebuie ales unul. Ciorna de mai jos le propune **varianta A**: comenzi grupate (ei țin un stoc mic, de exemplu din cele mai vândute produse). **Varianta B**: livrăm noi direct la clientul lor, la bucată (dropshipping), dar asta înseamnă colete în numele lor, fără factură Prime în colet, și un cost al transportului pe fiecare colet. Dacă alegi B, schimb paragraful.
-3. **Alte țări.** Etichetele sunt doar în română, așa că propunerea de acum e doar pentru România. Vânzarea în alte țări rămâne de discutat mai târziu.
-4. **Catalogul.** Atașăm acum un PDF sau un Excel cu prețuri (îl pregătesc după ce alegi discountul) sau trimitem întâi mailul și catalogul după răspunsul lor?
+## Hotărât de Marius (09.12)
+- **Prețurile: lista „B2B standard”, așa cum e** (Marius: „Lista B2B standard”). Catalogul atașat: `agenti/CATALOG-PRETURI-MEDICINAS-2026-12-09.pdf` + `.csv` (se deschide în Excel), făcute cu `agenti/build-catalog-revanzatori.mjs` (55 de produse, prețul recomandat = prețul întreg de pe site la 9.12, TVA din Oblio; fără costuri, fără clienți).
+- **Comanda minimă: 500 lei cu TVA** (Marius: „500 lei cu tva este minima comanda”).
+- Discountul real față de recomandat: **30 % la 32 de produse**, 27 % în medie; mai mic la Pure Isolate și Emperor Mass (7 %), unt de caju (10 %), Prime Whey 2 kg și cremă de orez (15 %), shaker (19 %), Prime Whey 1 kg și Combat Pro 2.0 (20 %). Medicinas a cerut minimum 30 %.
+- **Atenție, Pure Isolate și Emperor Mass:** lista B2B a fost făcută cu TVA 11 %, iar Oblio facturează 21 %, de aceea discountul iese doar 7 % (problema TVA 21/11 % e deja deschisă la contabilă, DE-FACUT 53).
+
+## Încă de hotărât
+- **Modelul:** ciorna le propune un stoc mic la ei și comenzi grupate. Dacă vrei să livrăm noi direct la clienții lor, la bucată (dropshipping), schimb punctul 2.
 
 ## Textul
 
+**Atașamente:** CATALOG-PRETURI-MEDICINAS-2026-12-09.pdf, CATALOG-PRETURI-MEDICINAS-2026-12-09.csv
 **De la:** contact@primesupplements.ro · **Către:** adresa lor (răspuns în același fir) · **CC:** marius.chera@yahoo.com
 **Subiect:** Re: Cerere ofertă en-gros pentru revânzare online | Medicinas
 
@@ -19,8 +23,8 @@ Bună ziua, domnule Nicolaev,
 
 Vă mulțumim pentru interes. Vă răspundem pe puncte:
 
-1. **Catalog și prețuri.** Vă trimitem atașat catalogul complet, cu prețul de achiziție și prețul de vânzare recomandat, ambele fără TVA, pe fiecare produs. Discountul față de prețul recomandat este `[DISCOUNT]`.
-2. **Comenzi și comanda minimă.** Lucrăm cu comenzi de minimum 500 lei fără TVA. Comenzile de peste 1.000 lei fără TVA au transportul gratuit; sub acest prag, transportul se facturează la costul curierului. Pentru modelul dumneavoastră vă propunem să păstrați un stoc mic din produsele care se vând cel mai bine și să-l completați periodic.
+1. **Catalog și prețuri.** Vă trimitem atașat lista noastră de prețuri pentru revânzători (PDF și Excel), cu prețul de achiziție și prețul de vânzare recomandat pe fiecare produs, fără TVA și cu TVA, plus codurile EAN pe fiecare aromă. Prețul recomandat este prețul întreg de pe primesupplements.ro. La majoritatea produselor discountul față de prețul recomandat este de 30 %; la câteva produse (proteine, gainer, unturi) este mai mic, după cum vedeți în listă.
+2. **Comenzi și comanda minimă.** Comanda minimă este de 500 lei cu TVA. Comenzile de peste 1.000 lei fără TVA au transportul gratuit; sub acest prag, transportul se facturează la costul curierului. Pentru modelul dumneavoastră vă propunem să păstrați un stoc mic din produsele care se vând cel mai bine și să-l completați periodic.
 3. **Stocul.** După semnarea contractului primiți acces la platforma noastră B2B. Acolo vedeți stocul la zi și puteți plasa comenzile direct.
 4. **Livrarea.** Livrăm prin Cargus în toată România, în 1–2 zile lucrătoare. La primele 3 comenzi plata se face în avans sau ramburs, iar apoi pe factură, cu termen de 14 zile.
 5. **Documentație și etichetare.** Toate produsele sunt fabricate în Uniunea Europeană, au etichetă în limba română și cod de bare EAN. Vă putem trimite pentru fiecare produs fișa (poze, descrieri, valori nutriționale, EAN) sau un feed XML.

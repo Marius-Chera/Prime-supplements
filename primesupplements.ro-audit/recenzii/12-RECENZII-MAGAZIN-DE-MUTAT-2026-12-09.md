@@ -204,3 +204,9 @@ Recovery BCAA 4:1:1 – 500 g:
 
 La final dă un raport: câte recenzii ai mutat, pe ce produse, care au fost sărite și de ce, și numărul nou din taburile „Store Reviews” și „Product Reviews”.
 ```
+
+## Raportul extensiei, rularea 1 (9.12.2026)
+
+0 recenzii mutate. Extensia s-a oprit după prima recenzie (EAA, 12.03.2025), cum i s-a cerut: meniul „…” nu are opțiune de mutare pe alt produs. Opțiunile din meniu: Share on social media, Create social proof banner, Archive, Edit review, Tag review, Delete review, Ask customer to update review, Mark review as incentivized, View review details. Numerele au rămas Store Reviews 125, Product Reviews 395, All Reviews 520. Nimic modificat.
+
+Următorul pas (doar de privit, fără salvare): „Edit review” (are câmp de produs?), acțiunile în masă de la bifa recenziei, „View review details” și ajutorul Judge.me („move review to another product”).

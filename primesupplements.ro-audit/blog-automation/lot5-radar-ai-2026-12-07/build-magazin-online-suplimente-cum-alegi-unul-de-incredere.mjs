@@ -9,7 +9,7 @@
 // Legislație citită azi în browser (EUR-Lex răspunde 202 la curl, se deschide normal în browser): Reg. 1169/2011 art. 8, 9, 14, 15;
 //   Directiva 2002/46/CE art. 6 și 10; Directiva 2011/83/UE art. 6, 9, 13, 14, 16. OUG 34/2014: legislatie.just.ro/Public/DetaliiDocument/158913 (200).
 // Corecturi cerute de sesiunea principală (7.12.2026): fără programul de contact; programul PrimeStore confirmat de proprietar;
-//   „majoritatea produselor sunt fabricate în UE”; fără „peste 200” de săli.
+//   „toate produsele sunt fabricate în UE”; fără „peste 200” de săli.
 //   anpc.ro (200). Linkul „ANPC – SAL” din pagina de contact (anpc.ro/ce-este-sal/) dă 404: nefolosit.
 // PubMed (din biblioteca SURSE-PUBMED.md, reverificate azi cu esummary): 28698222 (Morton 2018), 28642676 (Jäger 2017).
 // Mențiune de sănătate folosită: proteinele contribuie la creșterea masei musculare (Reg. 432/2012).
@@ -100,7 +100,7 @@ ${table(['Punctul din listă', 'Ce scrie pe site'], [
   ['Contact', 'telefon 0775 286 584 și contact@primesupplements.ro (<a href="/pages/contact">Contact</a>)'],
   ['Etichetă', 'site și produse în română; ingrediente, alergeni, valori nutriționale și mod de utilizare pe pagina fiecărui produs'],
   ['Notificare', 'fiecare produs este notificat la autoritățile competente din România; la Prime Whey 2 kg, numărul e afișat pe aromă (Bourbon Vanilla: AC 4972/2024)'],
-  ['Fabricație', 'majoritatea produselor sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP)'],
+  ['Fabricație', 'toate produsele sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP)'],
   ['Retur', '14 zile de la primirea coletului; produsele sigilate desigilate nu se pot returna (<a href="/pages/politica-de-retur">Politica de retur</a>)'],
   ['Plată', 'card (Visa, Mastercard, American Express, Maestro), Apple Pay, Google Pay sau ramburs la livrare (<a href="/pages/politica-de-plata">Politica de plată</a>)'],
   ['Livrare', 'prin curier, doar în România, în 24–72 de ore (1–3 zile lucrătoare); gratuită la comenzile de peste 300 de lei (<a href="/pages/politica-de-livrare">Politica de livrare</a>)'],

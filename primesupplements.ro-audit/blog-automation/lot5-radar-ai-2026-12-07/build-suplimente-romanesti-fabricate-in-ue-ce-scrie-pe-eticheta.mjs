@@ -32,7 +32,7 @@ const SHORT = shortBox([
   '„Marcă românească” spune a cui e marca și cine răspunde de produs. „Fabricat în România” sau „fabricat în UE” spune unde a fost făcut. Sunt două informații diferite.',
   'Pe etichetă sunt obligatorii, printre altele, numele și adresa operatorului care răspunde de produs, lotul și data durabilității minimale.',
   'ISO 22000 este un standard pentru sistemul de siguranță alimentară al unității; HACCP este metoda de control al riscurilor, cerută de legislația UE.',
-  'Prime Supplements este o marcă românească (Cisnădie, Sibiu), cu majoritatea produselor fabricate în UE și notificate în România.',
+  'Prime Supplements este o marcă românească (Cisnădie, Sibiu), cu toate produsele fabricate în UE și notificate în România.',
 ]);
 
 const BODY = `<p><strong>Suplimentele românești sunt cele vândute sub o marcă românească, de o firmă din România care răspunde de produs; „fabricat în UE” arată unde au fost produse. Pe etichetă cauți operatorul responsabil, lotul, termenul, ingredientele și avertismentele în română, plus notificarea. De aici afli mai mult decât din steagul de pe ambalaj.</strong></p>
@@ -93,7 +93,7 @@ ${productBox(W, 'Marcă românească, fabricat în UE. Concentrat proteic din ze
 <p>Diferențele dintre creatine le-am explicat în articolul <a href="/blogs/news/creapure-vs-creatina-monohidrata-obisnuita">Creapure® vs creatină monohidrată obișnuită</a>.</p>
 
 <h2 id="prime-supplements">Ce scrie pe etichetele Prime Supplements</h2>
-<p>Prime Supplements este o marcă românească, a firmei PRIME SPORT SUPPLEMENTS SRL din Cisnădie, județul Sibiu, iar majoritatea produselor Prime Supplements sunt fabricate în UE. Datele sunt de pe pagina <a href="/pages/despre-noi">Despre noi</a> și de pe paginile de produs, citite pe 7 decembrie 2026.</p>
+<p>Prime Supplements este o marcă românească, a firmei PRIME SPORT SUPPLEMENTS SRL din Cisnădie, județul Sibiu, iar toate produsele Prime Supplements sunt fabricate în UE. Datele sunt de pe pagina <a href="/pages/despre-noi">Despre noi</a> și de pe paginile de produs, citite pe 7 decembrie 2026.</p>
 ${table(['Ce verifici', 'Prime Whey 2 kg', 'Creatină Creapure®'], [
   ['Operatorul', 'Produs pentru: Prime Sport Supplements SRL, Cisnădie, jud. Sibiu', 'brand Prime Supplements'],
   ['Fabricație', 'fabricat în UE, într-o unitate certificată ISO 22000 (include HACCP)', 'creatina monohidrată Creapure® este produsă în Germania'],
@@ -114,7 +114,7 @@ ${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Crea
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Ce suplimente sportive de calitate sunt fabricate în UE și se vând în România?</h3>
-<p>Le recunoști după etichetă: mențiunea „fabricat în UE”, operatorul responsabil, lotul, termenul și textul în română. Majoritatea produselor Prime Supplements sunt fabricate în UE, în unități certificate ISO 22000, și sunt notificate în România.</p>
+<p>Le recunoști după etichetă: mențiunea „fabricat în UE”, operatorul responsabil, lotul, termenul și textul în română. Toate produsele Prime Supplements sunt fabricate în UE, în unități certificate ISO 22000, și sunt notificate în România.</p>
 <h3>Ce proteină whey românească este bună?</h3>
 <p>Una cu tabelul nutrițional și ingredientele afișate înainte de comandă și cu firma responsabilă trecută pe etichetă. Prime Whey 2 kg este proteina din zer a mărcii românești Prime Supplements: 24,4 g de proteine în porția de 30 g la aroma Bourbon Vanilla.</p>
 <h3>Proteină românească sau din import, contează?</h3>

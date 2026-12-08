@@ -4,7 +4,7 @@
 //   Ce înseamnă „autorizat în UE” (nu există autorizare pe produs), notificarea din România, listele de substanțe permise,
 //   ce spune și ce nu spune ISO 22000, cele 7 principii HACCP, cum verifici. NU reia „marcă românească vs fabricat în UE”,
 //   lista mențiunilor obligatorii de pe etichetă și „proteină românească sau din import” (sunt în articolul din lot 5; trimitem la el).
-// Despre Prime Supplements: DOAR „majoritatea produselor sunt fabricate în UE, într-o unitate certificată ISO 22000” (cerința sesiunii
+// Despre Prime Supplements: DOAR „toate produsele sunt fabricate în UE, într-o unitate certificată ISO 22000” (cerința sesiunii
 //   principale). /pages/despre-noi scrie azi „Toate produsele…”, „ISO 22000 / FSSC 22000” și pomenește organismul de certificare:
 //   nepreluate. Fără numele fabricii.
 // Fapte de produs (Admin API, doar citire + pagina publică, 7.12.2026):
@@ -121,14 +121,14 @@ ${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Crea
 <p>Ce e obligatoriu pe etichetă, punct cu punct, am explicat în articolul <a href="/blogs/news/suplimente-romanesti-fabricate-in-ue-ce-scrie-pe-eticheta">suplimente românești fabricate în UE: ce scrie pe etichetă</a>. Pentru magazin, vezi <a href="/blogs/news/magazin-online-suplimente-cum-alegi-unul-de-incredere">cum alegi un magazin online de suplimente</a>.</p>
 
 <h2 id="prime-supplements">Ce poți verifica la Prime Supplements</h2>
-<p>La Prime Supplements, majoritatea produselor sunt fabricate în UE, într-o unitate certificată ISO 22000, iar notificarea este trecută pe pagina produsului. Firma care răspunde de produse este PRIME SPORT SUPPLEMENTS SRL, din Cisnădie, județul Sibiu (pagina <a href="/pages/despre-noi">Despre noi</a>).</p>
+<p>La Prime Supplements, toate produsele sunt fabricate în UE, într-o unitate certificată ISO 22000, iar notificarea este trecută pe pagina produsului. Firma care răspunde de produse este PRIME SPORT SUPPLEMENTS SRL, din Cisnădie, județul Sibiu (pagina <a href="/pages/despre-noi">Despre noi</a>).</p>
 <p>Două exemple: <a href="/products/creatina-creapure">Creatina Creapure®</a> are notificarea nr. AC 4334 din 19.02.2024, aceeași pentru ambele gramaje. <a href="/products/prime-whey-2000g">Prime Whey 2 kg</a> are câte un număr pentru fiecare aromă (Bourbon Vanilla: AC 4972). Cifrele din tabelul nutrițional le citești după ghidul <a href="/blogs/news/citesti-eticheta-unei-proteine-whey-verifici">cum citești eticheta unei proteine whey</a>, iar restul gamei este în colecția <a href="/collections/suplimente-sala">Suplimente de sală</a>.</p>
 
 ${productBox(W, 'Concentrat proteic din zer, fabricat în UE, într-o unitate certificată ISO 22000. 24,4 g de proteine în porția de 30 g (Bourbon Vanilla), 66 de porții; notificare separată pe fiecare aromă.', 'Vezi produsul')}
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Ce suplimente sportive au certificări de calitate?</h3>
-<p>Cele fabricate în unități cu sistem de siguranță alimentară certificat, de regulă ISO 22000, care include HACCP. Certificarea este a unității, nu a cutiei. La Prime Supplements, majoritatea produselor sunt fabricate în UE, într-o unitate certificată ISO 22000.</p>
+<p>Cele fabricate în unități cu sistem de siguranță alimentară certificat, de regulă ISO 22000, care include HACCP. Certificarea este a unității, nu a cutiei. La Prime Supplements, toate produsele sunt fabricate în UE, într-o unitate certificată ISO 22000.</p>
 <h3>Care sunt cele mai sigure mărci de suplimente sportive?</h3>
 <p>Nu există un clasament oficial. O marcă e mai ușor de verificat când afișează firma responsabilă, numărul notificării, standardul unității de producție, lotul și termenul și când folosește doar mențiuni de sănătate autorizate.</p>
 <h3>Ce suplimente sunt autorizate în UE pentru sportivi?</h3>

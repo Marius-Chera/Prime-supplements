@@ -215,7 +215,7 @@ Următorul pas (doar de privit, fără salvare): „Edit review” (are câmp de
 
 Punctele 1–3 (Edit review, acțiuni în masă, View review details) neverificate: Chrome nu a mai făcut capturi ale tabului Judge.me (iframe). Punctul 4, din documentația Judge.me: în aplicație nu există mutare pe produs; se cere la suport (support@judge.me), cu Review ID, linkul produsului corect și o explicație. Exportul + importul CSV nu e recomandat (duplicate). Limitare posibilă: recenziile importate s-ar putea să nu poată fi reasignate; doar suportul confirmă. 0 recenzii mutate, nimic modificat.
 
-## Ciornă de e-mail către suportul Judge.me (NETRIMIS – așteaptă „da” de la Marius)
+## E-mailul către suportul Judge.me (TRIMIS pe 10.12.2026, cu „Da, trimite” de la Marius; de pe contact@ la support@judge.me, fără semnătura automată)
 
 Către: support@judge.me, de pe contact@. ID-urile sunt cele din interfața publică a widgetului (data-review-id).
 

@@ -7,7 +7,7 @@ Marius (09.12): „Da, pregătește”. Nu am dat procente sau prețuri în text
 ## Hotărât de Marius (09.12)
 - **Prețurile: lista „B2B standard”, așa cum e** (Marius: „Lista B2B standard”). Catalogul atașat: `agenti/CATALOG-PRETURI-MEDICINAS-2026-12-09.pdf` + `.csv` (se deschide în Excel), făcute cu `agenti/build-catalog-revanzatori.mjs` (55 de produse, prețul recomandat = prețul întreg de pe site la 9.12, TVA din Oblio; fără costuri, fără clienți).
 - **Comanda minimă: 500 lei cu TVA** (Marius: „500 lei cu tva este minima comanda”).
-- Discountul real față de recomandat: **30 % la 32 de produse**, 27 % în medie; mai mic la Pure Isolate și Emperor Mass (7 %), unt de caju (10 %), Prime Whey 2 kg și cremă de orez (15 %), shaker (19 %), Prime Whey 1 kg și Combat Pro 2.0 (20 %). Medicinas a cerut minimum 30 %.
+- Discountul real față de recomandat: **30 % la 33 de produse**, 27 % în medie; mai mic la Pure Isolate și Emperor Mass (7 %), unt de caju (10 %), Prime Whey 2 kg și cremă de orez (15 %), shaker (19 %), Prime Whey 1 kg și Combat Pro 2.0 (20 %). Medicinas a cerut minimum 30 %.
 - **Atenție, Pure Isolate și Emperor Mass:** lista B2B a fost făcută cu TVA 11 %, iar Oblio facturează 21 %, de aceea discountul iese doar 7 % (problema TVA 21/11 % e deja deschisă la contabilă, DE-FACUT 53).
 
 ## Încă de hotărât

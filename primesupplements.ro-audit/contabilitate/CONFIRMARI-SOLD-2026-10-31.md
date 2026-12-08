@@ -147,3 +147,7 @@ Telefoanele sunt din Oblio (nomenclator clienți). PDF-urile sunt în `D:\Prime 
 
 Mesaj WhatsApp propus pentru Claudia (se atașează PDF-ul firmei):
 > Bună ziua, vă scriu din partea Prime Sport Supplements SRL. Vă trimitem atașat confirmarea de sold la 31.10.2026 pentru firma dumneavoastră. Vă rugăm să ne confirmați soldul și să ne trimiteți fișa de cont a Prime Sport Supplements SRL din contabilitatea dumneavoastră (01.01–31.10.2026), pe contact@primesupplements.ro, până la 10.12.2026. Mulțumim!
+
+## Răspunsuri primite (verificat în contact@ pe 09.12.2026)
+- **CLUB SPORTIV COMUNAL 1599 SELIMBAR** – 05.12.2026: a trimis extrasul semnat (confirmă soldul; întârziere din cauza concediului). Atașamentul e în contact@.
+- **Separat (nu e din lista noastră):** CEZILI S.R.L. (Constanța) ne-a retrimis pe 03.12 confirmarea lor de sold la 31.10.2026 (trimisă inițial pe 05.11), cerând să le-o confirmăm noi. De dat contabilei.

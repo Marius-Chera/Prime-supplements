@@ -4,7 +4,9 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 - **[FĂCUT 30.11, revedere ~7.12] Reclame Meta după învățare (`reclame-prime/DE-CE-NU-VAND-RECLAMELE-2026-11-30.md` §7):** acceptă propunerile #17 (Whey 1 kg) și #18 (creatina micronizată), oprește reclamele vechi 2 kg/Creapure din aceleași ad set-uri, mută bugetul Meta spre crema de orez (27→40, Whey 21→14, Creatina 16→10; total 64 lei/zi), scoate Audience Network.
 
-- **[Reclame 2027, strategia Q1 – `reclame-prime/STRATEGIE-2027-Q1.md` §7]:** ~7.12 verificarea reclamelor din decembrie; ~20.12 propunerea Search Creatină spre micronizată + textele de ianuarie; 31.12 bugetele de ianuarie + PMax oprit dacă rămâne sub ROAS 1; verificări 15.01, 15.02, 15.03 (cu „da”). ~25.02: audiențele calde și propunerea pentru testul pe public cald din martie (aprobat 1.12, max 5 lei/zi).
+- **[Raport 10.12, `RAPORT-VIZIBILITATE-SI-RECLAME-2026-12-10.md` §6 – așteaptă „da”]:** Meta Whey 14→5 și Meta Creatina 10→5 lei/zi (0 comenzi în 14 zile, 489 lei; oprire pe 20.12 dacă rămân la zero); Google Search Cremă de orez 8→12, Brand Protect 14→10, PMax 6→4; de văzut de ce campania ChatGPT „prezență eficientă” nu are nicio afișare.
+
+- **[Reclame 2027, strategia Q1 – `reclame-prime/STRATEGIE-2027-Q1.md` §7]:** ~~~7.12 verificarea reclamelor din decembrie~~ făcută 10.12 (raportul de mai sus); ~20.12 propunerea Search Creatină spre micronizată + textele de ianuarie; 31.12 bugetele de ianuarie + PMax oprit dacă rămâne sub ROAS 1; verificări 15.01, 15.02, 15.03 (cu „da”). ~25.02: audiențele calde și propunerea pentru testul pe public cald din martie (aprobat 1.12, max 5 lei/zi).
 
 ## Deschis
 

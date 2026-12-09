@@ -12,3 +12,9 @@ chera-coaching/curs-contest-prep/privat/
 
 # Cursul Contest Preparation Coach (produs platit) - continutul lectiilor doar local, repo-ul e public
 chera-coaching/curs-contest-prep/privat/
+
+# Auditul SEO: datele brute mari ale crawlului raman doar local (se refac cu scripts/crawl.py)
+primesupplements.ro-audit/audit-seo/date/*/pagini.jsonl
+primesupplements.ro-audit/audit-seo/date/*/linkuri.csv
+primesupplements.ro-audit/audit-seo/date/*/externe.csv
+primesupplements.ro-audit/audit-seo/date/*/viteza-lighthouse.json

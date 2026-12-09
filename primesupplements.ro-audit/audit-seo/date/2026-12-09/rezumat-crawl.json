@@ -1,0 +1,565 @@
+{
+ "folder": "2026-12-09",
+ "url_cerute": 538,
+ "pagini_html_200": 524,
+ "pe_tip": {
+  "home": 1,
+  "blog": 15,
+  "articol": 182,
+  "colectie": 65,
+  "pagina": 22,
+  "produs": 210,
+  "blog-tag": 28,
+  "politica": 1
+ },
+ "status": {
+  "200": 537,
+  "302": 1
+ },
+ "in_sitemap": 436,
+ "linkuri_interne": 50265,
+ "linkuri_catre_produs_in_colectie": 0,
+ "indexabile": 437,
+ "noindex": 5,
+ "title_len_mediana": 55,
+ "hreflang_pagini": 0,
+ "imagini": {
+  "total_in_main": 8744,
+  "alt_lipsa": 0,
+  "alt_gol": 0,
+  "fara_dimensiuni": 881,
+  "fara_lazy_sub_fold": 1036,
+  "formate_dupa_extensie": {
+   "jpg": 5723,
+   "avif": 709,
+   "webp": 246,
+   "png": 1621,
+   "svg": 437,
+   "jpeg": 8
+  }
+ },
+ "produse": {
+  "total": 209,
+  "descriere_cuvinte_mediana": 1030,
+  "cu_semnal": {
+   "ingrediente": 184,
+   "administrare": 95,
+   "faq": 203,
+   "recenzii_widget": 209,
+   "livrare": 209,
+   "retur": 209,
+   "surse": 80,
+   "autor": 71,
+   "valori_nutritionale": 40,
+   "linkuri_stiintifice": 61,
+   "actualizat": 2
+  },
+  "cu_tabel_html": 5,
+  "cu_valori_sau_cantitati_declarate": 58
+ },
+ "articole": {
+  "total": 182,
+  "cuvinte_mediana": 2056.0,
+  "cu_link_produs_sau_colectie": 182,
+  "cu_surse_stiintifice": 141,
+  "cu_faq": 175,
+  "cu_data_actualizare": 1,
+  "lastmod_pe_an_luna": {
+   "2026-10": 15,
+   "2026-11": 140,
+   "2026-12": 27
+  }
+ },
+ "colectii": {
+  "total": 21,
+  "cuvinte_main": {
+   "/collections/accesorii-sala": 825,
+   "/collections/alimente-sanatoase": 1180,
+   "/collections/aminoacizi": 846,
+   "/collections/arzator-de-grasimi": 872,
+   "/collections/batoane-proteice": 789,
+   "/collections/bauturi": 1150,
+   "/collections/creatina": 854,
+   "/collections/crema-de-orez": 988,
+   "/collections/echipament-sala": 1460,
+   "/collections/haine-mnx": 1445,
+   "/collections/prime-health": 1065,
+   "/collections/pudra-proteica": 1056,
+   "/collections/reduceri": 943,
+   "/collections/shot-pre-workout": 814,
+   "/collections/suplimente-intra-workout": 835,
+   "/collections/suplimente-pentru-incepatori": 1019,
+   "/collections/suplimente-pre-workout": 987,
+   "/collections/suplimente-sala": 1383,
+   "/collections/vitamine-pentru-iarna": 1028,
+   "/collections/vitamine-si-minerale": 1091,
+   "/collections": 216
+  },
+  "cuvinte_prose": {
+   "/collections/accesorii-sala": 292,
+   "/collections/alimente-sanatoase": 567,
+   "/collections/aminoacizi": 382,
+   "/collections/arzator-de-grasimi": 390,
+   "/collections/batoane-proteice": 339,
+   "/collections/bauturi": 410,
+   "/collections/creatina": 455,
+   "/collections/crema-de-orez": 416,
+   "/collections/echipament-sala": 497,
+   "/collections/haine-mnx": 449,
+   "/collections/prime-health": 438,
+   "/collections/pudra-proteica": 561,
+   "/collections/reduceri": 192,
+   "/collections/shot-pre-workout": 349,
+   "/collections/suplimente-intra-workout": 353,
+   "/collections/suplimente-pentru-incepatori": 469,
+   "/collections/suplimente-pre-workout": 451,
+   "/collections/suplimente-sala": 360,
+   "/collections/vitamine-pentru-iarna": 471,
+   "/collections/vitamine-si-minerale": 431,
+   "/collections": 77
+  }
+ },
+ "perechi_aproape_duplicate": {
+  "produs": 1,
+  "articol": 0,
+  "colectie": 0
+ },
+ "adancime_click": {
+  "0": 1,
+  "1": 73,
+  "2": 212,
+  "3": 130,
+  "4": 15,
+  "5": 5,
+  "neatins": 1
+ },
+ "ancore_generice_total": 1,
+ "ancore_pagini_cheie": {
+  "/collections/pudra-proteica": {
+   "pagini_care_leaga": 535,
+   "din_continut": 42,
+   "top_ancore": [
+    [
+     "pudre proteice",
+     1099
+    ],
+    [
+     "proteină whey",
+     6
+    ],
+    [
+     "vezi colecția completă →",
+     5
+    ],
+    [
+     "proteine whey din zer",
+     5
+    ],
+    [
+     "pudrele proteice",
+     5
+    ],
+    [
+     "proteină whey și izolat proteic",
+     4
+    ]
+   ]
+  },
+  "/collections/creatina": {
+   "pagini_care_leaga": 535,
+   "din_continut": 25,
+   "top_ancore": [
+    [
+     "creatină",
+     1101
+    ],
+    [
+     "creatină monohidrată",
+     8
+    ],
+    [
+     "[img] colecția creatină",
+     2
+    ],
+    [
+     "vezi creatina monohidrată →",
+     2
+    ],
+    [
+     "vezi colecția completă →",
+     2
+    ],
+    [
+     "creatina",
+     2
+    ]
+   ]
+  },
+  "/collections/suplimente-pre-workout": {
+   "pagini_care_leaga": 535,
+   "din_continut": 21,
+   "top_ancore": [
+    [
+     "pre-workout",
+     1085
+    ],
+    [
+     "suplimente pre-workout",
+     10
+    ],
+    [
+     "suplimente pre-antrenament",
+     2
+    ],
+    [
+     "pre-workout și suplimente pre-antrenament",
+     2
+    ],
+    [
+     "vezi toate",
+     1
+    ],
+    [
+     "pre workout",
+     1
+    ]
+   ]
+  },
+  "/collections/aminoacizi": {
+   "pagini_care_leaga": 535,
+   "din_continut": 13,
+   "top_ancore": [
+    [
+     "aminoacizi",
+     1105
+    ],
+    [
+     "[img] aminoacizi pentru refacere și performanță musculară",
+     1
+    ],
+    [
+     "vezi colecția completă →",
+     1
+    ],
+    [
+     "ce recomandă experții pentru recuperare",
+     1
+    ],
+    [
+     "rolul taurinei și al aminoacizilor bcaa",
+     1
+    ],
+    [
+     "cum se adaptează aportul de aminoacizi în funcție de vârstă",
+     1
+    ]
+   ]
+  },
+  "/collections/vitamine-si-minerale": {
+   "pagini_care_leaga": 535,
+   "din_continut": 287,
+   "top_ancore": [
+    [
+     "vitamine și minerale",
+     1406
+    ],
+    [
+     "vezi colecția completă →",
+     1
+    ]
+   ]
+  },
+  "/collections/crema-de-orez": {
+   "pagini_care_leaga": 535,
+   "din_continut": 19,
+   "top_ancore": [
+    [
+     "cremă de orez",
+     1095
+    ],
+    [
+     "crema de orez",
+     6
+    ],
+    [
+     "cremă de orez prime creamy rice",
+     5
+    ],
+    [
+     "cremă de orez (cream of rice)",
+     2
+    ],
+    [
+     "vezi colecția completă →",
+     1
+    ],
+    [
+     "colecția de cremă de orez",
+     1
+    ]
+   ]
+  },
+  "/collections/haine-mnx": {
+   "pagini_care_leaga": 535,
+   "din_continut": 97,
+   "top_ancore": [
+    [
+     "haine mnx",
+     2515
+    ],
+    [
+     "distribuitor oficial mnx în românia",
+     93
+    ],
+    [
+     "mnx sportswear",
+     2
+    ],
+    [
+     "vezi toate",
+     1
+    ]
+   ]
+  }
+ },
+ "schema": {
+  "tipuri_pe_site": {
+   "Brand": 437,
+   "Organization": 437,
+   "OnlineStore": 437,
+   "BreadcrumbList": 433,
+   "FAQPage": 386,
+   "Product": 209,
+   "Article": 182,
+   "CollectionPage": 20,
+   "Store": 2,
+   "WebSite": 1,
+   "ProfilePage": 1,
+   "ContactPage": 1,
+   "Person": 1,
+   "AboutPage": 1
+  },
+  "acoperire_pe_tip_pagina": {
+   "home": {
+    "WebSite": 1,
+    "Brand": 1,
+    "FAQPage": 1,
+    "Organization": 1,
+    "OnlineStore": 1
+   },
+   "blog": {
+    "Organization": 1,
+    "Brand": 1,
+    "OnlineStore": 1
+   },
+   "articol": {
+    "Brand": 182,
+    "Organization": 182,
+    "BreadcrumbList": 182,
+    "Article": 182,
+    "OnlineStore": 182,
+    "FAQPage": 174
+   },
+   "colectie": {
+    "CollectionPage": 20,
+    "Brand": 21,
+    "Organization": 21,
+    "BreadcrumbList": 20,
+    "OnlineStore": 21,
+    "FAQPage": 10
+   },
+   "pagina": {
+    "Brand": 22,
+    "Organization": 22,
+    "BreadcrumbList": 22,
+    "ProfilePage": 1,
+    "OnlineStore": 22,
+    "ContactPage": 1,
+    "FAQPage": 2,
+    "Store": 2,
+    "Person": 1,
+    "AboutPage": 1
+   },
+   "produs": {
+    "Product": 209,
+    "Brand": 209,
+    "FAQPage": 199,
+    "Organization": 209,
+    "BreadcrumbList": 209,
+    "OnlineStore": 209
+   },
+   "politica": {
+    "Organization": 1,
+    "Brand": 1,
+    "OnlineStore": 1
+   }
+  },
+  "product_campuri_prezente": {
+   "name": 209,
+   "image": 209,
+   "description": 209,
+   "brand": 209,
+   "sku": 194,
+   "gtin": 78,
+   "offers.price": 209,
+   "offers.priceCurrency": 209,
+   "offers.availability": 209,
+   "offers.shippingDetails": 209,
+   "offers.hasMerchantReturnPolicy": 209,
+   "aggregateRating": 66
+  },
+  "article_campuri_prezente": {
+   "headline": 182,
+   "image": 182,
+   "datePublished": 182,
+   "dateModified": 182,
+   "author.name": 182,
+   "author.url": 182,
+   "publisher": 182
+  }
+ },
+ "linkuri_externe_unice": 2512,
+ "domenii_externe_top": [
+  [
+   "wa.me",
+   692
+  ],
+  [
+   "www.facebook.com",
+   393
+  ],
+  [
+   "pinterest.com",
+   392
+  ],
+  [
+   "twitter.com",
+   391
+  ],
+  [
+   "pubmed.ncbi.nlm.nih.gov",
+   301
+  ],
+  [
+   "doi.org",
+   295
+  ],
+  [
+   "eur-lex.europa.eu",
+   12
+  ],
+  [
+   "review-images.judgeme.com",
+   10
+  ],
+  [
+   "www.efsa.europa.eu",
+   3
+  ],
+  [
+   "www.youtube.com",
+   3
+  ],
+  [
+   "anpc.ro",
+   2
+  ],
+  [
+   "hcaptcha.com",
+   2
+  ],
+  [
+   "www.creapure.com",
+   2
+  ],
+  [
+   "www.google.com",
+   2
+  ],
+  [
+   "consumer-redress.ec.europa.eu",
+   1
+  ],
+  [
+   "edpb.europa.eu",
+   1
+  ],
+  [
+   "frutilu.com",
+   1
+  ],
+  [
+   "legislatie.just.ro",
+   1
+  ],
+  [
+   "maps.google.com",
+   1
+  ],
+  [
+   "mnxsportswear.com",
+   1
+  ],
+  [
+   "ro.pinterest.com",
+   1
+  ],
+  [
+   "www.instagram.com",
+   1
+  ],
+  [
+   "www.shopify.com",
+   1
+  ],
+  [
+   "www.tiktok.com",
+   1
+  ],
+  [
+   "www.trustpilot.com",
+   1
+  ]
+ ],
+ "html": {
+  "kb_mediana": 439,
+  "timp_raspuns_ms_mediana": 193,
+  "scripturi_externe_mediana": 12,
+  "scripturi_inline_mediana": 50,
+  "dom_noduri_mediana": 1342,
+  "hosturi_scripturi": [
+   [
+    "primesupplements.ro",
+    3462
+   ],
+   [
+    "cdn.shopify.com",
+    2185
+   ]
+  ]
+ },
+ "probleme": {
+  "heading_salt": 235,
+  "img_fara_dimensiuni": 178,
+  "schema_product_camp_lipsa": 146,
+  "produs_fara_recenzii_schema": 143,
+  "continut_repetat_in_pagina": 80,
+  "html_greu": 58,
+  "articol_fara_surse": 41,
+  "adancime_mare": 20,
+  "title_lung": 17,
+  "link_intern_redirect": 12,
+  "meta_lunga": 7,
+  "produs_fara_tabel_nutritional": 7,
+  "produs_fara_faq": 6,
+  "img_fara_lazy": 4,
+  "title_duplicat": 2,
+  "putine_linkuri_in_continut": 2,
+  "link_extern_rupt": 2,
+  "meta_lipsa": 1,
+  "continut_duplicat": 1,
+  "orfana": 1,
+  "ancora_generica": 1,
+  "schema_breadcrumb_lipsa": 1
+ }
+}

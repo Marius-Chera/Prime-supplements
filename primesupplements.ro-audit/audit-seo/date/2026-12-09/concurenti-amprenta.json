@@ -1,0 +1,239 @@
+{
+ "cand": "2026-12-09",
+ "metoda": "HTML brut, agent 'prime-audit-seo/1.0 (cercetare publica pentru audit)', o cerere la 2,5 s pe site, doar citire. Campurile cu sufixul _data arata de cand e faptul: 2026-12-09 = masurat azi; 2026-11-25 = din analiza-concurenta-2026-11-25/date/amprenta.json si fisele agentilor; 2026-11-16 = din analiza-genius-vs-prime/RAPORT.md. null = neverificat. Cuvintele sunt estimari automate (paragrafe de minimum 20 de cuvinte dupa H1). Backlinkuri, DR/DA, trafic, volume de cautare: nemasurate (necesita Ahrefs/Semrush/Keyword Planner).",
+ "aparitii_pagina1_din_29": {"gymbeam.ro": 20, "nutriland.ro": 18, "myprotein.ro": 13, "gym-stack.ro": 8, "pronutrition.ro": 7, "shop.biotechusa.ro": 5, "vilgain.ro": 5, "advancednutrition.ro": 4, "geniusnutrition.ro": 3, "dynutrition.ro": 3},
+ "prime_pe_pagina1": [
+  {"q": "magazin suplimente sibiu", "pozitie": 1, "url": "primesupplements.ro/pages/magazin-suplimente-sibiu"},
+  {"q": "crema de orez", "pozitie": 3, "url": "primesupplements.ro/collections/crema-de-orez"},
+  {"q": "gainer", "pozitie": 7, "url": "primesupplements.ro/blogs/news/gainer-ce-este-cum-functioneaza-cine-are-nevoie"},
+  {"q": "creatina creapure", "pozitie": 8, "url": "primesupplements.ro/blogs/news/creapure-vs-creatina-monohidrata-obisnuita"}
+ ],
+ "concurenti": {
+  "gymbeam.ro": {
+   "cereri_azi": 4,
+   "platforma": "Astro + Magento", "platforma_data": "2026-11-25",
+   "sitemap": {"total": 18168, "produse": 13888, "categorii": null, "articole": null, "nota": "blog: '1310+ articole' afisat pe /blog/", "data": "2026-11-25"},
+   "robots": {"GPTBot": "numit, Allow", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "numit, Allow", "PerplexityBot": "numit, Allow", "Google-Extended": "numit, Allow", "Bingbot": "implicit", "disallow_generale": 79, "data": "2026-12-09"},
+   "llms_txt": {"status": 200, "kb": 181, "sablon_shopify": false, "data": "2026-11-25"},
+   "jsonld": {
+    "homepage": {"tipuri": ["Organization", "OnlineStore", "WebSite", "SearchAction", "ContactPoint", "Person", "ImageObject"], "data": "2026-11-25"},
+    "categorie": {"url": "https://gymbeam.ro/proteine", "tipuri": ["CollectionPage", "ItemList", "Product", "Brand", "AggregateOffer", "Offer", "BreadcrumbList", "Organization", "OnlineStore", "WebSite", "SearchAction", "SpeakableSpecification"], "note": ["ItemList 20", "Organization legalName", "sameAs Facebook/Instagram/YouTube/TikTok"], "data": "2026-12-09"},
+    "produs": {"url": "https://gymbeam.ro/proteine-true-whey-gymbeam.html", "tipuri": ["ItemPage", "Product", "Brand", "AggregateOffer", "Offer", "AggregateRating", "Review", "Certification", "VideoObject", "FAQPage", "BreadcrumbList", "PropertyValue", "SpeakableSpecification"], "aggregateRating": {"valoare": 4.6, "numar": 8467}, "gtin": true, "faq_intrebari": 7, "recenzii_in_schema": 10, "livrare_retur_in_schema": false, "data": "2026-12-09"},
+    "articol": {"url": "https://gymbeam.ro/blog/cum-sa-alegeti-cea-mai-buna-creatina/", "tipuri": ["Article", "WebPage", "Person", "BreadcrumbList", "ImageObject", "SpeakableSpecification"], "autor": "Ondrej Džurdženík", "datePublished": "2021-03-15", "dateModified": "2024-05-28", "data": "2026-12-09"}
+   },
+   "categorie_proteine": {"url": "https://gymbeam.ro/proteine", "cuvinte_text": 1594, "h2": 7, "faqpage_schema": false, "data": "2026-12-09"},
+   "produs_bestseller": {"url": "https://gymbeam.ro/proteine-true-whey-gymbeam.html", "cuvinte_text": 2593, "tabele_html": 10, "sectiune_laborator": true, "sectiune_surse": true, "data": "2026-12-09"},
+   "articol": {"cuvinte_text": 2430, "aparitii_pubmed": 16, "linkuri_produse": 10, "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "proprii; True Whey 8467", "trustpilot": "gymbeam.com 4,7 / 75219 (toate tarile)", "livrare_gratuita_lei": 199, "magazin_fizic_ro": false, "data": "2026-11-25"},
+   "subcategorii_exemple": ["/proteine-din-zer-whey", "/izolati-proteici", "/proteine-pe-baza-de-plante", "/creatina-monohidrat", "/bcaa", "/eaa", "/glutamina", "/gainere", "/pentru-cresterea-muschilor", "/pentru-slabire", "/arzator-de-grasime/gymbeam"],
+   "viteza_mobil": {"performance": 67, "lcp_ms": 4358, "cls": 0.059, "tbt_ms": 498, "data": "2026-11-25"},
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "nutriland.ro": {
+   "cereri_azi": 4,
+   "platforma": "Shopify", "platforma_data": "2026-11-25",
+   "sitemap": {"total": 11489, "produse": 10278, "categorii": 532, "articole": 522, "data": "2026-11-25"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "implicit", "Google-Extended": "implicit", "Bingbot": "implicit", "disallow_generale": 42, "data": "2026-12-09"},
+   "llms_txt": {"status": 200, "kb": 54.5, "sablon_shopify": true, "data": "2026-11-25"},
+   "jsonld": {
+    "homepage": {"tipuri": ["WebSite", "SearchAction", "Organization", "ImageObject"], "data": "2026-11-25"},
+    "categorie": {"url": "https://www.nutriland.ro/collections/proteine", "tipuri": ["BreadcrumbList"], "data": "2026-12-09"},
+    "produs": {"url": "https://www.nutriland.ro/products/diet-whey-450g", "tipuri": ["ProductGroup", "Product", "Brand", "Offer", "OfferShippingDetails", "MerchantReturnPolicy", "BreadcrumbList", "Organization"], "aggregateRating": null, "livrare_retur_in_schema": true, "data": "2026-11-25"},
+    "articol": {"url": "https://www.nutriland.ro/blogs/news/cea-mai-buna-creatina", "tipuri": ["Article", "BlogPosting", "WebPage", "Person", "ProfilePage", "Organization", "BreadcrumbList", "ItemList", "FAQPage"], "autor": "Irina Nedelcu (Co-owner și Director Operațional)", "datePublished": "2026-11-12", "dateModified": "2026-11-18", "itemlist": 15, "faq_intrebari": 6, "data": "2026-12-09"}
+   },
+   "categorie_proteine": {"url": "https://www.nutriland.ro/collections/proteine", "cuvinte_text": 3704, "cuvinte_sus": 956, "details": 20, "data": "2026-12-09"},
+   "articol": {"cuvinte_text": 1973, "tabele_html": 6, "linkuri_produse": 65, "sectiune_surse": true, "data": "2026-12-09"},
+   "glosar": {"url": "https://www.nutriland.ro/blogs/dictionar/proteina-whey", "cuvinte_text": 735, "linkuri_produse": 12, "datePublished": "2026-11-13", "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "Judge.me, putine pe produs", "trustpilot": "0 recenzii", "livrare_gratuita_lei": 300, "magazin_fizic_ro": true, "plati": "card, Apple/Google Pay, ramburs, 3 rate, PayPo", "data": "2026-11-25"},
+   "subcategorii_exemple": ["/collections/izolat-proteic-din-zer", "/collections/concentrat-proteic-din-zer", "/collections/proteina-vegetala", "/collections/creatina-monohidrata", "/collections/bcaa", "/collections/eaa", "/collections/glutamina", "/collections/gainer", "/collections/pre-workout-fara-cofeina", "/collections/termogenice", "/collections/branduri"],
+   "pagini_speciale": ["/blogs/dictionar", "/pages/calculator-de-calorii", "/pages/retete", "/blogs/authors"],
+   "viteza_mobil": {"performance": 42, "lcp_ms": 10096, "cls": 0.003, "tbt_ms": 1750, "data": "2026-11-25"},
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "myprotein.ro": {
+   "cereri_azi": 12,
+   "platforma": "proprie, grup THG (inferenta)", "platforma_data": "2026-12-09",
+   "sitemap": {"produse": 1351, "categorii": 533, "articole": null, "nota": "categorii = sitemap-list; sitemap-department necitit; blog: 5 fisiere post-sitemap, primul are 100 de articole", "data": "2026-12-09"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "implicit", "Google-Extended": "implicit", "Bingbot": "implicit", "disallow_generale": 24, "data": "2026-12-09"},
+   "llms_txt": {"status": 200, "kb": 0, "nota": "fisier gol", "data": "2026-12-09"},
+   "jsonld": {
+    "homepage": {"tipuri": ["WebSite", "SearchAction", "Organization", "ContactPoint"], "note": ["sameAs Instagram/Facebook/TikTok/YouTube/X"], "data": "2026-12-09"},
+    "categorie": {"url": "https://www.myprotein.ro/c/nutrition/protein/", "tipuri": ["BreadcrumbList", "ItemList", "Product", "Offer", "AggregateRating"], "note": ["ItemList 28", "AggregateRating pe fiecare produs din lista"], "data": "2026-12-09"},
+    "produs": {"url": "https://www.myprotein.ro/p/sports-nutrition/impact-whey-protein/10530943/", "tipuri": ["ProductGroup", "Product", "Brand", "Offer", "UnitPriceSpecification", "AggregateRating", "Review", "SaleEvent", "BreadcrumbList", "Organization"], "aggregateRating": {"valoare": 4.43, "numar": 798}, "gtin": true, "faq_intrebari": 0, "recenzii_in_schema": 10, "livrare_retur_in_schema": false, "data": "2026-12-09"},
+    "articol": null
+   },
+   "categorie_proteine": {"url": "https://www.myprotein.ro/c/nutrition/protein/", "produse": 41, "cuvinte_text": 3967, "cuvinte_sus": 0, "faq_vizibil": true, "faqpage_schema": false, "data": "2026-12-09"},
+   "produs_bestseller": {"cuvinte_text": 668, "tabel_nutritional_text": true, "ingrediente_text": true, "certificare": "Informed Choice", "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "proprii; Impact Whey 798", "trustpilot": "~1038 recenzii (din titlul paginii Trustpilot in cautare; nota neverificata)", "livrare_gratuita_lei": 325, "magazin_fizic_ro": null, "data": "2026-12-09"},
+   "subcategorii_exemple": ["/c/nutrition/protein/whey-protein/", "/c/nutrition/protein/protein-isolate/", "/c/nutrition/protein/vegan-protein/", "/c/nutrition/creatine/creatine-monohydrate/", "/c/nutrition/amino-acids/bcaa/", "/c/nutrition/amino-acids/eaa/", "/c/nutrition/amino-acids/glutamine/", "/c/nutrition/pre-post-workout/pre-workout/", "/c/goal-selector/build-muscle/", "/c/goal-selector/lose-weight/"],
+   "pagini_speciale": ["/c/goal-selector/", "/c/myprotein-app/", "/c/myreferrals/", "/c/all-offers/subscribe-and-gain-ro/", "/c/nutrition/bundles/", "/c/about-us/quality/"],
+   "viteza_mobil": "nemasurat",
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "gym-stack.ro": {
+   "cereri_azi": 3,
+   "platforma": "Shopify", "platforma_data": "2026-11-25",
+   "sitemap": {"total": 2473, "produse": 2157, "categorii": 213, "articole": 72, "data": "2026-11-25"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "implicit", "Google-Extended": "implicit", "Bingbot": "implicit", "disallow_generale": 43, "data": "2026-12-09"},
+   "llms_txt": {"status": 200, "kb": 5.6, "sablon_shopify": true, "data": "2026-11-25"},
+   "jsonld": {
+    "homepage": {"tipuri": [], "data": "2026-11-25"},
+    "categorie": {"url": "https://gym-stack.ro/collections/proteine-din-zer", "tipuri": ["CollectionPage", "ItemList", "Product", "Brand", "Offer", "BreadcrumbList"], "note": ["ItemList 11", "shippingDetails", "hasMerchantReturnPolicy", "priceValidUntil", "Organization doar microdata"], "data": "2026-12-09"},
+    "produs": {"url": "https://gym-stack.ro/products/proteina-din-zer-on-whey-gold-standard-2270g", "tipuri": ["Product", "Brand", "Offer", "AggregateRating", "BreadcrumbList"], "aggregateRating": {"valoare": 0, "numar": 0}, "data": "2026-11-25"},
+    "articol": {"url": "https://gym-stack.ro/blogs/news/cele-mai-bune-proteine", "tipuri": ["Article", "WebPage", "Person", "Organization"], "autor": "Gym Stack", "datePublished": "2024-12-10", "dateModified": "2024-12-11", "faq_intrebari": 0, "data": "2026-12-09"}
+   },
+   "categorie_proteine": {"url": "https://gym-stack.ro/collections/proteine-din-zer", "produse": 79, "cuvinte_text": 1003, "data": "2026-12-09"},
+   "articol": {"cuvinte_text": 2292, "tabele_html": 1, "linkuri_produse": 6, "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "nevizibile", "trustpilot": "fara profil", "livrare_gratuita_lei": 249, "magazin_fizic_ro": true, "data": "2026-11-25"},
+   "subcategorii_exemple": ["/collections/proteina-izolata", "/collections/concentrat-proteic-zer", "/collections/proteina-vegetala", "/collections/creatina-monohidrata", "/collections/bcaa", "/collections/suplimente-aminoacizi-esentiali", "/collections/glutamina", "/collections/gainere-si-carbohidrati-produse", "/collections/suplimente-masa-musculara", "/collections/slabire-produse"],
+   "viteza_mobil": {"performance": 45, "lcp_ms": 5686, "cls": 0.012, "tbt_ms": 1604, "data": "2026-11-25"},
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "pronutrition.ro": {
+   "cereri_azi": 6,
+   "platforma": "Magento", "platforma_data": "2026-11-25",
+   "sitemap": {"total": 705, "produse": 398, "categorii": null, "articole": 109, "nota": "articole numarate din listarea blogului, nu din sitemap", "data": "2026-11-25"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "implicit", "Google-Extended": "implicit", "Bingbot": "implicit", "disallow_generale": 30, "data": "2026-12-09"},
+   "llms_txt": {"status": 404, "data": "2026-12-09"},
+   "jsonld": {
+    "homepage": {"tipuri": ["WebSite", "Organization", "PostalAddress", "WebPage", "SpeakableSpecification"], "data": "2026-11-25"},
+    "categorie": {"url": "https://www.pronutrition.ro/produse/proteine/proteine-din-zer.html", "tipuri": ["BreadcrumbList", "WebPage", "OfferCatalog", "Product", "Offer", "OfferShippingDetails", "AggregateRating", "SpeakableSpecification", "WebSite"], "note": ["AggregateRating pe fiecare produs (pana la 1299 evaluari)", "1 bloc JSON-LD invalid"], "data": "2026-12-09"},
+    "produs": {"url": "https://www.pronutrition.ro/creatine-creapurer.html", "tipuri": ["Product", "Offer", "OfferShippingDetails", "UnitPriceSpecification", "AggregateRating", "Review", "FAQPage", "BreadcrumbList", "WebPage", "SpeakableSpecification"], "aggregateRating": {"valoare": 96, "scara": 100, "numar": 687}, "gtin": false, "faq_intrebari": 10, "recenzii_in_schema": 10, "data": "2026-12-09"},
+    "articol": {"url": "https://www.pronutrition.ro/blog/post/alimentatia-de-toamna-intareste-imunitatea.html", "tipuri": [], "autor": null, "data": "2026-12-09"}
+   },
+   "categorie_proteine": {"url": "https://www.pronutrition.ro/produse/proteine/proteine-din-zer.html", "cuvinte_text": 1751, "h2": 7, "data": "2026-12-09"},
+   "produs_bestseller": {"cuvinte_text": 1435, "tabele_html": 3, "data": "2026-12-09"},
+   "articol": {"cuvinte_text": 311, "cuvinte_vizibile": 1006, "linkuri_produse": 10, "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "proprii; 500-1300 pe produs", "trustpilot": "3,2 / 1", "livrare_gratuita_lei": 199, "magazin_fizic_ro": false, "certificari": "ISO 9001, HACCP, ISO 22000", "data": "2026-11-25"},
+   "subcategorii_exemple": ["/produse/proteine/proteine-din-zer.html", "/produse/proteine/wpi.html", "/produse/proteine/proteine-vegane.html", "/produse/creatina/creatina-monohidrata.html", "/produse/aminoacizi/bcaa-eaa.html", "/produse/aminoacizi/glutamina.html", "/produse/gainere.html", "/produse/cresterea-masei-musculare.html", "/produse/mostree.html"],
+   "pagini_speciale": ["/certificare-si-siguranta", "/blog/category/creatina.html"],
+   "viteza_mobil": {"performance": 30, "lcp_ms": 18666, "cls": 0.045, "tbt_ms": 10598, "data": "2026-11-25"},
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "shop.biotechusa.ro": {
+   "cereri_azi": 9,
+   "platforma": "Shopify", "platforma_data": "2026-12-09",
+   "sitemap": {"produse": 560, "categorii": 259, "articole": 0, "nota": "sitemap produse: 561 URL-uri inclusiv homepage; sitemap blog contine doar /blogs/news", "data": "2026-12-09"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "implicit", "Google-Extended": "implicit", "Bingbot": "implicit", "disallow_generale": 42, "data": "2026-12-09"},
+   "llms_txt": {"status": 200, "kb": 5.5, "sablon_shopify": true, "data": "2026-12-09"},
+   "jsonld": {
+    "homepage": {"tipuri": [], "microdata": ["Organization", "Product", "Offer"], "data": "2026-12-09"},
+    "categorie": {"url": "https://shop.biotechusa.ro/collections/proteine", "tipuri": [], "microdata": ["Organization", "Product", "Offer"], "note": ["1 bloc JSON-LD invalid"], "data": "2026-12-09"},
+    "produs": {"url": "https://shop.biotechusa.ro/products/bcaa-zero-amino-acid-700-g", "tipuri": ["ProductGroup", "Brand", "Offer", "Organization", "AggregateRating"], "aggregateRating": {"valoare": 4.9, "numar": 11847}, "gtin": false, "mpn": true, "faq_intrebari": 0, "livrare_retur_in_schema": false, "data": "2026-12-09"},
+    "articol": null
+   },
+   "categorie_proteine": {"url": "https://shop.biotechusa.ro/collections/proteine", "produse": 25, "cuvinte_vizibile_total": 579, "h2_text": 4, "data": "2026-12-09"},
+   "produs_bestseller": {"cuvinte_text": 358, "cuvinte_vizibile": 1348, "faq_vizibil_intrebari": 5, "qa_clienti": true, "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "Okendo (inferenta); 11847 pe BCAA Zero, 37027 pe Iso Whey Zero", "trustpilot": null, "livrare_gratuita_lei": 350, "magazin_fizic_ro": null, "data": "2026-12-09"},
+   "subcategorii_exemple": ["/collections/proteine", "/collections/creatine", "/collections/aminoacizi", "/collections/gainere", "/collections/dezvoltare-musculara", "/collections/slabire", "/collections/iso-whey-zero", "/collections/100-micronized-creatine-monohydrate"],
+   "viteza_mobil": "nemasurat",
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "vilgain.ro": {
+   "cereri_azi": 11,
+   "platforma": "proprie (neidentificata)", "platforma_data": "2026-12-09",
+   "sitemap": {"produse": 791, "categorii": 381, "articole": 133, "nota": "plus sitemap_recipes si sitemap_others, necitite", "data": "2026-12-09"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "implicit", "Google-Extended": "implicit", "Bingbot": "numit, permis (3 Disallow)", "disallow_generale": 4, "nota": "* are Disallow: /*?*", "data": "2026-12-09"},
+   "llms_txt": {"status": 404, "data": "2026-12-09"},
+   "jsonld": {
+    "homepage": {"tipuri": ["Organization", "Person", "PostalAddress", "ContactPoint", "MerchantReturnPolicy", "OfferCatalog", "AggregateRating", "WebPage", "WebSite", "SearchAction", "BreadcrumbList"], "note": ["legalName, vatID, taxID, adresa", "sameAs Instagram, Facebook, Wikidata Q111886390", "AggregateRating 4,47 / 65250 pe Organization"], "data": "2026-12-09"},
+    "categorie": {"url": "https://vilgain.ro/proteine-din-zer", "tipuri": ["BreadcrumbList", "ItemList", "Product", "AggregateOffer", "AggregateRating", "WebPage", "WebSite", "SearchAction", "Organization"], "note": ["ItemList 59"], "data": "2026-12-09"},
+    "produs": {"url": "https://vilgain.ro/vilgain-creatina-creapure-r", "tipuri": ["Product", "Brand", "AggregateOffer", "Offer", "OfferShippingDetails", "MerchantReturnPolicy", "WarrantyPromise", "AggregateRating", "Review", "Certification", "FAQPage", "BreadcrumbList", "Organization", "WebPage", "WebSite"], "aggregateRating": {"valoare": 4.8, "numar": 230}, "gtin": true, "faq_intrebari": 7, "livrare_retur_in_schema": true, "data": "2026-12-09"},
+    "articol": {"url": "https://vilgain.ro/cum-sa-alegeti-cel-mai-bun-baton-proteic", "tipuri": ["Article", "Person", "Organization", "AggregateRating", "BreadcrumbList"], "autor": "Mgr. Kristýna Kovářová", "datePublished": "2018-03-19", "dateModified": "2024-07-12", "data": "2026-12-09"}
+   },
+   "categorie_proteine": {"url": "https://vilgain.ro/proteine-din-zer", "produse_in_lista": 59, "cuvinte_text": null, "nota": "numaratoarea automata (4738) include meniul", "data": "2026-12-09"},
+   "produs_bestseller": {"cuvinte_text": 2131, "tabele_html": 6, "analize_laborator": true, "qa_clienti": true, "data": "2026-12-09"},
+   "articol": {"cuvinte_text": 848, "cuvinte_vizibile": 1756, "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "proprii; /reviews afiseaza 302273 recenzii verificate (tot grupul, neverificat pe Romania)", "trustpilot": null, "livrare_gratuita_lei": null, "nota_livrare": "bara de sus: promotie de Craciun, livrare gratuita peste 99 lei", "magazin_fizic_ro": null, "data": "2026-12-09"},
+   "subcategorii_exemple": ["/proteine-din-zer", "/concentrate-din-zer", "/izolate-proteice-din-zer", "/proteine-vegane", "/creatina", "/creatina-creapura", "/eaa", "/gainere-si-carbohidrati", "/pre-workout", "/arzatoare-de-grasimi", "/proteine/nu-contine/fara-lactoza"],
+   "pagini_speciale": ["/reviews", "/brands", "/recipes", "/referral", "/b2b", "/newsroom", "/cele-mai-bune-proteine-pe-care-le-poti-cumpara-de-la-noi-in-2026"],
+   "viteza_mobil": "nemasurat",
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "advancednutrition.ro": {
+   "cereri_azi": 12,
+   "platforma": "ContentSpeed", "platforma_data": "2026-12-09",
+   "sitemap": {"produse": 1131, "categorii": 55, "articole": 26, "marci": 40, "nota": "plus sitemap_promos si sitemap_articles (pagini statice), necitite", "data": "2026-12-09"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "implicit", "Google-Extended": "implicit", "Bingbot": "implicit", "disallow_generale": 2, "data": "2026-12-09"},
+   "llms_txt": {"status": 404, "data": "2026-12-09"},
+   "jsonld": {
+    "homepage": {"tipuri": ["WebSite", "SearchAction", "Organization", "ContactPoint", "PostalAddress"], "note": ["legalName, adresa", "sameAs Facebook/Instagram/YouTube"], "data": "2026-12-09"},
+    "categorie": {"url": "https://advancednutrition.ro/eaa-aminoacizi-esentiali", "tipuri": ["BreadcrumbList"], "data": "2026-12-09"},
+    "produs": {"url": "https://www.advancednutrition.ro/creatina/nutrend-creatine-monohydrate-creapure-500g-00001140.html", "tipuri": ["Product", "Brand", "Offer"], "aggregateRating": null, "gtin": true, "faq_intrebari": 0, "livrare_retur_in_schema": false, "data": "2026-12-09"},
+    "articol": {"url": "https://www.advancednutrition.ro/blog/creatina.html", "tipuri": ["WebPage"], "nota": "pagina aproape goala in HTML brut", "data": "2026-12-09"}
+   },
+   "categorie_exemplu": {"url": "https://advancednutrition.ro/eaa-aminoacizi-esentiali", "produse": 11, "cuvinte_text": 367, "nota": "categoria principala de proteine necitita; aceasta e categoria care apare in Google", "data": "2026-12-09"},
+   "produs_bestseller": {"cuvinte_text": 620, "recenzii": 0, "tabel_nutritional_text": true, "data": "2026-12-09"},
+   "incredere": {"firma": "Advanced Nutrition S.R.L., RO25849479, J29/1263/2009, București", "recenzii_site": "0 pe produsul citit", "trustpilot": null, "livrare_gratuita_lei": null, "magazin_fizic_ro": null, "data": "2026-12-09"},
+   "subcategorii_exemple": ["/whey-izolat", "/concentrate-proteice", "/creatina", "/bcaa", "/eaa-aminoacizi-esentiali", "/glutamina", "/fara-cofeina", "/masa-musculara-carbohidrati", "/slabire-definire", "/1-servire", "/marci/nutrend"],
+   "viteza_mobil": "nemasurat",
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "geniusnutrition.ro": {
+   "cereri_azi": 3,
+   "platforma": "Shopify", "platforma_data": "2026-11-25",
+   "sitemap": {"total": 341, "produse": 200, "categorii": 27, "articole": 95, "data": "2026-11-25"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "implicit", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "implicit", "Google-Extended": "implicit", "Bingbot": "implicit", "disallow_generale": 42, "data": "2026-12-09"},
+   "llms_txt": {"status": 200, "kb": 5.7, "sablon_shopify": true, "data": "2026-11-25"},
+   "jsonld": {
+    "homepage": {"tipuri": ["Organization", "WebSite", "SearchAction"], "data": "2026-11-25"},
+    "categorie": {"url": "https://geniusnutrition.ro/collections/proteine", "tipuri": ["Organization"], "note": ["sameAs Facebook/Instagram/TikTok/YouTube, cu valori goale"], "data": "2026-12-09"},
+    "produs": {"tipuri": ["Organization"], "nota": "fara Product pe 0 din 454 pagini de produs", "aggregateRating": null, "data": "2026-11-16"},
+    "articol": {"tipuri": ["Article"], "nota": "pe 18 din 23 de articole verificate; autor 'Genius Nutrition'", "data": "2026-11-16"}
+   },
+   "categorie_proteine": {"url": "https://geniusnutrition.ro/collections/proteine", "cuvinte_text": 0, "h2": 0, "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "Stamped; 373 pe WHEY-X5 2 kg", "livrare_gratuita_lei": 300, "magazin_fizic_ro": true, "certificari": "ISO 22000", "data": "2026-11-16"},
+   "subcategorii_exemple": ["/collections/gainer", "/collections/intra-workout", "/collections/vegan", "/collections/hidratare", "/collections/pre-workout", "/collections/arzatoare-de-grasimi"],
+   "viteza_mobil": {"performance": 46, "lcp_ms": 12141, "cls": 0.026, "tbt_ms": 877, "data": "2026-11-25"},
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  },
+  "dynutrition.ro": {
+   "cereri_azi": 5,
+   "platforma": "Shopify", "platforma_data": "2026-11-25",
+   "sitemap": {"total": 399, "produse": 108, "categorii": 40, "articole": 145, "data": "2026-11-25"},
+   "robots": {"GPTBot": "implicit", "OAI-SearchBot": "numit, Allow", "ChatGPT-User": "implicit", "ClaudeBot": "implicit", "PerplexityBot": "numit, Allow", "Google-Extended": "implicit", "Bingbot": "implicit", "disallow_generale": 43, "nota": "numit si Claude-Web", "data": "2026-12-09"},
+   "llms_txt": {"status": 200, "kb": 5.7, "sablon_shopify": true, "data": "2026-11-25"},
+   "jsonld": {
+    "homepage": {"tipuri": ["Organization", "WebSite", "SearchAction"], "data": "2026-11-25"},
+    "categorie": {"url": "https://dynutrition.ro/collections/mass-gainer", "tipuri": ["ItemList", "Product", "BreadcrumbList", "Organization", "FAQPage"], "note": ["FAQPage 4 intrebari", "ItemList 2"], "data": "2026-12-09"},
+    "produs": {"url": "https://dynutrition.ro/products/creatina-monohidrat-300g", "tipuri": ["ProductGroup", "Product", "Brand", "Offer", "FAQPage", "BreadcrumbList", "Organization"], "aggregateRating": null, "gtin": true, "faq_intrebari": 3, "livrare_retur_in_schema": false, "data": "2026-12-09"},
+    "articol": {"url": "https://dynutrition.ro/blogs/press-releases/dieta-cu-cuisoare", "tipuri": ["Article", "WebPage", "Person", "BreadcrumbList", "Organization"], "autor": "Marketing DY Nutrition", "datePublished": "2026-12-08", "faq_intrebari": 0, "data": "2026-12-09"}
+   },
+   "categorie_exemplu": {"url": "https://dynutrition.ro/collections/mass-gainer", "produse": 2, "cuvinte_text": 852, "cuvinte_sus": 505, "data": "2026-12-09"},
+   "produs_bestseller": {"cuvinte_text": 700, "data": "2026-12-09"},
+   "articol": {"cuvinte_text": 2143, "tabele_html": 6, "aparitii_pubmed": 8, "linkuri_produse": 1, "data": "2026-12-09"},
+   "incredere": {"recenzii_site": "Judge.me; peste 1100", "trustpilot": "4,6 / 1451", "livrare_gratuita_lei": 300, "magazin_fizic_ro": false, "certificari": "GMP / cGMP declarat", "data": "2026-11-25"},
+   "subcategorii_exemple": ["/collections/whey-protein", "/collections/mass-gainer", "/collections/glutamina", "/collections/masa-musculara", "/collections/scadere-in-greutate", "/collections/recovery"],
+   "viteza_mobil": {"performance": 47, "lcp_ms": 6704, "cls": 0.0, "tbt_ms": 1383, "data": "2026-11-25"},
+   "backlinkuri": "necesita Ahrefs/Semrush"
+  }
+ },
+ "gap_cuvinte_cheie": [
+  {"q": "proteina whey", "concurenti": [{"poz": 1, "url": "gymbeam.ro/proteine-din-zer-whey", "tip": "sub-categorie"}, {"poz": 4, "url": "myprotein.ro/c/nutrition/protein/whey-protein/", "tip": "sub-categorie"}, {"poz": 6, "url": "nutriland.ro/blogs/dictionar/proteina-whey", "tip": "glosar"}], "pagina_noastra": "sub-colectie noua 'proteina din zer' sub /collections/pudra-proteica; intrare de glosar"},
+  {"q": "proteine", "concurenti": [{"poz": 2, "url": "nutriland.ro/collections/proteine", "tip": "categorie"}, {"poz": 3, "url": "gymbeam.ro/proteine", "tip": "categorie"}, {"poz": 5, "url": "shop.biotechusa.ro/collections/proteine", "tip": "categorie"}, {"poz": 8, "url": "myprotein.ro/c/nutrition/protein/", "tip": "categorie"}], "pagina_noastra": "/collections/pudra-proteica (imbunatatit)"},
+  {"q": "proteina din zer", "concurenti": [{"poz": 2, "url": "gymbeam.ro/proteine-din-zer-whey", "tip": "sub-categorie"}, {"poz": 4, "url": "pronutrition.ro/produse/proteine/proteine-din-zer.html", "tip": "sub-categorie"}, {"poz": 5, "url": "vilgain.ro/proteine-din-zer", "tip": "sub-categorie"}, {"poz": 6, "url": "myprotein.ro/c/nutrition/protein/whey-protein/", "tip": "sub-categorie"}, {"poz": 7, "url": "gymbeam.ro/blog/zerul-si-proteinele-din-zer-tot-ce-trebuie-sa-stiti/", "tip": "ghid blog"}, {"poz": 9, "url": "gym-stack.ro/collections/proteine-din-zer", "tip": "sub-categorie"}], "pagina_noastra": "sub-colectie noua 'proteina din zer'; ghid /pages/ghid-* legat"},
+  {"q": "izolat proteic", "concurenti": [{"poz": 1, "url": "gymbeam.ro/izolati-proteici", "tip": "sub-categorie"}, {"poz": 2, "url": "nutriland.ro/collections/izolat-proteic-din-zer", "tip": "sub-categorie"}, {"poz": 5, "url": "myprotein.ro/c/nutrition/protein/protein-isolate/", "tip": "sub-categorie"}, {"poz": 6, "url": "pronutrition.ro/wpi.html", "tip": "produs"}], "pagina_noastra": "sub-colectie noua 'izolat proteic'"},
+  {"q": "creatina", "concurenti": [{"poz": 4, "url": "gymbeam.ro/creatina", "tip": "categorie"}, {"poz": 5, "url": "shop.biotechusa.ro/collections/creatine", "tip": "categorie"}], "pagina_noastra": "/collections/creatina + /pages/ghid-* (imbunatatit)"},
+  {"q": "creatina monohidrata", "concurenti": [{"poz": 1, "url": "gymbeam.ro/creatina-monohidrat", "tip": "sub-categorie"}, {"poz": 4, "url": "dynutrition.ro/products/creatina-monohidrat-300g", "tip": "produs"}, {"poz": 5, "url": "myprotein.ro/c/nutrition/creatine/creatine-monohydrate/", "tip": "sub-categorie"}, {"poz": 6, "url": "nutriland.ro/collections/creatina-monohidrata", "tip": "sub-categorie"}], "pagina_noastra": "sub-colectie noua 'creatina monohidrata' sub /collections/creatina"},
+  {"q": "pre workout", "concurenti": [{"poz": 1, "url": "nutriland.ro/collections/pre-workout-fara-cofeina", "tip": "sub-categorie"}, {"poz": 2, "url": "geniusnutrition.ro/collections/pre-workout", "tip": "categorie"}, {"poz": 3, "url": "gymbeam.ro/stimulenti-pentru-pre-antrenament", "tip": "categorie"}, {"poz": 6, "url": "dynutrition.ro/collections/preworkout", "tip": "categorie"}, {"poz": 7, "url": "myprotein.ro/c/nutrition/pre-post-workout/pre-workout/", "tip": "categorie"}, {"poz": 8, "url": "gym-stack.ro/collections/pre-workout-produse", "tip": "categorie"}], "pagina_noastra": "/collections/suplimente-pre-workout (imbunatatit)"},
+  {"q": "vitamine si minerale", "concurenti": [], "nota": "doar farmacii", "pagina_noastra": "/collections/vitamine-si-minerale"},
+  {"q": "aminoacizi", "concurenti": [{"poz": 2, "url": "shop.biotechusa.ro/collections/aminoacizi", "tip": "categorie"}, {"poz": 8, "url": "nutriland.ro/collections/aminoacizi", "tip": "categorie"}], "pagina_noastra": "/collections/aminoacizi (imbunatatit)"},
+  {"q": "bcaa", "concurenti": [{"poz": 2, "url": "gymbeam.ro/bcaa", "tip": "sub-categorie"}, {"poz": 4, "url": "shop.biotechusa.ro/products/bcaa-zero-amino-acid-700-g", "tip": "produs"}, {"poz": 6, "url": "nutriland.ro/collections/bcaa", "tip": "sub-categorie"}, {"poz": 7, "url": "gym-stack.ro/blogs/news/bcaa-ce-este-care-sunt-beneficiile-consumului-si-cum-se-administreaza-in-mod-corect", "tip": "ghid blog"}], "pagina_noastra": "sub-colectie noua 'BCAA' sub /collections/aminoacizi + articol blog"},
+  {"q": "suplimente sportive", "concurenti": [{"poz": 1, "url": "gymbeam.ro/", "tip": "homepage"}, {"poz": 2, "url": "advancednutrition.ro/", "tip": "homepage"}, {"poz": 3, "url": "gym-stack.ro/", "tip": "homepage"}, {"poz": 4, "url": "geniusnutrition.ro/", "tip": "homepage"}, {"poz": 9, "url": "nutriland.ro/", "tip": "homepage"}], "pagina_noastra": "homepage"},
+  {"q": "suplimente nutritive", "concurenti": [{"poz": 1, "url": "gymbeam.ro/", "tip": "homepage"}, {"poz": 2, "url": "advancednutrition.ro/", "tip": "homepage"}, {"poz": 4, "url": "nutriland.ro/", "tip": "homepage"}, {"poz": 5, "url": "gym-stack.ro/", "tip": "homepage"}, {"poz": 7, "url": "pronutrition.ro/", "tip": "homepage"}], "pagina_noastra": "homepage"},
+  {"q": "haine fitness", "concurenti": [{"poz": 4, "url": "gymbeam.ro/imbracaminte-pentru-fitness", "tip": "categorie"}, {"poz": 8, "url": "myprotein.ro/c/clothing/", "tip": "categorie"}], "pagina_noastra": "/collections/echipament-sala"},
+  {"q": "haine sala barbati", "concurenti": [{"poz": 7, "url": "myprotein.ro/c/clothing/", "tip": "categorie"}], "pagina_noastra": "/collections/haine-mnx sau sub-colectie 'barbati' in /collections/echipament-sala"},
+  {"q": "batoane proteice", "concurenti": [{"poz": 2, "url": "pronutrition.ro/produse/batoane-proteice-si-gustari.html", "tip": "categorie"}, {"poz": 3, "url": "gymbeam.ro/batoane-proteice", "tip": "categorie"}, {"poz": 7, "url": "vilgain.ro/cum-sa-alegeti-cel-mai-bun-baton-proteic", "tip": "articol 'cel mai bun'"}], "pagina_noastra": "/collections/batoane-proteice + articol 'cum alegi / cele mai bune batoane'"},
+  {"q": "arzatoare de grasimi", "concurenti": [{"poz": 1, "url": "nutriland.ro/collections/termogenice", "tip": "sub-categorie"}, {"poz": 2, "url": "gymbeam.ro/arzator-de-grasime", "tip": "categorie"}, {"poz": 6, "url": "vilgain.ro/arzatoare-de-grasimi", "tip": "categorie"}, {"poz": 8, "url": "gymbeam.ro/arzator-de-grasime/gymbeam", "tip": "filtru de marca"}], "pagina_noastra": "/collections/arzator-de-grasimi (imbunatatit)"},
+  {"q": "glutamina", "concurenti": [], "nota": "farmacii si site-uri medicale", "pagina_noastra": "articol de blog / ghid; sub-colectie doar daca avem produse"},
+  {"q": "aminoacizi esentiali eaa", "concurenti": [{"poz": 2, "url": "advancednutrition.ro/eaa-aminoacizi-esentiali", "tip": "sub-categorie"}, {"poz": 3, "url": "nutriland.ro/collections/eaa", "tip": "sub-categorie"}, {"poz": 7, "url": "shop.biotechusa.ro/products/eaa-capsula-200", "tip": "produs"}, {"poz": 8, "url": "gymbeam.ro/blog/aminoacizii-esentiali-eaa-efectele-acestora-sursele-si-modul-de-administrare/", "tip": "ghid blog"}], "pagina_noastra": "sub-colectie noua 'EAA' sub /collections/aminoacizi"},
+  {"q": "magneziu bisglicinat", "concurenti": [], "nota": "farmacii", "pagina_noastra": "produs + articol (/collections/vitamine-si-minerale, blog)"},
+  {"q": "pre workout fara cofeina", "concurenti": [{"poz": 2, "url": "pronutrition.ro/quantum-leap.html", "tip": "produs"}, {"poz": 3, "url": "advancednutrition.ro/fara-cofeina", "tip": "sub-categorie"}, {"poz": 4, "url": "nutriland.ro/blogs/news/care-sunt-cele-mai-recomandate-suplimente-pre-workout-fara-cofeina-disponibile-pe-piata-din-romania-in-2026-5-variante-de-top", "tip": "top"}, {"poz": 6, "url": "vilgain.ro/vilgain-pre-workout-fara-stimulente-3-0", "tip": "produs"}, {"poz": 7, "url": "myprotein.ro/p/sports-nutrition/myprotein-caffeine-free-pre-workout/11653913/", "tip": "produs"}], "pagina_noastra": "sub-colectie sau articol 'pre-workout fara cofeina' legat din /collections/suplimente-pre-workout (daca avem produs: neverificat)"},
+  {"q": "cea mai buna proteina whey", "concurenti": [{"poz": 2, "url": "nutriland.ro/blogs/news/cele-mai-recomandate-proteine-whey-cu-raport-calitate-pret-in-2025-4-variante-potrivite-nevoilor-tale", "tip": "top"}, {"poz": 3, "url": "gymbeam.ro/proteine-din-zer-whey", "tip": "sub-categorie"}, {"poz": 6, "url": "gymbeam.ro/blog/cum-sa-alegeti-o-proteina-comparatie-intre-true-whey-just-whey-si-alte-bestseller-uri-gymbeam/", "tip": "ghid comparativ"}, {"poz": 7, "url": "gym-stack.ro/blogs/news/cele-mai-bune-proteine", "tip": "top"}], "pagina_noastra": "articol nou de tip top (blog)"},
+  {"q": "cea mai buna creatina", "concurenti": [{"poz": 6, "url": "gymbeam.ro/blog/cum-sa-alegeti-cea-mai-buna-creatina/", "tip": "ghid blog"}, {"poz": 7, "url": "gym-stack.ro/blogs/news/cea-mai-buna-creatina-monohidrata", "tip": "top"}, {"poz": 9, "url": "nutriland.ro/blogs/news/cea-mai-buna-creatina", "tip": "top"}], "pagina_noastra": "articol nou de tip top (blog)"},
+  {"q": "proteina vegana", "concurenti": [{"poz": 1, "url": "myprotein.ro/c/nutrition/protein/vegan-protein/", "tip": "sub-categorie"}, {"poz": 6, "url": "gymbeam.ro/proteine-pe-baza-de-plante", "tip": "sub-categorie"}, {"poz": 9, "url": "nutriland.ro/collections/proteina-vegetala", "tip": "sub-categorie"}], "pagina_noastra": "sub-colectie 'proteina vegana' doar daca avem produse (neverificat); altfel articol de blog"},
+  {"q": "omega 3", "concurenti": [], "nota": "farmacii si site-uri medicale", "pagina_noastra": "produs + articol"},
+  {"q": "mass gainer", "concurenti": [{"poz": 2, "url": "dynutrition.ro/collections/mass-gainer", "tip": "sub-categorie"}, {"poz": 3, "url": "nutriland.ro/collections/gainer", "tip": "sub-categorie"}, {"poz": 4, "url": "gymbeam.ro/gainere", "tip": "sub-categorie"}, {"poz": 5, "url": "pronutrition.ro/pro-mass.html", "tip": "produs"}, {"poz": 6, "url": "myprotein.ro/p/sports-nutrition/origin-mass-gainer/15607337/", "tip": "produs"}], "pagina_noastra": "sub-colectie noua 'gainer'"}
+ ],
+ "volume_cautare": "necesita Keyword Planner/Ahrefs"
+}

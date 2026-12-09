@@ -1,0 +1,12 @@
+# Paginile masurate la viteza: cheie<spatiu>cale. Aceleasi in fiecare luna, ca sa se poata compara.
+home /
+col_proteine /collections/pudra-proteica
+col_creatina /collections/creatina
+col_preworkout /collections/suplimente-pre-workout
+prod_whey /products/prime-whey-2000g
+prod_creapure /products/creatina-creapure
+prod_creatina /products/creatina-monohidrat-micronized-300g-fara-aroma
+prod_nitrox /products/nitrox
+prod_crema_orez /products/crema-de-orez-caramel-sarat
+art_creatina /blogs/news/ce-este-creatina
+art_pret_proteina /blogs/news/cat-costa-proteina-din-zer-romania

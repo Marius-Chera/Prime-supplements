@@ -1,18 +1,18 @@
 {
- "data": "2026-12-08",
+ "data": "2026-12-09",
  "produse_active": 209,
- "nota": "Produsele MNX/haine cu stoc mic (<=11) nu sunt listate individual; sunt excluse oricum din campanii. Produsele absente din snapshot sunt tratate ca stoc 0. Variantele pe arome nu mai sunt salvate (se compară doar totalInventory). Pachetele neindividualizate din snapshotul vechi (pachet-trio..., pachet-rutina-zilnica..., etc.) nu mai sunt active azi. Actualizat 03.12: suplimentele/alimentele reîmprospătate din Shopify; hainele nu au fost reîmprospătate individual (excluse oricum). Actualizat 07.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 08.12: suplimente/alimente reîmprospătate din Shopify.",
+ "nota": "Produsele MNX/haine cu stoc mic (<=11) nu sunt listate individual; sunt excluse oricum din campanii. Produsele absente din snapshot sunt tratate ca stoc 0. Variantele pe arome nu mai sunt salvate (se compară doar totalInventory). Pachetele neindividualizate din snapshotul vechi (pachet-trio..., pachet-rutina-zilnica..., etc.) nu mai sunt active azi. Actualizat 03.12: suplimentele/alimentele reîmprospătate din Shopify; hainele nu au fost reîmprospătate individual (excluse oricum). Actualizat 07.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 08.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 09.12: comparație completă, valori principale reîmprospătate.",
  "produse": {
   "baton-proteic-capsuni": {
    "totalInventory": 16,
    "publishedAt": "2025-05-05"
   },
   "baton-proteic-caramel-sarat": {
-   "totalInventory": 31,
+   "totalInventory": 29,
    "publishedAt": "2026-03-09"
   },
   "citrus-bergamot": {
-   "totalInventory": 168,
+   "totalInventory": 165,
    "publishedAt": "2025-05-05"
   },
   "ashwagandha-ksm-66": {
@@ -20,7 +20,7 @@
    "publishedAt": "2025-05-05"
   },
   "vitamina-d3-k2": {
-   "totalInventory": 912,
+   "totalInventory": 909,
    "publishedAt": "2025-11-19"
   },
   "testo-revive-500-ml": {
@@ -408,15 +408,15 @@
    "publishedAt": "2025-05-05"
   },
   "crema-de-orez-fara-aroma": {
-   "totalInventory": 50,
+   "totalInventory": 48,
    "publishedAt": "2025-05-05"
   },
   "crema-de-orez-caramel-sarat": {
-   "totalInventory": 191,
+   "totalInventory": 190,
    "publishedAt": "2025-05-05"
   },
   "crema-de-orez-sirop-de-artar": {
-   "totalInventory": 193,
+   "totalInventory": 194,
    "publishedAt": "2025-05-05"
   },
   "instant-drink-frutilu-pineapple-10g": {

@@ -26,7 +26,7 @@
 | **Expirări** | toți | adăugare cu căutare după nume sau cod de bare (din stocul Oblio), data „31.12.2026” sau „12.2026”, stările ca în foaie (EXPIRAT, EXPIRĂ ÎN 30 ZILE / 2 / 3 LUNI, VERIFICĂ DATA), status pe raft / scos / vândut |
 | **Setări** | proprietari | conturi (nume + PIN), butonul de sincronizare Oblio |
 
-**Conturi:** proprietar (PIN 6+ cifre) vede tot; angajat (PIN 4+ cifre) completează doar azi și ultimele 3 zile, nu vede profitul, salariile și facturile. 5 PIN-uri greșite → blocat 15 minute.
+**Conturi:** proprietar (PIN 6+ cifre) vede tot; angajat (PIN 4+ cifre) completează azi și orice zi trecută (limita de 3 zile scoasă pe 9.12.2026), nu vede profitul, salariile și facturile. 5 PIN-uri greșite → blocat 15 minute.
 
 **Categoriile care NU intră în profitul magazinului** (dar se văd separat): „Cheltuială a firmei, nu a magazinului” (combustibilul/telefonul agentului Alex Trif, ședințele foto, dosarul USAMV), „Bani predați (Marius / bancă)” și „Bani de recuperat” (produse luate „de achitat”).
 

@@ -1,4 +1,6 @@
-# Total Admin (varianta de vânzare) – pașii lui Marius
+# Dispecto (fostul „Total Admin”, varianta de vânzare) – pașii lui Marius
+
+Numele **Dispecto** a fost ales de Marius pe 11.12.2026 (verificarea de marcă: `TOTAL-ADMIN-PUBLIC-NUME-MARCA-2026-12-11.md`).
 
 Actualizat 11.12.2026. Codul e pe branch-ul `total-admin-public` din `prime-expediere` (GitHub), folder local `D:\Proiecte Claude\Prime Supplements\total-admin-public`. Aplicația Prime (`main`, `prime-expediere`) **nu se atinge** de aici.
 
@@ -8,11 +10,11 @@ Nu se cer chei sau parole în chat: secretele le pui tu, cu comenzile de mai jos
 
 ## A. Ca să o vezi funcționând (circa 20–30 de minute din partea ta)
 
-Rezultatul: Total Admin deschis în adminul unui **magazin de test** Shopify (gol, cu comenzi de probă), cu aspectul neutru (antet alb, verde-petrol). Nu emite nimic real: pornește în modul umbră și nu are încă Oblio sau curieri conectați.
+Rezultatul: Dispecto deschis în adminul unui **magazin de test** Shopify (gol, cu comenzi de probă), cu aspectul neutru (antet alb, verde-petrol). Nu emite nimic real: pornește în modul umbră și nu are încă Oblio sau curieri conectați.
 
 ### Pasul 1 – Aplicația nouă în Dev Dashboard (tu)
 1. Intri pe **dev.shopify.com** cu contul cu care ai creat „Prime Expediere”.
-2. **Apps → Create app → Start from Dev Dashboard**. Nume: **Total Admin**.
+2. **Apps → Create app → Start from Dev Dashboard**. Nume: **Dispecto**.
 3. Din pagina aplicației copiezi **Client ID** și mi-l scrii în chat (e public, nu e secret).
 4. **Client secret** NU mi-l dai. Îl pui tu la pasul 4.
 
@@ -22,7 +24,7 @@ Rezultatul: Total Admin deschis în adminul unui **magazin de test** Shopify (go
 3. Îmi scrii adresa lui `….myshopify.com`.
 
 ### Pasul 3 – Resursele Cloudflare (eu, după „da”-ul tău)
-Pe contul Cloudflare al Prime (Workers Paid), dar **separate** de Prime: Worker `ta-public`, baza D1 `ta-public`, bucket R2 `ta-public-docs`, cozile `ta-public-tick` și `ta-public-tick-dlq`. Costul suplimentar e practic zero la un magazin de test. Prime nu e afectat: alt nume, altă bază de date.
+Pe contul Cloudflare al Prime (Workers Paid), dar **separate** de Prime: Worker `dispecto`, baza D1 `dispecto`, bucket R2 `dispecto-docs`, cozile `dispecto-tick` și `dispecto-tick-dlq`. Costul suplimentar e practic zero la un magazin de test. Prime nu e afectat: alt nume, altă bază de date.
 
 ### Pasul 4 – Secretele (tu, două comenzi în terminal)
 Din folderul `total-admin-public`, cu terminalul deschis:
@@ -41,10 +43,10 @@ node -e "console.log(require('crypto').randomBytes(32).toString('hex'))" | npx w
 ```powershell
 npx @shopify/cli app deploy
 ```
-Te loghezi cu contul tău Shopify, alegi aplicația **Total Admin**, confirmi. Comanda trimite din `shopify.app.toml` adresa aplicației, permisiunile și webhook-urile (dezinstalare + cele 3 de confidențialitate).
+Te loghezi cu contul tău Shopify, alegi aplicația **Dispecto**, confirmi. Comanda trimite din `shopify.app.toml` adresa aplicației, permisiunile și webhook-urile (dezinstalare + cele 3 de confidențialitate).
 
 ### Pasul 6 – Instalarea pe magazinul de test (tu)
-Dev Dashboard → Total Admin → **Install app** → alegi `total-admin-test`. Se deschide în admin. Primul utilizator care o deschide devine **admin** al aplicației.
+Dev Dashboard → Dispecto → **Install app** → alegi `total-admin-test`. Se deschide în admin. Primul utilizator care o deschide devine **admin** al aplicației.
 
 ---
 
@@ -59,7 +61,7 @@ Ordinea e cea din raport (cap. 8). Pe scurt:
 | 3 | 3–5 magazine pilot gratuite, 4–6 săptămâni | tu găsești magazinele, Claude le instalează | după 2 |
 | 4 | Facturarea prin Shopify (planurile Gratuit / Pro 29,99 $ / Business 59,99 $), politica de confidențialitate, termeni, pagina din App Store în engleză (nume, icon 1200×1200, 3–6 capturi), screencast în engleză, conturi demo pentru recenzori | Claude pregătește; tu + avocat pentru termeni | după 3 |
 | 5 | Contul de partener: taxa unică de 19 $, firma care încasează, contul bancar în dolari | **tu** | oricând până la 6 |
-| 6 | Trimiterea la recenzie: Dev Dashboard → Total Admin → **Distribution → Shopify App Store** → completezi pagina → **Submit for review** | tu apeși, Claude completează textele | ultimul pas |
+| 6 | Trimiterea la recenzie: Dev Dashboard → Dispecto → **Distribution → Shopify App Store** → completezi pagina → **Submit for review** | tu apeși, Claude completează textele | ultimul pas |
 | 7 | Recenzia Shopify | Shopify | circa 2–6 săptămâni (nepublicat oficial) |
 
 **Cel mai devreme realist pe App Store: aprilie–mai 2027.** Până atunci, piloții o pot folosi instalată direct (link de instalare din Dev Dashboard, fără App Store).
@@ -68,4 +70,4 @@ De ținut minte:
 - Shopify cere ca **toată plata aplicației să treacă prin Shopify**. Nu se poate încasa separat pe factură.
 - Shopify ia 0 % comision până la primul 1.000.000 $ încasat, plus 2,9 % taxă de procesare.
 - Recenzorii au nevoie de **conturi demo** la programul de facturare și la curier, fără 2FA.
-- Numele „Total Admin” n-a fost verificat ca marcă (pare generic, deci greu de protejat). Înainte de lansare merită o căutare făcută de un consilier.
+- Numele **Dispecto** are cel mai mic risc din cele 12 verificate (nicio aplicație și nicio marcă identică găsită, dispecto.ro pare liber), dar înainte de înregistrarea mărcii (OSIM sau EUIPO, clasele 9 și 42, plus 39 de verificat) trebuie o căutare făcută de un consilier.

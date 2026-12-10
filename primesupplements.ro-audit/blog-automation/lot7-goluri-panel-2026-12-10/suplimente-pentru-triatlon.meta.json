@@ -1,18 +1,20 @@
 {
- "handle": "suplimente-pentru-triatlon",
- "title": "Suplimente pentru triatlon: ce iei la fiecare probă",
- "seoTitle": "Suplimente pentru triatlon: ce iei la fiecare probă",
- "seoDesc": "Suplimente pentru triatlon: ce bei pe bicicletă, ce tolerează stomacul la alergare, ce arată studiile despre tabletele de sare și ce nu are rost.",
- "summary": "La triatlon au rost puține suplimente: o băutură cu carbohidrați și săruri minerale pe bicicletă, mâncare ușoară sau geluri la distanțele lungi și o proteină după antrenamentele duble. În apă nu se poate lua nimic, iar la alergare stomacul tolerează mai puțin; tabletele de sare nu au arătat un folos într-un studiu pe 413 triatloniști.",
- "keyword": "suplimente pentru triatlon",
- "tags": [
-  "Suplimente de sală",
-  "hub:suplimente-sala",
-  "intent:public-tinta:suplimente-triatlon"
- ],
- "imageAlt": "Zonă de tranziție la triatlon: bicicletă de șosea, pantofi de alergare, cască și ochelari de înot pe un prosop",
- "intrebariRadar": [
-  "Ce suplimente recomanzi pentru triatlon?"
- ],
- "publishDate": "2027-01-13T18:00:00Z"
+  "handle": "suplimente-pentru-triatlon",
+  "title": "Suplimente pentru triatlon: ce iei la fiecare probă",
+  "seoTitle": "Suplimente pentru triatlon: ce iei la fiecare probă",
+  "seoDesc": "Suplimente pentru triatlon: ce bei pe bicicletă, ce tolerează stomacul la alergare, ce arată studiile despre tabletele de sare și ce nu are rost.",
+  "summary": "La triatlon au rost puține suplimente: o băutură cu carbohidrați și săruri minerale pe bicicletă, mâncare ușoară sau geluri la distanțele lungi și o proteină după antrenamentele duble. În apă nu se poate lua nimic, iar la alergare stomacul tolerează mai puțin; tabletele de sare nu au arătat un folos într-un studiu pe 413 triatloniști.",
+  "keyword": "suplimente pentru triatlon",
+  "tags": [
+    "Suplimente de sală",
+    "hub:suplimente-sala",
+    "intent:public-tinta:suplimente-triatlon"
+  ],
+  "imageAlt": "Zonă de tranziție la triatlon: bicicletă de șosea, pantofi de alergare, cască și ochelari de înot pe un prosop",
+  "intrebariRadar": [
+    "Ce suplimente recomanzi pentru triatlon?"
+  ],
+  "publishDate": "2027-01-04T11:00:00Z",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-triatlon-v2.jpg?v=1796937994",
+  "id": "gid://shopify/Article/1025794441591"
 }

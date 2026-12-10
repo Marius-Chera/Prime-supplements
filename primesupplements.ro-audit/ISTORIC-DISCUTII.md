@@ -1063,3 +1063,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Deschis: urcarea reparațiilor de securitate și la Prime (doar cu „da”); cheia Cargus și parola WebExpress (le schimbă Marius).
 - 10.12 (seara): Marius: „Da, urcă-le la mine” → reparațiile de securitate rulează și la Prime (fără schimbarea aspectului). Termenele de păstrare (13 luni / 3 ani / 24 luni) sunt active; le schimbăm dacă Marius vrea altele.
 - 10.12 (seara), **decis de Marius**: în versiunea publică fiecare firmă își alege curierul și programul de facturare și își pune singură cheile API. Noi oferim doar alegerea (adaptoarele) și păstrăm cheile criptate separat pe fiecare magazin (ca în raport, cap. 6, punctul 2). Cheia Cargus de schimbat e doar cea a Prime.
+
+## 10.12.2026 – Blog: lotul 8 și pozele cu Gemini
+- Marius a cerut încă 20 de articole 100/100 despre CrossFit și sporturi practicate de oameni obișnuiți (padel, hiking, mers pe munte etc.) → lotul 8, programat 7–11.01.2027, 4 pe zi.
+- Marius: „fă-le tu cu Gemini” → pozele lipsă se fac cu Gemini prin rulări cloud (cheia plătită e doar în cloud; cheia gratuită de pe PC nu generează imagini). Regula: fără sigle de marcă în poze – Claude le verifică vizual și le estompează sau le regenerează.

@@ -1,0 +1,21 @@
+{
+  "handle": "trail-running-alimentatie-si-hidratare",
+  "title": "Trail running: alimentație și hidratare pe traseele lungi",
+  "seoTitle": "Trail running: ce mănânci și ce bei pe traseu",
+  "seoDesc": "Trail running: ce mănânci înainte, câți carbohidrați pe oră iei pe traseu, cum bei din vestă, cum eviți problemele de stomac și ce faci pentru siguranță.",
+  "summary": "La trail running, alimentația se scalează după durată: sub o oră ajunge apa, la 2–3 ore iei până la 60 g de carbohidrați pe oră, iar peste 3 ore până la aproximativ 90 g, dacă stomacul tolerează. Bei după sete și exersezi totul la antrenamentele lungi.",
+  "keyword": "trail running",
+  "tags": [
+    "Cremă de orez",
+    "hub:crema-de-orez",
+    "intent:ghid:trail-running-alimentatie"
+  ],
+  "imageAlt": "Alergătoare pe o potecă de munte, cu vestă de hidratare și bidoane moi în față, pe o coborâre cu pietriș",
+  "intrebariRadar": [
+    "Ce mănânci la trail running?",
+    "Câți carbohidrați pe oră la alergarea montană?"
+  ],
+  "publishDate": "2027-01-10T15:00:00Z",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot8-trail-running-alimentatie-si-hidratare.jpg?v=1796937447",
+  "id": "gid://shopify/Article/1025794376055"
+}

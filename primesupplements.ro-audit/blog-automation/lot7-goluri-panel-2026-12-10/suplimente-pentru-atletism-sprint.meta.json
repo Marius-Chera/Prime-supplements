@@ -1,18 +1,20 @@
 {
- "handle": "suplimente-pentru-atletism-sprint",
- "title": "Suplimente pentru sprinteri: ce are rost la 100–400 m",
- "seoTitle": "Suplimente pentru sprinteri: creatină, proteine, ce nu",
- "seoDesc": "Suplimente pentru sprinteri și atletism de viteză: ce arată studiile cu creatină la 100 m, cum urmărești greutatea, câte proteine și ce nu are rost.",
- "summary": "Pentru sprinteri au rost creatina monohidrată, 3–5 g pe zi, mai ales pentru antrenamentele cu multe repetări, și o proteină din zer, când mesele nu aduc destule proteine. Studiile cu creatină pe sprinteri au rezultate împărțite, iar greutatea poate urca, deci o încerci în pregătire. Băuturile pentru efort lung și gainerul nu au rost la o cursă de 10–50 de secunde.",
- "keyword": "suplimente pentru sprinteri",
- "tags": [
-  "Suplimente de sală",
-  "hub:suplimente-sala",
-  "intent:public-tinta:suplimente-atletism-sprint"
- ],
- "imageAlt": "Sprinter așezat în blocstarturi pe pista de atletism, văzut din spate, cu mâinile pe linia de start",
- "intrebariRadar": [
-  "Ce suplimente recomanzi pentru sprinteri?"
- ],
- "publishDate": "2027-01-13T15:00:00Z"
+  "handle": "suplimente-pentru-atletism-sprint",
+  "title": "Suplimente pentru sprinteri: ce are rost la 100–400 m",
+  "seoTitle": "Suplimente pentru sprinteri: creatină, proteine, ce nu",
+  "seoDesc": "Suplimente pentru sprinteri și atletism de viteză: ce arată studiile cu creatină la 100 m, cum urmărești greutatea, câte proteine și ce nu are rost.",
+  "summary": "Pentru sprinteri au rost creatina monohidrată, 3–5 g pe zi, mai ales pentru antrenamentele cu multe repetări, și o proteină din zer, când mesele nu aduc destule proteine. Studiile cu creatină pe sprinteri au rezultate împărțite, iar greutatea poate urca, deci o încerci în pregătire. Băuturile pentru efort lung și gainerul nu au rost la o cursă de 10–50 de secunde.",
+  "keyword": "suplimente pentru sprinteri",
+  "tags": [
+    "Suplimente de sală",
+    "hub:suplimente-sala",
+    "intent:public-tinta:suplimente-atletism-sprint"
+  ],
+  "imageAlt": "Sprinter așezat în blocstarturi pe pista de atletism, văzut din spate, cu mâinile pe linia de start",
+  "intrebariRadar": [
+    "Ce suplimente recomanzi pentru sprinteri?"
+  ],
+  "publishDate": "2027-01-04T08:00:00Z",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-atletism-sprint.jpg?v=1796937466",
+  "id": "gid://shopify/Article/1025794343287"
 }

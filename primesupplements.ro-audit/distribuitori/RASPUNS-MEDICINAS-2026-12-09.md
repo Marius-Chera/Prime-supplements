@@ -1,4 +1,4 @@
-# Răspuns către Medicinas / CyGuru Pharm (ciornă, 09.12.2026 – NETRIMIS)
+# Răspuns către Medicinas / CyGuru Pharm (TRIMIS 11.12.2026 din contact@, CC Marius, cu PDF + CSV)
 
 Cererea lor (08.12.2026, pe contact@, de la office@ Medicinas, Gabriel Nicolaev): vor să listeze suplimentele noastre pe cygurupharm.ro fără stoc propriu (comandă la noi după fiecare comandă de la client), cu **minimum 30 % discount față de prețul recomandat**. Cer catalogul, prețul de achiziție și prețul recomandat fără TVA, verificarea stocului, comanda minimă, termenele și costul livrării, ce produse au etichetare pentru România și în ce țări din UE permitem revânzarea online. Pentru unele produse ar vrea și distribuție în Europa prin medicinas.eu. Contractul se semnează înainte de listare.
 

@@ -3690,3 +3690,6 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - „Livrat” nu mai e recomandat: livrat.ro e un magazin activ, iar LIVAT e marca UE a IKEA.
   - Nimic înregistrat. E nevoie de o căutare făcută de un consilier, inclusiv la OSIM.
 - 11.12: Marius: „Lasă cum e” → Facebook rămâne bifat în Prime Vizibilitate → Social, alături de rutina săptămânală.
+
+## 2026-12-11 – Medicinas / CyGuru Pharm: răspunsul trimis
+- 11.12: **trimis răspunsul la cererea en-gros Medicinas / CyGuru Pharm** (Marius: „eu știam că ți-am confirmat să le răspunzi cu prețurile standard B2B”), din contact@, în același fir, CC Marius, cu `agenti/CATALOG-PRETURI-MEDICINAS-2026-12-09.pdf` + `.csv` atașate (verificat: ambele încărcate înainte de trimitere). Textul e cel din `distribuitori/RASPUNS-MEDICINAS-2026-12-09.md`: lista B2B standard (30 % la majoritatea produselor, mai puțin la proteine/gainer/unturi), comandă minimă 500 lei cu TVA, transport gratuit peste 1.000 lei fără TVA, platforma B2B cu stocul la zi, Cargus 1–2 zile, doar România deocamdată. La model a rămas varianta din ciornă (stoc mic la ei, comenzi grupate), nu livrare la bucată către clienții lor. De urmărit răspunsul pe contact@.

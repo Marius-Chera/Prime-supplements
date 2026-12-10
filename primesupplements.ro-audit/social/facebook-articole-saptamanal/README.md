@@ -20,7 +20,7 @@ Orele 10:00 și 20:00 au fost alese după datele Zernio despre cele mai bune ore
 
 ## Ce mai trebuie hotărât (Marius)
 1. ~~„Da” pentru pornire~~: primit pe 11.12.
-2. ~~Facebook în Prime Vizibilitate~~: **Marius, 11.12: „Lasă cum e”**. Facebook rămâne bifat acolo. Rutina sare peste articolele deja puse din aplicație, dar aplicația nu știe de rutină. Înainte de „Publică” în aplicație, verifici dacă articolul e deja în .
+2. ~~Facebook în Prime Vizibilitate~~: **Marius, 11.12: „Lasă cum e”**. Facebook rămâne bifat acolo. Rutina sare peste articolele deja puse din aplicație, dar aplicația nu știe de rutină. Înainte de „Publică” în aplicație, verifici dacă articolul e deja în `postate.json` sau programat pe Facebook în Zernio.
 
 ## Stare
 - 11.12.2026: pregătite promptul, evidența (29 de articole deja postate, luate din istoricul Zernio) și programul pe 14–20.12.

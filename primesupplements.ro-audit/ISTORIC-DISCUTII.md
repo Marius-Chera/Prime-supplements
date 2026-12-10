@@ -1043,3 +1043,9 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 - **10.12 – lotul 7, „toate sporturile”:** Marius: „de ce nu scrii 50–60 de articole despre absolut toate subiectele”, apoi „toate sporturile ce suplimente au nevoie, absolut tot ce se caută pe Google, poți face și 100 de articole”. Decis: lotul 7 = 92 de articole, programate 4 pe zi între 24.12.2026 și 15.01.2027; temele 81–91 (sporturi de nișă) nu au cerere măsurabilă pe Google, sunt scrise pentru răspunsurile AI.
 - **10.12 – pozele lipsă din lotul 7:** Marius: „le fac eu cu Gemini” (din sesiunea cloud); a primit textul gata de lipit. Cele 7 articole se programează din cloud, după `PLAN-PUBLICARE.json`.
+
+## 10.12.2026 – Total Admin ca aplicație publică Shopify
+- Marius: „vreau să optimizăm aplicația Total Admin să reușim s-o vindem pe Shopify și la alte firme… abonament de 30 dolari pe lună… concurență la xConnector… să ne asigurăm că e safe… să nu poată fi copiată… fă un prompt pentru asta”.
+- Ținta de preț s-a schimbat față de planul din 13.11 (99 / 199 lei): acum circa 30 $/lună, de validat după comparația cu xConnector.
+- Propus de Claude (neconfirmat încă de Marius): întâi raport de audit fără modificări, produsul public ca instalare separată de cea a Prime Supplements. Prompt: `livrare/PROMPT-TOTAL-ADMIN-PRODUS-PUBLIC-2026-12-10.md`.
+- Tot 10.12, Marius: „vino tu cu propuneri de preț sau alte idei, imaginează-ți că e aplicația ta și vrei s-o monetizezi… idei de marketing”. Propunerile lui Claude (planuri de preț, poziționare pe „bani, nu doar documente”, modul umbră ca mesaj principal, marketing) sunt în același fișier, §1–6; așteaptă părerea lui Marius.

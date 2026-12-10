@@ -8,7 +8,7 @@ Rutina locală `prime-gbp-postare-saptamanala` rulează joia la 09:00. Pregăte�
 |---|---|---|---|
 | 26.11.2026 (propusă) | Program 1 Decembrie (marți 1.12, 10–16) | La mulți ani, România! Program special 10–16 | DA – publicată 26.11 (Marius: „da”), fără fraza despre ridicarea comenzilor din magazin (nu e valabilă) |
 | 03.12.2026 (propusă) | Produsul săptămânii: Creatină Creapure® 300 g, 115 lei | Creatină monohidrată Creapure®, 60 de porții, link spre produs | DA – publicată 4.12 (Marius: „Da, publică”), cu poza generată `prime-creatina-creapure-500g-sala-1.jpg` în loc de packshot |
-| 10.12.2026 (propusă) | Sfat scurt: cremă de orez sau ovăz înainte de antrenament | Sub o oră până la sală: cremă de orez; cu 2–3 ore înainte merg amândouă; link spre articolul de pe blog | NU încă – așteaptă „da”-ul lui Marius |
+| 10.12.2026 (propusă) | Sfat scurt: cremă de orez sau ovăz înainte de antrenament | Sub o oră până la sală: cremă de orez; cu 2–3 ore înainte merg amândouă; link spre articolul de pe blog | DA – publicată 10.12 (Marius: „Da, publică”), cu poza reală cu Mihai Diaconu |
 
 **Regulă (Marius, 4.12):** pe GBP se folosesc poze frumoase generate (ambalaj real în decor), nu packshot simplu; întâi refolosește biblioteca din `pagina-produs-vizuala/poze/POZE-PRODUSE.md`.
 
@@ -40,7 +40,7 @@ Rutina locală `prime-gbp-postare-saptamanala` rulează joia la 09:00. Pregăte�
 
 - **Rotația mai departe:** 10.12 sfat scurt cu link spre blog; 17.12 programul de Crăciun (24.12 10–16; 25–26.12 închis); 24.12 sau 31.12 programul de Anul Nou (31.12 10–16; 1–2.01 închis).
 
-## Postarea din 10.12.2026 (PROPUSĂ, nepublicată – așteaptă „da”)
+## Postarea din 10.12.2026 (PUBLICATĂ 10.12, tip Noutate, buton „Află mai multe”, poza reală cu Mihai Diaconu)
 
 - **Tip:** Noutate (update) · **Buton:** Află mai multe → https://primesupplements.ro/blogs/news/crema-de-orez-vs-ovaz-instant (articol publicat pe 8.12)
 - **Poza:** `sedinta-foto-sala-crema-de-orez-4.jpg` (Shopify Files; Mihai Diaconu cu tubul Prime Creamy Rice Maple Sugar pe braț, orizontală 2000 × 1333, eticheta lizibilă). Copie de previzualizare: `google/gbp-postari/2026-12-10-crema-de-orez-mihai-diaconu.jpg`. E poză reală din ședința foto, nu generată: am ales-o pentru că e bărbat (primele două postări nu au avut oameni), e persoană identificată și nu costă credite. Variantă generată, dacă Marius o preferă: `prime-crema-de-orez-sirop-de-artar-1kg-mic-dejun-2.jpg` (tubul pe blat de marmură, lângă un bol).

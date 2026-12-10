@@ -28,7 +28,7 @@ const P = { handle: 'silimarina-80-caps', title: 'Extract de silimarină – 80 
 
 const SHORT = shortBox([
   'Silimarina este un amestec de compuși extras din semințele de armurariu (Silybum marianum), plantă numită și ciulinul laptelui.',
-  'Un supliment alimentar nu are prospect, ci etichetă. Pe a noastră scrie: o capsulă pe zi, preferabil în timpul sau după masă; capsula are 352 mg de silimarină.',
+  'Cauți „silimarină prospect”? Un supliment alimentar nu are prospect, ci etichetă. Pe a noastră scrie: o capsulă pe zi, preferabil în timpul sau după masă; capsula are 352 mg de silimarină.',
   'Nu se recomandă persoanelor sub 18 ani, femeilor însărcinate sau care alăptează. Dacă urmezi un tratament, întrebi medicul sau farmacistul înainte.',
   'Silimarina nu are mențiuni de sănătate autorizate în UE, deci eticheta arată cantități, nu efecte.',
 ]);
@@ -134,7 +134,7 @@ const RELATED = related([
 
 const META = {
   handle: 'silimarina-prospect-mod-de-administrare-contraindicatii',
-  title: 'Silimarină: prospect, mod de administrare și contraindicații',
+  title: 'Silimarină prospect: mod de administrare și contraindicații',
   seoTitle: 'Silimarină: prospect, cum se ia și contraindicații',
   seoDesc: 'Silimarină: prospect sau etichetă, mod de administrare, contraindicații și atenționări, ce scrie pe capsulele noastre și când întrebi medicul.',
   summary: 'Silimarina este un amestec de compuși extras din semințele de armurariu (Silybum marianum). Ca supliment alimentar nu are prospect, ci etichetă: Extractul de silimarină Prime Supplements se ia o capsulă pe zi (352 mg silimarină), preferabil în timpul sau după masă; nu se recomandă sub 18 ani, în sarcină sau în alăptare, iar cine urmează un tratament întreabă întâi medicul.',

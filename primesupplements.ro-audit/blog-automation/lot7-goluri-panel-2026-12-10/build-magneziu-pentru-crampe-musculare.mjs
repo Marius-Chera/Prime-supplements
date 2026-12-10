@@ -29,12 +29,12 @@ const K = { handle: 'potassium-complex-80-caps', title: 'Potassium Complex – p
 
 const SHORT = shortBox([
   'În UE nu există nicio mențiune de sănătate autorizată pentru magneziu și crampe musculare, la nicio formă de magneziu.',
-  'Recenzia Cochrane din 2020 (11 studii, 735 de persoane) a găsit diferențe mici și nesemnificative față de placebo la crampele fără cauză cunoscută.',
-  'Pentru crampele din timpul efortului, aceeași recenzie nu a găsit niciun studiu randomizat cu magneziu.',
+  pubmed('32956536', 'Recenzia Cochrane din 2020') + ' (11 studii, 735 de persoane) a găsit diferențe mici și nesemnificative față de placebo la crampele fără cauză cunoscută.',
+  'Pentru crampele din timpul efortului, aceeași ' + pubmed('32956536', 'recenzie') + ' nu a găsit niciun studiu randomizat cu magneziu.',
   'Crampele care se repetă, apar noaptea sau nu trec se discută cu medicul, nu cu un flacon de capsule.',
 ]);
 
-const BODY = `<p><strong>Nu există un magneziu „pentru crampe musculare”: nicio formă nu are în UE o mențiune de sănătate autorizată pentru crampe, iar recenzia Cochrane din 2020 a conchis că este puțin probabil ca suplimentele cu magneziu să aducă un efect relevant la adulții în vârstă cu crampe. La crampele din efort nu există studii randomizate. Crampele repetate se discută cu medicul.</strong></p>
+const BODY = `<p><strong>Ce magneziu pentru crampe musculare? Niciunul anume: nicio formă nu are în UE o mențiune de sănătate autorizată pentru crampe, iar recenzia Cochrane din 2020 a conchis că este puțin probabil ca suplimentele cu magneziu să aducă un efect relevant la adulții în vârstă cu crampe. Pentru crampele din efort, magneziul nu a fost testat în niciun experiment randomizat. Crampele repetate se discută cu medicul.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv trei produse cu magneziu. Tocmai de aceea spunem aici ce are dovezi și ce nu; exemplele folosesc etichetele noastre, pentru că le cunoaștem cifră cu cifră.</em></p>
 
 <h2>Cuprins</h2>
@@ -70,14 +70,14 @@ ${productBox(MG, 'Sursă de magneziu, nu un produs pentru crampe: 300 mg magnezi
 <p>Recenzia Cochrane despre magneziu și crampele musculare, actualizată în 2020, este cea mai riguroasă sinteză pe această temă și are un rezultat modest. Autorii au adunat 11 studii randomizate, cu 735 de persoane (${pubmed('32956536', 'Garrison și colab., 2020')}).</p>
 <ul>
   <li><strong>Crampe fără cauză cunoscută, mai ales la vârstnici:</strong> după patru săptămâni, diferențele față de placebo la numărul de crampe pe săptămână au fost mici și nesemnificative statistic. Nici intensitatea și nici durata crampelor nu au diferit.</li>
-  <li><strong>Crampe în sarcină:</strong> studiile se contrazic, iar autorii cer cercetări noi.</li>
-  <li><strong>Crampe din efort:</strong> autorii nu au găsit niciun studiu randomizat care să fi testat magneziul.</li>
+  <li><strong>Crampe în sarcină:</strong> rezultatele se contrazic, iar autorii cer date noi.</li>
+  <li><strong>Crampe din efort:</strong> autorii nu au găsit niciun experiment randomizat care să fi testat magneziul.</li>
 </ul>
-<p>Concluzia lor: este puțin probabil ca suplimentele cu magneziu să aducă un efect relevant clinic la adulții în vârstă cu crampe. În studiile cu magneziu oral au apărut mai ales efecte digestive, de exemplu diaree, la 11–37% dintre participanți, față de 10–14% în grupurile de control.</p>
+<p>Concluzia lor (${pubmed('32956536', 'Garrison și colab., 2020')}): este puțin probabil ca suplimentele cu magneziu să aducă un efect relevant clinic la adulții în vârstă cu crampe. În studiile cu magneziu oral au apărut mai ales efecte digestive, de exemplu diaree, la 11–37% dintre participanți, față de 10–14% în grupurile de control.</p>
 <p>Limita acestei concluzii trebuie spusă și ea: participanții erau în mare parte vârstnici cu crampe nocturne, nu sportivi. La sportivi, efectul pur și simplu nu s-a măsurat.</p>
 
 <h2 id="efort">Crampele din timpul efortului: ce se știe</h2>
-<p>Cauza crampelor din efort nu este pe deplin lămurită, iar cercetătorii vorbesc astăzi despre mai mulți factori, nu despre un singur mineral care lipsește.</p>
+<p>Cauza crampelor din efort nu este pe deplin lămurită, iar specialiștii vorbesc astăzi despre mai mulți factori, nu despre un singur mineral care lipsește.</p>
 <p>O recenzie din 2009 arată că ideea „crampele vin din pierderea de electroliți și din deshidratare” se sprijinea mai ales pe observații clinice și pe serii mici de cazuri, iar patru studii prospective nu au confirmat-o; autorul consideră mai bine susținută ipoteza unui control neuromuscular modificat de oboseala mușchiului (${pubmed('18981039', 'Schwellnus, 2009')}). O sinteză mai nouă admite că unele cazuri par legate de echilibrul apei și al sării, altele de oboseala mușchiului, și că niciun remediu popular nu funcționează constant (${pubmed('31696455', 'Maughan și Shirreffs, 2019')}).</p>
 <p>Ce recomandă practic o trecere în revistă pentru medicii și kinetoterapeuții sportivi: când apare crampa, întindere statică blândă a mușchiului până când cedează; după aceea, căutarea factorilor de risc ai fiecărui sportiv, în loc de sfaturi generale de tipul „bea mai multe lichide” (${pubmed('34185846', 'Miller și colab., 2022')}).</p>
 <p>La antrenamentele lungi contează oricum lichidele și carbohidrații, din motive care nu țin de crampe; detaliile sunt în articolul despre <a href="/blogs/news/antrenamente-peste-90-minute-carbohidrati-hidratare">antrenamentele de peste 90 de minute</a>. Cât magneziu se pierde prin transpirație am explicat în <a href="/blogs/news/magneziu-sportivi-necesar-pierderi-prin-transpiratie">magneziul la sportivi</a>.</p>
@@ -129,7 +129,7 @@ const SOURCES = sources([
 ]);
 
 const RELATED = related([
-  { handle: 'magneziu-sportivi-necesar-pierderi-prin-transpiratie', title: 'Magneziu sportivi: necesar și pierderi prin transpirație', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-magneziu-sportivi-necesar-pierderi-prin-transpiratie-din-sedinta-foto-sala-antrenament-biceps-gantera-1.jpg?v=1795755853', summary: 'Cât magneziu pierzi la efort și ce arată studiile despre suplimentare.' },
+  { handle: 'magneziu-sportivi-necesar-pierderi-prin-transpiratie', title: 'Magneziu sportivi: necesar și pierderi prin transpirație', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-magneziu-sportivi-necesar-pierderi-prin-transpiratie-din-sedinta-foto-sala-antrenament-biceps-gantera-1.jpg?v=1795755853', summary: 'Cât magneziu pierzi la efort și ce se știe despre suplimentare.' },
   { handle: 'semne-deficit-magneziu-sa-urmaresti', title: 'Semne de deficit de magneziu: ce să urmărești', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-semne-deficit-magneziu-sa-urmaresti.jpg?v=1794571443', summary: 'Semnele sunt nespecifice; deficitul se confirmă cu medicul și cu analize.' },
 ]);
 

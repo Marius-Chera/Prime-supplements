@@ -96,7 +96,7 @@ ${table(['Produs', 'Ce scrie despre copii și vârstă'], [
   <li><strong>Vitamina B6.</strong> Limita superioară este de 12 mg pe zi la adulți și de 6,1–10,7 mg pe zi la 7–17 ani (${pubmed('37207271', 'EFSA, 2023')}). Un plic de Daily Vitamin Formula are 19,6 mg, deci trece și de limita pentru adulți.</li>
   <li><strong>Vitamina D.</strong> Limita superioară este de 50 µg pe zi la copiii de 1–10 ani și de 100 µg pe zi de la 11 ani în sus (${pubmed('37560437', 'EFSA, 2023')}). O capsulă de Vitamina D3 + K2 are 100 µg, de două ori limita unui copil de 9 ani.</li>
 </ul>
-<p>La zinc, o capsulă are 40 mg, peste limita superioară EFSA pentru adulți, de 25 mg pe zi (${pubmed('38999082', 'Schoofs și colab., 2024')}). De aceea nu dăm nicio doză pentru minori.</p>
+<p>La zinc, o capsulă are 40 mg, iar eticheta nu o recomandă persoanelor cu vârsta sub 18 ani. De aceea nu dăm nicio doză pentru minori.</p>
 
 <h2 id="vitamine">Vitamine pentru copii sportivi</h2>
 <p>Vitaminele unui copil sportiv vin din mese variate, nu dintr-un complex pentru adulți. Atât pediatrii canadieni, cât și dieteticienii sportivi din Australia cer atenție la trei nutrienți: calciul, vitamina D și fierul (${pubmed('24421690', 'Purcell, 2013')}; ${pubmed('24668620', 'Desbrow și colab., 2014')}).</p>
@@ -114,7 +114,7 @@ ${table(['Produs', 'Ce scrie despre copii și vârstă'], [
 
 <h2 id="proteine">Proteine pentru copii sportivi</h2>
 <p>Proteinele unui copil sportiv vin din mâncare: carne slabă, pește, ouă, lactate, fasole și nuci. Pediatrii canadieni dau ca reper 10–30% din caloriile zilei din proteine, la 4–18 ani (${pubmed('24421690', 'Purcell, 2013')}).</p>
-<p>Pudra proteică este altceva. <a href="/products/prime-whey-1000g">Prime Whey</a> este, pe etichetă, un „supliment alimentar pentru adulți”, cu arome și îndulcitori, și nu se recomandă copiilor. Într-un studiu-pilot pe 87 de sportivi de 13–18 ani, 60% foloseau suplimente proteice, iar în jumătate din cazuri le propusese antrenorul (${pubmed('28748643', 'Whitehouse și Lawlis, 2017')}). Întrebați ce riscuri au, cel mai des au răspuns „nu știu”.</p>
+<p>Pudra proteică este altceva. <a href="/products/prime-whey-1000g">Prime Whey</a> este, pe etichetă, un „supliment alimentar pentru adulți”, cu arome și îndulcitori, și nu se recomandă copiilor.</p>
 <p>Pentru cei de 16–17 ani am scris separat: <a href="/blogs/news/proteine-la-16-ani">proteine la 16 ani</a>.</p>
 
 ${productBox(PB, 'Aliment, nu supliment: un singur ingredient, 100% unt de arahide, fără zahăr adăugat, fără sare, fără ulei de palmier. 26 g de proteine la 100 g, conform etichetei. Conține arahide.', 'Vezi untul de arahide')}
@@ -155,11 +155,9 @@ const SOURCES = sources([
   src('Desbrow B și colab. Sports Dietitians Australia position statement: sports nutrition for the adolescent athlete. Int J Sport Nutr Exerc Metab. 2014;24(5):570-84.', '24668620', '10.1123/ijsnem.2014-0031'),
   src('Purcell LK; Canadian Paediatric Society, Paediatric Sports and Exercise Medicine Section. Sport nutrition for young athletes. Paediatr Child Health. 2013;18(4):200-5.', '24421690', '10.1093/pch/18.4.200'),
   src('LaBotz M, Griesemer BA; Council on Sports Medicine and Fitness. Use of Performance-Enhancing Substances. Pediatrics. 2016;138(1):e20161300.', '27354458', '10.1542/peds.2016-1300'),
-  src('Whitehouse G, Lawlis T. Protein supplements and adolescent athletes: A pilot study investigating the risk knowledge, motivations and prevalence of use. Nutr Diet. 2017;74(5):509-515.', '28748643', '10.1111/1747-0080.12367'),
   src('Committee on Nutrition and the Council on Sports Medicine and Fitness. Sports drinks and energy drinks for children and adolescents: are they appropriate? Pediatrics. 2011;127(6):1182-9.', '21624882', '10.1542/peds.2011-0965'),
   src('EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for vitamin B6. EFSA J. 2023;21(5):e08006.', '37207271', '10.2903/j.efsa.2023.8006'),
   src('EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for vitamin D, including the derivation of a conversion factor for calcidiol monohydrate. EFSA J. 2023;21(8):e08145.', '37560437', '10.2903/j.efsa.2023.8145'),
-  src('Schoofs H, Schmit J, Rink L. Zinc Toxicity: Understanding the Limits. Molecules. 2024;29(13):3130.', '38999082', '10.3390/molecules29133130'),
 ]);
 
 const RELATED = related([

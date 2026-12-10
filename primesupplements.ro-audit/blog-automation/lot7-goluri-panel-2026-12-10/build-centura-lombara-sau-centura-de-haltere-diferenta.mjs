@@ -41,7 +41,7 @@ const srcNoDoi = (cit, pmid) => `${cit} <a href="https://pubmed.ncbi.nlm.nih.gov
 const SHORT = shortBox([
   'Centura lombară elastică este un suport moale, purtat la recomandarea medicului; nu este gândită pentru seriile grele de la sală.',
   'Centura de culturism sau de haltere este rigidă, din piele ori material textil gros, și se strânge doar la seriile grele de genuflexiuni și îndreptări.',
-  'În studii mici, centura rigidă a crescut presiunea din abdomen în timpul ridicării. Asta nu dovedește că te ferește de accidentări.',
+  `În studii mici, centura rigidă a crescut presiunea din abdomen în timpul ridicării (${pubmed('2709981', 'Harman și colab., 1989')}). Asta nu dovedește că te ferește de accidentări.`,
   'Nu există centură „de femei”: alegi după circumferința taliei și după cât de lată o suporți între coaste și șold.',
 ]);
 
@@ -73,14 +73,14 @@ ${table(['', 'Centură lombară elastică', 'Centură de culturism / haltere'], 
 ${productBox(P, 'Centură din piele albă, cu textul „Hardcore” brodat cu roșu. Închidere reglabilă, pentru ajustarea pe talie. Pentru exercițiile cu greutăți mari, precum genuflexiunile sau îndreptările.', 'Vezi centura')}
 
 <h2 id="ce-face">Ce face, de fapt, o centură rigidă</h2>
-<p>O centură rigidă îți dă un perete în care abdomenul are în ce împinge: în studii mici, presiunea din abdomen a fost mai mare cu centură decât fără. Este un efect mecanic măsurat, nu o promisiune că nu te accidentezi.</p>
+<p>O centură rigidă îți dă un perete în care abdomenul are în ce împinge: în măsurătorile de laborator de mai jos, presiunea din abdomen a fost mai mare cu centură decât fără. Este un efect mecanic măsurat, nu o promisiune că nu te accidentezi.</p>
 <ul>
   <li>La îndreptări cu 90% din maxim, nouă persoane au avut presiunea intraabdominală mai mare și crescută mai devreme atunci când purtau centură (${pubmed('2709981', 'Harman și colab., 1989')}).</li>
-  <li>La genuflexiuni, pe șase persoane, presiunea a fost mai mare cu centură, iar între o centură ușoară și una grea au apărut puține diferențe (${pubmed('2304406', 'Lander și colab., 1990')}).</li>
+  <li>La genuflexiuni cu 70, 80 și 90% din maxim, pe șase persoane, presiunea a fost mai mare cu centură, iar între o centură ușoară și una grea au apărut puține diferențe (${pubmed('2304406', 'Lander și colab., 1990')}).</li>
   <li>Alt studiu, tot pe șase persoane, a măsurat 99 mmHg fără centură și 120 mmHg cu centură. A găsit însă că și respirația ținută crește presiunea, cu sau fără centură (${pubmed('2141312', 'McGill și colab., 1990')}).</li>
   <li>La 14 bărbați, genuflexiunile cu 90% din maxim au fost executate mai repede cu centură, fără diferențe în activitatea mușchilor măsurați (${pubmed('11710410', 'Zink și colab., 2001')}).</li>
 </ul>
-<p>Limitele sunt mari: între șase și paisprezece participanți, câteva repetări, în laborator. Niciunul dintre aceste studii nu a urmărit accidentări. De aceea pagina centurii noastre spune doar că oferă sprijin zonei lombare în timpul ridicărilor și că nu înlocuiește tehnica corectă de execuție și creșterea treptată a greutăților.</p>
+<p>Limitele sunt mari: între șase și paisprezece participanți, câteva repetări, în laborator. Niciuna dintre aceste lucrări nu a urmărit accidentări. De aceea pagina centurii noastre spune doar că oferă sprijin zonei lombare în timpul ridicărilor și că nu înlocuiește tehnica corectă de execuție și creșterea treptată a greutăților.</p>
 
 <h2 id="lombara">Centura lombară elastică: când e treaba medicului</h2>
 <p>Centura lombară elastică ține de recomandarea medicului sau a kinetoterapeutului, nu de geanta de sală. Dacă te doare spatele, primul pas este consultul, nu o centură, oricare ar fi ea.</p>
@@ -112,7 +112,7 @@ ${productBox(P, 'Centură din piele albă, cu textul „Hardcore” brodat cu ro
   <li><strong>Închiderea.</strong> Trebuie să poți strânge centura înainte de serie și să o desfaci între serii. La centura noastră, închiderea este reglabilă.</li>
   <li><strong>Mărimea.</strong> După circumferința taliei, măsurată în zona în care o porți.</li>
 </ol>
-<p>Mai contează când o folosești. Într-un sondaj pe 352 de membri ai unui club de fitness, 27% purtau centură, iar nouă din zece dintre ei o purtau ca să evite accidentările. Mulți o foloseau în situații nepotrivite: la greutăți mici sau la exerciții care nu solicită trunchiul (${pubmed('12930176', 'Finnie și colab., 2003')}). O centură bună, purtată tot antrenamentul, nu face nimic în plus.</p>
+<p>Mai contează când o folosești. Într-un sondaj pe 352 de membri ai unui club de fitness, 27% purtau centură, iar 90% dintre ei o purtau ca să evite accidentările. Mulți o foloseau în situații nepotrivite: la greutăți mici sau la exerciții care nu solicită trunchiul (${pubmed('12930176', 'Finnie și colab., 2003')}). O centură bună, purtată tot antrenamentul, nu face nimic în plus.</p>
 <p>Celelalte accesorii, inclusiv <a href="/products/prosop-negru">prosopul de sală din bumbac, de 50 x 100 cm</a>, sunt în colecția <a href="/collections/accesorii-sala">Accesorii de sală</a>. Dacă ești la început, vezi și <a href="/blogs/news/suplimente-pentru-sala-ce-iti-trebuie-la-inceput">ce îți trebuie de fapt la început</a> și <a href="/blogs/news/magazin-online-suplimente-cum-alegi-unul-de-incredere">cum verifici un magazin online</a> înainte de prima comandă.</p>
 
 ${productBox(P, 'Material: piele. Culoare: alb, cu broderie roșie. Închidere reglabilă. Mărimi: S și M. Se strânge înainte de serie și se poate desface între serii.', 'Vezi mărimile disponibile')}
@@ -125,7 +125,7 @@ ${productBox(P, 'Material: piele. Culoare: alb, cu broderie roșie. Închidere r
 <h3>Centură sală femei: ce mărime alegi?</h3>
 <p>Mărimea se alege după circumferința taliei, măsurată în zona în care porți centura, nu după sex. Verifică și lățimea: dacă te apasă în coaste sau în șold când cobori, este prea lată pentru tine. Centura noastră vine în S și M.</p>
 <h3>Te ferește centura de accidentări?</h3>
-<p>Nu putem promite asta și nici studiile nu o arată. Studiile mici de laborator au măsurat o presiune mai mare în abdomen cu centură, nu mai puține accidentări. Tehnica, greutatea potrivită și progresul treptat rămân pe primul loc.</p>
+<p>Nu putem promite asta. Studiile mici de laborator (${pubmed('2141312', 'McGill și colab., 1990')}) au măsurat o presiune mai mare în abdomen cu centură, nu mai puține accidentări. Tehnica, greutatea potrivită și progresul treptat rămân pe primul loc.</p>
 <h3>Pot purta centura tot antrenamentul?</h3>
 <p>Nu are rost. Centura este pentru seriile grele ale câtorva exerciții; la greutăți mici sau la exerciții care nu solicită trunchiul nu adaugă nimic. Între serii o desfaci.</p>
 

@@ -29,7 +29,7 @@ const SHORT = shortBox([
   'Prime Whey se prepară cu o măsură de 30 g la 150–200 ml de apă sau lapte.',
 ]);
 
-const BODY = `<p><strong>Un shake proteic fără cocoloașe se face cu lichidul pus primul, pudra deasupra și 15–20 de secunde de agitat într-un shaker cu sită, bilă sau alt element de amestecare. Un shaker bun pentru proteine are capac care se închide ferm, gradații, plastic fără BPA și loc liber deasupra lichidului.</strong></p>
+const BODY = `<p><strong>Un shake proteic fără cocoloașe se face cu lichidul pus primul, pudra deasupra și 15–20 de secunde de agitat. Un shaker de proteine bun este cel cu sită, bilă sau alt element de amestecare, capac care se închide ferm, gradații, plastic fără BPA și loc liber deasupra lichidului.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile pudre proteice și shakere. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta și componentele; aceleași verificări le poți face pe orice shaker și pe orice pudră.</em></p>
 
 <h2>Cuprins</h2>
@@ -129,13 +129,13 @@ const RELATED = related([
 
 const META = {
   handle: 'shake-proteic-fara-cocoloase-shaker',
-  title: 'Shake proteic fără cocoloașe: cum alegi shakerul',
+  title: 'Shaker de proteine: cum îl alegi și shake fără cocoloașe',
   seoTitle: 'Shaker proteine: cum îl alegi și shake fără cocoloașe',
   seoDesc: 'Shaker de proteine: cum îl alegi după capacitate, sită și capac, de ce face proteina cocoloașe și metoda în 4 pași pentru un shake proteic omogen.',
   summary: 'Un shake proteic fără cocoloașe se face cu lichidul pus primul, pudra deasupra și 15–20 de secunde de agitat într-un shaker cu sită sau bilă. Un shaker bun are element de amestecare, capac care se închide ferm, gradații și loc liber peste lichid.',
-  keyword: 'shaker proteine',
+  keyword: 'shaker de proteine',
   tags: ['Proteine', 'hub:pudra-proteica', 'intent:ghid:shake-fara-cocoloase-shaker'],
-  imageAlt: '',
+  imageAlt: 'Sportivă în echipament Prime agitând shakerul Prime, lângă ferestrele sălii',
   intrebariRadar: [
     'Care este cel mai bun shaker pentru proteine?',
     'Shaker de proteine de calitate',

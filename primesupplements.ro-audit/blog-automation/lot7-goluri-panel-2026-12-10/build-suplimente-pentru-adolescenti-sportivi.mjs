@@ -50,7 +50,7 @@ const SHORT = shortBox([
   'Alimentele obișnuite din gamă, ca untul de arahide sau crema de orez, se folosesc ca la orice masă din familie.',
 ]);
 
-const BODY = `<p><strong>Un adolescent de 16–17 ani care merge la sală nu are nevoie de suplimente: mesele regulate, cu proteine și carbohidrați, apa și somnul acoperă ce cere antrenamentul. Creatina, pre-workout-urile și arzătoarele nu sunt recomandate sub 18 ani pe etichetele noastre, iar o pudră proteică se discută întâi cu părinții și, la nevoie, cu medicul.</strong></p>
+const BODY = `<p><strong>Întrebarea despre suplimente pentru adolescenți sportivi are un răspuns scurt: un adolescent de 16–17 ani care merge la sală nu are nevoie de ele; mesele regulate, cu proteine și carbohidrați, apa și somnul acoperă ce cere antrenamentul. Creatina, pre-workout-urile și arzătoarele nu sunt recomandate sub 18 ani pe etichetele noastre, iar o pudră proteică se discută întâi cu părinții și, la nevoie, cu medicul.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Articolul este pentru adolescenți și pentru părinții lor. Cităm atenționările de vârstă exact cum apar pe paginile produselor noastre; aceleași rânduri le poți căuta pe orice etichetă.</em></p>
 
 <h2>Cuprins</h2>
@@ -130,7 +130,7 @@ ${productBox(PB, 'Aliment cu un singur ingredient: 100% unt de arahide, fără z
 <h3>Ce suplimente poate lua un adolescent de 16–17 ani care merge la sală?</h3>
 <p>De regulă, niciunul nu este necesar: mesele regulate, apa și somnul acoperă ce cere antrenamentul. Creatina, pre-workout-urile și arzătoarele nu sunt recomandate sub 18 ani pe etichetele noastre. O pudră proteică este un supliment pentru adulți și se discută întâi cu părinții și cu medicul.</p>
 <h3>Este sigur să iei creatină la 16 ani?</h3>
-<p>Eticheta Creatinei Creapure® spune că produsul nu se recomandă persoanelor sub 18 ani, iar mențiunea autorizată în UE se referă la adulți. Studiile pe adolescenți sunt puține. La 16 ani, creatina nu se ia fără acordul părinților și fără avizul medicului.</p>
+<p>Eticheta Creatinei Creapure® spune că produsul nu se recomandă persoanelor sub 18 ani, iar mențiunea autorizată în UE se referă la adulți. Studiile pe adolescenți sunt puține (${pubmed('33670822', 'Jagim și Kerksick, 2021')}). La 16 ani, creatina nu se ia fără acordul părinților și fără avizul medicului.</p>
 <h3>Poate lua un adolescent proteină whey?</h3>
 <p>Prime Whey este, conform etichetei, un supliment alimentar pentru adulți și nu se recomandă copiilor. Proteinele se iau întâi din mâncare. Dacă mesele nu ajung, părinții întreabă medicul înainte de a cumpăra o pudră.</p>
 <h3>De la ce vârstă poți lua pre-workout?</h3>
@@ -155,9 +155,9 @@ const META = {
   handle: 'suplimente-pentru-adolescenti-sportivi',
   title: 'Suplimente pentru adolescenți sportivi: ce spun etichetele',
   seoTitle: 'Suplimente pentru adolescenți sportivi: ce e permis',
-  seoDesc: 'Suplimente pentru adolescenți sportivi: mâncarea întâi, acordul părinților și ce scrie pe etichete despre vârstă. Creatina și pre-workout-ul: nu sub 18 ani.',
+  seoDesc: 'Suplimente pentru adolescenți sportivi: mâncarea întâi, acordul părinților și ce scrie pe etichete despre vârstă. Creatină și pre-workout: nu sub 18 ani.',
   summary: 'Un adolescent de 16–17 ani care merge la sală nu are nevoie de suplimente: mesele regulate, apa și somnul acoperă ce cere antrenamentul. Creatina, pre-workout-urile și arzătoarele nu sunt recomandate sub 18 ani pe etichetele noastre, iar o pudră proteică se discută întâi cu părinții și cu medicul.',
-  keyword: 'suplimente adolescenți sportivi',
+  keyword: 'suplimente pentru adolescenți sportivi',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-adolescenti-sportivi'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente poate lua un adolescent de 16–17 ani care merge la sală?'],

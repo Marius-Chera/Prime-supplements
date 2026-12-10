@@ -33,13 +33,13 @@ const CREA = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohid
 const CLUSTER = { handle: 'cluster-bomb-1000g', title: 'Cluster Bomb – intra-workout cu Cluster Dextrin™, 1 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIMECLUSTER_Pineapple_1000g_front.jpg?v=1794828955' };
 
 const SHORT = shortBox([
-  'Antrenamentul de tip CrossFit combină forță, gimnastică și efort cardio la intensitate mare; studiile de nutriție făcute pe el sunt puține și mici.',
+  'Antrenamentul de tip CrossFit combină forță, gimnastică și efort cardio la intensitate mare; dovezile de nutriție strânse direct pe el sunt puține.',
   'Primele două suplimente cu sens: creatină monohidrată, 3–5 g pe zi, și o proteină din zer, dacă nu ajungi la necesar din mâncare.',
   'Carbohidrații în băutură au rost la sesiuni lungi sau la două antrenamente pe zi; un pre-workout este opțional.',
   'Adună creatina și cafeina din toate produsele pe care le iei în aceeași zi.',
 ]);
 
-const BODY = `<p><strong>Pentru antrenamentele de tip CrossFit au sens puține suplimente: creatina monohidrată, 3–5 g pe zi, și o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare. O băutură cu carbohidrați are rost la sesiunile lungi, iar un pre-workout este opțional. Studiile făcute direct pe acest tip de antrenament sunt puține.</strong></p>
+const BODY = `<p><strong>Puține suplimente pentru CrossFit au sens: creatina monohidrată, 3–5 g pe zi, și o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare. O băutură cu carbohidrați are rost la sesiunile lungi, iar un pre-workout este opțional. Dovezile strânse direct pe acest tip de antrenament sunt puține.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs. CrossFit® este marcă înregistrată a deținătorului ei; aici folosim numele doar ca denumire a tipului de antrenament, fără nicio legătură cu marca.</em></p>
 
 <h2>Cuprins</h2>
@@ -120,7 +120,7 @@ const SOURCES = sources([
 ]);
 
 const RELATED = related([
-  { handle: 'dextrina-ciclica-vs-maltodextrina', title: 'Dextrina ciclică: ce este și diferența față de maltodextrină', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/hila_1119_154251_3490_24109f2c-4cae-4646-b02f-0b503c8f48b3.jpg?v=1791866874', summary: 'Ce este, cum diferă de maltodextrină și ce au găsit studiile.' },
+  { handle: 'dextrina-ciclica-vs-maltodextrina', title: 'Dextrina ciclică: ce este și diferența față de maltodextrină', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/hila_1119_154251_3490_24109f2c-4cae-4646-b02f-0b503c8f48b3.jpg?v=1791866874', summary: 'Ce este, cum diferă de maltodextrină și ce s-a măsurat.' },
   { handle: 'suplimente-recuperare-dupa-antrenament', title: 'Suplimente pentru recuperare după antrenament: ce are dovezi', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-plaja-recovery-shaker-masura-1.jpg?v=1796655156', summary: 'Proteină, carbohidrați, creatină și ce nu are mențiuni în UE.' },
 ]);
 
@@ -130,7 +130,7 @@ const META = {
   seoTitle: 'Suplimente pentru CrossFit: ce are sens și ce nu',
   seoDesc: 'Suplimente pentru CrossFit: creatină 3–5 g pe zi, proteină din zer, carbohidrați la sesiuni lungi și pre-workout opțional. Doze de pe etichetă și studii.',
   summary: 'Pentru antrenamentele de tip CrossFit au sens puține suplimente: creatina monohidrată, 3–5 g pe zi, și o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare. O băutură cu carbohidrați are rost la sesiunile lungi, iar un pre-workout este opțional.',
-  keyword: 'suplimente CrossFit',
+  keyword: 'suplimente pentru CrossFit',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-crossfit'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente recomanzi pentru CrossFit?'],

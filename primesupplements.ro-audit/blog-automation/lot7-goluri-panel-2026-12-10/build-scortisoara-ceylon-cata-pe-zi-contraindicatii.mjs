@@ -30,7 +30,7 @@ const SHORT = shortBox([
   'Pentru scorțișoara de Ceylon nu există o doză zilnică oficială: este un condiment și se folosește în cantități de bucătărie, de la un vârf de cuțit la o linguriță.',
   'Reperul oficial privește cumarina: doza zilnică tolerabilă este 0,1 mg pe kilogram corp, adică 6 mg la 60 kg. Ceylon are doar urme; Cassia poate atinge limita cu 1–2 g.',
   'În UE, scorțișoara nu are nicio mențiune de sănătate autorizată, deci „beneficiile” nu pot fi promise.',
-  'Capsulele cu scorțișoară sunt suplimente; noi vindem doar pudra, ca aliment. Cu tratament, afecțiuni, sarcină sau alăptare, întrebi medicul înainte de cantități mari.',
+  'Capsulele cu scorțișoară Ceylon sunt suplimente; noi vindem doar pudra, ca aliment. Cu tratament, afecțiuni, sarcină sau alăptare, întrebi medicul înainte de cantități mari.',
 ]);
 
 const BODY = `<p><strong>Scorțișoara de Ceylon nu are o doză zilnică oficială, pentru că este un condiment: o folosești în cantități de bucătărie, până la aproximativ o linguriță pe zi. Reperul oficial este doza zilnică tolerabilă de cumarină, 0,1 mg pe kilogram corp, iar Ceylon conține doar urme de cumarină.</strong> Contraindicații tipărite pe ambalaj nu există, fiind aliment; întrebi medicul dacă ai alergii, iei tratament sau vrei cantități mari.</p>

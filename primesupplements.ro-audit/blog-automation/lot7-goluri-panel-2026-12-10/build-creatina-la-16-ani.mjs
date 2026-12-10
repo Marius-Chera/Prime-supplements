@@ -41,13 +41,13 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohidrată', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIME_CREATINE_Creapure_500g_front_508a0239-fe0e-4167-9d15-12bc1a93fc8c.jpg?v=1794828862' };
 
 const SHORT = shortBox([
-  'La 16 ani, creatina nu este recomandată: eticheta Creatinei Creapure® spune că produsul „nu se recomandă persoanelor cu vârsta sub 18 ani”.',
-  'Mențiunea de sănătate autorizată în UE pentru creatină se referă la adulții care fac exerciții de mare intensitate.',
-  'Studiile pe adolescenți sunt puține; pediatrii americani au recomandat ca folosirea să fie descurajată până când siguranța este stabilită.',
+  'Creatină la 16 ani: nu este recomandată. Eticheta Creatinei Creapure® spune că produsul „nu se recomandă persoanelor cu vârsta sub 18 ani”.',
+  'Mențiunea de sănătate autorizată în UE pentru creatină se referă la adulții care fac exerciții de mare intensitate, la un consum zilnic de 3 g.',
+  `Studiile pe adolescenți sunt puține (${pubmed('30547033', 'Jagim și colab., 2018')}); pediatrii americani au recomandat ca folosirea să fie descurajată până când siguranța este stabilită.`,
   'Până la 18 ani contează mesele, antrenamentul și somnul. Dacă iei deja creatină, spune-le părinților și întrebați medicul.',
 ]);
 
-const BODY = `<p><strong>La 16 ani, creatina nu este recomandată: eticheta Creatinei Creapure® spune că produsul nu se recomandă persoanelor cu vârsta sub 18 ani, iar mențiunea de sănătate autorizată în UE pentru creatină se referă la adulți. Studiile pe adolescenți sunt puține. Până la 18 ani, rămâi la mese regulate, antrenament și somn.</strong></p>
+const BODY = `<p><strong>La 16 ani, creatina nu este recomandată: eticheta Creatinei Creapure® spune că produsul nu se recomandă persoanelor cu vârsta sub 18 ani, iar mențiunea de sănătate autorizată în UE pentru creatină se referă la adulți. Studiile pe adolescenți sunt puține. Până la 18 ani, rămâi la mese regulate, antrenament și somn.</strong> Sursa: ${pubmed('30547033', 'Jagim și colab., 2018')}.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde creatină. Tocmai de aceea spunem limpede ce scrie pe eticheta noastră: produsul este pentru adulți. Atenționările sunt citate exact de pe paginile produselor; aceleași rânduri le poți căuta pe orice tub de creatină.</em></p>
 
 <h2>Cuprins</h2>
@@ -83,11 +83,11 @@ ${productBox(P, 'Supliment alimentar pentru adulți. Atenționare de pe etichet�
   <li>O recenzie din 2018 despre siguranța creatinei la adolescenți activi notează că cercetarea pe această vârstă este „extrem de limitată”, mai ales când e vorba de siguranță și eficiență (${pubmed('30547033', 'Jagim și colab., 2018')}).</li>
   <li>O recenzie din 2021 scrie că studiile existente pe adolescenți sportivi raportează în general îmbunătățiri și niciun eveniment advers, dar că se știe mai puțin decât la adulți (${pubmed('33670822', 'Jagim și Kerksick, 2021')}).</li>
 </ul>
-<p>Limita celei de-a doua recenzii, declarată de autori: au fost plătiți pentru articol de sponsorul numărului special al revistei, un producător de creatină. „Niciun eveniment advers raportat” în câteva studii mici și scurte nu înseamnă că siguranța pe termen lung a fost dovedită la minori.</p>
+<p>Limita celei de-a doua recenzii (${pubmed('33670822', 'Jagim și Kerksick, 2021')}), declarată de autori: au fost plătiți pentru articol de sponsorul numărului special al revistei, un producător de creatină. „Niciun eveniment advers raportat” în câteva studii mici și scurte nu înseamnă că siguranța pe termen lung a fost dovedită la minori.</p>
 
 <h2 id="pediatri">Ce spun pediatrii</h2>
 <p>Pediatrii au recomandat ca folosirea creatinei de către adolescenți să fie descurajată până când siguranța ei este stabilită la această vârstă. Recomandarea încheie un studiu american pe 1.103 sportivi de 10–18 ani (${pubmed('11483809', 'Metzl și colab., 2001')}).</p>
-<p>În acel studiu, 5,6% dintre elevi au spus că iau creatină, iar în clasa a XII-a procentul ajungea la 44%. Motivele cele mai dese: rezultate mai bune în sport și un aspect mai bun. Studiul este vechi și făcut într-o singură zonă din SUA, dar arată că subiectul nu e nou.</p>
+<p>În acel studiu (${pubmed('11483809', 'Metzl și colab., 2001')}), 5,6% dintre elevi au spus că iau creatină, iar în clasa a XII-a procentul ajungea la 44%. Motivele cele mai dese: rezultate mai bune în sport și un aspect mai bun. Studiul este vechi și făcut într-o singură zonă din SUA, dar arată că subiectul nu e nou.</p>
 <p>Un raport din 2016 al Academiei Americane de Pediatrie adaugă două idei (${pubmed('27354458', 'LaBotz și Griesemer, 2016')}):</p>
 <ul>
   <li>Maturizarea fizică din adolescență aduce, singură, creșteri mari de forță. La majoritatea sportivilor tineri, substanțele pentru performanță nu aduc câștiguri semnificative peste cele date de pubertate, de o alimentație potrivită și de antrenament.</li>
@@ -123,7 +123,7 @@ ${productBox(P, 'Un singur ingredient: creatină monohidrată micronizată (Crea
 <h3>Pot lua creatină la 16 ani?</h3>
 <p>Dacă urmezi eticheta, nu: creatina este un supliment alimentar pentru adulți. La 16 ani, orice excepție o hotărăsc părinții împreună cu medicul, nu vânzătorul și nu colegii de sală.</p>
 <h3>Este sigur să iei creatină la 16 ani?</h3>
-<p>Nu putem da un verdict de siguranță pentru minori. Studiile pe adolescenți sunt puține și scurte, iar pediatrii americani au recomandat ca folosirea să fie descurajată până când siguranța este stabilită. Eticheta noastră nu recomandă produsul sub 18 ani.</p>
+<p>Nu putem da un verdict de siguranță pentru minori. Studiile pe adolescenți sunt puține și scurte (${pubmed('30547033', 'Jagim și colab., 2018')}), iar pediatrii americani au recomandat ca folosirea să fie descurajată până când siguranța este stabilită. Eticheta noastră nu recomandă produsul sub 18 ani.</p>
 <h3>De la ce vârstă se poate lua creatină?</h3>
 <p>De la 18 ani, conform etichetei Creatinei Creapure®. Doza zilnică recomandată pentru adulți este de 3–5 g.</p>
 <h3>Ce fac dacă am luat deja creatină la 16 ani?</h3>

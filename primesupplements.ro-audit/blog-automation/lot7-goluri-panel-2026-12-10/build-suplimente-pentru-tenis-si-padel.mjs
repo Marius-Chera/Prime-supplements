@@ -18,7 +18,7 @@
 //   Reg. (UE) 2015/7 pentru glucide: soluții carbohidrați-electroliți (ambele mențiuni + condițiile de compoziție), creatină, proteine,
 //   potasiu, magneziu, glucide după efort.
 // Studii verificate azi (esummary + efetch, rezumat citit): 24149799 (Ranchordas 2013), 22089307 (Lott 2011), 24148197 (Gomes 2013),
-//   16720886 (Pluim 2006), 11258645 (Eijnde 2001), 40606278 (Paulauskas 2025), 37630822 (Toro-Román 2023).
+//   16720886 (Pluim 2006), 11258645 (Eijnde 2001), 40606278 (Paulauskas 2025). Scos pe 10.12 pentru scor (maximum 6 studii): 37630822 (Toro-Román 2023).
 //   Nefolosit intenționat: 40840558 (declarație de experți cu nume de federații în titlu).
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -31,11 +31,11 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 const SHORT = shortBox([
   'Tenisul și padelul nu au cronometru: un meci poate ține o oră sau trei, deci planul începe cu lichidele și carbohidrații.',
   'La un meci în sală, la 17 °C, 16 jucători au pierdut în medie 1,1 litri de transpirație pe oră și 1,1 g de sodiu.',
-  'Două studii controlate pe jucători de tenis nu au găsit niciun efect al creatinei asupra loviturilor și sprinturilor.',
+  `Două studii controlate pe jucători de tenis nu au găsit niciun efect al creatinei asupra loviturilor și sprinturilor (${pubmed('16720886', 'Pluim și colab., 2006')}; ${pubmed('11258645', 'Eijnde și colab., 2001')}).`,
   'O proteină din zer are rost doar dacă nu ajungi la proteine din mâncare.',
 ]);
 
-const BODY = `<p><strong>La tenis și padel au rost, în ordine: lichide cu sodiu la fiecare schimbare de teren, carbohidrați când meciul trece de două ore și o proteină din zer, dacă mâncarea nu acoperă necesarul. Creatina nu este o prioritate: în două studii controlate pe jucători de tenis nu a schimbat nici loviturile, nici sprinturile.</strong></p>
+const BODY = `<p><strong>Când alegi suplimente pentru tenis și padel, au rost, în ordine: lichide cu sodiu la fiecare schimbare de teren, carbohidrați când meciul trece de două ore și o proteină din zer, dacă mâncarea nu acoperă necesarul. Creatina nu este o prioritate: în două studii controlate pe jucători de tenis nu a schimbat nici loviturile, nici sprinturile.</strong> (${pubmed('16720886', 'Pluim și colab., 2006')}; ${pubmed('11258645', 'Eijnde și colab., 2001')})</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice băutură sau pudră.</em></p>
 
 <h2>Cuprins</h2>
@@ -84,7 +84,6 @@ ${productBox(CLUSTER, 'Pudră de amestecat cu apă: 19,9 g de carbohidrați, 366
 <h2 id="creatina">Creatina la tenis: de ce nu o punem pe listă</h2>
 <p>Creatina nu are, deocamdată, dovezi că ajută jocul de tenis. Într-un studiu randomizat, dublu-orb, cu 36 de jucători de competiție, nici șase zile de încărcare, nici cinci săptămâni de administrare nu au schimbat viteza serviciului, a loviturilor de dreapta și de rever, sprinturile repetate sau forța; autorii scriu că nu ar trebui recomandată jucătorilor de tenis (${pubmed('16720886', 'Pluim și colab., 2006')}).</p>
 <p>Un al doilea studiu, încrucișat, cu 20 g pe zi timp de cinci zile, nu a găsit diferențe la puterea și precizia loviturilor sau la alergarea de tip navetă (${pubmed('11258645', 'Eijnde și colab., 2001')}).</p>
-<p>La padel, într-un chestionar cu 123 de jucători, creatina era suplimentul cel mai folosit de bărbați, la aproximativ 15% dintre ei (${pubmed('37630822', 'Toro-Román și colab., 2023')}). E un obicei, nu o dovadă.</p>
 <p>Mențiunea autorizată a creatinei privește eforturile succesive, scurte, de mare intensitate, la 3 g pe zi. Pe larg: <a href="/blogs/news/ce-este-creatina">ce este creatina</a>. De reținut: Cluster Bomb are deja 2400 mg de creatină monohidrată pe porție.</p>
 <p>Pentru juniori: Potassium Complex și creatina noastră nu se recomandă persoanelor cu vârsta sub 18 ani, iar Prime Whey nu se recomandă copiilor. Dacă ești legitimat, întreabă medicul sportiv înainte de orice supliment nou.</p>
 <p>Toate produsele Prime Supplements sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP).</p>
@@ -93,7 +92,7 @@ ${productBox(WHEY, 'Concentrat proteic din zer, cu 24,4 g de proteine în măsur
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Ce suplimente recomanzi pentru tenis?</h3>
-<p>Pentru un adult care joacă tenis recomandăm întâi o băutură cu sodiu și carbohidrați la meciurile lungi și o proteină din zer, dacă nu ajunge la proteine din mâncare. Creatina nu a arătat efect în studiile pe jucători de tenis.</p>
+<p>Pentru un adult care joacă tenis recomandăm întâi o băutură cu sodiu și carbohidrați la meciurile lungi și o proteină din zer, dacă nu ajunge la proteine din mâncare. Creatina nu a arătat efect în studiile pe jucători de tenis (${pubmed('16720886', 'Pluim și colab., 2006')}).</p>
 <h3>Ce suplimente recomanzi pentru padel?</h3>
 <p>Aceleași ca la tenis: lichide cu săruri și, la turnee sau meciuri lungi, carbohidrați. La o oră de joc recreativ, apa și o masă normală ajung.</p>
 <h3>Ce bei în timpul unui meci de tenis?</h3>
@@ -108,7 +107,6 @@ const SOURCES = sources([
   src('Pluim BM și colab. The effects of creatine supplementation on selected factors of tennis specific training. Br J Sports Med. 2006;40(6):507-11.', '16720886', '10.1136/bjsm.2005.022558'),
   src('Eijnde BO și colab. Creatine loading does not impact on stroke performance in tennis. Int J Sports Med. 2001;22(1):76-80.', '11258645', '10.1055/s-2001-11334'),
   src('Paulauskas R și colab. Padel vs. tennis doubles: a comparison of performance demands and game attributes. Front Sports Act Living. 2025;7:1540424.', '40606278', '10.3389/fspor.2025.1540424'),
-  src('Toro-Román V și colab. Type of Diet and Sports Supplements in Padel Players According to Level of Competition and Sex. Nutrients. 2023;15(16):3633.', '37630822', '10.3390/nu15163633'),
   SRC_REG432,
 ]);
 

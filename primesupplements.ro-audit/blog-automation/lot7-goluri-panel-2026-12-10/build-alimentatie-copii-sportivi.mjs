@@ -47,7 +47,7 @@ const SHORT = shortBox([
   'Suplimentele alimentare pentru adulți nu sunt pentru copii; întrebările despre creștere, greutate sau oboseală se duc la pediatru.',
 ]);
 
-const BODY = `<p><strong>Un copil care face sport mănâncă la fel ca orice copil sănătos, doar ceva mai mult și mai bine așezat în jurul antrenamentului: trei mese și una–două gustări, cu carbohidrați, proteine și grăsimi din alimente obișnuite, apă la îndemână și somn suficient. Suplimentele alimentare pentru adulți nu sunt pentru copii.</strong></p>
+const BODY = `<p><strong>Alimentație copii sportivi, pe scurt: un copil care face sport mănâncă la fel ca orice copil sănătos, doar ceva mai mult și mai bine așezat în jurul antrenamentului: trei mese și una–două gustări, cu carbohidrați, proteine și grăsimi din alimente obișnuite, apă la îndemână și somn suficient. Suplimentele alimentare pentru adulți nu sunt pentru copii.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde suplimente pentru adulți. Articolul este pentru părinții copiilor sub 16 ani care fac sport. Nu recomandăm niciun supliment pentru copii; vorbim despre mâncare, apă și somn, cu reperele pediatrilor, iar la alimentele noastre spunem exact ce scrie pe etichetă.</em></p>
 
 <h2>Cuprins</h2>
@@ -158,7 +158,7 @@ const RELATED = related([
 
 const META = {
   handle: 'alimentatie-copii-sportivi',
-  title: 'Alimentația copiilor sportivi: mese, gustări și hidratare',
+  title: 'Alimentație copii sportivi: mese, gustări și hidratare',
   seoTitle: 'Alimentație copii sportivi: mese, gustări, hidratare',
   seoDesc: 'Alimentație copii sportivi: ce mănâncă înainte și după antrenament, câtă apă beau, cât dorm și de ce suplimentele pentru adulți nu sunt pentru copii.',
   summary: 'Un copil care face sport mănâncă mâncare obișnuită, mai bine așezată în jurul antrenamentului: trei mese și una–două gustări, apă și somn suficient. Suplimentele alimentare pentru adulți nu sunt pentru copii; întrebările despre creștere sau greutate se duc la pediatru.',

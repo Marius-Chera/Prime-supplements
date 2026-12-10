@@ -28,13 +28,13 @@ const P = { handle: 'zinc-citrate-80-caps', title: 'Citrat de zinc 40 mg – 80 
 const EFSA_UL = 'tabel EFSA al limitelor superioare';
 
 const SHORT = shortBox([
-  'Zincul se ia o dată pe zi, la ora pe care o poți repeta; nici eticheta, nici studiile nu arată un avantaj pentru dimineață sau seară.',
+  'Zincul se ia o dată pe zi, la ora pe care o poți repeta; eticheta nu cere o oră anume, iar un avantaj dovedit pentru dimineață sau seară nu am găsit.',
   'Pe eticheta citratului de zinc de la Prime Supplements: o capsulă pe zi, înainte sau după masă.',
   'Pe stomacul gol zincul se absoarbe în proporție mare; lângă o masă cu multe cereale integrale și leguminoase, mai puțin. Dacă te deranjează la stomac, îl iei după masă.',
   'Nu îl înghiți odată cu un supliment de fier, iar dacă iei antibiotice, întrebi farmacistul la ce distanță.',
 ]);
 
-const BODY = `<p><strong>Zincul se ia o dată pe zi, la o oră pe care o poți repeta: dimineața sau seara, înainte sau după masă. Ora nu schimbă mare lucru; contează să nu depășești doza de pe etichetă, să nu îl iei odată cu un supliment de fier și să îl separi de anumite antibiotice.</strong> Pe eticheta citratului de zinc de la Prime Supplements scrie simplu: o capsulă pe zi, înainte sau după masă.</p>
+const BODY = `<p><strong>Zinc când se ia: o dată pe zi, la o oră pe care o poți repeta, dimineața sau seara, înainte sau după masă. Ora nu schimbă mare lucru; contează să nu depășești doza de pe etichetă, să nu îl iei odată cu un supliment de fier și să îl separi de anumite antibiotice.</strong> Pe eticheta citratului de zinc de la Prime Supplements scrie simplu: o capsulă pe zi, înainte sau după masă.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplul folosește citratul nostru de zinc, pentru că îi cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -61,7 +61,7 @@ ${table(['Situația ta', 'Când iei capsula'], [
 ${productBox(P, '40 mg de zinc din citrat de zinc pe capsulă (400% VNR). O capsulă pe zi, înainte sau după masă; flaconul de 80 de capsule ajunge 80 de zile.', 'Vezi citratul de zinc')}
 
 <h2 id="dimineata-sau-seara">Zincul se ia dimineața sau seara?</h2>
-<p>Zincul se poate lua la fel de bine dimineața sau seara; nu am găsit studii care să arate că ora din zi îi schimbă absorbția, iar eticheta nu cere un moment anume.</p>
+<p>Zincul se poate lua la fel de bine dimineața sau seara; nu am găsit dovezi că ora din zi îi schimbă absorbția, iar eticheta nu cere un moment anume.</p>
 <ul>
   <li><strong>Dimineața</strong> merge dacă micul dejun nu e doar terci de ovăz sau pâine integrală și dacă fierul, în caz că iei, e la altă masă.</li>
   <li><strong>Seara</strong> merge dacă cina e masa la care nu uiți suplimentele. Obiceiul „zinc seara” vine din formulele de tip ZMA, despre care am scris în <a href="/blogs/news/zinc-magneziu-seara-combinatia-zma-explicata">zinc și magneziu seara: combinația ZMA explicată</a>.</li>
@@ -70,8 +70,7 @@ ${productBox(P, '40 mg de zinc din citrat de zinc pe capsulă (400% VNR). O caps
 <h2 id="cu-masa">Înainte sau după masă: ce arată studiile</h2>
 <p>Pe stomacul gol, zincul dintr-un supliment se absoarbe în proporție mare; alături de o masă bogată în fitați, mult mai puțin.</p>
 <p>Într-un studiu randomizat, 15 adulți sănătoși au primit 10 mg de zinc fără mâncare; absorbția mediană din citrat a fost de 61,3% (${pubmed('24259556', 'Wegmüller și colab., 2014')}). Limite: 15 persoane, 10 mg, nu 40 mg.</p>
-<p>La polul opus, într-un studiu pe 42 de femei din Mexic, zincul adăugat într-o masă cu tortilla de porumb, fasole și lapte cu cafea s-a absorbit în proporție de 10–12,7%, indiferent de forma folosită (${pubmed('15867288', 'Hotz și colab., 2005')}). Masa avea mulți fitați. Cele două studii nu se compară cifră cu cifră, dar arată direcția.</p>
-<p>O recenzie explică de ce: fitații din cereale, porumb și orez scad puternic absorbția zincului din masă, în timp ce proteinele din masă o cresc, iar acizii organici precum citratul o favorizează (${pubmed('10801947', 'Lönnerdal, 2000')}). Practic: capsula merge mai bine lângă o masă cu carne, ouă sau lactate decât lângă un bol de cereale integrale.</p>
+<p>O recenzie explică de ce contează masa: fitații din cereale, porumb și orez scad puternic absorbția zincului din masă, în timp ce proteinele din masă o cresc, iar acizii organici precum citratul o favorizează (${pubmed('10801947', 'Lönnerdal, 2000')}). Practic: capsula merge mai bine lângă o masă cu carne, ouă sau lactate decât lângă un bol de cereale integrale.</p>
 <p>Dacă pe gol îți dă greață, îl iei după masă.</p>
 
 <h2 id="fier-antibiotice">Zincul față de fier și de antibiotice</h2>
@@ -81,7 +80,7 @@ ${productBox(P, '40 mg de zinc din citrat de zinc pe capsulă (400% VNR). O caps
   <li><strong>Antibioticele din familia chinolonelor.</strong> La 12 voluntari, ciprofloxacina luată împreună cu o multivitamină cu zinc a ajuns în sânge în cantitate mai mică: aria de sub curbă a fost 11,3 față de 14,5–15,7 µg·h/ml fără supliment (${pubmed('2610494', 'Polk și colab., 1989')}). Autorii nu au stabilit care componentă a multivitaminei a fost responsabilă.</li>
   <li><strong>Tetraciclina.</strong> La șapte voluntari, 45 mg de zinc luate odată cu tetraciclina au redus cu aproximativ 30% antibioticul din sânge; la doxiciclină, diferența nu a fost semnificativă (${pubmed('786686', 'Penttilä și colab., 1975')}).</li>
 </ul>
-<p>Studiile sunt mici și vechi. Practic: pe durata unui antibiotic, întrebi medicul sau farmacistul dacă mai iei zincul și la câte ore distanță.</p>
+<p>Lucrările de mai sus sunt mici și vechi. Practic: pe durata unui antibiotic, întrebi medicul sau farmacistul dacă mai iei zincul și la câte ore distanță.</p>
 
 <h2 id="cat-timp">Cât și cât timp: limita superioară EFSA</h2>
 <p>Limita superioară tolerabilă pentru zinc la adulți este de 25 mg pe zi, din toate sursele, conform celui mai recent ${EFSA_UL}; aceeași valoare apare pentru sarcină și alăptare, iar pentru 15–17 ani limita este de 22 mg. Valoarea de referință de pe etichete (VNR) este de 10 mg, din ${REG1169}.</p>
@@ -109,7 +108,7 @@ ${productBox(P, 'Citrat de zinc în capsule de gelatină, 40 mg de zinc pe capsu
 <h3>Când se ia zincul?</h3>
 <p>O dată pe zi, la o oră pe care o poți repeta. Eticheta citratului de zinc de la Prime Supplements spune o capsulă pe zi, înainte sau după masă, fără moment fix.</p>
 <h3>Zincul se ia dimineața sau seara?</h3>
-<p>Oricare. Nu am găsit studii care să arate o diferență între dimineață și seară; alege ora la care nu uiți și la care nu iei și fier.</p>
+<p>Oricare. Nu am găsit dovezi pentru o diferență între dimineață și seară; alege ora la care nu uiți și la care nu iei și fier.</p>
 <h3>Zincul se ia înainte sau după masă?</h3>
 <p>Eticheta permite ambele. Luat fără mâncare, zincul din citrat s-a absorbit în proporție de 61,3% într-un studiu (${pubmed('24259556', 'Wegmüller și colab., 2014')}); dacă te deranjează la stomac, îl iei după masă.</p>
 <h3>Pot lua zinc și fier împreună?</h3>
@@ -121,7 +120,6 @@ ${productBox(P, 'Citrat de zinc în capsule de gelatină, 40 mg de zinc pe capsu
 
 const SOURCES = sources([
   src('Wegmüller R și colab. Zinc absorption by young adults from supplemental zinc citrate is comparable with that from zinc gluconate and higher than from zinc oxide. J Nutr. 2014;144(2):132-6.', '24259556', '10.3945/jn.113.181487'),
-  src('Hotz C și colab. Zinc absorption from zinc oxide, zinc sulfate, zinc oxide + EDTA, or sodium-zinc EDTA does not differ when added as fortificants to maize tortillas. J Nutr. 2005;135(5):1102-5.', '15867288', '10.1093/jn/135.5.1102'),
   src('Lönnerdal B. Dietary factors influencing zinc absorption. J Nutr. 2000;130(5S Suppl):1378S-83S.', '10801947', '10.1093/jn/130.5.1378S'),
   src('Whittaker P. Iron and zinc interactions in humans. Am J Clin Nutr. 1998;68(2 Suppl):442S-446S.', '9701159', '10.1093/ajcn/68.2.442S'),
   src('Polk RE și colab. Effect of ferrous sulfate and multivitamins with zinc on absorption of ciprofloxacin in normal volunteers. Antimicrob Agents Chemother. 1989;33(11):1841-4.', '2610494', '10.1128/AAC.33.11.1841'),
@@ -134,12 +132,12 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'zinc-citrat-dozaj-optim-zinc-imunitate-evaluare', title: 'Doza zilnică de zinc: cât zinc pe zi și cum iei zinc citrat', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-dozaj-optim-zinc-imunitate-evaluare-studii-2026-1786704066799.png?v=1792128954', summary: 'VNR de 10 mg, limita de 25 mg și ce înseamnă 40 mg pe capsulă.' },
-  { handle: 'zinc-magneziu-seara-combinatia-zma-explicata', title: 'Zinc și magneziu seara: combinația ZMA explicată', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-zinc-magneziu-seara-combinatia-zma-explicata.jpg?v=1795237476', summary: 'De unde vine obiceiul de seară și ce a găsit studiul pe 42 de sportivi.' },
+  { handle: 'zinc-magneziu-seara-combinatia-zma-explicata', title: 'Zinc și magneziu seara: combinația ZMA explicată', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-zinc-magneziu-seara-combinatia-zma-explicata.jpg?v=1795237476', summary: 'De unde vine obiceiul de seară și ce s-a măsurat la 42 de sportivi.' },
 ]);
 
 const META = {
   handle: 'zinc-cand-se-ia-dimineata-sau-seara',
-  title: 'Zinc: când se ia, dimineața sau seara, înainte sau după masă',
+  title: 'Zinc când se ia: dimineața sau seara, înainte sau după masă',
   seoTitle: 'Zinc: când se ia, dimineața sau seara?',
   seoDesc: 'Zinc când se ia: dimineața sau seara, înainte sau după masă, la ce distanță de fier și de antibiotice și de ce nu depășești o capsulă pe zi.',
   summary: 'Zincul se ia o dată pe zi, la o oră pe care o poți repeta; ora din zi nu contează, iar eticheta citratului de zinc de la Prime Supplements spune o capsulă pe zi, înainte sau după masă. Îl iei separat de suplimentele de fier, iar pe durata unui antibiotic întrebi farmacistul.',

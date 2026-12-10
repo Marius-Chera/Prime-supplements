@@ -28,7 +28,7 @@ const SHORT = shortBox([
   'Ashwagandha este supliment alimentar: are etichetă, nu prospect, și nicio mențiune de sănătate autorizată în UE.',
 ]);
 
-const BODY = `<p><strong>Ashwagandha nu se ia fără acordul medicului în sarcină, în alăptare, dacă ai o afecțiune (mai ales a tiroidei, a ficatului sau a rinichilor) ori dacă urmezi un tratament medicamentos, și nu este pentru copii. Acestea sunt contraindicațiile de pe eticheta noastră și din recenziile de siguranță publicate.</strong> Fiind supliment alimentar, ashwagandha nu are prospect.</p>
+const BODY = `<p><strong>Ashwagandha contraindicații: nu se ia fără acordul medicului în sarcină, în alăptare, dacă ai o afecțiune (mai ales a tiroidei, a ficatului sau a rinichilor) ori dacă urmezi un tratament medicamentos, și nu este pentru copii. Acestea sunt contraindicațiile de pe eticheta noastră și din recenziile de siguranță publicate.</strong> Fiind supliment alimentar, ashwagandha nu are prospect.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv Ashwagandha KSM-66 în capsule. Atenționările de mai jos sunt cele de pe eticheta noastră, pentru că o cunoaștem cuvânt cu cuvânt; pe alt flacon, citești eticheta lui.</em></p>
 
 <h2>Cuprins</h2>
@@ -75,12 +75,12 @@ ${productBox(P, 'Extract KSM-66® din rădăcină, 500 mg pe capsulă, standardi
   <li><strong>Boli autoimune.</strong> Aceeași recenzie de siguranță analizează efectele asupra sistemului imunitar (${pubmed('41454545', 'Li și colab., 2025')}); cu o boală autoimună sau un tratament care acționează asupra imunității, întrebi medicul.</li>
   <li><strong>Medicamente.</strong> O altă recenzie vorbește despre persoane cu risc crescut de reacții adverse și despre interacțiuni cu medicamente prescrise, mai ales la folosire îndelungată sau în exces (${pubmed('41502355', 'Kumar și colab., 2026')}).</li>
 </ul>
-<p>Detaliile pe fiecare grup, cu aceleași surse, sunt în articolul <a href="/blogs/news/ashwagandha-ksm-66-beneficii">Ashwagandha KSM-66: ce este, cum se ia și ce spun studiile</a>.</p>
+<p>Detaliile pe fiecare grup, cu aceleași surse, sunt în <a href="/blogs/news/ashwagandha-ksm-66-beneficii">ghidul despre Ashwagandha KSM-66</a>.</p>
 
 <h2 id="ficat">Semnele la care oprești capsulele</h2>
 <p>Oprești ashwagandha și mergi la medic dacă apar piele sau ochi îngălbeniți, urină închisă la culoare, mâncărime persistentă, greață sau disconfort abdominal care nu trece. Sunt semne care pot arăta o problemă a ficatului, ca în cazurile publicate.</p>
 <p>O serie din Islanda și SUA a descris 5 persoane la care icterul a apărut după 2–12 săptămâni de folosire; la patru dintre ele analizele ficatului s-au normalizat în 1–5 luni (${pubmed('31991029', 'Björnsson și colab., 2020')}). O recenzie mai nouă a strâns 25 de pacienți din 13 publicații: cei mai mulți și-au revenit după oprire, dar au existat un transplant și trei decese la persoane cu ciroză (${pubmed('42367407', 'McIntyre și colab., 2026')}).</p>
-<p>Limita acestor date: sunt cazuri raportate, nu studii care să arate cât de des apare problema. Regula practică rămâne simplă. Nu aștepți „să treacă”, nu crești doza și îi arăți medicului flaconul.</p>
+<p>Limita acestor date: sunt cazuri raportate, care nu arată cât de des apare problema. Regula practică rămâne simplă. Nu aștepți „să treacă”, nu crești doza și îi arăți medicului flaconul.</p>
 
 <h2 id="reactii">Reacții ușoare raportate în studii</h2>
 <p>Cele mai frecvente reacții din studiile pe oameni au fost ușoare și trecătoare: somnolență, disconfort în capul pieptului și scaune moi. Așa le rezumă o recenzie a 30 de studii clinice, care nu a găsit evenimente adverse grave (${pubmed('32201301', 'Tandon și Yadav, 2020')}).</p>
@@ -137,7 +137,7 @@ const RELATED = related([
 
 const META = {
   handle: 'ashwagandha-contraindicatii-cine-nu-o-ia',
-  title: 'Ashwagandha: contraindicații și cine nu ar trebui să o ia',
+  title: 'Ashwagandha contraindicații: cine nu ar trebui să o ia',
   seoTitle: 'Ashwagandha: contraindicații și cine nu o ia',
   seoDesc: 'Ashwagandha, contraindicații: ce scrie pe etichetă despre sarcină, alăptare și tratamente, cine întreabă medicul și la ce semne oprești capsulele.',
   summary: 'Ashwagandha nu se ia fără acordul medicului în sarcină, alăptare, cu afecțiuni (mai ales ale tiroidei, ficatului sau rinichilor) ori cu tratament medicamentos și nu este pentru copii. Este supliment alimentar: are etichetă, nu prospect, iar la semne precum pielea îngălbenită oprești capsulele și mergi la medic.',

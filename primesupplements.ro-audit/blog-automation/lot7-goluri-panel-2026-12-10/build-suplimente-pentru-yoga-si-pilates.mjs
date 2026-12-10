@@ -50,7 +50,7 @@ const SHORT = shortBox([
   'În sarcină și alăptare, citește atenționările de pe etichetă și întreabă medicul.',
 ]);
 
-const BODY = `<p><strong>Pentru yoga și pilates nu ai nevoie, de cele mai multe ori, de niciun supliment: efortul are intensitate mică, iar mâncarea obișnuită și apa ajung. Au rost doar completările pentru ce lipsește din alimentație: proteine, dacă mănânci puține, magneziu, dacă aportul e mic, și vitamina D, mai ales iarna, după analize.</strong></p>
+const BODY = `<p><strong>Suplimente pentru yoga și pilates nu îți trebuie, de cele mai multe ori, deloc: efortul are intensitate mică, iar mâncarea obișnuită și apa ajung. Au rost doar completările pentru ce lipsește din alimentație: proteine, dacă mănânci puține, magneziu, dacă aportul e mic, și vitamina D, mai ales iarna, după analize.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Tocmai de aceea spunem deschis când nu ai nevoie de ele. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -136,7 +136,7 @@ const META = {
   seoTitle: 'Suplimente pentru yoga și pilates: ai nevoie de ele?',
   seoDesc: 'Suplimente pentru yoga și pilates: de cele mai multe ori, niciunul. Când au rost proteina, magneziul și vitamina D și de ce creatina nu se potrivește.',
   summary: 'Pentru yoga și pilates nu ai nevoie, de cele mai multe ori, de niciun supliment: efortul are intensitate mică, iar mâncarea obișnuită și apa ajung. Proteina, magneziul și vitamina D au rost doar dacă lipsesc din alimentație sau, la vitamina D, dacă analiza o arată.',
-  keyword: 'suplimente yoga pilates',
+  keyword: 'suplimente pentru yoga și pilates',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-yoga-pilates'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente recomanzi pentru yoga și pilates?'],

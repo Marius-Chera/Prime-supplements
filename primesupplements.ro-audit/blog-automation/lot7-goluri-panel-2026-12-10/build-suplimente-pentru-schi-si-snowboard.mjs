@@ -34,7 +34,7 @@ const SHORT = shortBox([
   'Pre-workout-urile și băuturile speciale pentru efort nu au rost la o zi obișnuită de schi.',
 ]);
 
-const BODY = `<p><strong>Pentru schi și snowboard ai nevoie de foarte puține suplimente: o gustare cu proteine și carbohidrați în buzunar, lichide băute regulat, pentru că la frig setea scade, și vitamina D în lunile de iarnă, în doza de pe etichetă. Restul îl face mâncarea de dimineață și de seară, mai ales când schiezi mai multe zile la rând.</strong></p>
+const BODY = `<p><strong>Lista de suplimente pentru schi și snowboard este foarte scurtă: o gustare cu proteine și carbohidrați în buzunar, lichide băute regulat, pentru că la frig setea scade, și vitamina D în lunile de iarnă, în doza de pe etichetă. Restul îl face mâncarea de dimineață și de seară, mai ales când schiezi mai multe zile la rând.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente și alimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>

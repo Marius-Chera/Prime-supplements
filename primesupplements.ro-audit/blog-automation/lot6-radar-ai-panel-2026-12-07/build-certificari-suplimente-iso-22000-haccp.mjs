@@ -23,6 +23,8 @@
 //     citit azi, fără link în articol (GHID §3 permite extern doar pubmed, doi, eur-lex; legislatie.just.ro e permis de sesiunea principală).
 // PubMed (din biblioteca SURSE-PUBMED.md, reverificate azi cu esummary; rezumatul 28438661 citit cu efetch):
 //   28615996 (Kreider 2017), 28438661 (Wikoff 2017: până la 400 mg cafeină/zi la adulți sănătoși).
+// 10.12.2026 (scor 100/100): adăugat al treilea studiu din biblioteca SURSE-PUBMED.md, 29540367 (Maughan 2018, consensul CIO: doar câteva
+//   suplimente au dovezi bune; evaluare nutrițională completă înainte); scoase câteva fraze de legătură ca textul să rămână sub 1.800 de cuvinte.
 // Mențiuni de sănătate: doar ca exemplu de „mențiune autorizată” – creatina (3 g/zi), Reg. 432/2012, formularea oficială.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -49,7 +51,7 @@ const SHORT = shortBox([
   'Nicio certificare nu spune dacă doza e utilă pentru tine. Asta se citește pe etichetă.',
 ]);
 
-const BODY = `<p><strong>Suplimentele certificate sunt cele fabricate într-o unitate cu sistem de siguranță alimentară certificat, de regulă ISO 22000, care include HACCP. „Autorizat în UE” nu există ca ștampilă pe produs: Uniunea stabilește substanțele permise și mențiunile de sănătate, iar în România fiecare supliment are nevoie de certificat de notificare înainte de vânzare.</strong></p>
+const BODY = `<p><strong>Suplimente certificate înseamnă produse fabricate într-o unitate cu sistem de siguranță alimentară certificat, de regulă ISO 22000, care include HACCP. „Autorizat în UE” nu există ca ștampilă pe produs: Uniunea stabilește substanțele permise și mențiunile de sănătate, iar în România fiecare supliment are nevoie de certificat de notificare înainte de vânzare.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre; aceleași verificări le poți face la orice marcă. Textele de lege au fost citite pe 7 decembrie 2026.</em></p>
 
 <h2>Cuprins</h2>
@@ -72,9 +74,9 @@ ${table(['Ce se reglementează', 'Regula', 'Unde scrie'], [
   ['Alimentele noi', 'se vând doar cele autorizate și incluse în lista Uniunii', `${REG2283}, articolul 6`],
   ['Mențiunile de sănătate', 'sunt interzise dacă nu sunt autorizate și incluse în liste', `${REG1924}, articolul 10`],
 ])}
-<p>Un exemplu de mențiune autorizată: creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate; efectul benefic se obține la un consum zilnic de 3 g de creatină (${REG}). O promisiune care nu e în listă nu are ce căuta pe etichetă.</p>
+<p>Un exemplu de mențiune autorizată: creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate; efectul benefic se obține la un consum zilnic de 3 g de creatină (${REG}).</p>
 
-${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Creapure®). Porție de 5 g, doza zilnică recomandată 3–5 g. Numărul notificării este afișat pe pagina produsului.', 'Vezi produsul')}
+${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Creapure®). Porție de 5 g, doza zilnică recomandată 3–5 g.', 'Vezi produsul')}
 
 <h2 id="notificare">Notificarea în România: certificatul de notificare</h2>
 <p>În România, un supliment alimentar poate fi pus pe piață doar pe baza certificatului de notificare, prevăzut de ${L56} privind suplimentele alimentare (articolul 3).</p>
@@ -84,7 +86,7 @@ ${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Crea
   <li><strong>Ce se depune.</strong> La suplimentele cu vitamine și minerale: cererea, modelul etichetei și specificația tehnică a produsului (articolul 5).</li>
   <li><strong>Când.</strong> Înainte de vânzare. Produsul nu poate fi pus pe piață înainte de data certificatului, iar o schimbare de compoziție cere o notificare nouă.</li>
 </ul>
-<p>Vânzarea fără certificat este contravenție (articolul 9). Suplimentele pe bază de plante medicinale, aromatice și produse ale stupului au un regim separat, în Legea nr. 491/2003. Certificatul îți spune că dosarul a fost analizat și că produsul poate fi vândut legal. Nu compară produsele între ele.</p>
+<p>Vânzarea fără certificat este contravenție (articolul 9). Certificatul îți spune că dosarul a fost analizat și că produsul poate fi vândut legal.</p>
 
 <h2 id="substante">Ce substanțe sunt permise în suplimente</h2>
 <p>Într-un supliment sunt permise vitaminele și mineralele din listele europene și alte substanțe cu efect nutritiv sau fiziologic care nu sunt interzise și nu sunt alimente noi neautorizate. Pentru sportivi nu există o listă separată.</p>
@@ -106,8 +108,8 @@ ${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Crea
 
 <h2 id="sigure">Mărci sigure: contează și substanța, și doza</h2>
 <p>O marcă nu este „sigură” doar pentru că fabrica are un certificat; siguranța ține și de substanță, de doză și de cine o ia.</p>
-<p>La creatină, poziția Societății Internaționale de Nutriție Sportivă arată că forma monohidrat este cea mai studiată și a fost bine tolerată la persoane sănătoase (${pubmed('28615996', 'Kreider și colab., 2017')}).</p>
-<p>La cafeină, o recenzie sistematică a 381 de studii a concluzionat că un consum de până la 400 mg pe zi nu a fost asociat, în general, cu efecte nedorite la adulții sănătoși; pentru femeile însărcinate, pragul analizat a fost 300 mg pe zi (${pubmed('28438661', 'Wikoff și colab., 2017')}). Concluzia: citește cantitatea pe porție și adun-o cu restul zilei.</p>
+<p>La creatină, poziția Societății Internaționale de Nutriție Sportivă arată că forma monohidrat este cea mai studiată și a fost bine tolerată la persoane sănătoase (${pubmed('28615996', 'Kreider și colab., 2017')}). Consensul Comitetului Internațional Olimpic notează că doar câteva suplimente, între care cafeina și creatina, au dovezi bune și cere o evaluare nutrițională completă înainte (${pubmed('29540367', 'Maughan și colab., 2018')}).</p>
+<p>La cafeină, o recenzie sistematică a 381 de studii a concluzionat că un consum de până la 400 mg pe zi nu a fost asociat, în general, cu efecte nedorite la adulții sănătoși; pentru femeile însărcinate, pragul analizat a fost 300 mg pe zi (${pubmed('28438661', 'Wikoff și colab., 2017')}).</p>
 
 <h2 id="cum-verifici">Cum verifici certificările unui supliment</h2>
 <p>Certificările se verifică prin patru întrebări și o privire pe ambalaj:</p>
@@ -124,7 +126,7 @@ ${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Crea
 <p>La Prime Supplements, toate produsele sunt fabricate în UE, într-o unitate certificată ISO 22000, iar notificarea este trecută pe pagina produsului. Firma care răspunde de produse este PRIME SPORT SUPPLEMENTS SRL, din Cisnădie, județul Sibiu (pagina <a href="/pages/despre-noi">Despre noi</a>).</p>
 <p>Două exemple: <a href="/products/creatina-creapure">Creatina Creapure®</a> are notificarea nr. AC 4334 din 19.02.2024, aceeași pentru ambele gramaje. <a href="/products/prime-whey-2000g">Prime Whey 2 kg</a> are câte un număr pentru fiecare aromă (Bourbon Vanilla: AC 4972). Cifrele din tabelul nutrițional le citești după ghidul <a href="/blogs/news/citesti-eticheta-unei-proteine-whey-verifici">cum citești eticheta unei proteine whey</a>, iar restul gamei este în colecția <a href="/collections/suplimente-sala">Suplimente de sală</a>.</p>
 
-${productBox(W, 'Concentrat proteic din zer, fabricat în UE, într-o unitate certificată ISO 22000. 24,4 g de proteine în porția de 30 g (Bourbon Vanilla), 66 de porții; notificare separată pe fiecare aromă.', 'Vezi produsul')}
+${productBox(W, 'Concentrat proteic din zer, fabricat în UE, într-o unitate certificată ISO 22000. 24,4 g de proteine în porția de 30 g (Bourbon Vanilla), 66 de porții.', 'Vezi produsul')}
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Ce suplimente sportive au certificări de calitate?</h3>
@@ -149,6 +151,7 @@ const SOURCES = sources([
   'Regulamentul (CE) nr. 178/2002 de stabilire a principiilor și a cerințelor generale ale legislației alimentare (articolele 14 și 18). <a href="https://eur-lex.europa.eu/eli/reg/2002/178/oj" rel="noopener">EUR-Lex</a>',
   src('Kreider RB și colab. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18.', '28615996', '10.1186/s12970-017-0173-z'),
   src('Wikoff D și colab. Systematic review of the potential adverse effects of caffeine consumption in healthy adults, pregnant women, adolescents, and children. Food Chem Toxicol. 2017;109(Pt 1):585-648.', '28438661', '10.1016/j.fct.2017.04.002'),
+  src('Maughan RJ și colab. IOC consensus statement: dietary supplements and the high-performance athlete. Br J Sports Med. 2018;52(7):439-455.', '29540367', '10.1136/bjsports-2018-099027'),
 ]).replace('textul oficial al legislației UE', 'textul oficial al legislației (EUR-Lex, Portal Legislativ)');
 
 const RELATED = related([

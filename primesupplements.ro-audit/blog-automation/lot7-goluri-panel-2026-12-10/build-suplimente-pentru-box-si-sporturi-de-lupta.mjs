@@ -29,11 +29,11 @@ const CREA = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohid
 const SHORT = shortBox([
   'În box și în sporturile de luptă, baza este mâncarea: destule calorii, carbohidrați pentru antrenamente și proteine în fiecare zi.',
   'Mențiuni autorizate în UE au proteinele și creatina monohidrată (3 g pe zi); EAA și cafeina nu au.',
-  'O recenzie a 55 de studii pe sportivi de luptă a găsit dovezi solide doar pentru cafeină; pentru creatină cere studii în plus.',
+  `O recenzie a 55 de studii pe sportivi de luptă a găsit dovezi solide doar pentru cafeină; pentru creatină cere studii în plus (${pubmed('35807770', 'Vicente-Salar și colab., 2022')}).`,
   'Creatina și proteinele noastre sunt pentru adulți; sub 18 ani, mâncarea vine întâi.',
 ]);
 
-const BODY = `<p><strong>Suplimentele pentru box și sporturi de luptă care au rost sunt puține: o proteină din zer sau un izolat, dacă nu ajungi la proteine din mâncare, creatina monohidrată, 3–5 g pe zi, pentru eforturile scurte și repetate, și carbohidrați la antrenamentele lungi. Aminoacizii esențiali sunt opționali. Mâncarea, apa și somnul rămân pe primul loc.</strong></p>
+const BODY = `<p><strong>Sunt puține suplimente pentru box și sporturi de luptă care au rost: o proteină din zer sau un izolat, dacă nu ajungi la proteine din mâncare, creatina monohidrată, 3–5 g pe zi, pentru eforturile scurte și repetate, și carbohidrați la antrenamentele lungi. Aminoacizii esențiali sunt opționali. Mâncarea, apa și somnul rămân pe primul loc.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -87,7 +87,7 @@ ${table(['Pe porție, conform etichetei', 'Prime Whey (30 g)', 'Pure Isolate (27
 <p>Apa rămâne băutura de bază: bei peste zi și la fiecare pauză dintre reprize. Cantitățile pe oră sunt în articolul <a href="/blogs/news/antrenamente-peste-90-minute-carbohidrati-hidratare">antrenamente de peste 90 de minute</a>.</p>
 
 <h2 id="eaa">Aminoacizii esențiali și cafeina</h2>
-<p>Aminoacizii esențiali și cafeina nu au mențiuni de sănătate autorizate în UE, deci spunem doar ce conțin produsele și ce au măsurat studiile.</p>
+<p>Aminoacizii esențiali și cafeina nu au mențiuni de sănătate autorizate în UE, deci spunem doar ce conțin produsele și ce s-a măsurat.</p>
 <p>Poziția Societății Internaționale de Nutriție Sportivă despre EAA notează că, în repaus, sinteza proteinelor musculare a fost stimulată de doze mici, de 1,5–3,0 g (${pubmed('37800468', 'Ferrando și colab., 2023')}). Limita: mai mulți autori declară legături cu producători de aminoacizi. O porție de 6 g de <a href="/products/eaa-aminoacizi-esentiali">EAA</a> are 5350 mg din opt aminoacizi esențiali; eticheta indică 1–3 porții pe zi. Dacă mănânci destulă proteină completă, EAA adaugă puțin; diferența față de BCAA este în <a href="/blogs/news/bcaa-vs-eaa">BCAA vs EAA</a>.</p>
 <p>Cafeina a fost singurul supliment cu dovezi solide în recenzia pe sporturi de luptă, la 5–10 mg pe kilogram (${pubmed('35807770', 'Vicente-Salar și colab., 2022')}). Sunt doze mari, folosite în studii, nu o recomandare. Dacă iei un pre-workout, urmezi doza de pe eticheta lui și aduni cafeaua din restul zilei.</p>
 <p>Toate produsele Prime Supplements sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP). Dacă ești legitimat și poți fi chemat la control doping, întreabă medicul sportiv înainte de orice supliment nou.</p>

@@ -114,7 +114,7 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'epa-dha-explicate-cat-omega-3-trebuie-zi', title: 'EPA și DHA pe zi: cât Omega-3 îți trebuie și câte capsule iei', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-epa-dha-explicate-cat-omega-3-trebuie-zi.jpg?v=1792123760', summary: 'Cei 250 mg din mențiunea UE și cum afli câte capsule îi acoperă.' },
-  { handle: 'omega-3-sportivi-epa-dha-doza', title: 'Omega-3 pentru sportivi: EPA, DHA și doza de pe etichetă', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-omega-3-sportivi-epa-dha-doza-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-1.jpg?v=1793885797', summary: 'Ce înseamnă omega-3 pentru cine se antrenează și ce arată studiile.' },
+  { handle: 'omega-3-sportivi-epa-dha-doza', title: 'Omega-3 pentru sportivi: EPA, DHA și doza de pe etichetă', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-omega-3-sportivi-epa-dha-doza-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-1.jpg?v=1793885797', summary: 'Ce înseamnă omega-3 pentru cine se antrenează și cum citești doza de pe etichetă.' },
 ]);
 
 const META = {
@@ -123,7 +123,7 @@ const META = {
   seoTitle: 'Omega-3: ce este, ce face și din ce surse vine',
   seoDesc: 'Omega 3, ce este: ALA, EPA și DHA explicate, sursele (pește gras, ulei de pește, alge) și mențiunile autorizate în UE, cu cantitățile zilnice cerute.',
   summary: 'Omega-3 este o familie de acizi grași polinesaturați: ALA din plante, EPA și DHA din pește gras, ulei de pește și alge. În UE, mențiunea autorizată spune că EPA și DHA contribuie la funcția normală a inimii, la un consum zilnic de 250 mg de EPA și DHA.',
-  keyword: 'omega 3 ce este',
+  keyword: 'omega-3',
   tags: ['Vitamine și minerale', 'hub:vitamine-si-minerale', 'intent:ce-este:omega-3'],
   imageAlt: '',
   intrebariRadar: [

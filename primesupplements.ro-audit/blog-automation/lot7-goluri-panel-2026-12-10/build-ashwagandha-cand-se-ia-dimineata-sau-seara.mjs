@@ -28,7 +28,7 @@ const SHORT = shortBox([
   'Capsula se înghite cu apă. Ashwagandha nu are mențiuni de sănătate autorizate în UE, deci ora nu se alege după un efect promis.',
 ]);
 
-const BODY = `<p><strong>Ashwagandha se ia o dată pe zi sau împărțită în două prize, la ora pe care o poți păstra constant: eticheta noastră nu indică dimineața sau seara și permite administrarea cu sau fără alimente. Capsula se înghite cu apă. Studiile citate mai jos au dat extractul zilnic, timp de 8 săptămâni, și nu au comparat momentele zilei.</strong></p>
+const BODY = `<p><strong>Ashwagandha când se ia? O dată pe zi sau împărțită în două prize, la ora pe care o poți păstra constant: eticheta noastră nu indică dimineața sau seara și permite administrarea cu sau fără alimente. Capsula se înghite cu apă. Studiile citate mai jos au dat extractul zilnic, timp de 8 săptămâni, și nu au comparat momentele zilei.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv Ashwagandha KSM-66 în capsule. Exemplele folosesc produsul nostru, pentru că îi cunoaștem eticheta cifră cu cifră; pe alt flacon, citești eticheta lui.</em></p>
 
 <h2>Cuprins</h2>
@@ -43,7 +43,7 @@ const BODY = `<p><strong>Ashwagandha se ia o dată pe zi sau împărțită în d
 </ul>
 
 <h2 id="raspuns">Ashwagandha: când se ia, pe scurt</h2>
-<p>Ashwagandha se ia zilnic, la un moment fix ales de tine, pentru că nici eticheta, nici studiile nu arată o oră „corectă”. Tabelul rezumă situațiile cele mai întâlnite.</p>
+<p>Ashwagandha se ia zilnic, la un moment fix ales de tine, pentru că nici eticheta, nici datele publicate nu arată o oră „corectă”. Tabelul rezumă situațiile cele mai întâlnite.</p>
 ${table(['Situația ta', 'Când o iei', 'De ce'], [
   ['Vrei să nu o uiți', 'la aceeași masă în fiecare zi', 'obiceiul legat de o masă se ține cel mai ușor'],
   ['Ai stomacul sensibil', 'în timpul mesei sau imediat după', 'eticheta permite și cu alimente'],
@@ -51,7 +51,7 @@ ${table(['Situația ta', 'Când o iei', 'De ce'], [
   ['Iei și alte capsule', 'împreună cu ele, dacă etichetele lor permit', 'un singur moment pe zi e mai ușor de respectat'],
   ['Urmezi un tratament medicamentos', 'doar după ce întrebi medicul', 'atenționarea de pe etichetă'],
 ])}
-<p>Înainte de „când”, verifică „dacă”: eticheta cere acordul medicului în caz de sarcină, alăptare, afecțiuni sau tratament medicamentos. Cine nu ar trebui să o ia fără medic am explicat în articolul <a href="/blogs/news/ashwagandha-ksm-66-beneficii">Ashwagandha KSM-66: ce este, cum se ia și ce spun studiile</a>.</p>
+<p>Înainte de „când”, verifică „dacă”: eticheta cere acordul medicului în caz de sarcină, alăptare, afecțiuni sau tratament medicamentos. Cine nu ar trebui să o ia fără medic am explicat în <a href="/blogs/news/ashwagandha-ksm-66-beneficii">ghidul despre Ashwagandha KSM-66</a>.</p>
 
 ${productBox(P, 'Extract KSM-66® din rădăcină, 500 mg pe capsulă, standardizat la 5% withanolide. Capsulă vegetală; se ia cu sau fără alimente, în doza zilnică de pe etichetă.', 'Vezi Ashwagandha KSM-66')}
 
@@ -69,7 +69,7 @@ ${table(['Rândul de pe etichetă', 'Ashwagandha KSM-66® – 80 capsule'], [
 <p>Dacă eticheta nu impune o oră, alegerea e a ta. Ce înseamnă fiecare rând, de la KSM-66® la procentul de withanolide, e în ghidul <a href="/blogs/news/ashwagandha-ce-este-eticheta">Ashwagandha: ce este și cum citești eticheta</a>.</p>
 
 <h2 id="dimineata-seara">Dimineața sau seara: cum au dat-o studiile</h2>
-<p>Studiile clinice nu răspund la întrebarea „dimineața sau seara”: au dat extractul zilnic, o dată sau de două ori pe zi, fără să compare momentele zilei. Ne uităm aici doar la schema de administrare, nu la rezultate.</p>
+<p>Lucrările de mai jos nu răspund la întrebarea „dimineața sau seara”: au dat extractul zilnic, o dată sau de două ori pe zi, fără să compare momentele zilei. Ne uităm aici doar la schema de administrare, nu la rezultate.</p>
 <ul>
   <li><strong>De două ori pe zi, 8 săptămâni.</strong> Într-un studiu pe 57 de bărbați tineri care făceau antrenament de forță, participanții au luat 300 mg de extract din rădăcină de două ori pe zi (${pubmed('26609282', 'Wankhede și colab., 2015')}).</li>
   <li><strong>Tot de două ori pe zi.</strong> Un studiu pe 80 de bărbați și femei a folosit capsule de 300 mg de extract standardizat din rădăcină, de două ori pe zi, tot 8 săptămâni (${pubmed('38988644', 'Verma și colab., 2023')}).</li>
@@ -126,7 +126,7 @@ const RELATED = related([
 
 const META = {
   handle: 'ashwagandha-cand-se-ia-dimineata-sau-seara',
-  title: 'Ashwagandha: când se ia, dimineața sau seara, la ce masă',
+  title: 'Ashwagandha când se ia: dimineața sau seara, la ce masă',
   seoTitle: 'Ashwagandha: când se ia, dimineața sau seara',
   seoDesc: 'Ashwagandha: când se ia. Ce scrie pe etichetă despre oră și masă, cum au dat-o studiile, cu ce se înghite capsula și ce faci dacă ai uitat una.',
   summary: 'Ashwagandha se ia zilnic, la o oră pe care o poți păstra constant: eticheta Prime Supplements nu indică dimineața sau seara și permite administrarea cu sau fără alimente. Capsula se înghite cu apă, iar studiile citate au dat extractul o dată sau de două ori pe zi, fără să compare momentele zilei.',

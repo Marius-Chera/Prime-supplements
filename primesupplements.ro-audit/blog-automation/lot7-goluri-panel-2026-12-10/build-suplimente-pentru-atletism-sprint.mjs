@@ -29,12 +29,12 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 
 const SHORT = shortBox([
   'O cursă de sprint ține între 10 și 50 de secunde; contează puterea raportată la greutatea ta, nu rezervele pentru efort lung.',
-  'Creatina are la sprinteri rezultate împărțite: un studiu a găsit timpi mai buni la 100 m, altul nu a găsit nimic la 40 m.',
-  'Într-un studiu, greutatea a urcat cu aproximativ 1 kg după câteva zile de creatină; o încerci în pregătire, nu înainte de concurs.',
+  `Creatina are la sprinteri rezultate împărțite: un studiu a găsit timpi mai buni la 100 m (${pubmed('11252467', 'Skare și colab., 2001')}), altul nu a găsit nimic la 40 m (${pubmed('12930168', 'Delecluse și colab., 2003')}).`,
+  `Într-un studiu, greutatea a urcat cu aproximativ 1 kg după câteva zile de creatină (${pubmed('35334797', 'Bogdanis și colab., 2022')}); o încerci în pregătire, nu înainte de concurs.`,
   'Băutura cu carbohidrați în ziua cursei și gainerul nu au rost la sprint.',
 ]);
 
-const BODY = `<p><strong>Pentru sprinteri au rost două suplimente: creatina monohidrată, 3–5 g pe zi, mai ales pentru antrenamentele cu multe repetări, și o proteină din zer, când mesele nu aduc destule proteine. Băuturile cu carbohidrați și electroliți și gainerul nu ajută la o cursă de 10–50 de secunde. Greutatea contează, așa că orice schimbare o încerci în perioada de pregătire.</strong></p>
+const BODY = `<p><strong>Cele mai potrivite suplimente pentru sprinteri sunt două: creatina monohidrată, 3–5 g pe zi, mai ales pentru antrenamentele cu multe repetări, și o proteină din zer, când mesele nu aduc destule proteine. Băuturile cu carbohidrați și electroliți și gainerul nu ajută la o cursă de 10–50 de secunde. Greutatea contează, așa că orice schimbare o încerci în perioada de pregătire.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -62,7 +62,7 @@ ${productBox(CREA, 'Creatină monohidrată Creapure®, un singur ingredient. Por
 
 <h2 id="efort">Ce cere sprintul: putere raportată la greutate</h2>
 <p>Sprintul cere putere explozivă pe care trebuie să o duci pe propriile picioare, deci contează raportul dintre putere și greutate. O recenzie despre alimentația sprinterilor numește trei ținte ale antrenamentului: puterea explozivă, raportul putere-greutate și producerea de energie fără oxigen. Aceeași recenzie notează că necesarul de energie este moderat față de greutatea corpului și că, în concurs, cursele sunt scurte, cu pauze lungi între ele (${pubmed('30943814', 'Slater și colab., 2019')}).</p>
-<p>Asta schimbă lista obișnuită. Un alergător de fond are nevoie de carbohidrați pe traseu; un sprinter are nevoie să se antreneze bine și să nu care greutate în plus.</p>
+<p>Un alergător de fond are nevoie de carbohidrați pe traseu; un sprinter are nevoie să se antreneze bine și să nu care greutate în plus.</p>
 
 <h2 id="creatina">Creatina la sprinteri: trei studii, trei rezultate</h2>
 <p>Creatina este suplimentul cel mai studiat la sprint, iar rezultatele nu se potrivesc între ele. Mențiunea autorizată spune: „Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate” (${REG}), la un consum zilnic de 3 g.</p>
@@ -71,17 +71,17 @@ ${productBox(CREA, 'Creatină monohidrată Creapure®, un singur ingredient. Por
   <li><strong>Niciun efect.</strong> La nouă sprinteri foarte bine antrenați, într-un studiu dublu-orb, încrucișat, șapte zile cu 0,35 g pe kilogram pe zi nu au schimbat nici sprintul de 40 m, nici șase sprinturi de 40 m cu pauze de 30 de secunde (${pubmed('12930168', 'Delecluse și colab., 2003')}).</li>
   <li><strong>Efect la finalul repetărilor.</strong> La 16 bărbați activi, nu sprinteri, la șase sprinturi de 10 secunde pe bandă, viteza maximă a rămas aceeași, dar puterea medie din ultimele 5 secunde a fost cu 4,5% mai mare la ultimele trei sprinturi (${pubmed('35334797', 'Bogdanis și colab., 2022')}).</li>
 </ul>
-<p>Citite împreună, studiile sugerează că un eventual folos apare la repetări, spre finalul lor, nu la viteza de vârf. Toate sunt mici, iar primele două folosesc doze de încărcare, mult peste cele de pe etichetă.</p>
+<p>Citite împreună, studiile de mai sus sugerează că un eventual folos apare la repetări, spre finalul lor, nu la viteza de vârf. Toate sunt mici, iar primele două folosesc doze de încărcare, mult peste cele de pe etichetă.</p>
 
 <h2 id="greutate">Kilogramul în plus: cum încerci creatina</h2>
 <p>Creatina poate urca greutatea, iar la sprint fiecare kilogram trebuie accelerat. În studiul pe bandă, greutatea a crescut în medie cu 0,99 kg după perioada cu creatină (${pubmed('35334797', 'Bogdanis și colab., 2022')}). De unde vine această apă am explicat în <a href="/blogs/news/creatina-si-retentia-de-apa">creatina și retenția de apă</a>.</p>
 <p>Practic:</p>
 <ul>
-  <li>începi în perioada de pregătire, cu săptămâni bune înainte de un concurs;</li>
+  <li>începi în perioada de pregătire, cu săptămâni înainte de concurs;</li>
   <li>iei 3–5 g pe zi, cât scrie pe eticheta <a href="/products/creatina-creapure">Creatinei Creapure®</a>, fără încărcare, și bei suficiente lichide;</li>
   <li>îți notezi greutatea și timpii de la antrenament câteva săptămâni, apoi decizi cu antrenorul dacă o păstrezi.</li>
 </ul>
-<p>Despre siguranță, poziția Societății Internaționale de Nutriție Sportivă notează că suplimentarea a fost bine tolerată la persoane sănătoase (${pubmed('28615996', 'Kreider și colab., 2017')}). Alternativa fără marcă de ingredient este <a href="/products/creatina-monohidrat-micronized-300g-fara-aroma">creatina monohidrată micronizată de 300 g</a>; ambele sunt în colecția <a href="/collections/creatina">Creatină</a>. Ora la care o iei contează puțin: vezi <a href="/blogs/news/cand-se-ia-creatina-inainte-sau-dupa-antrenament">când se ia creatina</a>.</p>
+<p>Despre siguranță, poziția ISSN notează că suplimentarea a fost bine tolerată la persoane sănătoase (${pubmed('28615996', 'Kreider și colab., 2017')}). Alternativa fără marcă de ingredient este <a href="/products/creatina-monohidrat-micronized-300g-fara-aroma">creatina monohidrată micronizată de 300 g</a>; ambele sunt în colecția <a href="/collections/creatina">Creatină</a>. Ora la care o iei contează puțin: vezi <a href="/blogs/news/cand-se-ia-creatina-inainte-sau-dupa-antrenament">când se ia creatina</a>.</p>
 
 <h2 id="mancare">Proteine și carbohidrați pentru antrenament</h2>
 <p>Un sprinter are nevoie de mese cu proteine la intervale regulate și de carbohidrați potriviți cu antrenamentul, nu de cantități mari. Recenzia despre sprint indică mese cu aproximativ 0,4 g de proteine de calitate pe kilogram, la fiecare 3–5 ore, și 3–6 g de carbohidrați pe kilogram pe zi, așezați în jurul antrenamentelor (${pubmed('30943814', 'Slater și colab., 2019')}).</p>
@@ -103,7 +103,7 @@ ${productBox(WHEY, 'O măsură de 30 g aduce 24,4 g de proteine (Bourbon Vanilla
 <h3>Este bună creatina pentru sprinteri?</h3>
 <p>Mențiunea autorizată în UE, la 3 g pe zi, privește exact eforturile scurte, repetate, de mare intensitate. La sprinteri, un studiu a găsit timpi mai buni la 100 m (${pubmed('11252467', 'Skare și colab., 2001')}), iar altul nu a găsit niciun efect la 40 m (${pubmed('12930168', 'Delecluse și colab., 2003')}).</p>
 <h3>Crește creatina greutatea unui sprinter?</h3>
-<p>Poate. Într-un studiu, greutatea a urcat în medie cu aproximativ 1 kg după câteva zile de creatină (${pubmed('35334797', 'Bogdanis și colab., 2022')}). Cu 3–5 g pe zi, fără încărcare, îți urmărești greutatea și timpii și decizi după câteva săptămâni.</p>
+<p>Poate. Într-un studiu, greutatea a urcat cu aproximativ 1 kg după câteva zile de creatină (${pubmed('35334797', 'Bogdanis și colab., 2022')}). Cu 3–5 g pe zi, fără încărcare, îți urmărești greutatea și timpii și decizi după câteva săptămâni.</p>
 <h3>Are rost o băutură cu carbohidrați la sprint?</h3>
 <p>În ziua cursei, nu: efortul e prea scurt, iar apa ajunge. Poate avea loc la antrenamentele lungi, cu multe repetări.</p>`;
 

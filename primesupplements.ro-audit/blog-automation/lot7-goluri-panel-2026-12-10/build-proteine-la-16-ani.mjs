@@ -32,13 +32,13 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'prime-whey-1000g', title: 'Prime Whey – proteină din zer, 1 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/ALL_MERCH_3_17_1235a8fc-184f-49c6-a7e6-071c13f20649.jpg?v=1794829000' };
 
 const SHORT = shortBox([
-  'La 16 ani, proteinele vin întâi din mâncare: ouă, lactate, carne, pește, leguminoase, la fiecare masă.',
-  'Un studiu pe adolescenți sprinteri a găsit că aproximativ 1,5 g de proteine pe kg corp pe zi au fost suficiente, chiar și în perioada de creștere rapidă.',
+  'Proteine la 16 ani: întâi din mâncare, adică ouă, lactate, carne, pește, leguminoase, la fiecare masă.',
+  `Un studiu pe adolescenți sprinteri a găsit că aproximativ 1,5 g de proteine pe kg corp pe zi au fost suficiente, chiar și în perioada de creștere rapidă (${pubmed('23475076', 'Aerenhouts și colab., 2013')}).`,
   'Prime Whey este, pe etichetă, un „supliment alimentar pentru adulți”, iar atenționarea spune: „Nu se recomandă copiilor”.',
   'O pudră proteică la un minor se hotărăște cu părinții și, la nevoie, cu medicul. Noi nu dăm doze pentru minori.',
 ]);
 
-const BODY = `<p><strong>La 16 ani, proteinele se iau întâi din mâncare: ouă, lactate, carne, pește și leguminoase. Un studiu pe adolescenți sprinteri a găsit că aproximativ 1,5 g de proteine pe kilogram corp pe zi au fost suficiente, chiar și în perioada de creștere rapidă. Pudra proteică este un supliment pentru adulți; la un minor o hotărăsc părinții și medicul.</strong></p>
+const BODY = `<p><strong>La 16 ani, proteinele se iau întâi din mâncare: ouă, lactate, carne, pește și leguminoase. Un studiu pe adolescenți sprinteri a găsit că aproximativ 1,5 g de proteine pe kilogram corp pe zi au fost suficiente, chiar și în perioada de creștere rapidă. Pudra proteică este un supliment pentru adulți; la un minor o hotărăsc părinții și medicul.</strong> Sursa cifrei: ${pubmed('23475076', 'Aerenhouts și colab., 2013')}.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Articolul este pentru adolescenți și pentru părinții lor. Atenționările de vârstă sunt citate exact cum apar pe pagina produsului nostru; aceleași rânduri le poți căuta pe orice etichetă.</em></p>
 
 <h2>Cuprins</h2>
@@ -54,7 +54,7 @@ const BODY = `<p><strong>La 16 ani, proteinele se iau întâi din mâncare: ouă
 
 <h2 id="necesar">Necesar de proteine la adolescenți: câte grame pe zi</h2>
 <p>Pentru un adolescent care face sport, reperul cel mai apropiat din studii este de aproximativ 1,5 g de proteine pe kilogram corp pe zi. Vine dintr-un studiu belgian care a urmărit doi ani 60 de adolescenți sprinteri și a măsurat bilanțul de azot din urină (${pubmed('23475076', 'Aerenhouts și colab., 2013')}).</p>
-<p>Ce a găsit studiul:</p>
+<p>Ce au găsit autorii:</p>
 <ul>
   <li>Adolescenții mâncau, în medie, între 1,4 și 1,6 g de proteine pe kg corp pe zi, din alimentația obișnuită.</li>
   <li>Pentru un bilanț pozitiv a fost nevoie de 1,46 g/kg pe zi la fete și de 1,35 g/kg pe zi la băieți.</li>
@@ -101,7 +101,7 @@ ${productBox(P, 'Pe etichetă: „supliment alimentar pentru adulți”. Atenți
 <p>Cele mai dese greșeli la 16 ani sunt înlocuirea meselor cu shake-uri, ideea că „mai mult e mai bine” și copierea dozelor de adult.</p>
 <ol>
   <li><strong>Shake în loc de masă.</strong> O masă aduce și carbohidrați, fibre, vitamine și minerale; o pudră aduce aproape numai proteine.</li>
-  <li><strong>Mai multe proteine în perioada de creștere.</strong> În studiul pe sprinteri, necesarul nu a fost mai mare în puseul de creștere.</li>
+  <li><strong>Mai multe proteine în perioada de creștere.</strong> În studiul pe sprinteri, necesarul nu a fost mai mare în puseul de creștere (${pubmed('23475076', 'Aerenhouts și colab., 2013')}).</li>
   <li><strong>Dozele de pe internet.</strong> Sunt calculate pentru adulți. Tabloul complet, cu ce scrie despre vârstă pe fiecare tip de produs, este în articolul <a href="/blogs/news/suplimente-pentru-adolescenti-sportivi">suplimente pentru adolescenți sportivi</a>.</li>
 </ol>
 
@@ -117,9 +117,9 @@ ${productBox(P, 'Concentrat proteic din zer; 24,4 g de proteine în porția de 3
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Proteine la 16 ani: de câte ai nevoie?</h3>
-<p>Reperul cel mai apropiat din studii este de aproximativ 1,5 g pe kilogram corp pe zi, găsit la adolescenți sprinteri. La 60 kg, înseamnă în jur de 80–90 g pe zi, din mâncare. Cifra este un reper dintr-un singur studiu, nu o recomandare medicală.</p>
+<p>Reperul cel mai apropiat din studii este de aproximativ 1,5 g pe kilogram corp pe zi, găsit la adolescenți sprinteri (${pubmed('23475076', 'Aerenhouts și colab., 2013')}). La 60 kg, înseamnă în jur de 80–90 g pe zi, din mâncare. Cifra este un reper dintr-un singur studiu, nu o recomandare medicală.</p>
 <h3>Necesar proteine adolescenți: câte grame pe zi?</h3>
-<p>În studiul pe 60 de adolescenți sprinteri, bilanțul a fost pozitiv la 1,35 g/kg pe zi la băieți și la 1,46 g/kg pe zi la fete. Necesarul nu a crescut în perioada de creștere rapidă. Pentru un adolescent care nu face sport de performanță, întrebați medicul de familie.</p>
+<p>În studiul pe 60 de adolescenți sprinteri (${pubmed('23475076', 'Aerenhouts și colab., 2013')}), bilanțul a fost pozitiv la 1,35 g/kg pe zi la băieți și la 1,46 g/kg pe zi la fete. Necesarul nu a crescut în perioada de creștere rapidă. Pentru un adolescent care nu face sport de performanță, întrebați medicul de familie.</p>
 <h3>Pot lua proteină whey la 16 ani?</h3>
 <p>Prime Whey este, conform etichetei, un supliment alimentar pentru adulți, iar atenționarea spune că nu se recomandă copiilor. La 16 ani nu se ia din proprie inițiativă: întâi revizuiești mesele, apoi părinții întreabă medicul.</p>
 <h3>De la ce vârstă poți lua proteine pudră?</h3>

@@ -39,7 +39,7 @@ const L56_URL = 'https://legislatie.just.ro/Public/DetaliiDocument/240324';
 const L56 = `<a href="${L56_URL}" rel="noopener">Legea nr. 56/2021</a>`;
 
 const SHORT = shortBox([
-  'Un supliment este, legal, același tip de produs oriunde îl cumperi: un aliment notificat, nu un medicament.',
+  'Suplimente din farmacie sau din magazin de sport: legal, este același tip de produs oriunde îl cumperi, un aliment notificat, nu un medicament.',
   'Farmacia are farmacistul lângă tine. Magazinul de nutriție sportivă are gama pentru sală: proteine, creatină, aminoacizi.',
   'Pe un marketplace, primul lucru de verificat este cine vinde produsul, nu doar marca de pe cutie.',
   'La producător ai pagina completă a produsului și un singur interlocutor pentru lot, termen și retur.',
@@ -151,7 +151,7 @@ const META = {
   seoTitle: 'Suplimente din farmacie sau din magazin de sport?',
   seoDesc: 'Suplimente din farmacie sau din magazin de nutriție sportivă, de pe un marketplace sau de la producător: ce diferă la gamă, sfat, vânzător și retur.',
   summary: 'Suplimentele din farmacie și cele din magazinele de nutriție sportivă intră sub aceeași lege: sunt alimente notificate, nu medicamente. Diferă gama, consilierea și cine răspunde de vânzare; pe un marketplace verifici întâi cine este vânzătorul, iar la producător ai eticheta completă și un singur interlocutor.',
-  keyword: 'suplimente farmacie sau magazin',
+  keyword: 'suplimente din farmacie',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:comparatie:farmacie-marketplace-producator'],
   imageAlt: '',
   intrebariRadar: [

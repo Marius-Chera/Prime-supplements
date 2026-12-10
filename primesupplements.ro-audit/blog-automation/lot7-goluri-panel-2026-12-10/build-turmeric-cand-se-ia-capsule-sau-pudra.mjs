@@ -17,7 +17,7 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'turmeric-extract-80-caps', title: 'Extract de turmeric cu piperină – 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_TURMERIC_80caps_front.jpg?v=1794828861' };
 
 const SHORT = shortBox([
-  'Turmericul în capsule se ia cum scrie pe etichetă. La extractul nostru: o capsulă pe zi, preferabil în timpul mesei.',
+  'Turmeric când se ia: în capsule, cum scrie pe etichetă. La extractul nostru: o capsulă pe zi, preferabil în timpul mesei.',
   'Eticheta nu precizează ora. Dimineața sau seara, alegi masa pe care nu o sari, ca să nu uiți capsula.',
   'Turmericul pudră este condiment, adică aliment: nu are doză zilnică pe etichetă și se folosește la gătit.',
   'Capsula are un conținut declarat (380 mg curcuminoide și 5 mg piperină); pudra are puțină curcumină, în cantitate variabilă.',
@@ -89,7 +89,7 @@ ${table(['Criteriu', 'Capsule cu extract (exemplul nostru)', 'Pudră (condiment)
   ['Atenționări pe etichetă', 'nu sub 18 ani, nu în sarcină sau alăptare', 'cele obișnuite pentru un aliment'],
   ['Gust și culoare', 'fără gust; nu pătează', 'gust amărui; pătează'],
 ])}
-<p>Un calcul aproximativ arată distanța dintre ele: la media de 3,14%, 380 mg de curcumină ar însemna în jur de 12 g de pudră. E orientativ, pentru că studiul a măsurat doar curcumina, iar eticheta noastră declară toate curcuminoidele.</p>
+<p>Un calcul aproximativ arată distanța dintre ele: la media de 3,14%, 380 mg de curcumină ar însemna în jur de 12 g de pudră. E orientativ, pentru că studiul (${pubmed('17044766', 'Tayyem și colab., 2006')}) a măsurat doar curcumina, iar eticheta noastră declară toate curcuminoidele.</p>
 <p>Nici capsula, nici pudra nu vin cu promisiuni. În UE, turmericul nu are nicio mențiune de sănătate autorizată; lista celor permise este în ${REG}. O recenzie numără peste 120 de studii clinice cu curcuminoide și notează că niciun studiu dublu-orb, controlat cu placebo, nu a avut succes (${pubmed('28074653', 'Nelson și colab., 2017')}). S-a studiat mult, iar rezultatele nu au dus la o mențiune autorizată.</p>
 
 <h2 id="cat-timp">Cât ține un flacon și ce nu faci</h2>
@@ -134,7 +134,7 @@ const RELATED = related([
 
 const META = {
   handle: 'turmeric-cand-se-ia-capsule-sau-pudra',
-  title: 'Turmeric: când se ia și ce alegi, capsule sau pudră',
+  title: 'Turmeric când se ia și ce alegi: capsule sau pudră',
   seoTitle: 'Turmeric: când se ia, capsule sau pudră',
   seoDesc: 'Turmeric, când se ia: o capsulă pe zi, în timpul mesei, conform etichetei. Vezi ce are o capsulă cu extract, ce este turmericul pudră și cum le compari.',
   summary: 'Turmericul în capsule se ia după etichetă: la extractul nostru cu piperină, o capsulă pe zi, preferabil în timpul mesei, fără o oră impusă. Turmericul pudră este condiment, fără doză zilnică pe etichetă.',

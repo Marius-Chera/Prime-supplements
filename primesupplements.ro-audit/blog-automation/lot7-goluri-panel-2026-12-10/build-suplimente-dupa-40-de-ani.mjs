@@ -33,7 +33,7 @@ const SHORT = shortBox([
   'Dacă urmezi un tratament sau ai o afecțiune, întrebi medicul înainte de orice supliment.',
 ]);
 
-const BODY = `<p><strong>După 40 de ani au sens puține suplimente, alese după ce lipsește din farfurie: proteina din zer, dacă nu ajungi la necesarul de proteine din mâncare, creatina monohidrată, 3–5 g pe zi, dacă faci antrenament de forță, vitamina D3 cu K2 în sezonul rece, omega-3 dacă mănânci rar pește și magneziu. Analizele și tratamentele le discuți cu medicul.</strong></p>
+const BODY = `<p><strong>Ca suplimente după 40 de ani au sens puține produse, alese după ce lipsește din farfurie: proteina din zer, dacă nu ajungi la necesarul de proteine din mâncare, creatina monohidrată, 3–5 g pe zi, dacă faci antrenament de forță, vitamina D3 cu K2 în sezonul rece, omega-3 dacă mănânci rar pește și magneziu. Analizele și tratamentele le discuți cu medicul.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs. Ghidul privește adulții între 40 și 50 de ani care se antrenează.</em></p>
 
 <h2>Cuprins</h2>
@@ -78,7 +78,7 @@ ${productBox(WHEY, 'Proteină din zer: aproximativ 24 g de proteine la porția d
 <p>Vitamina D și omega-3 sunt nutrienții pe care mâncarea obișnuită îi aduce cel mai greu.</p>
 <ul>
   <li><strong>Vitamina D3 + K2.</strong> Ghidul Endocrine Society notează că deficitul de vitamina D este foarte frecvent la toate vârstele și recomandă analiza 25(OH)D la persoanele cu risc (${pubmed('21646368', 'Holick și colab., 2011')}). <a href="/products/vitamina-d3-k2">Vitamina D3 + K2</a> are 100 µg (4000 UI) de D3 pe capsulă, la o capsulă o dată la 2 zile; doza potrivită ție o stabilește medicul, după analize. Mai mult: <a href="/blogs/news/cata-vitamina-d-zi-doze-analize-greseli">câtă vitamina D se ia pe zi</a>.</li>
-  <li><strong>Omega-3.</strong> Mențiunea pentru inimă cere 250 mg de EPA și DHA pe zi; o capsulă de <a href="/products/omega-3">Omega-3 din ulei de pește</a> are 300 mg. Pentru performanța sportivă, o recenzie a găsit studii puține și diferite între ele, care nu permit recomandări ferme (${pubmed('33266318', 'Thielecke și Blannin, 2020')}). Vezi și <a href="/blogs/news/epa-dha-explicate-cat-omega-3-trebuie-zi">EPA și DHA pe zi</a>.</li>
+  <li><strong>Omega-3.</strong> Mențiunea pentru inimă cere 250 mg de EPA și DHA pe zi; o capsulă de <a href="/products/omega-3">Omega-3 din ulei de pește</a> are 300 mg. Vezi și <a href="/blogs/news/epa-dha-explicate-cat-omega-3-trebuie-zi">EPA și DHA pe zi</a>.</li>
 </ul>
 
 <h2 id="magneziu">Magneziul</h2>
@@ -114,7 +114,6 @@ const SOURCES = sources([
   src('Morton RW și colab. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376-384.', '28698222', '10.1136/bjsports-2017-097608'),
   src('Antonio J și colab. Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show? J Int Soc Sports Nutr. 2021;18(1):13.', '33557850', '10.1186/s12970-021-00412-w'),
   src('Holick MF și colab. Evaluation, treatment, and prevention of vitamin D deficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab. 2011;96(7):1911-30.', '21646368', '10.1210/jc.2011-0385'),
-  src('Thielecke F, Blannin A. Omega-3 Fatty Acids for Sport Performance – Are They Equally Beneficial for Athletes and Amateurs? A Narrative Review. Nutrients. 2020;12(12):3712.', '33266318', '10.3390/nu12123712'),
   'Nielsen FH, Lukaski HC. Update on the relationship between magnesium and exercise. Magnes Res. 2006;19(3):180-9. <a href="https://pubmed.ncbi.nlm.nih.gov/17172008/" rel="noopener">PubMed 17172008</a>',
   SRC_REG432,
 ]);
@@ -128,7 +127,7 @@ const META = {
   handle: 'suplimente-dupa-40-de-ani',
   title: 'Suplimente după 40 de ani: ce are sens și în ce ordine',
   seoTitle: 'Suplimente după 40 de ani: ce are sens și în ce ordine',
-  seoDesc: 'Suplimente după 40 de ani pentru cine se antrenează: proteine, creatină, vitamina D3 cu K2, omega-3 și magneziu. Mențiuni autorizate și doze de pe etichetă.',
+  seoDesc: 'Suplimente după 40 de ani pentru cine se antrenează: proteine, creatină, vitamina D3 cu K2, omega-3 și magneziu. Mențiuni autorizate, doze de pe etichetă.',
   summary: 'După 40 de ani niciun supliment nu este necesar doar din cauza vârstei. Au sens, în ordine, proteina din zer dacă nu ajungi la necesar din mâncare, creatina monohidrată (3–5 g pe zi) la antrenamentul de forță, vitamina D3 cu K2 în sezonul rece, omega-3 dacă mănânci rar pește și magneziul; tratamentele și analizele se discută cu medicul.',
   keyword: 'suplimente după 40 de ani',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-dupa-40-de-ani'],

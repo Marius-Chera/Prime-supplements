@@ -36,7 +36,7 @@ const WHEY = { handle: 'prime-whey-1000g', title: 'Prime Whey – proteină din 
 const MAG = { handle: 'magneziu-bisglicinat-80-caps', title: 'Magneziu bisglicinat 300 mg – 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_MAGNEZIU_80cabs_front.jpg?v=1794828861' };
 
 const SHORT = shortBox([
-  'Nu există suplimente „de femei”: au sens aceleași produse ca pentru oricine se antrenează, în doze raportate la greutate.',
+  'Nu există suplimente pentru femei, separate: la sală au sens aceleași produse ca pentru oricine se antrenează, în doze raportate la greutate.',
   'Primele două: proteină din zer, dacă nu ajungi la necesar din mâncare, și creatină monohidrată, 3–5 g pe zi.',
   'Vitamina D și magneziul intră pe listă după alimentație și, ideal, după analize; fierul doar la recomandarea medicului.',
   'În sarcină și în perioada de alăptare, orice supliment se discută întâi cu medicul.',
@@ -144,9 +144,9 @@ const META = {
   handle: 'suplimente-pentru-femei-la-sala',
   title: 'Suplimente pentru femeile care merg la sală: ce are sens',
   seoTitle: 'Suplimente pentru femei la sală: ce are sens și ce nu',
-  seoDesc: 'Suplimente pentru femeile care merg la sală: proteină, creatină 3–5 g pe zi, vitamina D și magneziu după analize, fier doar cu medicul. Doze de pe etichetă.',
+  seoDesc: 'Suplimente pentru femeile care merg la sală: proteină, creatină 3–5 g pe zi, vitamina D și magneziu după analize, fier doar cu medicul. Doze din etichetă.',
   summary: 'Pentru femeile care merg la sală au sens aceleași suplimente ca pentru oricine se antrenează: o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare, și creatina monohidrată, 3–5 g pe zi. Vitamina D și magneziul intră pe listă după alimentație și analize, iar fierul se ia doar la recomandarea medicului.',
-  keyword: 'suplimente femei sală',
+  keyword: 'suplimente pentru femei la sală',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-femei-sala'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente sunt bune pentru femeile care merg la sală?'],

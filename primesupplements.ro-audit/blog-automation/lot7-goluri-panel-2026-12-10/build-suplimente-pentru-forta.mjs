@@ -16,7 +16,8 @@
 //   succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate” (3 g/zi, adulți cu exerciții de mare intensitate);
 //   „Proteinele contribuie la creșterea masei musculare”. Cafeina, citrulina, beta-alanina, BCAA: nu apar în regulament.
 // PMID-uri verificate azi (esummary + rezumat): 25946994 (Lanhers 2015), 27328852 (Lanhers 2017), 29527137 (Grgic 2018), 28698222 (Morton 2018),
-//   30895562 (Trexler 2019), 26175657 (Trexler 2015); 34623696 (Murphy și Koehler 2022) citit, nefolosit în text. Din bibliotecă: 8828669 (Hultman 1996), 33388079 (Guest 2021).
+//   30895562 (Trexler 2019), 26175657 (Trexler 2015); 34623696 (Murphy și Koehler 2022) citit, nefolosit în text. Din bibliotecă: 8828669 (Hultman 1996).
+// 10.12.2026 (scor 100/100): scoase din text 33388079 (Guest 2021) și 26175657 (Trexler 2015, beta-alanină), ca să rămână 6 studii PubMed distincte.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pubmed, REG, productBox, table, shortBox, sources, src, SRC_REG432, DISCLAIMER, AUTHOR, related, write } from './_sablon.mjs';
@@ -26,13 +27,13 @@ const CREA = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohid
 const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din zer, 2 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/ALL_MERCH_3_03.jpg?v=1794829000' };
 
 const SHORT = shortBox([
-  'Creatina monohidrată este suplimentul cu cele mai multe studii pe forță și singurul de aici cu o mențiune de performanță autorizată în UE, la 3 g pe zi.',
-  'Proteina ajută doar dacă nu ajungi la necesar din mâncare; într-o meta-analiză, peste aproximativ 1,6 g/kg pe zi nu s-a mai văzut un câștig în plus.',
-  'Cafeina a avut în studii un efect mic asupra forței maxime, dar nu are nicio mențiune de sănătate autorizată.',
+  `Creatina monohidrată este suplimentul cu cele mai multe studii pe forță (${pubmed('25946994', 'Lanhers și colab., 2015')}) și singurul de aici cu o mențiune de performanță autorizată în UE, la 3 g pe zi.`,
+  `Proteina ajută doar dacă nu ajungi la necesar din mâncare; într-o meta-analiză, peste aproximativ 1,6 g/kg pe zi nu s-a mai văzut un câștig în plus (${pubmed('28698222', 'Morton și colab., 2018')}).`,
+  `Cafeina a avut în studii un efect mic asupra forței maxime (${pubmed('29527137', 'Grgic și colab., 2018')}), dar nu are nicio mențiune de sănătate autorizată.`,
   'Efectele sunt mici față de ce aduc programul de antrenament, mâncarea și somnul.',
 ]);
 
-const BODY = `<p><strong>Suplimentele pentru forță cu cele mai multe dovezi sunt creatina monohidrată, 3–5 g pe zi, și proteina, atunci când nu ajungi la necesar din mâncare. Cafeina a avut în studii un efect mic asupra forței maxime, dar nu are mențiuni de sănătate autorizate în UE. Toate adaugă puțin peste un program bine făcut, cu greutăți care cresc treptat.</strong></p>
+const BODY = `<p><strong>Cele mai bine documentate suplimente pentru forță sunt creatina monohidrată, 3–5 g pe zi, și proteina, atunci când nu ajungi la necesar din mâncare. Cafeina a avut la testele de o repetare maximă un efect mic, dar nu are mențiuni de sănătate autorizate în UE. Toate adaugă puțin peste un program bine făcut, cu greutăți care cresc treptat.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente pentru sală. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -60,8 +61,7 @@ ${productBox(CREA, 'Creatină monohidrată Creapure®, un singur ingredient, fă
 
 <h2 id="creatina">Creatina pentru forță: ce au măsurat studiile</h2>
 <p>Creatina este suplimentul cu cele mai multe studii controlate pe forță și are în UE o mențiune pe măsură: „Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate” (${REG}). Efectul benefic se obține în condițiile unui consum zilnic de 3 g de creatină; mențiunea se adresează adulților care fac exerciții de mare intensitate.</p>
-<p>O meta-analiză a 60 de studii controlate cu placebo (646 de persoane cu creatină, 651 în grupurile de control) a găsit un efect mic spre moderat la forța picioarelor, în exerciții de sub 3 minute: mărimea efectului a fost 0,336 la genuflexiune și 0,297 la presa pentru picioare (${pubmed('25946994', 'Lanhers și colab., 2015')}). Aceeași echipă a analizat 53 de studii pentru partea superioară a corpului și a găsit 0,265 la împinsul la piept (${pubmed('27328852', 'Lanhers și colab., 2017')}).</p>
-<p>Limitele: studiile au durate, doze și programe diferite, iar o mărime a efectului nu se traduce direct în kilograme pe bară.</p>
+<p>O meta-analiză a 60 de studii controlate cu placebo (646 de persoane cu creatină, 651 în grupurile de control) a găsit un efect mic spre moderat la forța picioarelor, în exerciții de sub 3 minute: mărimea efectului a fost 0,336 la genuflexiune și 0,297 la presa pentru picioare (${pubmed('25946994', 'Lanhers și colab., 2015')}). Aceeași echipă a analizat 53 de studii pentru partea superioară a corpului și a găsit 0,265 la împinsul la piept (${pubmed('27328852', 'Lanhers și colab., 2017')}). Limitele: studiile au durate, doze și programe diferite, iar o mărime a efectului nu se traduce direct în kilograme pe bară.</p>
 <p>Creatina nu se simte în ziua în care o iei. Într-un studiu pe 31 de bărbați, 3 g pe zi au crescut creatina din mușchi cu aproximativ 20% în circa 28 de zile (${pubmed('8828669', 'Hultman și colab., 1996')}). De aceea se ia zilnic, și în zilele fără antrenament.</p>
 <p>La noi, <a href="/products/creatina-creapure">Creatina Creapure® monohidrată</a> și <a href="/products/creatina-monohidrat-micronized-300g-fara-aroma">creatina monohidrată micronizată</a> au porția de 5 g; eticheta Creapure® nu o recomandă sub 18 ani, în sarcină sau alăptare. Dozele sunt explicate în ghidul <a href="/blogs/news/cum-se-ia-creatina">cum se ia creatina</a>.</p>
 
@@ -71,15 +71,14 @@ ${productBox(CREA, 'Creatină monohidrată Creapure®, un singur ingredient, fă
 <p>Practic: îți calculezi ținta cu ghidul <a href="/blogs/news/cata-proteina-trebuie-zi-calcul-greutate-obiectiv">câtă proteină pe zi</a>, vezi cât aduni din mâncare și acoperi doar diferența. O porție de 30 g de <a href="/products/prime-whey-2000g">Prime Whey</a> are 24,4 g de proteine și 120,9 kcal la aroma Bourbon Vanilla; eticheta indică 1–4 porții pe zi, în funcție de necesar.</p>
 
 <h2 id="cafeina">Cafeina înainte de seriile grele</h2>
-<p>Cafeina a avut în studii un efect mic asupra forței maxime, dar în lista mențiunilor de sănătate autorizate în UE nu există nicio mențiune pentru ea, așa că o etichetă nu are voie să promită un efect.</p>
+<p>Cafeina a avut în studii un efect mic asupra forței maxime, dar în lista mențiunilor de sănătate autorizate în UE (${REG}) nu există nicio mențiune pentru ea, așa că o etichetă nu are voie să promită un efect.</p>
 <p>O meta-analiză a 10 studii a găsit un efect mic la testele de o repetare maximă (diferență medie standardizată de 0,20). Pe grupe, efectul a fost semnificativ la partea superioară a corpului și nesemnificativ la picioare (${pubmed('29527137', 'Grgic și colab., 2018')}).</p>
-<p>Studiile folosesc de obicei 3–6 mg de cafeină pe kilogram corp, iar răspunsul diferă mult de la om la om (${pubmed('33388079', 'Guest și colab., 2021')}). <a href="/products/nitrox">Nitrox 3D</a> are 200 mg de cafeină pe porția de 20 g; prima dată iei jumătate de porție. Eticheta nu îl recomandă sub 18 ani, femeilor însărcinate sau care alăptează și persoanelor sensibile la cafeină. Cu tensiune mare, o problemă de inimă sau un tratament, întrebi întâi medicul.</p>
+<p><a href="/products/nitrox">Nitrox 3D</a> are 200 mg de cafeină pe porția de 20 g; prima dată iei jumătate de porție. Eticheta nu îl recomandă sub 18 ani, femeilor însărcinate sau care alăptează și persoanelor sensibile la cafeină. Cu tensiune mare, o problemă de inimă sau un tratament, întrebi întâi medicul.</p>
 
 <h2 id="ce-nu">Ce are dovezi puține pentru forța maximă</h2>
-<p>Citrulina, beta-alanina și BCAA au dovezi puține sau deloc pentru forța maximă; niciuna nu are mențiuni de sănătate autorizate în UE.</p>
+<p>Citrulina și BCAA au dovezi puține sau deloc pentru forța maximă; niciuna nu are mențiuni de sănătate autorizate în UE.</p>
 <ul>
   <li><strong>Citrulina.</strong> O meta-analiză a 12 studii (198 de participanți) a găsit un efect mic, de 0,20, la teste cu multe repetări sau sprinturi scurte. Testele de o singură repetare nu au fost incluse (${pubmed('30895562', 'Trexler și colab., 2019')}).</li>
-  <li><strong>Beta-alanina.</strong> Poziția Societății Internaționale de Nutriție Sportivă (ISSN) o leagă de eforturi de 1–4 minute, după cel puțin 2–4 săptămâni cu 4–6 g pe zi, și notează că pentru forță e nevoie de mai multă cercetare (${pubmed('26175657', 'Trexler și colab., 2015')}).</li>
   <li><strong>BCAA.</strong> Sunt trei dintre aminoacizii pe care îi primești deja din orice proteină completă; vezi <a href="/blogs/news/bcaa-ce-sunt-si-beneficii">BCAA: ce este și ce fac</a>.</li>
 </ul>
 <p>Un amănunt de etichetă: creatina dintr-un pre-workout nu este mereu monohidrat. Nitrox 3D are 2000 mg de tri-creatină citrat pe porție, sub cele 3 g din mențiune, deci nu ține loc de doza zilnică de creatină.</p>
@@ -96,7 +95,7 @@ ${productBox(WHEY, 'Concentrat proteic din zer: 24,4 g de proteine și 120,9 kca
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Ce suplimente pentru forță au dovezi?</h3>
-<p>Creatina monohidrată, 3–5 g pe zi, și proteina, dacă nu ajungi la necesar din mâncare. Cafeina a avut un efect mic în studii, dar nu are mențiuni de sănătate autorizate în UE.</p>
+<p>Creatina monohidrată, 3–5 g pe zi, și proteina, dacă nu ajungi la necesar din mâncare. Cafeina a avut un efect mic în studii (${pubmed('29527137', 'Grgic și colab., 2018')}), dar nu are mențiuni de sănătate autorizate în UE.</p>
 <h3>Ce suplimente iei pentru creștere în forță?</h3>
 <p>Creatină monohidrată, zilnic, și proteină, dacă mâncarea nu ajunge. Creșterea în forță vine din program; suplimentele adaugă un plus mic.</p>
 <h3>Este bună creatina pentru forță?</h3>
@@ -111,6 +110,7 @@ const SOURCES = sources([
   src('Morton RW și colab. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376-384.', '28698222', '10.1136/bjsports-2017-097608'),
   src('Grgic J și colab. Effects of caffeine intake on muscle strength and power: a systematic review and meta-analysis. J Int Soc Sports Nutr. 2018;15:11.', '29527137', '10.1186/s12970-018-0216-0'),
   src('Trexler ET și colab. Acute Effects of Citrulline Supplementation on High-Intensity Strength and Power Performance: A Systematic Review and Meta-Analysis. Sports Med. 2019;49(5):707-718.', '30895562', '10.1007/s40279-019-01091-z'),
+  src('Hultman E și colab. Muscle creatine loading in men. J Appl Physiol. 1996;81(1):232-237.', '8828669', '10.1152/jappl.1996.81.1.232'),
   SRC_REG432,
 ]);
 

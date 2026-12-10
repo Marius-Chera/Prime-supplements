@@ -19,7 +19,7 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'eaa-aminoacizi-esentiali', title: 'Aminoacizi esențiali EAA – tub de 500 g', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIME_EAA_Blueberry_500g_front_69ace7f5-a663-4032-97c8-c94138efaa5a.jpg?v=1794828862' };
 
 const SHORT = shortBox([
-  'Pe eticheta unei pudre EAA verifici cinci lucruri: câți dintre cei 9 aminoacizi esențiali are, gramele de EAA și de leucină pe porție, cantitatea fiecărui aminoacid, îndulcitorii și aromele, porțiile din cutie.',
+  'EAA pudră înseamnă aminoacizi esențiali (sunt 9 în total) sub formă de pulbere. Pe etichetă verifici cinci lucruri: câți dintre cei 9 aminoacizi esențiali are, gramele de EAA și de leucină pe porție, cantitatea fiecărui aminoacid, îndulcitorii și aromele, porțiile din cutie.',
   'EAA de la Prime Supplements are 5350 mg de aminoacizi esențiali pe porția de 6 g, din care 1070 mg L-leucină, și 83 de porții.',
   'Dacă mănânci destulă proteină completă, EAA adaugă puțin.',
   'În UE, EAA nu au nicio mențiune de sănătate autorizată.',
@@ -90,7 +90,7 @@ ${productBox(P, 'Pudră EAA cu cantitatea fiecărui aminoacid declarată pe tub:
 <h3>Aminoacizi esențiali EAA pudră, ce recomanzi?</h3>
 <p>Recomandăm o pudră cu fiecare aminoacid declarat în miligrame, cu leucina trecută separat și fără zahăr. Dacă nu mănânci destulă proteină, începe cu o proteină completă.</p>
 <h3>Când se iau aminoacizii EAA?</h3>
-<p>După eticheta produsului. La EAA de la Prime Supplements: între mese, cu 30–45 de minute înainte de antrenament sau imediat după, de 1–3 ori pe zi. Studiile mici de până acum nu arată un moment net mai bun.</p>
+<p>După eticheta produsului. La EAA de la Prime Supplements: între mese, cu 30–45 de minute înainte de antrenament sau imediat după, de 1–3 ori pe zi. Alege momentul pe care îl poți ține zilnic.</p>
 <h3>De unde cumpăr EAA în România?</h3>
 <p>De pe primesupplements.ro: <a href="/products/eaa-aminoacizi-esentiali">Aminoacizi esențiali EAA</a>, tub de 500 g cu 83 de porții, în mai multe arome. Livrăm prin curier în toată România, de obicei în 24–72 de ore (1–3 zile lucrătoare). Înainte de comandă, verifică pe pagina produsului miligramele fiecărui aminoacid pe porție.</p>
 
@@ -105,7 +105,7 @@ const SOURCES = sources([
 ]);
 
 const RELATED = related([
-  { handle: 'aminoacizi-esentiali-dozaj', title: 'Când se iau EAA: înainte, în timpul sau după antrenament', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-aminoacizi-suplimente-eaa-aminoacizi-esentiali-supplements-for-1780734717555.png?v=1780821009', summary: 'Ce scrie pe etichetă despre moment și doză și ce au testat studiile.' },
+  { handle: 'aminoacizi-esentiali-dozaj', title: 'Când se iau EAA: înainte, în timpul sau după antrenament', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-aminoacizi-suplimente-eaa-aminoacizi-esentiali-supplements-for-1780734717555.png?v=1780821009', summary: 'Ce scrie pe etichetă despre moment și doză.' },
   { handle: 'bcaa-vs-eaa', title: 'BCAA vs EAA: diferențe, beneficii și ce să alegi', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/HILA_13_16_35_43_2090_cc4beccf-dba4-4ecc-9a76-ec4f00f50075.jpg?v=1791878227', summary: 'Trei aminoacizi ramificați sau toți esențialii: când are sens fiecare.' },
 ]);
 

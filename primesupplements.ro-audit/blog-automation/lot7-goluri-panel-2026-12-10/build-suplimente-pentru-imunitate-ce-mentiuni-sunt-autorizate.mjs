@@ -35,7 +35,7 @@ const SHORT = shortBox([
   'Dacă iei mai multe produse, aduni dozele: zincul și vitamina D apar des în două sau trei flacoane.',
 ]);
 
-const BODY = `<p><strong>În UE, zece nutrienți au mențiunea de sănătate autorizată „contribuie la funcționarea normală a sistemului imunitar”: vitaminele A, B6, B12, C și D, folatul, zincul, fierul, seleniul și cuprul. Mențiunea cere cel puțin 15% din valoarea de referință pe doza zilnică. Niciun supliment nu are voie să promită mai mult decât o funcționare normală.</strong></p>
+const BODY = `<p><strong>La suplimente pentru imunitate, în UE zece nutrienți au mențiunea de sănătate autorizată „contribuie la funcționarea normală a sistemului imunitar”: vitaminele A, B6, B12, C și D, folatul, zincul, fierul, seleniul și cuprul. Mențiunea cere cel puțin 15% din valoarea de referință pe doza zilnică. Niciun supliment nu are voie să promită mai mult decât o funcționare normală.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente cu vitamine și minerale. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice flacon.</em></p>
 
 <h2>Cuprins</h2>
@@ -84,7 +84,7 @@ ${productBox(D3, 'O capsulă vegetală: 100 µg (4000 UI) vitamina D3 și 100 µ
 </ul>
 
 <h2 id="studii">Ce arată studiile, cu limite</h2>
-<p>Studiile arată de ce unii nutrienți ajung să lipsească și cât se absoarbe dintr-o capsulă; niciunul nu schimbă ce are voie să promită o etichetă.</p>
+<p>Lucrările citate mai jos arată de ce unii nutrienți ajung să lipsească și cât se absoarbe dintr-o capsulă; niciunul nu schimbă ce are voie să promită o etichetă.</p>
 <ul>
   <li>Ghidul Endocrine Society notează că deficitul de vitamina D este foarte frecvent la toate vârstele și că puține alimente conțin vitamina D; recomandă analiza 25(OH)D la persoanele cu risc, nu la toată lumea (${pubmed('21646368', 'Holick și colab., 2011')}).</li>
   <li>La Boston (42° N), soarele din noiembrie până în februarie nu a produs deloc previtamina D3 în piele (${pubmed('2839537', 'Webb și colab., 1988')}). România se află mai la nord.</li>

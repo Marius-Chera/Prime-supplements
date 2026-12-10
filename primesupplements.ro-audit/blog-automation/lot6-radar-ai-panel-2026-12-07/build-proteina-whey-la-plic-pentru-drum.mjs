@@ -142,7 +142,7 @@ const META = {
   handle: 'proteina-whey-la-plic-pentru-drum',
   title: 'Proteină whey la plic pentru drum: când are sens',
   seoTitle: 'Proteină whey la plic pentru drum: când are sens',
-  seoDesc: 'Proteină whey la plic pentru drum: câtă proteină are un plic de 30 g, când alegi plicul și când tubul și cum îl prepari în shaker, la birou sau în călătorii.',
+  seoDesc: 'Proteină whey la plic pentru drum: câtă proteină are un plic de 30 g, când alegi plicul sau tubul și cum îl prepari în shaker, la birou sau în călătorii.',
   summary: 'Proteina whey la plic este o porție de pudră gata cântărită: un plic de Prime Whey Go are 30 g de pudră și aproximativ 24 g de proteine. Are sens la drum, la birou sau în geanta de sală; o prepari într-un shaker, cu 150–200 ml de apă sau lapte.',
   keyword: 'proteină whey la plic',
   tags: ['Proteine', 'hub:pudra-proteica', 'intent:dozaj-si-cand-se-ia:prime-whey-go-plic-drum'],

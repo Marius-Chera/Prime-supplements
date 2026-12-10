@@ -34,7 +34,7 @@ const SHORT = shortBox([
   'Oboseala care nu trece cu somn și pauză se discută cu medicul, nu cu un flacon.',
 ]);
 
-const BODY = `<p><strong>În UE, nouă nutrienți au mențiunea de sănătate autorizată „contribuie la reducerea oboselii și extenuării”: magneziul, fierul, vitamina C, folatul, niacina, acidul pantotenic, riboflavina și vitaminele B6 și B12. Mențiunea se aplică doar dacă doza zilnică aduce cel puțin 15% din valoarea de referință. Pentru oboseala care nu trece, mergi la medic.</strong></p>
+const BODY = `<p><strong>La suplimente pentru oboseală, în UE sunt nouă nutrienți care au mențiunea de sănătate autorizată „contribuie la reducerea oboselii și extenuării”: magneziul, fierul, vitamina C, folatul, niacina, acidul pantotenic, riboflavina și vitaminele B6 și B12. Mențiunea se aplică doar dacă doza zilnică aduce cel puțin 15% din valoarea de referință. Pentru oboseala care nu trece, mergi la medic.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente cu vitamine și minerale. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice flacon.</em></p>
 
 <h2>Cuprins</h2>

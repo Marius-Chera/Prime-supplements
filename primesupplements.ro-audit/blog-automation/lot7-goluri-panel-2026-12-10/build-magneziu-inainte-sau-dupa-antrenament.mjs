@@ -27,10 +27,10 @@ const SHORT = shortBox([
   'Magneziul nu are un efect pe care să îl simți în antrenamentul de după: contează doza zilnică, luată constant, nu ceasul.',
   'Etichetele noastre nu leagă doza de antrenament; Citratul de magneziu și Potassium Complex se iau de preferat în timpul mesei.',
   'Cel mai simplu: la o masă, nu pe stomacul gol chiar înainte de sală.',
-  'Poți împărți capsulele pe parcursul zilei; în studii, dozele mici se absorb proporțional mai bine decât una mare.',
+  'Poți împărți capsulele pe parcursul zilei; în studii (' + pubmed('29123461', 'Schuchardt și Hahn, 2017') + '), dozele mici se absorb proporțional mai bine decât una mare.',
 ]);
 
-const BODY = `<p><strong>Magneziul se poate lua și înainte, și după antrenament: nu este un pre-workout, iar eticheta nu fixează un moment. Contează doza zilnică, luată constant, de preferat la o masă. Dacă ai stomacul sensibil, nu îl lua pe stomacul gol chiar înainte de sală; după antrenament, cu mâncarea, este varianta cea mai comodă.</strong></p>
+const BODY = `<p><strong>Magneziu înainte sau după antrenament? Se poate lua oricând: nu este un pre-workout, iar eticheta nu fixează un moment. Contează doza zilnică, luată constant, de preferat la o masă. Dacă ai stomacul sensibil, nu îl lua pe stomacul gol chiar înainte de sală; după antrenament, cu mâncarea, este varianta cea mai comodă.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv trei produse cu magneziu. Exemplele folosesc etichetele noastre, pentru că le cunoaștem cifră cu cifră; aceleași verificări le poți face pe orice flacon.</em></p>
 
 <h2>Cuprins</h2>
@@ -130,7 +130,7 @@ const META = {
   handle: 'magneziu-inainte-sau-dupa-antrenament',
   title: 'Magneziu înainte sau după antrenament: când îl iei',
   seoTitle: 'Magneziu înainte sau după antrenament: când îl iei',
-  seoDesc: 'Magneziu înainte de antrenament sau după sală? Eticheta nu fixează un moment: contează doza zilnică, luată la masă. Vezi ce arată studiile despre absorbție.',
+  seoDesc: 'Magneziu înainte de antrenament sau după sală? Eticheta nu fixează un moment: contează doza zilnică luată la masă. Vezi ce arată studiile despre absorbție.',
   summary: 'Magneziul se poate lua și înainte, și după antrenament: nu este un pre-workout, iar eticheta nu fixează un moment. Contează doza zilnică, luată constant, de preferat la o masă; cine are stomacul sensibil evită să îl ia pe stomacul gol chiar înainte de sală.',
   keyword: 'magneziu înainte sau după antrenament',
   tags: ['Vitamine și minerale', 'hub:vitamine-si-minerale', 'intent:dozaj-si-cand-se-ia:magneziu-inainte-sau-dupa-antrenament'],

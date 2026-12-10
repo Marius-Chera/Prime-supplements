@@ -28,12 +28,12 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 
 const SHORT = shortBox([
   'Baschetul, handbalul și voleiul cer sărituri și sprinturi scurte, repetate; de aici vine locul creatinei pe listă.',
-  'La handbal și volei există studii controlate cu creatină; la baschet, pe adulți, nu am găsit unul pe care să ne bazăm.',
-  'În studiul pe handbal, greutatea a urcat cu 0,6 kg în cinci zile de doze mari; la un sport cu sărituri, merită știut.',
+  `La handbal și volei există studii controlate cu creatină (${pubmed('11828245', 'Izquierdo și colab., 2002')}; ${pubmed('21941005', 'Lamontagne-Lacasse și colab., 2011')}); la baschet, pe adulți, nu am găsit unul pe care să ne bazăm.`,
+  `În studiul pe handbal (${pubmed('11828245', 'Izquierdo și colab., 2002')}), greutatea a urcat cu 0,6 kg în cinci zile de doze mari; la un sport cu sărituri, merită știut.`,
   'Înainte de pudre: 39 de handbaliști de elită mâncau, în medie, doar 2,8 g de carbohidrați pe kilogram pe zi.',
 ]);
 
-const BODY = `<p><strong>Pentru baschet, handbal și volei au rost trei lucruri: creatina monohidrată, 3–5 g pe zi, pentru săriturile și sprinturile repetate, o proteină din zer când mâncarea nu acoperă necesarul și carbohidrați în zilele cu meciuri sau cu două antrenamente. Studiile pe aceste sporturi sunt mici și nu spun același lucru pentru toate trei.</strong></p>
+const BODY = `<p><strong>Ca suplimente pentru baschet, handbal și volei au rost trei lucruri: creatina monohidrată, 3–5 g pe zi, pentru săriturile și sprinturile repetate, o proteină din zer când mâncarea nu acoperă necesarul și carbohidrați în zilele cu meciuri sau cu două antrenamente. Datele pe aceste sporturi sunt din grupuri mici și nu spun același lucru pentru toate trei.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -67,7 +67,7 @@ ${productBox(CREA, 'Creatină monohidrată Creapure®, fără arome sau îndulci
 <p><strong>Handbal.</strong> La 19 handbaliști antrenați, cinci zile cu 20 g pe zi au crescut forța la semigenuflexiune cu 11% și numărul de repetări până la oboseală, iar primii 5 metri din șase sprinturi repetate de 15 m au fost parcurși cu 3% mai repede. Forța maximă la împins din culcat și alergarea de rezistență nu s-au schimbat (${pubmed('11828245', 'Izquierdo și colab., 2002')}).</p>
 <p><strong>Volei.</strong> La voleibaliști de nivel universitar, patru săptămâni de creatină nu au dat un rezultat clar la săritura maximă de atac. La zece serii de câte zece sărituri de blocaj, înălțimea a fost cu 2,8% mai bună în seriile 3–6, efect descris de autori ca „probabil benefic”. Din 12 jucători, au rămas în analiză doar opt (${pubmed('21941005', 'Lamontagne-Lacasse și colab., 2011')}).</p>
 <p><strong>Baschet.</strong> Nu am găsit un studiu controlat cu creatină pe baschetbaliști adulți pe care să ne bazăm, așa că nu promitem nimic în plus față de mențiunea de mai sus.</p>
-<p>Dozele de început din aceste studii sunt de câteva ori peste cele de pe etichetă. La <a href="/products/creatina-creapure">Creatina Creapure®</a>, doza zilnică este de 3–5 g, fără fază de încărcare obligatorie. Cum o iei, pas cu pas: <a href="/blogs/news/cum-se-ia-creatina">câte grame de creatină pe zi</a>.</p>
+<p>Dozele de început din studiile de mai sus sunt de câteva ori peste cele de pe etichetă. La <a href="/products/creatina-creapure">Creatina Creapure®</a>, doza zilnică este de 3–5 g, fără fază de încărcare obligatorie. Cum o iei, pas cu pas: <a href="/blogs/news/cum-se-ia-creatina">câte grame de creatină pe zi</a>.</p>
 
 <h2 id="greutate">Creatina, kilogramul în plus și săritura</h2>
 <p>Creatina poate urca puțin greutatea, iar la un sport în care îți ridici corpul de pe sol de zeci de ori pe meci, asta merită urmărit. În studiul pe handbaliști, greutatea medie a crescut de la 79,4 la 80 kg după cele cinci zile de doze mari (${pubmed('11828245', 'Izquierdo și colab., 2002')}); săritura măsurată după efort nu a avut de suferit.</p>

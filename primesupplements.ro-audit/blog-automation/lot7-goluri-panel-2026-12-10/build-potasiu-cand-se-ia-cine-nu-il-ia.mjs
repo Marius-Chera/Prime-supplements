@@ -28,7 +28,7 @@ const SHORT = shortBox([
   'Ai probleme renale sau iei medicamente care rețin potasiul? Întreabă medicul înainte de orice supliment cu potasiu.',
 ]);
 
-const BODY = `<p><strong>Potasiul din suplimente se ia la masă, în doza zilnică de pe etichetă; ora nu contează. La Potassium Complex, eticheta spune 3 capsule pe zi, de preferat în timpul mesei. Nu îl iau fără acordul medicului persoanele cu probleme renale, cele cu tratamente care rețin potasiul, minorii și femeile însărcinate sau care alăptează.</strong></p>
+const BODY = `<p><strong>Potasiu când se ia: la masă, în doza zilnică de pe etichetă; ora din zi nu contează. La Potassium Complex, eticheta spune 3 capsule pe zi, de preferat în timpul mesei. Nu îl iau fără acordul medicului persoanele cu probleme renale, cele cu tratamente care rețin potasiul, minorii și femeile însărcinate sau care alăptează.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv un produs cu potasiu și magneziu. Exemplele folosesc eticheta lui, pentru că o cunoaștem cifră cu cifră; aceleași verificări le poți face pe orice flacon.</em></p>
 
 <h2>Cuprins</h2>
@@ -131,7 +131,7 @@ const RELATED = related([
 
 const META = {
   handle: 'potasiu-cand-se-ia-cine-nu-il-ia',
-  title: 'Potasiu: când se ia și cine nu îl ia fără acordul medicului',
+  title: 'Potasiu când se ia și cine nu îl ia fără acordul medicului',
   seoTitle: 'Potasiu: când se ia, contraindicații, cine nu îl ia',
   seoDesc: 'Potasiu: când se ia (la masă, în doza de pe etichetă), ce atenționări are eticheta și cine întreabă medicul: probleme renale, tratamente, sarcină.',
   summary: 'Potasiul din suplimente se ia la masă, în doza zilnică de pe etichetă; ora nu contează. La Potassium Complex eticheta spune 3 capsule pe zi, de preferat în timpul mesei. Persoanele cu probleme renale sau cu tratamente care rețin potasiul întreabă medicul; eticheta nu recomandă produsul sub 18 ani, în sarcină și alăptare.',

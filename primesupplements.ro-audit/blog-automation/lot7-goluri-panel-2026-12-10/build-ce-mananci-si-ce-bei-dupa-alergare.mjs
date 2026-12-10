@@ -119,12 +119,12 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'carbohidrati-dupa-antrenament-refacerea-glicogenului', title: 'Carbohidrați după antrenament: cât și când mănânci', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-carbohidrati-dupa-antrenament-refacerea-glicogenului-din-sedinta-foto-sala-cluster-3.jpg?v=1795348942', summary: 'Carbohidrații contează cel mai mult când ai două sesiuni la mai puțin de 4 ore distanță.' },
-  { handle: 'suplimente-recuperare-dupa-antrenament', title: 'Suplimente pentru recuperare după antrenament: ce are dovezi', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-plaja-recovery-shaker-masura-1.jpg?v=1796655156', summary: 'Ce are mențiune autorizată în UE și ce arată studiile despre proteină, creatină, glutamină și magneziu.' },
+  { handle: 'suplimente-recuperare-dupa-antrenament', title: 'Suplimente pentru recuperare după antrenament: ce are dovezi', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-plaja-recovery-shaker-masura-1.jpg?v=1796655156', summary: 'Ce are mențiune autorizată în UE și ce dovezi există pentru proteină, creatină, glutamină și magneziu.' },
 ]);
 
 const META = {
   handle: 'ce-mananci-si-ce-bei-dupa-alergare',
-  title: 'Ce mănânci și ce bei după alergare: apă, electroliți, masă',
+  title: 'După alergare: ce mănânci și ce bei, electroliți și suplimente',
   seoTitle: 'Ce mănânci și ce bei după alergare: electroliți și masă',
   seoDesc: 'Ce mănânci și ce bei după alergare: cât bei, de unde iei electroliții, ce pui în masa de după și ce suplimente au rost, cu etichete și studii.',
   summary: 'După alergare bei apă treptat, ceva mai mult decât ai pierdut prin transpirație, și mănânci în următoarele ore o masă cu sare, carbohidrați și 20–40 g de proteine. După o alergare ușoară, sub o oră, apa și masa obișnuită ajung; electroliții și suplimentele contează abia după alergări lungi, pe căldură sau când alergi din nou în aceeași zi.',

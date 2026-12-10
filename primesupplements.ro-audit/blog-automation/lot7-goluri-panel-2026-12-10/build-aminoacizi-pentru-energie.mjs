@@ -33,7 +33,7 @@ const SHORT = shortBox([
   'Mențiunile despre „metabolism energetic normal” aparțin vitaminelor, de exemplu vitaminei B6.',
 ]);
 
-const BODY = `<p><strong>Aminoacizii nu sunt un supliment pentru energie. În UE, nici aminoacizii esențiali (EAA), nici BCAA nu au vreo mențiune de sănătate autorizată, deci nimeni nu le poate promite energie sau mai puțină oboseală. La produsele noastre, o porție aduce 21–28 kcal, iar cafeina nu apare în lista de ingrediente. Energia din antrenament vine mai ales din carbohidrați și grăsimi.</strong></p>
+const BODY = `<p><strong>Căutarea „aminoacizi pentru energie” are un răspuns scurt: aminoacizii nu sunt un supliment pentru energie. În UE, nici aminoacizii esențiali (EAA), nici BCAA nu au vreo mențiune de sănătate autorizată, deci nimeni nu le poate promite energie sau mai puțină oboseală. La produsele noastre, o porție aduce 21–28 kcal, iar cafeina nu apare în lista de ingrediente. Energia din antrenament vine mai ales din carbohidrați și grăsimi.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv aminoacizi. Tocmai de aceea spunem limpede ce nu pot promite; exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră.</em></p>
 
 <h2>Cuprins</h2>
@@ -121,7 +121,7 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'aminoacizi-esentiali-ce-sunt', title: 'Aminoacizi esențiali (EAA): ce sunt, lista celor 9 și alimente', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-aminoacizi-eaa-aminoacizi-esentiali-how-to-1778477544241.png?v=1792128221', summary: 'Cei nouă aminoacizi pe care corpul nu îi poate produce și alimentele în care îi găsești.' },
-  { handle: 'bcaa-ce-sunt-si-beneficii', title: 'BCAA: ce este, ce fac aminoacizii ramificați și efecte secundare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-bcaa-ce-este-recovery-bcaa-500g-complete-beginner-1781343293087.png?v=1781429414', summary: 'Leucina, izoleucina și valina: ce sunt, ce arată studiile și cine nu ar trebui să îi ia.' },
+  { handle: 'bcaa-ce-sunt-si-beneficii', title: 'BCAA: ce este, ce fac aminoacizii ramificați și efecte secundare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-bcaa-ce-este-recovery-bcaa-500g-complete-beginner-1781343293087.png?v=1781429414', summary: 'Leucina, izoleucina și valina: ce sunt, ce spun datele și cine nu ar trebui să îi ia.' },
 ]);
 
 const META = {

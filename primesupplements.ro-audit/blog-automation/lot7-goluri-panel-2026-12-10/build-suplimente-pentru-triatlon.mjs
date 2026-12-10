@@ -21,6 +21,7 @@
 // Studii verificate azi cu esummary + efetch (rezumat citit): 15707379 (Jeukendrup 2005, triatlon), 21916794 (Jeukendrup 2011),
 //   21775906 (Pfeiffer 2012, 221 sportivi), 20739718 (Cox 2010, distanța olimpică), 16505084 (Hew-Butler 2006, 413 triatloniști, tablete de sare),
 //   10378907 (Speedy 1999, 330 de sportivi). Citit și nefolosit în text: 26222930 (Wilson 2016, observațional, 53 participanți). Din bibliotecă (SURSE-PUBMED.md): 28642676 (Jäger 2017).
+//   10.12.2026 (scor 100/100): 21916794 (Jeukendrup 2011) scos din text și din Surse, ca să rămână 6 studii PubMed.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pubmed, REG, productBox, table, shortBox, sources, src, SRC_REG432, DISCLAIMER, AUTHOR, related, write } from './_sablon.mjs';
@@ -32,11 +33,11 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 const SHORT = shortBox([
   'La triatlon, bicicleta este locul unde bei și mănânci; în apă nu se poate, iar la alergare stomacul tolerează mai puțin.',
   'Recenziile dau ca reper 60–70 g de carbohidrați pe oră la distanțele lungi, dintr-o băutură de 5–8% și din mâncare.',
-  'Un studiu pe 413 triatloniști nu a găsit niciun folos al tabletelor de sare pentru sodiul din sânge.',
+  `Un studiu pe 413 triatloniști nu a găsit niciun folos al tabletelor de sare pentru sodiul din sânge (${pubmed('16505084', 'Hew-Butler și colab., 2006')}).`,
   'Creatina și pre-workout-urile nu sunt punctul de pornire la un sport de câteva ore la intensitate constantă.',
 ]);
 
-const BODY = `<p><strong>La triatlon, suplimentele care au rost sunt puține: o băutură cu carbohidrați și săruri minerale pe bicicletă, mâncare ușoară sau geluri la distanțele lungi și o proteină după antrenamentele duble. Contează mai mult unde le iei: în apă nu se poate, pe bicicletă se poate cel mai bine, iar la alergare stomacul tolerează mai puțin.</strong></p>
+const BODY = `<p><strong>Lista de suplimente pentru triatlon este scurtă: o băutură cu carbohidrați și săruri minerale pe bicicletă, mâncare ușoară sau geluri la distanțele lungi și o proteină după antrenamentele duble. Contează mai mult unde le iei: în apă nu se poate, pe bicicletă se poate cel mai bine, iar la alergare stomacul tolerează mai puțin.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs. Nu vindem geluri și nici tablete de sare.</em></p>
 
 <h2>Cuprins</h2>
@@ -66,7 +67,7 @@ ${productBox(CB, 'Pudră pentru băutura din timpul efortului: 19,9 g de carbohi
 <h2 id="trei-probe">Ce cere triatlonul: trei probe la rând</h2>
 <p>Triatlonul cere un efort continuu de la aproape două ore până la peste o jumătate de zi, fără pauză între probe. O recenzie dedicată notează că o cursă durează de la aproximativ 1 oră și 50 de minute, la distanța olimpică, până la 14 ore, la distanța lungă (${pubmed('15707379', 'Jeukendrup și colab., 2005')}).</p>
 <p>Aceeași recenzie spune că, indiferent de distanță, cauzele cele mai probabile ale oboselii sunt deshidratarea și epuizarea carbohidraților. Problemele gastrointestinale, supraîncălzirea și scăderea sodiului din sânge apar mai ales la probele lungi.</p>
-<p>De aici vine ordinea: întâi apa și carbohidrații, apoi toleranța stomacului. Recomandările mai noi cer ca pierderile prin transpirație să rămână în jur de 2–3% din greutatea corporală (${pubmed('21916794', 'Jeukendrup, 2011')}).</p>
+<p>De aici vine ordinea: întâi apa și carbohidrații, apoi toleranța stomacului.</p>
 
 <h2 id="bicicleta">Bicicleta: locul unde bei și mănânci</h2>
 <p>Pe bicicletă ai cea mai bună ocazie să bei, spune recenzia despre triatlon; reperul ei este o băutură cu 5–8% carbohidrați și un aport de 60–70 g de carbohidrați pe oră (${pubmed('15707379', 'Jeukendrup și colab., 2005')}).</p>
@@ -76,7 +77,7 @@ ${productBox(CB, 'Pudră pentru băutura din timpul efortului: 19,9 g de carbohi
 
 <h2 id="alergarea">Alergarea de la final și stomacul</h2>
 <p>La alergare, ce ai luat pe bicicletă se vede în stomac: simptomele gastrointestinale serioase au fost raportate de aproximativ 31% dintre participanții la triatlonul pe distanță lungă și de 14% la jumătatea de distanță, față de 4% la maraton (${pubmed('21775906', 'Pfeiffer și colab., 2012')}).</p>
-<p>În același studiu, aportul mare de carbohidrați a mers împreună cu mai multă greață, dar și cu timpi mai buni la final, iar simptomele au fost legate de istoricul personal de probleme digestive la efort.</p>
+<p>În același studiu, aportul mare de carbohidrați a mers împreună cu mai multă greață, dar și cu timpi mai buni la final, iar simptomele au fost legate de istoricul personal de probleme digestive la efort (${pubmed('21775906', 'Pfeiffer și colab., 2012')}).</p>
 <p>Practic: nimic nou în ziua cursei. Băutura, diluția și mâncarea se testează la antrenamentele legate, bicicletă urmată de alergare.</p>
 
 <h2 id="sare-si-apa">Sarea și apa la distanțele lungi</h2>
@@ -111,7 +112,6 @@ ${productBox(WHEY, 'Proteină din concentrat de zer: 24,4 g de proteine la porț
 
 const SOURCES = sources([
   src('Jeukendrup AE, Jentjens RL, Moseley L. Nutritional considerations in triathlon. Sports Med. 2005;35(2):163-81.', '15707379', '10.2165/00007256-200535020-00005'),
-  src('Jeukendrup AE. Nutrition for endurance sports: marathon, triathlon, and road cycling. J Sports Sci. 2011;29 Suppl 1:S91-9.', '21916794', '10.1080/02640414.2011.610348'),
   src('Pfeiffer B și colab. Nutritional intake and gastrointestinal problems during competitive endurance events. Med Sci Sports Exerc. 2012;44(2):344-51.', '21775906', '10.1249/MSS.0b013e31822dc809'),
   src('Cox GR, Snow RJ, Burke LM. Race-day carbohydrate intakes of elite triathletes contesting olympic-distance triathlon events. Int J Sport Nutr Exerc Metab. 2010;20(4):299-306.', '20739718', '10.1123/ijsnem.20.4.299'),
   src('Hew-Butler TD și colab. Sodium supplementation is not required to maintain serum sodium concentrations during an Ironman triathlon. Br J Sports Med. 2006;40(3):255-9.', '16505084', '10.1136/bjsm.2005.022418'),

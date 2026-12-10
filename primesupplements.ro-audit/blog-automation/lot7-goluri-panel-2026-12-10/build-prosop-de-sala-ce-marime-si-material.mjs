@@ -31,7 +31,7 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'prosop-negru', title: 'Prosop de sală negru, 50 x 100 cm (Prime Supplements)', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/IMG_14951.jpg?v=1746429657' };
 
 const SHORT = shortBox([
-  'Mărimea potrivită pentru sală este în jur de 50 x 100 cm: acoperă spătarul unei bănci și încape în geantă.',
+  'Mărimea potrivită a unui prosop pentru sală este în jur de 50 x 100 cm: acoperă spătarul unei bănci și încape în geantă.',
   'Bumbacul este moale și absorbant; microfibra este de obicei mai subțire și mai ușoară. Alegi după ce contează mai mult pentru tine.',
   'Prosopul de sală stă între tine și bancă, aparat sau saltea și șterge transpirația între seturi.',
   'Îl speli după fiecare antrenament și nu îl lași ud în geantă.',
@@ -80,7 +80,8 @@ ${productBox(P, 'Material: 100% bumbac. Dimensiuni: 50 x 100 cm. Negru, cu logou
 </ul>
 
 <h2 id="cate">Câte prosoape îți trebuie</h2>
-<p>Îți trebuie cel puțin două: unul de sală, pentru aparate, și unul de duș, dacă te speli acolo. Dacă te antrenezi de trei–patru ori pe săptămână, două–trei prosoape de sală, folosite prin rotație, te scutesc de spălatul în fiecare seară.</p>
+<p>Îți trebuie cel puțin două: unul de sală, pentru aparate, și unul de duș, dacă te speli acolo. Dacă te antrenezi 3–4 zile pe săptămână, două–trei prosoape de sală, folosite prin rotație, te scutesc de spălatul în fiecare seară.</p>
+<p>Cât de repede se udă prosopul diferă mult de la om la om. O recenzie despre transpirația la sportivi arată că ritmul transpirației variază cu intensitatea efortului, căldura, aclimatizarea și mărimea corpului (${pubmed('28332116', 'Baker, 2017')}). Într-un meci de tenis în sală, la 17 °C, 16 jucători au transpirat în medie 1,1 litri pe oră, cu valori între 0,3 și 2,0 litri, în meciuri de 68 de minute în medie (${pubmed('22089307', 'Lott și Galloway, 2011')}). Dacă transpiri mult, ia două prosoape de sală la antrenamentele lungi.</p>
 <p>Nu folosi același prosop și pe bancă, și la duș. Cel de sală atinge aparatele; cel de duș atinge doar pielea curată.</p>
 
 <h2 id="spalare">Cum îl speli și cum îl cari</h2>
@@ -98,7 +99,7 @@ ${productBox(P, 'Prosop din 100% bumbac, 50 x 100 cm: pentru față și gât, da
 <h3>Prosop pentru sală: ce mărime alegi?</h3>
 <p>În jur de 50 x 100 cm. Este destul cât să acopere spătarul unei bănci sau o porțiune de saltea și să ștergi fața, gâtul și brațele, dar încape ușor în geantă. Prosopul nostru de sală are exact 50 x 100 cm.</p>
 <h3>Prosop sală: bumbac sau microfibră?</h3>
-<p>Bumbacul este moale și absorbant; microfibra este de obicei mai subțire și mai ușoară. Dacă îl pui și pe bancă și vrei să fie plăcut pe piele, alege bumbac. Dacă te interesează mai ales locul din geantă, alege microfibră.</p>
+<p>Bumbacul este moale și absorbant; microfibra este de obicei mai subțire și mai ușoară. Dacă îl pui și pe bancă și vrei să fie plăcut pe piele, alege bumbac; prosopul nostru este din 100% bumbac. Dacă te interesează mai ales locul din geantă, alege microfibră.</p>
 <h3>Este obligatoriu prosopul la sală?</h3>
 <p>Depinde de regulamentul sălii; multe săli îl cer. Chiar și unde nu este cerut, este o regulă de bun-simț să pui un prosop între tine și bancă sau aparat.</p>
 <h3>Cât de des speli prosopul de sală?</h3>
@@ -111,6 +112,8 @@ const SOURCES = `<h2 id="surse">Surse</h2>
 <ol style="padding-left: 20px; color: #334155;">
   <li style="margin-bottom: 8px;">Pagina produsului <a href="/products/prosop-negru">Prosop de sală negru, 50 x 100 cm</a>: material, dimensiuni și utilizare.</li>
   <li style="margin-bottom: 8px;">${src('Mukherjee N și colab. Diversity of bacterial communities of fitness center surfaces in a U.S. metropolitan area. Int J Environ Res Public Health. 2014;11(12):12544-61.', '25479039', '10.3390/ijerph111212544')}</li>
+  <li style="margin-bottom: 8px;">${src('Baker LB. Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability. Sports Med. 2017;47(Suppl 1):111-128.', '28332116', '10.1007/s40279-017-0691-5')}</li>
+  <li style="margin-bottom: 8px;">${src('Lott MJ, Galloway SD. Fluid balance and sodium losses during indoor tennis match play. Int J Sport Nutr Exerc Metab. 2011;21(6):492-500.', '22089307', '10.1123/ijsnem.21.6.492')}</li>
 </ol>`;
 
 const RELATED = related([
@@ -120,7 +123,7 @@ const RELATED = related([
 
 const META = {
   handle: 'prosop-de-sala-ce-marime-si-material',
-  title: 'Prosop de sală: ce mărime și ce material alegi',
+  title: 'Prosop pentru sală: ce mărime și ce material alegi',
   seoTitle: 'Prosop de sală: ce mărime și ce material alegi',
   seoDesc: 'Prosop pentru sală: de ce 50 x 100 cm este mărimea practică, bumbac sau microfibră, câte prosoape îți trebuie, la ce îl folosești și cât de des îl speli.',
   summary: 'Un prosop de sală potrivit are în jur de 50 x 100 cm: acoperă spătarul unei bănci și încape în geantă. Bumbacul este moale și absorbant, iar microfibra este de obicei mai subțire și mai ușoară. Îl speli după fiecare antrenament.',

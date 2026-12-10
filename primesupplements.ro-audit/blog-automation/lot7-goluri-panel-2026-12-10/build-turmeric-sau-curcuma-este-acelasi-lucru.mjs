@@ -18,11 +18,11 @@ const P = { handle: 'turmeric-extract-80-caps', title: 'Extract de turmeric cu p
 const SHORT = shortBox([
   'Turmeric și curcuma sunt două nume pentru aceeași plantă, Curcuma longa, și pentru condimentul galben făcut din rădăcina ei.',
   'Curcumina nu este planta, ci un compus din rădăcină. Împreună cu alți doi compuși înrudiți formează grupul numit curcuminoide.',
-  'Pudra de turmeric analizată într-un studiu avea în medie 3,14% curcumină; un extract standardizat la 95% curcuminoide este altceva decât condimentul.',
+  `Pudra de turmeric analizată într-un studiu avea în medie 3,14% curcumină (${pubmed('17044766', 'Tayyem și colab., 2006')}); un extract standardizat la 95% curcuminoide este altceva decât condimentul.`,
   'Turmericul nu are mențiuni de sănătate autorizate în UE. Pe etichetă cauți denumirea latină, standardizarea și miligramele pe capsulă.',
 ]);
 
-const BODY = `<p><strong>Da, turmeric și curcuma sunt același lucru: două nume pentru planta Curcuma longa și pentru condimentul galben obținut din rădăcina ei. Curcumina este altceva: un compus din această rădăcină, cel care îi dă culoarea. Pe un supliment, diferența care contează este între pudra de rădăcină și extractul standardizat în curcuminoide.</strong></p>
+const BODY = `<p><strong>Da, turmeric sau curcuma este același lucru: două nume pentru planta Curcuma longa și pentru condimentul galben obținut din rădăcina ei. Curcumina este altceva: un compus din această rădăcină, cel care îi dă culoarea. Pe un supliment, diferența care contează este între pudra de rădăcină și extractul standardizat în curcuminoide.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc extractul nostru de turmeric cu piperină, pentru că îi cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -96,7 +96,7 @@ ${productBox(P, 'Extract din rădăcină de turmeric standardizat la 95% curcumi
 <h3>Turmericul din bucătărie este același cu cel din capsule?</h3>
 <p>Planta este aceeași, forma nu. Condimentul este rădăcină măcinată, iar capsula noastră conține extract concentrat, cu un conținut declarat de curcuminoide, plus piperină. Capsula are doză zilnică și atenționări pe etichetă.</p>
 <h3>Curry și turmeric sunt același lucru?</h3>
-<p>Nu. Curry este un amestec de condimente în care turmericul este doar unul dintre ingrediente. În studiul citat, pudrele de curry aveau cantități mici și foarte variabile de curcumină.</p>
+<p>Nu. Curry este un amestec de condimente în care turmericul este doar unul dintre ingrediente. În studiul citat, pudrele de curry aveau cantități mici și foarte variabile de curcumină (${pubmed('17044766', 'Tayyem și colab., 2006')}).</p>
 
 <p>Alte capsule cu vitamine, minerale și extracte găsești în colecția <a href="/collections/vitamine-si-minerale">Vitamine și minerale</a>.</p>`;
 
@@ -117,7 +117,7 @@ const META = {
   handle: 'turmeric-sau-curcuma-este-acelasi-lucru',
   title: 'Turmeric sau curcuma: este același lucru? Dar curcumina?',
   seoTitle: 'Turmeric sau curcuma: este același lucru? Și curcumina',
-  seoDesc: 'Turmeric sau curcuma este același lucru: aceeași plantă, Curcuma longa. Vezi ce este curcumina, ce sunt curcuminoidele și cum citești eticheta unui extract.',
+  seoDesc: 'Turmeric sau curcuma este același lucru: aceeași plantă, Curcuma longa. Vezi ce este curcumina, ce sunt curcuminoidele și cum citești eticheta.',
   summary: 'Turmeric și curcuma sunt două nume pentru aceeași plantă, Curcuma longa, și pentru condimentul din rădăcina ei. Curcumina este un compus din rădăcină; pe un supliment contează dacă ai pudră sau extract standardizat în curcuminoide.',
   keyword: 'turmeric sau curcuma este același lucru',
   tags: ['Sănătate', 'hub:vitamine-si-minerale', 'intent:comparatie:turmeric-sau-curcuma'],

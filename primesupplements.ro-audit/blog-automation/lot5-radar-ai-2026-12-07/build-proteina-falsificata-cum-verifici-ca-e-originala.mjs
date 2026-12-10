@@ -25,7 +25,7 @@ const P = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din zer
 const DIR91 = '<a href="https://eur-lex.europa.eu/eli/dir/2011/91/oj" rel="noopener">Directiva 2011/91/UE</a>';
 
 const SHORT = shortBox([
-  'Cea mai sigură verificare e sursa: cumperi de la producător sau de la un vânzător pe care producătorul îl confirmă.',
+  'Proteină falsificată sau originală? Cea mai sigură verificare e sursa: cumperi de la producător sau de la un vânzător pe care producătorul îl confirmă.',
   'Pe tub cauți sigiliul intact, numărul lotului și termenul de valabilitate tipărite, eticheta în română și numele operatorului responsabil.',
   'Aspectul, mirosul și dizolvarea sunt doar semne orientative. Acasă nu poți dovedi că o pudră e falsificată.',
   'Dacă ai dubii, nu consumi produsul, îi scrii producătorului cu numărul lotului și, la nevoie, sesizezi ANPC.',
@@ -99,7 +99,7 @@ ${table(['Ce verifici', 'Cum arată în mod normal', 'Ce te pune pe gânduri'], 
 <p>De ce nu sunt dovezi: aceeași marcă poate avea diferențe mici între loturi și între arome, iar pudra ținută la umezeală se întărește chiar dacă e originală.</p>
 
 <h2 id="ce-arata-studiile">Ce arată studiile despre pudrele proteice</h2>
-<p>Studiile arată că diferențele dintre etichetă și conținut există pe unele piețe și că se văd doar în laborator. Niciunul nu a analizat piața din România și niciunul nu spune ceva despre un produs anume.</p>
+<p>Analizele de laborator publicate arată că diferențele dintre etichetă și conținut există pe unele piețe și că se văd doar în laborator. Niciuna nu a analizat piața din România și niciuna nu spune ceva despre un produs anume.</p>
 <p>O analiză din Brazilia a verificat pudre pe bază de zer: din 16 probe, în 10 s-au găsit doar proteine din zer, iar în celelalte și proteine din soia, grâu sau orez, ceea ce autorii numesc probabilă adulterare sau contaminare în fabricație (${pubmed('27072112', 'Garrido și colab., 2016')}). Limitele: lot mic, o singură piață, acum un deceniu.</p>
 <p>O echipă din SUA a analizat 20 de produse cu proteină din zer și a măsurat la toate mai puține proteine decât pe etichetă, fără dovezi de proteine din surse nedeclarate (${pubmed('33764265', 'Avula și colab., 2022')}). Limitele: 20 de produse, iar rezultatul depinde de metoda de măsurare.</p>
 <p>O recenzie descrie substanțe mai ieftine, nedeclarate, raportate în unele pudre, de exemplu maltodextrină, lapte praf sau proteine vegetale (${pubmed('40300048', 'Topal și Caglar-Andac, 2026')}). Depistarea lor cere aparatură: un studiu a folosit spectroscopie în infraroșu pentru maltodextrină și lapte praf (${pubmed('38319919', 'Nobari Moghaddam și colab., 2024')}).</p>
@@ -124,7 +124,7 @@ ${productBox(P, 'Tub de 2000 g cu 66 de porții de 30 g, 7 arome. Cumperi direct
 <p>Începi cu proteinele la 100 g, apoi lista de ingrediente, mărimea porției și alergenii. Verifici și operatorul responsabil, lotul și termenul de valabilitate.</p>
 <h3>Cum aleg o proteină whey bună?</h3>
 <p>Alegi după etichetă: proteinele la 100 g, sursa de proteină trecută prima în listă, porția și ingredientele declarate. Apoi compari prețul pe 100 g de proteină. Criteriile sunt în ghidul <a href="/blogs/news/proteina-cum-alegi-pudra-proteica-calitate">cum alegi o proteină whey bună</a>.</p>
-<h3>Site-uri de încredere de unde să cumpăr suplimente în România</h3>
+<h3>Site-uri de încredere: de unde să cumpăr suplimente în România?</h3>
 <p>Un site de încredere își arată firma, adresa și contactul, dă factură, are politică de retur și afișează eticheta produselor. Cel mai sigur e site-ul producătorului. Prime Supplements își vinde produsele pe primesupplements.ro, site-ul firmei PRIME SPORT SUPPLEMENTS S.R.L. din Cisnădie, județul Sibiu.</p>
 
 <p>Proteinele noastre le găsești în colecția <a href="/collections/pudra-proteica">Proteine whey din zer</a>.</p>`;
@@ -147,7 +147,7 @@ const META = {
   handle: 'proteina-falsificata-cum-verifici-ca-e-originala',
   title: 'Proteină falsificată: cum verifici că e originală',
   seoTitle: 'Proteină falsificată: cum verifici că e originală',
-  seoDesc: 'Proteină falsificată? Verifici sursa, sigiliul, lotul, termenul de valabilitate și eticheta în română. Vezi ce faci, pas cu pas, dacă ai dubii despre un tub.',
+  seoDesc: 'Proteină falsificată? Verifici sursa, sigiliul, lotul, termenul de valabilitate și eticheta în română. Vezi ce faci, pas cu pas, dacă ai dubii la un tub.',
   summary: 'Îți dai seama dacă o proteină e falsificată verificând sursa și ambalajul: vânzător confirmat de producător, sigiliu intact, lot și termen de valabilitate tipărite, etichetă în română cu operatorul responsabil. Gustul și dizolvarea sunt doar orientative; la dubii, contactezi producătorul cu numărul lotului.',
   keyword: 'proteină falsificată',
   tags: ['Proteine', 'hub:pudra-proteica', 'intent:cum-alegi:proteina-originala-falsificata'],

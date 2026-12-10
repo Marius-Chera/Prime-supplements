@@ -26,13 +26,13 @@ const RICE = { handle: 'crema-de-orez-tort-de-ciocolata', title: 'Cremă de orez
 const CB = { handle: 'cluster-bomb-1000g', title: 'Cluster Bomb – intra-workout cu Cluster Dextrin™, 1 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIMECLUSTER_Pineapple_1000g_front.jpg?v=1794828955' };
 
 const SHORT = shortBox([
-  'Masa de dinaintea meciului se mănâncă cu 3–4 ore înainte și are 1–3 g de carbohidrați pe kilogram corp.',
+  'Ce mănâncă un fotbalist înainte de meci: o masă cu 1–3 g de carbohidrați pe kilogram corp, cu 3–4 ore înainte.',
   'În ziua dinainte, recomandarea pentru fotbal este de 6–8 g de carbohidrați pe kilogram.',
   'Puține grăsimi și puține fibre la ultima masă; nimic nou în ziua meciului.',
   'La pauză și în joc: 30–60 g de carbohidrați pe oră, din băutură sau mâncare ușoară.',
 ]);
 
-const BODY = `<p><strong>Un fotbalist mănâncă înainte de meci o masă bogată în carbohidrați, cu puține grăsimi și puține fibre, cu 3–4 ore înainte de start: orez, paste sau cartofi, cu o porție mică de carne slabă. Recomandarea din studii este de 1–3 g de carbohidrați pe kilogram corp la această masă și de 6–8 g pe kilogram în ziua dinainte.</strong></p>
+const BODY = `<p><strong>Un fotbalist mănâncă înainte de meci o masă bogată în carbohidrați, cu puține grăsimi și puține fibre, cu 3–4 ore înainte de start: orez, paste sau cartofi, cu o porție mică de carne slabă. Recomandarea din studii este de 1–3 g de carbohidrați pe kilogram corp la această masă și de 6–8 g pe kilogram în ziua dinainte.</strong> Sursa: ${pubmed('39519564', 'Pueyo și colab., 2024')}.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente și alimente pentru sportivi. Articolul este despre mâncare și mese, nu despre suplimente; exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră.</em></p>
 
 <h2>Cuprins</h2>
@@ -62,7 +62,7 @@ ${productBox(RICE, 'Aliment din făină de orez pregelatinizată: 32,6 g de gluc
 <h2 id="de-ce">De ce contează carbohidrații la fotbal</h2>
 <p>Carbohidrații contează la fotbal pentru că sprinturile repetate golesc rezervele de glicogen din mușchi. O recenzie despre sporturile de echipă descrie jocul ca pe un efort de tip „pornit-oprit”: sprinturi de 2–4 secunde, despărțite de perioade mai lente. Perioadele lungi cu multe sprinturi scad glicogenul, iar odată cu el scad puterea și ritmul de joc (${pubmed('26553494', 'Williams și Rollo, 2015')}).</p>
 <p>Aceeași recenzie notează că rezervele mai mari de carbohidrați, făcute înainte de efort, întârzie apariția oboselii la alergarea intermitentă prelungită. Recenzia pe fotbaliști adaugă ce s-a măsurat în joc: carbohidrații luați înainte și în timpul meciului au fost asociați cu mai multe sprinturi, cu o viteză mai bună și cu o precizie a șutului care scade mai puțin spre final. La pase, dribling și sărituri nu există consens (${pubmed('39519564', 'Pueyo și colab., 2024')}).</p>
-<p>Limita acestor date: multe studii folosesc teste care imită meciul, nu meciuri oficiale, iar răspunsul diferă de la un jucător la altul.</p>
+<p>Limita acestor date: multe dintre lucrările analizate folosesc teste care imită meciul, nu meciuri oficiale, iar răspunsul diferă de la un jucător la altul.</p>
 
 <h2 id="ziua-dinainte">Ziua dinaintea meciului</h2>
 <p>În ziua dinaintea meciului mănânci carbohidrați la fiecare masă, în total 6–8 g pe kilogram corp (${pubmed('39519564', 'Pueyo și colab., 2024')}). La 70 kg, asta înseamnă 420–560 g de carbohidrați pe zi (calcul aproximativ).</p>
@@ -106,7 +106,7 @@ ${productBox(CB, 'Băutură pentru timpul efortului: 19,9 g de carbohidrați din
 <h3>Cu cât timp înainte de meci mănânci?</h3>
 <p>Masa principală, cu 3–4 ore înainte. Dacă meciul e dimineața, mănânci mai puțin și mai simplu, iar cu 30–60 de minute înainte poți lua o gustare ușoară (${pubmed('30068354', 'Kerksick și colab., 2018')}).</p>
 <h3>Ce mănânci la pauza meciului?</h3>
-<p>Ceva mic și ușor de digerat: o banană sau o băutură cu carbohidrați. Ținta din studii este de 30–60 g de carbohidrați pe oră de joc.</p>`;
+<p>Ceva mic și ușor de digerat: o banană sau o băutură cu carbohidrați. Ținta din studii este de 30–60 g de carbohidrați pe oră de joc (${pubmed('39519564', 'Pueyo și colab., 2024')}).</p>`;
 
 const SOURCES = sources([
   src('Pueyo M și colab. Influence of Carbohydrate Intake on Different Parameters of Soccer Players’ Performance: Systematic Review. Nutrients. 2024;16(21):3731.', '39519564', '10.3390/nu16213731'),

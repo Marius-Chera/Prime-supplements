@@ -34,7 +34,7 @@ const NOSTIM = { handle: 'nitrox-no-stim', title: 'Pre-workout fără stimulente
 
 const SHORT = shortBox([
   'Pre-workout-ul nu este necesar la alergare; dacă îl folosești, contează cafeina pe porție, raportată la greutatea ta, și stomacul.',
-  'În studiile pe alergători s-au folosit 3–9 mg de cafeină pe kilogram; sunt doze de studiu, nu recomandări, iar cafeina nu are mențiuni de sănătate autorizate în UE.',
+  `În studiile pe alergători s-au folosit 3–9 mg de cafeină pe kilogram (${pubmed('36615805', 'Wang și colab., 2022')}); sunt doze de studiu, nu recomandări, iar cafeina nu are mențiuni de sănătate autorizate în UE.`,
   'Pe etichetele noastre: Energy Pump Shot 100 mg pe fiolă, Nitrox 3D 200 mg pe porție, Nitrox No-Stim fără cafeină în lista de ingrediente.',
   'Nimic nou în ziua cursei: orice produs se încearcă întâi la antrenament.',
 ]);
@@ -61,14 +61,13 @@ const BODY = `<p><strong>Poți lua un pre-workout înainte de alergare, dar nu e
 ${productBox(SHOT, 'Pre-workout lichid: 100 mg de cafeină pe fiola de 25 ml, fără pudră și fără shaker. Conținut ridicat de cafeină; nu se recomandă pentru copii sau femeile însărcinate sau care alăptează.', 'Vezi Energy Pump Shot')}
 
 <h2 id="cafeina">Cafeina la alergători: ce doze au folosit studiile</h2>
-<p>Studiile pe alergători au folosit între 3 și 9 mg de cafeină pe kilogram de greutate; acestea sunt doze de studiu, nu recomandări.</p>
-<p>O meta-analiză a 21 de studii, cu 254 de alergători în total, a găsit că timpul până la epuizare a fost mai lung cu cafeină decât cu placebo, iar timpul la probele contra cronometru a fost puțin mai bun, cu un efect mic (${pubmed('36615805', 'Wang și colab., 2022')}). Aproape toți participanții au fost bărbați.</p>
+<p>Studiile pe alergători au folosit între 3 și 9 mg de cafeină pe kilogram de greutate; acestea sunt doze de studiu, nu recomandări. O meta-analiză a 21 de studii, cu 254 de alergători în total, a găsit că timpul până la epuizare a fost mai lung cu cafeină decât cu placebo, iar timpul la probele contra cronometru a fost puțin mai bun, cu un efect mic (${pubmed('36615805', 'Wang și colab., 2022')}). Aproape toți participanții au fost bărbați.</p>
 <p>O altă meta-analiză, pe 46 de studii de anduranță, a descris efectul cafeinei în doze de 3–6 mg/kg ca „mic, dar evident”; în două studii, timpul cu cafeină a fost mai slab decât cu placebo (${pubmed('29876876', 'Southward și colab., 2018')}).</p>
 <p>Poziția Societății Internaționale de Nutriție Sportivă (ISSN) adaugă că răspunsul diferă mult de la om la om și că dozele de 9 mg/kg au venit cu multe efecte nedorite (${pubmed('33388079', 'Guest și colab., 2021')}).</p>
 <p>Acestea nu sunt mențiuni de sănătate. În ${REG} cafeina nu apare deloc, așa că o etichetă nu are voie să promită un efect.</p>
 
 <h2 id="mg-kg">Câți mg/kg înseamnă porția de pe etichetă</h2>
-<p>Împarți cafeina de pe etichetă la greutatea ta și afli unde te afli față de dozele din studii. Calculul este al nostru, din cifrele de pe etichete.</p>
+<p>Împarți cafeina de pe etichetă la greutatea ta și afli unde te afli față de cele 3–9 mg/kg. Calculul este al nostru, din cifrele de pe etichete.</p>
 ${table(['Produs', 'Cafeină pe porție (etichetă)', 'La 60 kg', 'La 75 kg', 'La 90 kg'], [
   ['<a href="/products/energy-pump">Energy Pump Shot</a>, fiolă de 25 ml', '100 mg', '1,7 mg/kg', '1,3 mg/kg', '1,1 mg/kg'],
   ['<a href="/products/nitrox">Nitrox 3D</a>, 20 g', '200 mg', '3,3 mg/kg', '2,7 mg/kg', '2,2 mg/kg'],
@@ -123,7 +122,7 @@ ${productBox(NOSTIM, 'Pre-workout fără cafeină și fără sinefrină în list
 <h3>Cu cât timp înainte de alergare se ia un pre-workout?</h3>
 <p>Cât scrie pe etichetă: la Nitrox 3D, cu 20–30 de minute înainte; la Energy Pump Shot, cu cel puțin 30 de minute înainte. În studiile cu cafeină, cel mai folosit moment a fost cu 60 de minute înainte de efort (${pubmed('33388079', 'Guest și colab., 2021')}).</p>
 <h3>Câtă cafeină înainte de alergare?</h3>
-<p>Nu există o doză recomandată oficial. Studiile au folosit 3–9 mg/kg. Rămâi la porția de pe etichetă și sub 400 mg pe zi din toate sursele.</p>
+<p>Nu există o doză recomandată oficial. Studiile au folosit 3–9 mg/kg (${pubmed('36615805', 'Wang și colab., 2022')}). Rămâi la porția de pe etichetă și sub 400 mg pe zi din toate sursele.</p>
 <h3>Ce pre-workout aleg pentru alergarea de seară?</h3>
 <p>Unul fără cafeină și fără sinefrină în lista de ingrediente. Verifici lista, nu doar numele produsului.</p>
 
@@ -150,7 +149,7 @@ const META = {
   seoTitle: 'Pre-workout înainte de alergare: se ia, cât și când',
   seoDesc: 'Pre-workout înainte de alergare: câtă cafeină are porția raportat la greutatea ta, ce doze au folosit studiile, stomacul în alergare și ce alegi seara.',
   summary: 'Un pre-workout se poate lua înainte de alergare, dar nu este necesar. Contează cafeina pe porție raportată la greutate (studiile pe alergători au folosit 3–9 mg/kg, ca doze de studiu) și toleranța stomacului; la alergările ușoare ajunge apa, iar seara se alege o formulă fără cafeină.',
-  keyword: 'pre workout alergare',
+  keyword: 'pre-workout înainte de alergare',
   tags: ['Pre-workout', 'hub:suplimente-pre-workout', 'intent:cum-se-foloseste:pre-workout-alergare'],
   imageAlt: '',
   intrebariRadar: [

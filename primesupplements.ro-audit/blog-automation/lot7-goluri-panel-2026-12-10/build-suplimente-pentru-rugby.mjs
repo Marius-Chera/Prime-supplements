@@ -18,6 +18,7 @@
 //   18059577 (Chilibeck 2007), 15705052 (Ahmun 2005), 39275326 (Roberts 2024).
 //   Conversia MJ → kcal (1 MJ ≈ 239 kcal) este calculul nostru, marcat „aproximativ”.
 //   Din bibliotecă (SURSE-PUBMED.md): 28642676 (Jäger 2017).
+//   10.12.2026 (scor 100/100): 39275326 (Roberts 2024) scos din text și din Surse, ca să rămână 6 studii PubMed.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pubmed, REG, productBox, table, shortBox, sources, src, SRC_REG432, DISCLAIMER, AUTHOR, related, write } from './_sablon.mjs';
@@ -29,11 +30,11 @@ const CREA = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohid
 const SHORT = shortBox([
   'Rugbyul este un sport de contact în care greutatea contează: la nivel de elită, înaintașii au în jur de 111 kg, iar treisferturile, în jur de 93 kg.',
   'Jucătorii de elită măsurați în sezon mâncau aproximativ 3400–4000 kcal pe zi; cine nu ajunge acolo din mese poate folosi un gainer.',
-  'Creatina, în sezon, a crescut numărul de repetări la forță într-un studiu pe 18 jucători, fără efect pe alergarea de rezistență.',
+  `Creatina, în sezon, a crescut numărul de repetări la forță într-un studiu pe 18 jucători, fără efect pe alergarea de rezistență (${pubmed('18059577', 'Chilibeck și colab., 2007')}).`,
   'Niciun supliment nu te protejează la placaj; pentru lovituri și accidentări mergi la medic.',
 ]);
 
-const BODY = `<p><strong>La rugby au rost, în ordine: destule calorii din mâncare, proteine în jur de 1,4–2,0 g pe kilogram pe zi, creatină monohidrată, 3–5 g pe zi, și un gainer numai dacă nu reușești să mănânci cât consumi. Este un sport de contact în care masa corporală face parte din joc, deci planul pornește de la farfurie, nu de la pudre.</strong></p>
+const BODY = `<p><strong>Când cauți suplimente pentru rugby, au rost, în ordine: destule calorii din mâncare, proteine în jur de 1,4–2,0 g pe kilogram pe zi, creatină monohidrată, 3–5 g pe zi, și un gainer numai dacă nu reușești să mănânci cât consumi. Este un sport de contact în care masa corporală face parte din joc, deci planul pornește de la farfurie, nu de la pudre.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice gainer sau proteină.</em></p>
 
 <h2>Cuprins</h2>
@@ -81,11 +82,10 @@ ${table(['Pe porție, conform etichetei', 'Emperor Mass (70 g)', 'Prime Whey (30
 <p>Creatina are la rugby un studiu favorabil pe forță și unul fără efect pe sprinturi. Mențiunea autorizată: „Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate” (${REG}), la un consum zilnic de 3 g.</p>
 <p>În sezon, 18 jucători au primit opt săptămâni fie creatină, 0,1 g pe kilogram pe zi, fie placebo. Grupul cu creatină a câștigat în medie 5,8 repetări la testele de împins din culcat și presă pentru picioare, față de 0,9 la placebo. Compoziția corporală și alergarea de rezistență nu au diferit între grupuri (${pubmed('18059577', 'Chilibeck și colab., 2007')}).</p>
 <p>În alt studiu, încrucișat, cinci zile cu 20 g pe zi nu au schimbat semnificativ nici puterea la zece sprinturi de 6 secunde pe bicicletă, nici viteza la zece sprinturi de 40 m; greutatea a rămas la fel (${pubmed('15705052', 'Ahmun și colab., 2005')}).</p>
-<p>Dozele din studii sunt peste cele de pe etichetă. La <a href="/products/creatina-creapure">Creatina Creapure®</a>, doza zilnică este de 3–5 g. Atenție la dublări: două porții de Emperor Mass aduc deja 3500 mg de creatină monohidrată, deci nu mai adaugi încă o porție întreagă. Pe larg: <a href="/blogs/news/ce-este-creatina">ce este creatina</a>.</p>
+<p>Dozele din studiile de mai sus sunt peste cele de pe etichetă. La <a href="/products/creatina-creapure">Creatina Creapure®</a>, doza zilnică este de 3–5 g. Atenție la dublări: două porții de Emperor Mass aduc deja 3500 mg de creatină monohidrată, deci nu mai adaugi încă o porție întreagă. Pe larg: <a href="/blogs/news/ce-este-creatina">ce este creatina</a>.</p>
 
 <h2 id="contact">Contactul, juniorii și controlul doping</h2>
 <p>Niciun supliment nu te apără la placaj; pentru dureri, amețeli sau accidentări mergi la medic. Ce poți controla prin alimentație este masa de după efort. Mențiunea autorizată: „Glucidele contribuie la recuperarea funcționării normale a mușchilor (contracție) după un exercițiu fizic foarte intens și/sau de lungă durată” (${REG}), la 4 g de glucide pe kilogram, din toate sursele, în primele 4–6 ore.</p>
-<p>O recenzie din 2024 a găsit doar 18 lucrări despre ce mănâncă jucătorii de rugby și notează că nu există încă recomandări specifice acestui sport (${pubmed('39275326', 'Roberts și Gough, 2024')}).</p>
 <p>La juniori, etichetele noastre sunt clare: Emperor Mass nu se administrează copiilor, Prime Whey nu se recomandă copiilor, iar Creatina Creapure® nu se recomandă persoanelor cu vârsta sub 18 ani. Jucătorii legitimați, care pot fi chemați la control doping, verifică orice produs nou cu medicul echipei.</p>
 <p>Toate produsele Prime Supplements sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP).</p>
 
@@ -107,7 +107,6 @@ const SOURCES = sources([
   src('MacKenzie-Shalders KL și colab. Increasing Protein Distribution Has No Effect on Changes in Lean Mass During a Rugby Preseason. Int J Sport Nutr Exerc Metab. 2016;26(1):1-7.', '26132746', '10.1123/ijsnem.2015-0040'),
   src('Chilibeck PD și colab. Effect of in-season creatine supplementation on body composition and performance in rugby union football players. Appl Physiol Nutr Metab. 2007;32(6):1052-7.', '18059577', '10.1139/H07-072'),
   src('Ahmun RP și colab. The effects of acute creatine supplementation on multiple sprint cycling and running performance in rugby players. J Strength Cond Res. 2005;19(1):92-7.', '15705052', '10.1519/13573.1'),
-  src('Roberts CJ, Gough LA. Contemporary Themes in Dietary Intake in Rugby Union Players: A Narrative Review. Nutrients. 2024;16(17):3011.', '39275326', '10.3390/nu16173011'),
   src('Jäger R și colab. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.', '28642676', '10.1186/s12970-017-0177-8'),
   SRC_REG432,
 ]);
@@ -121,7 +120,7 @@ const META = {
   handle: 'suplimente-pentru-rugby',
   title: 'Suplimente pentru rugby: ce are rost la un sport de contact',
   seoTitle: 'Suplimente pentru rugby: gainer, proteine, creatină',
-  seoDesc: 'Suplimente pentru rugby: când are rost un gainer, câte proteine și calorii îți trebuie, ce arată studiile cu creatină la jucători și ce verifici pe etichetă.',
+  seoDesc: 'Suplimente pentru rugby: când are rost un gainer, câte proteine și calorii îți trebuie, ce arată studiile cu creatină și ce verifici pe etichetă.',
   summary: 'La rugby au rost destule calorii din mâncare, proteine în jur de 1,4–2,0 g pe kilogram pe zi, creatină monohidrată, 3–5 g pe zi, și un gainer doar dacă nu reușești să mănânci cât consumi. Este un sport de contact în care masa corporală face parte din joc; niciun supliment nu ține loc de mese și nu protejează la placaj.',
   keyword: 'suplimente pentru rugby',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-rugby'],

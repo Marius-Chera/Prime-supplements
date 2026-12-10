@@ -34,7 +34,7 @@ const SHORT = shortBox([
   'După o tură grea, contează carbohidrații și proteinele de la masă.',
 ]);
 
-const BODY = `<p><strong>La ciclism sunt utile mai ales suplimentele pe care le bei și le mănânci: o băutură cu carbohidrați și săruri minerale în bidon la turele de peste o oră, carbohidrați ușor de digerat înainte și după tură și proteine dacă mesele nu acoperă necesarul. Potasiul, magneziul și creatina au rost doar în anumite situații.</strong></p>
+const BODY = `<p><strong>Cele mai utile suplimente pentru ciclism sunt cele pe care le bei și le mănânci: o băutură cu carbohidrați și săruri minerale în bidon la turele de peste o oră, carbohidrați ușor de digerat înainte și după tură și proteine dacă mesele nu acoperă necesarul. Potasiul, magneziul și creatina au rost doar în anumite situații.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente și alimente pentru sportivi. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași calcule le poți face pe orice baton sau gel.</em></p>
 
 <h2>Cuprins</h2>
@@ -123,7 +123,7 @@ const META = {
   seoTitle: 'Suplimente pentru ciclism: ce bei la ture lungi',
   seoDesc: 'Suplimente pentru ciclism: ce pui în bidon la ture lungi, câți carbohidrați pe oră, ce mănânci înainte și după tură, când au rost potasiul și creatina.',
   summary: 'La ciclism sunt utile mai ales o băutură cu carbohidrați și săruri minerale în bidon la turele de peste o oră (30–60 g de carbohidrați pe oră, până la 90 g peste 2,5 ore), carbohidrați ușor de digerat înainte și după tură și proteine dacă mesele nu acoperă necesarul. Potasiul, magneziul și creatina au rost doar în anumite situații.',
-  keyword: 'suplimente ciclism',
+  keyword: 'suplimente pentru ciclism',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-ciclism'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente sunt utile la ciclism?', 'Ce bei pe bicicletă la ture lungi?'],

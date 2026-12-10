@@ -34,7 +34,7 @@ const SHORT = shortBox([
   'Nimic nou în ziua cursei: testezi totul la alergările lungi.',
 ]);
 
-const BODY = `<p><strong>Suplimentele pentru alergători care au rost sunt puține: carbohidrați și electroliți la alergările de peste o oră, proteine dacă nu ajungi la necesar din mâncare, magneziu și potasiu când aportul din alimentație e mic. Creatina ajută la intervale și sprinturi, nu la ritmul constant. La alergările scurte și ușoare, apa și mesele obișnuite sunt suficiente.</strong></p>
+const BODY = `<p><strong>Lista de suplimente pentru alergători care au rost e scurtă: carbohidrați și electroliți la alergările de peste o oră, proteine dacă nu ajungi la necesar din mâncare, magneziu și potasiu când aportul din alimentație e mic. Creatina ajută la intervale și sprinturi, nu la ritmul constant. La alergările scurte și ușoare, apa și mesele obișnuite sunt suficiente.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice băutură sau gel.</em></p>
 
 <h2>Cuprins</h2>

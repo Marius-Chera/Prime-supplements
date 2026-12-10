@@ -27,7 +27,7 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const RICE = { handle: 'crema-de-orez-fara-aroma', title: 'Cremă de orez Prime Creamy Rice – fără aromă, 1 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/3_7135988a-8c3d-41e7-893e-64e6da544bab.jpg?v=1794828955' };
 
 const SHORT = shortBox([
-  'Crema de orez este o pudră din făină de orez pregelatinizată, care se leagă cu apă sau lapte rece, fără fierbere.',
+  'Ce este crema de orez: o pudră din făină de orez pregelatinizată, care se leagă cu apă sau lapte rece, fără fierbere.',
   'Este un aliment cu mulți carbohidrați, nu un supliment alimentar: 35,1 g de glucide și 158,8 kcal la porția de 45 g (fără aromă).',
   'Folosește ca masă rapidă cu carbohidrați: la micul dejun, înainte de antrenament, după antrenament lângă proteine sau ca bază de rețete.',
   'Are puține proteine (3,6 g pe porție), deci nu ține loc de pudră proteică.',
@@ -136,7 +136,7 @@ const RELATED = related([
 
 const META = {
   handle: 'crema-de-orez-ce-este-la-ce-foloseste',
-  title: 'Crema de orez: ce este și la ce folosește',
+  title: 'Ce este crema de orez și la ce folosește',
   seoTitle: 'Ce este crema de orez și la ce folosește',
   seoDesc: 'Ce este crema de orez: făină de orez pregelatinizată, fără fierbere. Ce conține o porție de 45 g, la ce folosește, cine o mănâncă și ce nu este.',
   summary: 'Crema de orez este o pudră din făină de orez pregelatinizată, care se leagă cu apă sau lapte rece, fără fierbere. Este un aliment bogat în carbohidrați (35,1 g la 45 g) și folosește ca masă rapidă la micul dejun, înainte sau după antrenament ori ca bază de rețete.',

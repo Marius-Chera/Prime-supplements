@@ -23,12 +23,12 @@ const CB = { handle: 'cluster-bomb-1000g', title: 'Cluster Bomb – intra-workou
 
 const SHORT = shortBox([
   'Gelul și băutura cu carbohidrați au același rol: aduc carbohidrați în timpul unui efort lung. Diferă forma, nu principiul.',
-  'Într-un studiu pe opt cicliști, carbohidrații din gel au fost folosiți de organism la fel ca aceiași carbohidrați dintr-o băutură.',
+  `Într-un ${pubmed('20404763', 'studiu pe opt cicliști')}, carbohidrații din gel au fost folosiți de organism la fel ca aceiași carbohidrați dintr-o băutură.`,
   'Gelul e ușor de cărat, dar se ia cu apă. Băutura aduce carbohidrații și lichidul în același bidon.',
   'Prime Supplements nu vinde geluri. În gamă există o pudră pentru băutură: Cluster Bomb, cu 19,9 g de carbohidrați la porția de 30 g.',
 ]);
 
-const BODY = `<p><strong>Gelurile energizante pentru sportivi și băutura cu carbohidrați fac același lucru: îți dau carbohidrați în timpul unui efort lung. Într-un studiu pe opt cicliști, organismul a folosit carbohidrații din gel la fel ca pe cei din băutură. Alegi după sport: gelul se cară ușor la alergare, băutura aduce și lichide, la sală sau pe bicicletă.</strong></p>
+const BODY = `<p><strong>Gelurile energizante pentru sportivi și băutura cu carbohidrați fac același lucru: îți dau carbohidrați în timpul unui efort lung. Într-o comparație directă pe opt cicliști, organismul a folosit carbohidrații din gel la fel ca pe cei din băutură. Alegi după sport: gelul se cară ușor la alergare, băutura aduce și lichide, la sală sau pe bicicletă.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Nu vindem geluri energizante, așa că le descriem neutru, fără mărci. Vindem o pudră pentru băutura de antrenament și o folosim ca exemplu, pentru că îi cunoaștem eticheta cifră cu cifră.</em></p>
 
 <h2>Cuprins</h2>
@@ -61,10 +61,10 @@ ${productBox(CB, 'Pudră pentru băutura de antrenament: 19,9 g de carbohidrați
 <p>Comun tuturor: gelul nu aduce lichid, deci se ia cu apă, și este o doză fixă.</p>
 
 <h2 id="studii">Gel, băutură sau baton: ce arată studiile</h2>
-<p>Studiile care au comparat direct formele au găsit că organismul folosește carbohidrații la fel, indiferent dacă vin ca gel, ca băutură sau ca baton, atunci când cantitatea și tipul lor sunt aceleași.</p>
+<p>Comparațiile directe între forme au găsit că organismul folosește carbohidrații la fel, indiferent dacă vin ca gel, ca băutură sau ca baton, atunci când cantitatea și tipul lor sunt aceleași.</p>
 <p>Opt cicliști bine antrenați au pedalat câte 180 de minute, o dată cu gel și apă simplă, o dată cu aceiași carbohidrați dizolvați în băutură. Cantitatea de lichid a fost egală în ambele zile. Rata maximă la care au fost folosiți carbohidrații ingerați a fost practic identică: 1,44 g pe minut la gel și 1,42 g pe minut la băutură (${pubmed('20404763', 'Pfeiffer și colab., 2010')}).</p>
 <p>Aceeași echipă a comparat, tot pe opt sportivi, un baton cu o băutură. Ratele medii și maxime au fost asemănătoare (${pubmed('20404762', 'Pfeiffer și colab., 2010')}).</p>
-<p>Limitele: câte opt oameni, în laborator, pe bicicletă, cu un amestec de glucoză și fructoză. Studiile nu au măsurat timpul dintr-o cursă și nu au testat dextrina ciclică din produsul nostru.</p>
+<p>Limitele: câte opt oameni, în laborator, pe bicicletă, cu un amestec de glucoză și fructoză. Nu s-a măsurat timpul dintr-o cursă și nu s-a testat dextrina ciclică din produsul nostru.</p>
 
 <h2 id="stomac">Cum le tolerează stomacul</h2>
 <p>Cei mai mulți sportivi tolerează bine gelurile, dar nu toți, așa că orice gel sau băutură se încearcă la antrenament, nu prima dată în ziua cursei.</p>
@@ -112,7 +112,7 @@ ${productBox(CB, 'O porție de 30 g cu 300–400 ml de apă, băută treptat în
 <h3>Când se ia un gel energizant?</h3>
 <p>În timpul eforturilor lungi, după indicațiile de pe eticheta lui. La eforturi de până la o oră, apa este de obicei suficientă (${pubmed('24791914', 'Jeukendrup, 2014')}).</p>
 <h3>Gelurile energizante se iau cu apă?</h3>
-<p>Da. Gelul nu aduce lichid; în studiul care l-a comparat cu băutura, sportivii l-au luat cu apă simplă, în aceeași cantitate totală de lichid.</p>
+<p>Da. Gelul nu aduce lichid; în ${pubmed('20404763', 'studiul care l-a comparat cu băutura')}, sportivii l-au luat cu apă simplă, în aceeași cantitate totală de lichid.</p>
 <h3>Vinde Prime Supplements geluri energizante?</h3>
 <p>Nu. În gamă există Cluster Bomb, o pudră din care faci o băutură de antrenament: o porție de 30 g are 19,9 g de carbohidrați și se amestecă cu 300–400 ml de apă.</p>`;
 

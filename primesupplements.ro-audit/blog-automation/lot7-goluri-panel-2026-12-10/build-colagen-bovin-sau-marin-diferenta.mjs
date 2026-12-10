@@ -22,12 +22,12 @@ const P = { handle: 'complete-collagen', title: 'Colagen hidrolizat lichid Compl
 
 const SHORT = shortBox([
   'Colagenul bovin vine din vite, cel marin din pește. După hidroliză, ambele sunt peptide de colagen care se dizolvă în apă.',
-  'Un studiu care le-a comparat direct a găsit o absorbție comparabilă; nu există dovezi că una dintre surse e superioară.',
+  `Un studiu care le-a comparat direct a găsit o absorbție comparabilă (${pubmed('39149544', 'Virgilio și colab., 2024')}); nu există dovezi că una dintre surse e superioară.`,
   'Diferența care contează practic: alergia la pește și ce eviți din alimentație.',
   'Complete Collagen de la Prime Supplements este colagen bovin: 6 g de colagen hidrolizat în 15 ml pe zi. Nu vindem colagen marin.',
 ]);
 
-const BODY = `<p><strong>Colagenul bovin provine din vite, iar cel marin din pește; după hidroliză, amândouă ajung peptide mici de colagen. Singurul studiu găsit care le compară direct a măsurat o absorbție comparabilă, deci nu poți spune că una dintre surse e mai bună. Alegi după alergii (peștele este alergen), după ce eviți din alimentație și după gramele de colagen de pe etichetă.</strong></p>
+const BODY = `<p><strong>Colagenul bovin provine din vite, iar cel marin din pește; după hidroliză, amândouă ajung peptide mici de colagen. Singurul studiu găsit care le compară direct a măsurat o absorbție comparabilă, deci nu poți spune că una dintre surse e mai bună. Alegi după alergii (peștele este alergen), după ce eviți din alimentație și după gramele de colagen de pe etichetă.</strong> Comparația directă: ${pubmed('39149544', 'Virgilio și colab., 2024')}.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu. Vindem un singur colagen, de origine bovină; nu vindem colagen marin. Exemplele cu cifre folosesc produsul nostru, pentru că îi cunoaștem eticheta; aceleași verificări le poți face pe orice colagen.</em></p>
 
 <h2>Cuprins</h2>
@@ -42,7 +42,7 @@ const BODY = `<p><strong>Colagenul bovin provine din vite, iar cel marin din pe�
 </ul>
 
 <h2 id="raspuns">Colagen bovin sau marin: răspunsul scurt</h2>
-<p>Între colagen bovin și colagen marin alegi după ce poți și ce vrei să mănânci, nu după o superioritate dovedită: studiile nu arată un câștigător.</p>
+<p>Între colagen bovin și colagen marin alegi după ce poți și ce vrei să mănânci, nu după o superioritate dovedită: comparația directă nu arată un câștigător.</p>
 <p>Ambele se vând de obicei ca hidrolizat de colagen, adică peptide cu greutate moleculară mică, de 3–6 kDa, obținute cu enzime (${pubmed('31703345', 'León-López și colab., 2019')}). Ce este colagenul hidrolizat și cum îl alegi am explicat în ghidul <a href="/blogs/news/colagen-hidrolizat-lichid-ce-este-cum-se-ia">Colagen hidrolizat lichid: ce este, cum îl alegi și cum se ia</a>.</p>
 <p>Un lucru nu depinde de sursă: în UE, colagenul nu are nicio mențiune de sănătate autorizată în ${REG}. Nici colagenul bovin, nici cel marin nu au voie să promită un efect.</p>
 
@@ -61,7 +61,7 @@ ${table(['Criteriu', 'Colagen bovin', 'Colagen marin'], [
 <p>Despre „tipuri”: gelatina din bovine este formată în principal din colagen de tip I, iar carnea și pielea de pește conțin tot colagen de tip I (${pubmed('10984381', 'Sakaguchi și colab., 2000')}). Tipul scris pe o etichetă descrie materia primă. După hidroliză, în sticlă sau în pudră ai peptide, nu fibre de colagen.</p>
 
 <h2 id="absorbtie">Se absoarbe colagenul marin mai bine?</h2>
-<p>Nu există dovezi că se absoarbe mai bine: singurul studiu găsit care compară direct sursele a măsurat valori comparabile în sânge după colagen din pește, din porc și din bovine.</p>
+<p>Nu există dovezi că se absoarbe mai bine: singura comparație directă găsită a măsurat valori comparabile în sânge după colagen din pește, din porc și din bovine.</p>
 <p>Este un studiu randomizat, dublu-orb, încrucișat, pe voluntari sănătoși. Fiecare a primit o doză de colagen hidrolizat din pește, din porc și din bovine, cel bovin în două greutăți moleculare (2.000 și 5.000 Da). Hidroxiprolina liberă din sânge a crescut comparabil după toate, iar autorii conchid că toate au dus la concentrații relevante, indiferent de sursă și de greutatea moleculară (${pubmed('39149544', 'Virgilio și colab., 2024')}).</p>
 <p>Limitele lui: o singură doză, doar măsurători din sânge, iar o parte dintre autori lucrează pentru un producător de colagen.</p>
 <p>Un studiu mai vechi a folosit gelatină hidrolizată din piele de porc și din pui: peptidele cu hidroxiprolină au apărut în sânge și au atins vârful la 1–2 ore (${pubmed('16076145', 'Iwai și colab., 2005')}). Concluzia practică: peptidele ajung în sânge din orice sursă obișnuită.</p>
@@ -71,7 +71,7 @@ ${table(['Criteriu', 'Colagen bovin', 'Colagen marin'], [
 <ul>
   <li><strong>Colagenul, al doilea alergen din pește.</strong> Alergenul principal din pește este parvalbumina, iar colagenul a fost identificat ca al doilea. Reactivitatea serului pacienților la colagenul de pește s-a păstrat și după încălzire puternică (${pubmed('27236375', 'Kobayashi și colab., 2016')}).</li>
   <li><strong>Nu toți alergicii reacționează.</strong> Într-un studiu, 3 din 10 pacienți cu alergie la pește aveau anticorpi IgE față de gelatina de pește (${pubmed('10984381', 'Sakaguchi și colab., 2000')}). Nu ai de unde ști dinainte în ce grup ești.</li>
-  <li><strong>Pește și bovine, reacții diferite.</strong> Același studiu a găsit o reactivitate încrucișată mică între gelatina de pește și cea bovină. Alergia la gelatina bovină există și ea, cum notează autorii.</li>
+  <li><strong>Pește și bovine, reacții diferite.</strong> Aceeași lucrare a găsit o reactivitate încrucișată mică între gelatina de pește și cea bovină. Alergia la gelatina bovină există și ea, cum notează autorii.</li>
 </ul>
 <p>În UE, peștele și produsele derivate fac parte dintre alergenii care se evidențiază în lista de ingrediente (${REG1169}, anexa II). Dacă ai alergie la pește, citești lista de fiecare dată și întrebi medicul alergolog înainte de orice colagen marin. Dacă ai avut reacții la gelatină, întrebi medicul înainte de orice colagen.</p>
 
@@ -128,7 +128,7 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'colagen-hidrolizat-lichid-ce-este-cum-se-ia', title: 'Colagen hidrolizat lichid: ce este, cum îl alegi și cum se ia', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-sala-complete-collagen-2.jpg?v=1795895521', summary: 'Ce este colagenul hidrolizat și ce verifici pe etichetă.' },
-  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Mențiunea autorizată a vitaminei C și limitele studiilor.' },
+  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Mențiunea autorizată a vitaminei C și limitele dovezilor.' },
 ]);
 
 const META = {

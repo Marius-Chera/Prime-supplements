@@ -32,8 +32,8 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 const CREA = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohidrată', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIME_CREATINE_Creapure_500g_front_508a0239-fe0e-4167-9d15-12bc1a93fc8c.jpg?v=1794828862' };
 
 const SHORT = shortBox([
-  'Culturiștii folosesc puține suplimente alimentare cu dovezi: proteină din zer, creatină monohidrată și carbohidrați ușor de digerat.',
-  'Lista rămâne aceeași tot anul; se schimbă cantitățile, de la perioada de masă la pregătirea de concurs.',
+  'Ce suplimente iau culturiștii? Puține, cu dovezi: proteină din zer, creatină monohidrată și carbohidrați ușor de digerat.',
+  'Lista este aceeași tot anul; se schimbă cantitățile, de la perioada de masă la pregătirea de concurs.',
   'Un antrenor de culturism pornește de la mâncare și de la doza de pe etichetă, nu de la numărul de produse.',
   'În săptămâna de concurs nu se introduce nimic nou.',
 ]);
@@ -98,7 +98,7 @@ ${productBox(WHEY, 'Proteină din concentrat de zer: 24,4 g de proteine la porț
 <p>Atenție la suma dozelor: o porție de Cluster Bomb are deja 2400 mg de creatină monohidrată și 2400 mg de L-citrulină. Dacă iei și creatină separat, adună cantitățile. Când are sens o astfel de băutură: <a href="/blogs/news/ce-este-intra-workout">ce este intra-workout</a>. Toată gama e în colecția <a href="/collections/suplimente-sala">Suplimente de sală</a>.</p>
 
 <h2 id="putine-dovezi">Ce are puține dovezi: BCAA și glutamina</h2>
-<p>BCAA și glutamina sunt populare în culturism, dar studiile le susțin slab la cei care mănâncă destulă proteină. Niciunul nu are o mențiune de sănătate autorizată în UE.</p>
+<p>BCAA și glutamina sunt populare în culturism, dar au puține dovezi la cei care mănâncă destulă proteină. Niciunul nu are o mențiune de sănătate autorizată în UE.</p>
 <ul>
   <li><strong>BCAA:</strong> o recenzie conchide că BCAA luați singuri nu susțin un răspuns anabolic la oameni, pentru că lipsesc ceilalți aminoacizi esențiali (${pubmed('28852372', 'Wolfe, 2017')}). De aceea, cine vrea aminoacizi alege mai degrabă <a href="/products/eaa-aminoacizi-esentiali">EAA</a>: 5350 mg din opt aminoacizi esențiali la porția de 6 g, dintre care 1070 mg L-leucină.</li>
   <li><strong>Glutamină:</strong> sportivii primesc deja multă glutamină din proteine, iar motivele obișnuite pentru suplimentare au primit puțin sprijin în studiile controlate pe oameni sănătoși, bine hrăniți (${pubmed('18806122', 'Gleeson, 2008')}). <a href="/products/recovery-glutamin">Recovery Glutamin</a> are 4000 mg de L-glutamină Kyowa® pe porție, o porție pe zi; o alegi din preferință, nu ca piesă obligatorie.</li>
@@ -139,7 +139,7 @@ const META = {
   seoTitle: 'Ce suplimente iau culturiștii: masă și concurs',
   seoDesc: 'Ce suplimente iau culturiștii, pe faze: proteină din zer, creatină monohidrată și carbohidrați, cu cifrele din recenzii și dozele de pe etichetă.',
   summary: 'Culturiștii folosesc în primul rând suplimente alimentare simple: proteină din zer, creatină monohidrată și carbohidrați ușor de digerat, la care unii adaugă aminoacizi esențiali, vitamine și minerale. Lista rămâne aceeași tot anul; se schimbă cantitățile, de la perioada de masă la pregătirea de concurs.',
-  keyword: 'suplimente culturism',
+  keyword: 'ce suplimente iau culturiștii',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-culturisti'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente iau culturiștii profesioniști?', 'Ce suplimente recomandă antrenorii de culturism?'],

@@ -77,10 +77,10 @@ ${table(['Criteriu', 'Lichid', 'Pudră', 'Capsule sau pastile'], [
 <p>„Pastilă” înseamnă de obicei tabletă, adică pulbere presată; capsula e pulbere într-un înveliș. Verifici din ce e făcut învelișul dacă eviți gelatina.</p>
 
 <h2 id="absorbtie">Schimbă forma absorbția?</h2>
-<p>Din ce arată studiile de până acum, peptidele de colagen ajung în sânge indiferent de sursă și de mărimea lor; nu există dovezi solide că lichidul se absoarbe mai bine decât pudra dizolvată.</p>
+<p>Din ce arată studiile de până acum (${pubmed('39149544', 'Virgilio și colab., 2024')}), peptidele de colagen ajung în sânge indiferent de sursă și de mărimea lor; nu există dovezi solide că lichidul se absoarbe mai bine decât pudra dizolvată.</p>
 <p>Un studiu încrucișat, dublu-orb, a comparat o doză de colagen hidrolizat din pește, din porc și din bovine, cu două greutăți moleculare (2.000 și 5.000 Da). Hidroxiprolina liberă din sânge a crescut comparabil după toate (${pubmed('39149544', 'Virgilio și colab., 2024')}). Limite: o singură doză, voluntari sănătoși, iar o parte dintre autori lucrează pentru un producător de colagen.</p>
 <p>Într-un studiu mai vechi, după 9,4–23 g de gelatină hidrolizată, peptidele cu hidroxiprolină au atins vârful în sânge la 1–2 ore (${pubmed('16076145', 'Iwai și colab., 2005')}). Ambele studii măsoară doar ce ajunge în sânge, nu un efect.</p>
-<p>Nu cunoaștem un studiu care să compare direct, pe oameni, lichidul cu capsulele la aceeași cantitate de colagen, așa că nu tragem o concluzie despre asta.</p>
+<p>Nu am găsit o comparație directă, pe oameni, între lichid și capsule la aceeași cantitate de colagen, așa că nu tragem o concluzie despre asta.</p>
 
 <h2 id="cum-alegi">Cum alegi, pe situații</h2>
 <p>Alegi forma după rutina ta, după doza pe care o vrei și după ce ingrediente accepți.</p>
@@ -121,7 +121,7 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'colagen-hidrolizat-lichid-ce-este-cum-se-ia', title: 'Colagen hidrolizat lichid: ce este, cum îl alegi și cum se ia', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-sala-complete-collagen-2.jpg?v=1795895521', summary: 'Ce este colagenul hidrolizat și ce verifici pe etichetă.' },
-  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Mențiunea autorizată a vitaminei C și limitele studiilor.' },
+  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Mențiunea autorizată a vitaminei C și limitele dovezilor.' },
 ]);
 
 const META = {

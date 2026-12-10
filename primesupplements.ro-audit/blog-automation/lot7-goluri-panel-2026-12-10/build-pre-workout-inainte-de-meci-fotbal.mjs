@@ -32,12 +32,12 @@ const NOSTIM = { handle: 'nitrox-no-stim', title: 'Pre-workout fără stimulente
 
 const SHORT = shortBox([
   'Un fotbalist adult poate lua un pre-workout înainte de meci, dar nu în ziua meciului pentru prima dată.',
-  'Studiile pe fotbaliști nu sunt de acord între ele: o recenzie a găsit efecte ale cafeinei la sărituri și sprinturi, o meta-analiză nu a găsit diferențe față de placebo.',
+  `Studiile pe fotbaliști nu sunt de acord între ele: o recenzie a găsit efecte ale cafeinei la sărituri și sprinturi (${pubmed('30791576', 'Mielgo-Ayuso și colab., 2019')}), o meta-analiză nu a găsit diferențe față de placebo (${pubmed('33666113', 'Ferreira și colab., 2021')}).`,
   'Ora meciului decide: la meciurile de seară, o formulă fără cafeină în lista de ingrediente.',
   'Juniorii nu iau pre-workout: etichetele noastre nu îl recomandă copiilor și persoanelor sub 18 ani.',
 ]);
 
-const BODY = `<p><strong>Un fotbalist adult poate lua un pre-workout înainte de meci, cu condiția să îl fi încercat la antrenament și să țină cont de ora meciului. Studiile făcute pe fotbaliști au rezultate amestecate, iar cafeina nu are nicio mențiune de sănătate autorizată în UE. La meciurile de seară se alege o formulă fără cafeină, iar juniorii nu iau deloc.</strong></p>
+const BODY = `<p><strong>Un fotbalist adult poate lua un pre-workout înainte de meci, cu condiția să îl fi încercat la antrenament și să țină cont de ora meciului. Studiile făcute pe fotbaliști au rezultate amestecate, iar cafeina nu are nicio mențiune de sănătate autorizată în UE. La meciurile de seară se alege o formulă fără cafeină, iar juniorii nu iau deloc.</strong> (${pubmed('30791576', 'Mielgo-Ayuso și colab., 2019')}; ${pubmed('33666113', 'Ferreira și colab., 2021')})</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile pre-workout-uri. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -58,13 +58,12 @@ const BODY = `<p><strong>Un fotbalist adult poate lua un pre-workout înainte de
 ${productBox(STIM, 'Pre-workout cu cafeină: 200 mg de cafeină pe porția de 20 g, amestecată cu 250–300 ml de apă rece, cu 20–30 de minute înainte de efort. Prima dată, jumătate de porție. Conține cafeină; nu se recomandă pentru copii sau femeile însărcinate.', 'Vezi Nitrox 3D')}
 
 <h2 id="studii">Ce au găsit studiile făcute pe fotbaliști</h2>
-<p>Studiile făcute pe fotbaliști nu dau un răspuns unitar despre cafeină, iar asta merită spus deschis.</p>
-<p>O recenzie sistematică a 17 studii a notat că toate cele 5 lucrări care au măsurat săriturile și toate cele 4 care au măsurat sprinturile repetate au găsit un efect al unei doze moderate de cafeină, luată cu 5–60 de minute înainte; oboseala resimțită după efort nu a scăzut în niciun studiu (${pubmed('30791576', 'Mielgo-Ayuso și colab., 2019')}).</p>
+<p>Studiile făcute pe fotbaliști nu dau un răspuns unitar despre cafeină. O recenzie sistematică a 17 studii a notat că toate cele 5 lucrări care au măsurat săriturile și toate cele 4 care au măsurat sprinturile repetate au găsit un efect al unei doze moderate de cafeină, luată cu 5–60 de minute înainte; oboseala resimțită după efort nu a scăzut în niciun studiu (${pubmed('30791576', 'Mielgo-Ayuso și colab., 2019')}).</p>
 <p>Doi ani mai târziu, o meta-analiză a 16 studii randomizate nu a găsit diferențe semnificative între cafeină și placebo la anduranță, la sărituri și la sprinturile repetate; autorii au încadrat certitudinea dovezilor drept scăzută sau foarte scăzută și au raportat puține efecte nedorite, minore (${pubmed('33666113', 'Ferreira și colab., 2021')}).</p>
 <p>Ce poți reține: studiile sunt mici, făcute mai ales pe teste, nu pe meciuri oficiale, iar răspunsul diferă de la jucător la jucător (${pubmed('33388079', 'Guest și colab., 2021')}). În ${REG} cafeina nu apare deloc, deci nicio etichetă nu are voie să promită un efect pe teren.</p>
 
 <h2 id="ora-meciului">Ora meciului și somnul de după</h2>
-<p>La fotbal, ora de start decide dacă are sens o formulă cu cafeină. Într-un studiu, 400 mg de cafeină luate la culcare, cu 3 ore sau cu 6 ore înainte au tulburat somnul de fiecare dată, față de placebo (${pubmed('24235903', 'Drake și colab., 2013')}). Iar noaptea de după meci este cea în care te refaci.</p>
+<p>La fotbal, ora de start decide dacă are sens o formulă cu cafeină. Într-un studiu, 400 mg de cafeină luate la culcare, cu 3 ore sau cu 6 ore înainte au tulburat somnul de fiecare dată, față de placebo (${pubmed('24235903', 'Drake și colab., 2013')}).</p>
 ${table(['Ora meciului', 'Ce are sens', 'Ce scrie pe etichetă'], [
   ['Dimineața sau la prânz', 'o porție cu cafeină, dacă ai încercat-o deja la antrenament', '<a href="/products/nitrox">Nitrox 3D</a>: 200 mg cafeină, cu 20–30 de minute înainte'],
   ['După-amiaza', 'doza mică de cafeină sau deloc', '<a href="/products/energy-pump">Energy Pump Shot</a>: 100 mg pe fiola de 25 ml, cu cel puțin 30 de minute înainte'],
@@ -78,7 +77,7 @@ ${table(['Ora meciului', 'Ce are sens', 'Ce scrie pe etichetă'], [
 <ul>
   <li><strong>Încerci la antrenament, nu la meci.</strong> De cel puțin două sau trei ori, la un antrenament cu joc, în aceeași doză și la același interval.</li>
   <li><strong>Începi cu jumătate de porție.</strong> Eticheta Nitrox 3D spune asta pentru prima utilizare: 10 g.</li>
-  <li><strong>Știi de furnicături.</strong> Beta-alanina dă furnicături pe piele: o fiolă Energy Pump Shot are 3000 mg, o porție de Nitrox 3D are 2000 mg, iar una de Combat Pro, 4000 mg. Nu vrei să le descoperi la încălzire.</li>
+  <li><strong>Știi de furnicături.</strong> Beta-alanina dă furnicături pe piele: o fiolă Energy Pump Shot are 3000 mg, o porție de Nitrox 3D are 2000 mg, iar una de Combat Pro, 4000 mg.</li>
   <li><strong>Eviți formulele cu sinefrină în zi de meci.</strong> Combat Pro are 300 mg de cafeină și 30 mg de sinefrină pe porție și nu îl recomandăm ca primă alegere pentru 90 de minute de joc.</li>
   <li><strong>Nu combini.</strong> Fără cafea, băutură energizantă sau alt produs cu cafeină lângă pre-workout; așa cere eticheta.</li>
 </ul>
@@ -103,7 +102,7 @@ ${productBox(NOSTIM, 'Pre-workout fără cafeină și fără sinefrină în list
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Pre workout fotbal: se ia înainte de meci?</h3>
-<p>Un adult care tolerează cafeina îl poate lua, în porția de pe etichetă, dacă l-a încercat înainte la antrenament. Studiile pe fotbaliști au rezultate amestecate, așa că nu te aștepta la o schimbare sigură.</p>
+<p>Un adult care tolerează cafeina îl poate lua, în porția de pe etichetă, dacă l-a încercat înainte la antrenament. Studiile pe fotbaliști au rezultate amestecate (${pubmed('33666113', 'Ferreira și colab., 2021')}), așa că nu te aștepta la o schimbare sigură.</p>
 <h3>Cu cât timp înainte de meci se ia un pre-workout?</h3>
 <p>Cât scrie pe etichetă: Nitrox 3D cu 20–30 de minute înainte de efort, Energy Pump Shot cu cel puțin 30 de minute înainte. Socotești de la începutul încălzirii.</p>
 <h3>Pot lua pre-workout la pauza meciului?</h3>
@@ -135,7 +134,7 @@ const META = {
   seoTitle: 'Pre-workout înainte de meci la fotbal: când are sens',
   seoDesc: 'Pre-workout la fotbal: ce au găsit studiile pe fotbaliști, cum alegi după ora meciului, ce nu faci la pauză și de ce juniorii nu iau produse cu cafeină.',
   summary: 'Un fotbalist adult poate lua un pre-workout înainte de meci dacă l-a încercat la antrenament și ține cont de ora meciului. Studiile pe fotbaliști au rezultate amestecate, cafeina nu are mențiuni de sănătate autorizate în UE, la meciurile de seară se alege o formulă fără cafeină, iar juniorii nu iau.',
-  keyword: 'pre workout fotbal',
+  keyword: 'pre-workout înainte de meci',
   tags: ['Pre-workout', 'hub:suplimente-pre-workout', 'intent:cum-se-foloseste:pre-workout-fotbal'],
   imageAlt: '',
   intrebariRadar: [

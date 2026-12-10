@@ -33,7 +33,7 @@ const SHORT = shortBox([
   'Dacă iei un tratament, întrebi medicul înainte de orice supliment.',
 ]);
 
-const BODY = `<p><strong>După 50 de ani, suplimentele care au sens pentru cine merge la sală sunt puține: o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare, vitamina D, mai ales iarna și de preferat după o analiză, și creatina monohidrată, 3 g pe zi, alături de antrenamentul de forță. Calciul vine întâi din alimentație. Dacă iei un tratament, întrebi medicul înainte.</strong></p>
+const BODY = `<p><strong>Ca suplimente după 50 de ani, cele care au sens pentru cine merge la sală sunt puține: o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare, vitamina D, mai ales iarna și de preferat după o analiză, și creatina monohidrată, 3 g pe zi, alături de antrenamentul de forță. Calciul vine întâi din alimentație. Dacă iei un tratament, întrebi medicul înainte.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră. Articolul nu ține loc de consult medical.</em></p>
 
 <h2>Cuprins</h2>
@@ -59,7 +59,7 @@ ${table(['Nutrient', 'Mențiune autorizată în UE', 'Ce scrie pe eticheta noast
 ${productBox(WHEY, 'Concentrat de zer: 24,4 g de proteine în porția de 30 g (Bourbon Vanilla), 66 de porții. Proteinele contribuie la menținerea masei musculare.', 'Vezi Prime Whey')}
 
 <h2 id="proteine">Proteinele și masa musculară după 50 de ani</h2>
-<p>Odată cu vârsta, corpul răspunde mai slab la aceeași porție de proteine, așa că necesarul pe kilogram crește, nu scade. Grupul de studiu PROT-AGE recomandă persoanelor de peste 65 de ani cel puțin 1,0–1,2 g de proteine pe kg corp pe zi și cel puțin 1,2 g pe kg pentru cei activi (${pubmed('23867520', 'Bauer și colab., 2013')}). Experții ESPEN au ajuns la aceleași cifre și adaugă mișcarea zilnică, inclusiv antrenamentul de rezistență (${pubmed('24814383', 'Deutz și colab., 2014')}).</p>
+<p>Odată cu vârsta, corpul răspunde mai slab la aceeași porție de proteine, așa că necesarul pe kilogram crește, nu scade. Grupul de studiu PROT-AGE recomandă persoanelor de peste 65 de ani cel puțin 1,0–1,2 g de proteine pe kg corp pe zi și cel puțin 1,2 g pe kg pentru cei activi (${pubmed('23867520', 'Bauer și colab., 2013')}).</p>
 <p>Două limite: recomandările sunt scrise pentru vârste de peste 65 de ani, deci la 50–65 de ani sunt un reper, iar persoanele cu boală renală severă sunt exceptate și pot avea nevoie de mai puține proteine.</p>
 <p>Cât adaugă o pudră? O meta-analiză cu 49 de studii și 1.863 de participanți a găsit că suplimentarea cu proteine adaugă câștiguri mici de forță și de masă slabă la antrenamentul cu greutăți, iar efectul este mai mic la vârste mai mari (${pubmed('28698222', 'Morton și colab., 2018')}).</p>
 <p>Practic: la 80 kg, 1,2 g pe kg înseamnă 96 g de proteine pe zi (calcul aproximativ). Dacă mesele nu ajung, o porție de <a href="/products/prime-whey-2000g">Prime Whey</a> aduce în jur de 24 g. Calculul complet este în ghidul <a href="/blogs/news/cata-proteina-trebuie-zi-calcul-greutate-obiectiv">câtă proteină pe zi îți trebuie</a>, iar celelalte pudre sunt în colecția <a href="/collections/pudra-proteica">Pudre proteice</a>.</p>
@@ -82,7 +82,7 @@ ${productBox(WHEY, 'Concentrat de zer: 24,4 g de proteine în porția de 30 g (B
 <h2 id="medic">Când întrebi medicul înainte</h2>
 <p>Întrebi medicul înainte de orice supliment dacă iei un tratament sau ai o afecțiune. Câteva situații cer atenție:</p>
 <ul>
-  <li><strong>Anticoagulante și vitamina K2.</strong> Eticheta produsului nostru cere discuția cu medicul. Un studiu arată că preparatele cu cel puțin 50 µg de MK-7 pe zi pot interfera cu anticoagulantele orale (${pubmed('17158229', 'Schurgers și colab., 2007')}).</li>
+  <li><strong>Anticoagulante și vitamina K2.</strong> Eticheta produsului nostru cere discuția cu medicul.</li>
   <li><strong>Boli de rinichi.</strong> Proteinele și creatina se discută cu nefrologul. La persoane sănătoase, studiile nu au găsit modificări ale funcției renale; celor cu boli sau risc renal nu li se recomandă doze mari (${pubmed('21399917', 'Kim și colab., 2011')}).</li>
   <li><strong>Alergii.</strong> Prime Whey conține lapte; Vitamina D3 + K2 conține soia (natto).</li>
 </ul>
@@ -102,10 +102,11 @@ ${productBox(D3, 'Vitamina D3 100 µg (4000 UI) și K2 MK-7 100 µg pe capsulă.
 
 const SOURCES = sources([
   src('Bauer J și colab. Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group. J Am Med Dir Assoc. 2013;14(8):542-59.', '23867520', '10.1016/j.jamda.2013.05.021'),
-  src('Deutz NE și colab. Protein intake and exercise for optimal muscle function with aging: recommendations from the ESPEN Expert Group. Clin Nutr. 2014;33(6):929-36.', '24814383', '10.1016/j.clnu.2014.04.007'),
   src('Morton RW și colab. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376-384.', '28698222', '10.1136/bjsports-2017-097608'),
   src('Chilibeck PD și colab. Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis. Open Access J Sports Med. 2017;8:213-226.', '29138605', '10.2147/OAJSM.S123529'),
   src('MacLaughlin J, Holick MF. Aging decreases the capacity of human skin to produce vitamin D3. J Clin Invest. 1985;76(4):1536-8.', '2997282', '10.1172/JCI112134'),
+  src('Holick MF și colab. Evaluation, treatment, and prevention of vitamin D deficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab. 2011;96(7):1911-30.', '21646368', '10.1210/jc.2011-0385'),
+  src('Kim HJ și colab. Studies on the safety of creatine supplementation. Amino Acids. 2011;40(5):1409-18.', '21399917', '10.1007/s00726-011-0878-2'),
   SRC_REG432,
   'Regulamentul (UE) 2017/672 al Comisiei – autorizarea mențiunii de sănătate privind creatina pentru adulții de peste 55 de ani. <a href="https://eur-lex.europa.eu/eli/reg/2017/672/oj" rel="noopener">EUR-Lex</a>',
 ]);

@@ -31,7 +31,7 @@ const SHORT = shortBox([
   'Noi avem doar colagen hidrolizat lichid: Complete Collagen, 6 g în 15 ml pe zi. Nu vindem gelatină alimentară.',
 ]);
 
-const BODY = `<p><strong>Colagenul hidrolizat și gelatina sunt același colagen animal, prelucrat diferit. Gelatina este colagen topit prin fierbere, cu lanțuri lungi, care se încheagă la rece. Colagenul hidrolizat este tăiat mai departe, cu enzime, în peptide mici, care se dizolvă și în lichide reci și nu fac gel. Gelatina o gătești; colagenul hidrolizat îl bei.</strong></p>
+const BODY = `<p><strong>Colagen sau gelatină? Colagenul hidrolizat și gelatina sunt același colagen animal, prelucrat diferit. Gelatina este colagen topit prin fierbere, cu lanțuri lungi, care se încheagă la rece. Colagenul hidrolizat este tăiat mai departe, cu enzime, în peptide mici, care se dizolvă și în lichide reci și nu fac gel. Gelatina o gătești; colagenul hidrolizat îl bei.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu. Vindem un singur colagen, hidrolizat și lichid; nu vindem gelatină alimentară. Exemplele cu cifre folosesc produsul nostru, pentru că îi cunoaștem eticheta; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -75,8 +75,7 @@ ${table(['Criteriu', 'Gelatină', 'Colagen hidrolizat'], [
 <p>Ca valoare nutritivă, amândouă sunt proteină, dar una incompletă: colagenului îi lipsește triptofanul, unul dintre aminoacizii esențiali (${pubmed('31096622', 'Paul și colab., 2019')}). Nici gelatina, nici colagenul hidrolizat nu țin locul cărnii, al ouălor sau al unui shake din zer; necesarul îl calculezi cu ghidul <a href="/blogs/news/cata-proteina-trebuie-zi-calcul-greutate-obiectiv">câtă proteină pe zi îți trebuie</a>.</p>
 
 <h2 id="sange">Ce ajunge în sânge după fiecare</h2>
-<p>Din ce arată studiile de până acum, atât gelatina, cât și colagenul hidrolizat sunt digerate, iar aminoacizii și peptidele lor mici se regăsesc în sânge; diferențele măsurate sunt de cantitate, nu de tip.</p>
-<p>Un studiu pe 9 persoane a comparat direct gelatina, un hidrolizat și un hidrolizat cu masă moleculară mică. După gelatină, peptida prolil-hidroxiprolină a ajuns în plasmă la un maxim de 15,5 nmol/ml, la două ore. Hidroxiprolina liberă a fost mai puțină după gelatină (94,4 nmol/ml) decât după cele două hidrolizate (150,9 și 169,1 nmol/ml). Hidrolizatul cu masă mică a crescut cel mai mult ambele peptide urmărite (${pubmed('34461513', 'Iwasaki și colab., 2022')}).</p>
+<p>Din ce arată studiile de până acum, atât gelatina, cât și colagenul hidrolizat sunt digerate, iar aminoacizii și peptidele lor mici se regăsesc în sânge; diferențele măsurate sunt de cantitate, nu de tip. Un studiu pe 9 persoane a comparat direct gelatina, un hidrolizat și un hidrolizat cu masă moleculară mică. După gelatină, peptida prolil-hidroxiprolină a ajuns în plasmă la un maxim de 15,5 nmol/ml, la două ore. Hidroxiprolina liberă a fost mai puțină după gelatină (94,4 nmol/ml) decât după cele două hidrolizate (150,9 și 169,1 nmol/ml). Hidrolizatul cu masă mică a crescut cel mai mult ambele peptide urmărite (${pubmed('34461513', 'Iwasaki și colab., 2022')}).</p>
 <p>Într-un alt studiu, 10 bărbați activi au primit 15 g de gelatină sau de colagen hidrolizat, ambele cu vitamina C. Aminoacizii din sânge au crescut similar după amândouă, iar markerul urmărit de autori nu a diferit semnificativ, din cauza variației mari între participanți (${pubmed('30859848', 'Lis și Baar, 2019')}).</p>
 <p>Limitele sunt aceleași: grupuri mici, doze unice, doar măsurători din sânge. Ele arată ce se absoarbe, nu un efect.</p>
 
@@ -128,7 +127,7 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'colagen-hidrolizat-lichid-ce-este-cum-se-ia', title: 'Colagen hidrolizat lichid: ce este, cum îl alegi și cum se ia', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-sala-complete-collagen-2.jpg?v=1795895521', summary: 'Ce este colagenul hidrolizat și ce verifici pe etichetă.' },
-  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Mențiunea autorizată a vitaminei C și limitele studiilor.' },
+  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Mențiunea autorizată a vitaminei C și limitele dovezilor.' },
 ]);
 
 const META = {

@@ -27,7 +27,7 @@ const SHORT = shortBox([
   'Anghinarea este altă plantă, cu alți compuși. Nici silimarina, nici anghinarea nu au mențiuni de sănătate autorizate în UE.',
 ]);
 
-const BODY = `<p><strong>Silimarina și armurariul nu sunt două lucruri diferite între care alegi: armurariul (Silybum marianum) este planta, iar silimarina este grupul de compuși din semințele ei. Diferența reală este între forme. Un ceai sau o pulbere de armurariu nu declară câtă silimarină conține; un extract standardizat o declară în miligrame, pe capsulă.</strong></p>
+const BODY = `<p><strong>Silimarină sau armurariu? Nu sunt două lucruri diferite între care alegi: armurariul (Silybum marianum) este planta, iar silimarina este grupul de compuși din semințele ei. Diferența reală este între forme. Un ceai sau o pulbere de armurariu nu declară câtă silimarină conține; un extract standardizat o declară în miligrame, pe capsulă.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv un extract de silimarină în capsule. Exemplele folosesc produsul nostru, pentru că îi cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice flacon sau cutie de ceai.</em></p>
 
 <h2>Cuprins</h2>
@@ -86,7 +86,7 @@ ${table(['Ce verifici', 'Extract de silimarină – 80 de capsule'], [
 
 <h2 id="anghinare">Silimarină sau anghinare: două plante diferite</h2>
 <p>Silimarina și anghinarea nu sunt variante ale aceluiași produs: anghinarea (Cynara scolymus) este altă plantă, iar suplimentele folosesc extractul din frunzele ei, nu din semințe. Anghinarea nu conține silimarină.</p>
-<p>Amândouă fac parte din familia Asteraceae și apar des pe același raft. Asta nu le face interschimbabile: sunt compuși diferiți, doze diferite și studii diferite.</p>
+<p>Amândouă fac parte din familia Asteraceae și apar des pe același raft. Asta nu le face interschimbabile: sunt compuși diferiți, doze diferite și date diferite.</p>
 <p>Extractul din frunze de anghinare a fost și el studiat, dar autorii unei recenzii scriu deschis că cercetarea nu este încă concludentă (${pubmed('26310198', 'Ben Salem și colab., 2015')}). Noi nu vindem anghinare, deci nu avem o etichetă proprie din care să îți dăm cifre.</p>
 
 <h2 id="studii">Ce s-a studiat și ce statut au în UE</h2>

@@ -113,7 +113,7 @@ ${productBox(DVF, 'Supliment alimentar pentru adulți: un plic pe zi, cu 12 vita
 
 <h2 id="vitamina-d">Vitamina D: cazul aparte al sportivilor de sală</h2>
 <p>Vitamina D lipsește des la sportivi, mai ales iarna și la cei care se antrenează în sală. O meta-analiză a 23 de studii, cu 2.313 sportivi, a găsit niveluri insuficiente la 56% dintre ei; riscul a fost mai mare iarna și primăvara și la sporturile de interior (${pubmed('25277808', 'Farrokhyar și colab., 2015')}).</p>
-<p>Nivelul de 25(OH)D îl cere și îl interpretează medicul. Ce au găsit studiile despre mușchi am rezumat în <a href="/blogs/news/vitamina-d-functia-musculara-sportivi">vitamina D și funcția musculară la sportivi</a>.</p>
+<p>Nivelul de 25(OH)D îl cere și îl interpretează medicul. Ce se știe despre mușchi am rezumat în <a href="/blogs/news/vitamina-d-functia-musculara-sportivi">vitamina D și funcția musculară la sportivi</a>.</p>
 
 <h2 id="cum-iei">Cum iei produsele, după etichetă</h2>
 <p>Fiecare produs se ia în doza de pe eticheta lui; nutrienții care apar în două produse se adună.</p>
@@ -134,7 +134,7 @@ ${productBox(D3, 'O capsulă are 100 µg (4000 UI) de vitamina D3 și 100 µg de
 <h3>Pot lua multivitamine și vitamina D în aceeași zi?</h3>
 <p>Doar cu avizul medicului, dacă vorbim de produsele noastre: pagina Vitaminei D3 + K2 cere să nu o combini cu alte suplimente cu vitamina D, iar plicul mai aduce 5 µg.</p>
 <h3>Vitamina C în doze mari: are rost la antrenament?</h3>
-<p>Mențiunea autorizată pentru efort intens cere doar 200 mg în plus față de aportul zilnic recomandat. Un studiu cu 1000 mg pe zi, împreună cu vitamina E, nu a găsit un avantaj la testele de performanță.</p>`;
+<p>Mențiunea autorizată pentru efort intens cere doar 200 mg în plus față de aportul zilnic recomandat. Un studiu cu 1000 mg pe zi, împreună cu vitamina E (${pubmed('24492839', 'Paulsen și colab., 2014')}), nu a găsit un avantaj la testele de performanță.</p>`;
 
 const SOURCES = sources([
   src('Woolf K, Manore MM. B-vitamins and exercise: does exercise alter requirements? Int J Sport Nutr Exerc Metab. 2006;16(5):453-84.', '17240780', '10.1123/ijsnem.16.5.453'),

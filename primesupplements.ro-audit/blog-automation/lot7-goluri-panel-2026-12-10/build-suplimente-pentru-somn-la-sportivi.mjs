@@ -35,7 +35,7 @@ const NS = { handle: 'nitrox-no-stim', title: 'Pre-workout fără stimulente Nit
 const MG = { handle: 'magneziu-bisglicinat-80-caps', title: 'Magneziu bisglicinat 300 mg – 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_MAGNEZIU_80cabs_front.jpg?v=1794828861' };
 
 const SHORT = shortBox([
-  'Niciun produs Prime Supplements nu are o mențiune de sănătate autorizată în UE despre somn. Nu vindem un supliment „de somn”.',
+  'Suplimente pentru somn la sportivi: niciun produs Prime Supplements nu are o mențiune de sănătate autorizată în UE despre somn. Nu vindem un supliment „de somn”.',
   'Primul lucru de verificat este cafeina: un pre-workout de-al nostru are între 100 și 300 mg pe porție, după produs.',
   'La antrenamentele de după-amiază și de seară, alegi un pre-workout fără cafeină și fără sinefrină.',
   'Magneziul are mențiuni despre oboseală și sistemul nervos, nu despre somn; ashwagandha este o plantă fără mențiuni autorizate.',

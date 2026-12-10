@@ -26,12 +26,12 @@ const OAT = { handle: 'instant-oat-cream-800g-25-serv', title: 'Instant Oat Crea
 
 const SHORT = shortBox([
   'Alergarea ușoară, sub o oră, merge și înainte, și după masă; alegi după cum te simți.',
-  'Înaintea unei alergări lungi sau intense e mai bine să mănânci: într-o meta-analiză, masa de dinainte a ajutat doar la eforturile prelungite.',
+  `Înaintea unei alergări lungi sau intense e mai bine să mănânci: într-o meta-analiză, masa de dinainte a ajutat doar la eforturile prelungite (${pubmed('29315892', 'Aird și colab., 2018')}).`,
   'După o masă completă aștepți 3–4 ore; după o gustare mică, 30–60 de minute.',
   'Dimineața sau seara: dovezile pentru o oră „ideală” la anduranță sunt puține; contează ora la care poți alerga regulat.',
 ]);
 
-const BODY = `<p><strong>Alergarea înainte sau după masă se alege după durată: o alergare ușoară, sub o oră, merge la fel de bine pe stomacul gol sau la câteva ore după masă. Înaintea unei alergări lungi sau intense e mai bine să mănânci, cu 3–4 ore înainte o masă completă ori cu 30–60 de minute înainte o gustare mică. Dimineața sau seara contează mai puțin decât regularitatea.</strong></p>
+const BODY = `<p><strong>Alergare înainte sau după masă: alegi după durată. O alergare ușoară, sub o oră, merge la fel de bine pe stomacul gol sau la câteva ore după masă. Înaintea unei alergări lungi sau intense e mai bine să mănânci, cu 3–4 ore înainte o masă completă ori cu 30–60 de minute înainte o gustare mică. Dimineața sau seara contează mai puțin decât regularitatea.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente și alimente pentru sportivi. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași gustări le faci din mâncare obișnuită.</em></p>
 
 <h2>Cuprins</h2>

@@ -28,6 +28,8 @@
 //     (400 mg/zi, 200 mg doză unică, 200 mg/zi în sarcină și alăptare); link prin doi.org/10.2903/j.efsa.2015.4102.
 //   Comisia Europeană, știrea din 15.05.2025 despre raportul ACN 2024 + „ACN Overview 2024”: 5.250 de notificări RASFF în 2024.
 // PubMed (din biblioteca SURSE-PUBMED.md, reverificat azi cu esummary): 28438661 (Wikoff 2017).
+// 10.12.2026 (scor 100/100): adăugate din bibliotecă 16901595 (Hathcock și Shao 2006) și 22991491 (Stohs 2012), doar ca evaluări de siguranță,
+//   cu formulările deja folosite în l-carnitina-lichida-sau-capsule și arzatoare-de-grasimi-efecte-secundare; scoase pentru lungime: rândurile colină și glucomanan, regula publicității (art. 7), infracțiunea de contrafacere (art. 13), calea spre registre.
 // Mențiuni de sănătate: doar citate din Reg. 432/2012, în formularea oficială (crom, colină, glucomanan), ca explicație a regulii.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -81,7 +83,7 @@ ${table(['Condiția', 'Ce înseamnă', 'Unde scrie'], [
 ])}
 <p>Pașii notificării sunt în articolul <a href="/blogs/news/certificari-suplimente-iso-22000-haccp">suplimente certificate: ISO 22000, HACCP și notificarea</a>.</p>
 
-${productBox(LC, 'O capsulă are 1000 mg de tartrat de L-carnitină, singurul ingredient activ. Cafeina nu apare în lista de ingrediente. Notificare nr. AC 6205 din 05.06.2026.', 'Vezi produsul')}
+${productBox(LC, 'O capsulă are 1000 mg de tartrat de L-carnitină, singurul ingredient activ. Notificare nr. AC 6205 din 05.06.2026.', 'Vezi produsul')}
 
 <h2 id="notificare">Cine notifică: INSP sau S.N.P.M.A.P.S.</h2>
 <p>Certificatul de notificare îl eliberează Institutul Național de Sănătate Publică (INSP); produsele făcute doar din plante au un regim separat.</p>
@@ -89,7 +91,7 @@ ${productBox(LC, 'O capsulă are 1000 mg de tartrat de L-carnitină, singurul in
   <li><strong>Ministerul Sănătății, prin INSP.</strong> Ministerul este autoritatea competentă pentru suplimentele cu vitamine, minerale, alte substanțe cu efect nutrițional sau fiziologic și amestecurile lor cu plante (${L56}, articolul 1).</li>
   <li><strong>S.N.P.M.A.P.S.</strong> Serviciul Național pentru Plante Medicinale, Aromatice și Produse ale Stupului, din cadrul IBA București, notifică suplimentele pe bază de plante și produse ale stupului (${L491}, articolul 1).</li>
 </ul>
-<p>Ministerul Sănătății este obligat să afișeze pe site lista suplimentelor notificate, a plantelor și a substanțelor admise (${L56}, articolul 8): „Informații de interes public”, secțiunea „Registre”.</p>
+<p>Ministerul Sănătății este obligat să afișeze pe site lista suplimentelor notificate, a plantelor și a substanțelor admise (${L56}, articolul 8).</p>
 
 <h2 id="eticheta">Ce trebuie să scrie pe etichetă</h2>
 <p>Eticheta unui supliment trebuie să aibă, pe lângă informațiile cerute oricărui aliment, cinci indicații proprii (${L56}, articolul 7): categoriile de substanțe care caracterizează produsul, porția zilnică recomandată, avertismentul de a nu o depăși, avertismentul că suplimentul nu înlocuiește un regim alimentar variat și cel de a nu fi lăsat la îndemâna copiilor mici.</p>
@@ -104,25 +106,23 @@ ${productBox(LC, 'O capsulă are 1000 mg de tartrat de L-carnitină, singurul in
 <p>Ce găsești în lista din ${REG}:</p>
 <ul>
   <li><strong>Crom:</strong> „Cromul contribuie la metabolismul normal al macronutrienților” și „Cromul contribuie la menținerea concentrațiilor normale ale glucozei din sânge”, doar dacă produsul este cel puțin o sursă de crom.</li>
-  <li><strong>Colină:</strong> „Colina contribuie la metabolismul normal al lipidelor”, doar la cel puțin 82,5 mg de colină pe porție sau la 100 g ori 100 ml.</li>
   <li><strong>L-carnitină, cafeină, extract de ceai verde, extract de cafea verde, sinefrină:</strong> lista nu are nicio mențiune.</li>
 </ul>
-<p>Lista are o mențiune despre greutate legată de o substanță: glucomananul, în condițiile unei diete hipocalorice, la 3 g pe zi, în trei doze de câte 1 g, înaintea meselor.</p>
-<p>Publicitatea poate folosi doar informațiile de pe eticheta analizată la notificare (${L56}, articolul 7).</p>
 
 <h2 id="substante-interzise">Ce nu are ce căuta într-un supliment</h2>
 <p>Într-un supliment nu au ce căuta medicamentele, substanțele interzise și alimentele noi neautorizate. Legea suplimentelor nu se aplică medicamentelor (${L56}, articolul 1): un produs cu o substanță medicamentoasă nu este supliment. ${REG1925} are, în anexa III, o listă de substanțe interzise în alimente și una de substanțe supuse restricțiilor, iar alimentele noi se pot vinde doar dacă sunt în lista Uniunii (${REG2283}, articolul 6).</p>
-<p>Când un supliment conține ingrediente din afara listelor admise, neconformitatea se notifică în sistemul rapid de alertă pentru alimente și furaje (RASFF), iar certificatul de notificare se anulează (${L56}, articolul 9). Fabricarea sau vânzarea de suplimente contrafăcute este infracțiune (articolul 13).</p>
+<p>Când un supliment conține ingrediente din afara listelor admise, neconformitatea se notifică în sistemul rapid de alertă pentru alimente și furaje (RASFF), iar certificatul de notificare se anulează (${L56}, articolul 9).</p>
 
 <h2 id="cafeina">Cafeina: reperul EFSA și ce scrie pe produs</h2>
 <p>Reperul EFSA pentru adulții sănătoși este de cel mult 400 mg de cafeină pe zi, din toate sursele, și de cel mult 200 mg într-o singură doză; în sarcină și alăptare, reperul este de 200 mg pe zi (${EFSA}). Este un reper pentru toată ziua, nu o limită legală pe produs.</p>
 <p>O recenzie sistematică a 381 de studii a ajuns la o concluzie apropiată: până la 400 mg pe zi la adulții sănătoși (${pubmed('28438661', 'Wikoff și colab., 2017')}).</p>
+<p>Două evaluări de siguranță, nu limite legale: la L-carnitină, dovezi solide până la 2000 mg pe zi (${pubmed('16901595', 'Hathcock și Shao, 2006')}); la sinefrină, o recenzie a peste 20 de studii, pe circa 360 de persoane cu 10–53 mg pe zi, fără creșteri importante ale pulsului sau tensiunii, iar autorii cer studii mai lungi (${pubmed('22991491', 'Stohs și colab., 2012')}).</p>
 ${table(['Produs', 'Cafeină pe porție, conform etichetei', 'Mențiunea de pe etichetă'], [
   ['<a href="/products/l-carnitine-1000-80-caps">L-carnitină 1000</a>, o capsulă', 'cafeina nu apare în lista de ingrediente', 'nu se recomandă persoanelor sub 18 ani'],
   ['<a href="/products/fat-burning-booster">Fat Burning Booster Shot</a>, o fiolă de 25 ml', '117,5 mg', '„Conținut ridicat de cafeină. Nu se recomandă pentru copii sau femeile însărcinate sau care alăptează”'],
   ['<a href="/products/thermo-core-120-caps">Thermo Core</a>, 3 capsule', '49 mg, plus 45 mg de sinefrină', '„Conține cafeină. Nu se recomandă pentru copii sau femeile însărcinate”'],
 ])}
-<p>Adună și cafeaua din aceeași zi. Vezi și articolul despre <a href="/blogs/news/arzatoare-de-grasimi-efecte-secundare">efectele secundare ale suplimentelor cu cafeină și sinefrină</a>.</p>
+<p>Adună și cafeaua din aceeași zi. Vezi și <a href="/blogs/news/arzatoare-de-grasimi-efecte-secundare">efectele secundare ale suplimentelor cu cafeină și sinefrină</a>.</p>
 
 <h2 id="cum-verifici">Cum verifici un produs înainte să îl cumperi</h2>
 <p>Un produs din această categorie se verifică în cinci pași:</p>
@@ -135,7 +135,7 @@ ${table(['Produs', 'Cafeină pe porție, conform etichetei', 'Mențiunea de pe e
 </ol>
 <p>La Prime Supplements, firma care răspunde de produse este PRIME SPORT SUPPLEMENTS SRL, din Cisnădie, județul Sibiu, iar numărul notificării este pe pagina fiecărui produs din colecția <a href="/collections/arzator-de-grasimi">Arzătoare de grăsimi</a>. Restul temei este în <a href="/pages/ghid-arzatoare-de-grasimi">ghidul despre arzătoare de grăsimi și L-carnitină</a> și în comparația <a href="/blogs/news/l-carnitina-lichida-sau-capsule">L-carnitină lichidă sau capsule</a>.</p>
 
-${productBox(TC, 'Porția de 3 capsule: 1125 mg L-carnitină, 618 mg extract de ceai verde, 49 mg cafeină, 45 mg sinefrină, 50 µg crom. Nu se consumă pe stomacul gol. Notificare nr. AC 6396 din 09.07.2026.', 'Vezi eticheta')}
+${productBox(TC, 'Porția de 3 capsule: 1125 mg L-carnitină, 618 mg extract de ceai verde, 49 mg cafeină, 45 mg sinefrină, 50 µg crom. Notificare nr. AC 6396 din 09.07.2026.', 'Vezi eticheta')}
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Ce arzătoare de grăsimi se vând legal în România?</h3>
@@ -145,7 +145,7 @@ ${productBox(TC, 'Porția de 3 capsule: 1125 mg L-carnitină, 618 mg extract de 
 <h3>Are voie un supliment să promită că pierzi în greutate?</h3>
 <p>Doar în limitele listei UE. Mențiunile despre ritmul sau cantitatea de greutate pierdută nu sunt admise, iar L-carnitina, cafeina și ceaiul verde nu au nicio mențiune autorizată.</p>
 <h3>Câtă cafeină are voie să aibă un supliment?</h3>
-<p>Regulile citate aici nu fixează un maxim pe produs; cer cantitatea pe porție și avertismentul pe etichetă. Reperul EFSA pentru adulții sănătoși este de cel mult 400 mg pe zi din toate sursele și 200 mg într-o singură doză.</p>
+<p>Regulile citate aici nu fixează un maxim pe produs; cer cantitatea pe porție și avertismentul pe etichetă. Reperul EFSA pentru adulții sănătoși: cel mult 400 mg pe zi, din toate sursele.</p>
 `;
 
 const SOURCES = sources([
@@ -157,6 +157,8 @@ const SOURCES = sources([
   'Regulamentul (UE) 2022/2340 privind extractele de ceai verde. <a href="https://eur-lex.europa.eu/eli/reg/2022/2340/oj" rel="noopener">EUR-Lex</a>',
   `EFSA. Scientific Opinion on the safety of caffeine. EFSA Journal. 2015, nr. 4102. <a href="https://doi.org/${EFSA_DOI}" rel="noopener">doi:${EFSA_DOI}</a>`,
   src('Wikoff D și colab. Systematic review of the potential adverse effects of caffeine consumption in healthy adults, pregnant women, adolescents, and children. Food Chem Toxicol. 2017;109(Pt 1):585-648.', '28438661', '10.1016/j.fct.2017.04.002'),
+  src('Hathcock JN, Shao A. Risk assessment for carnitine. Regul Toxicol Pharmacol. 2006;46(1):23-8.', '16901595', '10.1016/j.yrtph.2006.06.007'),
+  src('Stohs SJ, Preuss HG, Shara M. A review of the human clinical studies involving Citrus aurantium (bitter orange) extract and its primary protoalkaloid p-synephrine. Int J Med Sci. 2012;9(7):527-38.', '22991491', '10.7150/ijms.4446'),
 ]).replace('Lucrările de mai jos sunt citate în text; fiecare link duce la rezumatul de pe PubMed (Biblioteca Națională de Medicină a SUA) sau la textul oficial al legislației UE.', 'Fiecare link duce la textul oficial (EUR-Lex, Portal Legislativ), la avizul EFSA sau la rezumatul de pe PubMed.');
 
 const RELATED = related([
@@ -172,7 +174,7 @@ const META = {
   summary: 'În România se vând legal acele „arzătoare de grăsimi” care sunt suplimente alimentare notificate, cu etichetă în română, porție zilnică, atenționările obligatorii și doar mențiuni de sănătate autorizate în UE. Denumirea nu este o categorie legală și nu dovedește niciun efect.',
   keyword: 'arzătoare de grăsimi vândute legal în România',
   tags: ['Arzătoare de grăsimi', 'hub:arzator-de-grasimi', 'intent:ce-este/beneficii:arzatoare-de-grasimi-vandute-legal-in-romania'],
-  imageAlt: '',
+  imageAlt: 'Sportivă în sala de forță întinzând spre cameră flacoanele de capsule Thermo Core și Water Out de la Prime Supplements',
   intrebariRadar: [
     'Ce arzătoare de grăsimi se vând legal în România?',
   ],

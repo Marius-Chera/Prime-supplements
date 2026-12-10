@@ -40,7 +40,7 @@ const SHORT = shortBox([
   'Gainerul și pre-workout-ul au rar rost; „magneziul” de pe mâini este cretă, nu supliment.',
 ]);
 
-const BODY = `<p><strong>Pentru calisthenics ai nevoie de puține suplimente: o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare, și, opțional, creatină monohidrată, 3–5 g pe zi. Pentru că ridici propriul corp, fiecare kilogram contează: creatina poate adăuga puțină greutate, iar un gainer are rar rost.</strong></p>
+const BODY = `<p><strong>Ca suplimente pentru calisthenics ai nevoie de puține lucruri: o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare, și, opțional, creatină monohidrată, 3–5 g pe zi. Pentru că ridici propriul corp, fiecare kilogram contează: creatina poate adăuga puțină greutate, iar un gainer are rar rost.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -78,7 +78,7 @@ ${productBox(WHEY, 'Concentrat proteic din zer: 24,4 g de proteine și 120,6 kca
 <p>Creatina se potrivește cu seriile scurte și grele din calisthenics, dar vine cu un compromis: poate crește puțin greutatea corporală. Mențiunea autorizată în UE spune: „Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate”, la un consum zilnic de 3 g, la adulții care fac exerciții de mare intensitate (${REG}).</p>
 <p>Partea cu greutatea: într-un studiu pe 17 bărbați activi, 4 săptămâni de creatină în doze mari (30 g, apoi 15 g pe zi) au dus greutatea medie de la 90,4 la 92,1 kg; procentul de grăsime a rămas neschimbat, iar apa din corp a crescut (${pubmed('14636103', 'Kutz și Gunter, 2003')}). Dozele de acolo sunt mult peste cele de pe etichetă.</p>
 <p>Nu ai nevoie de o fază de încărcare: un studiu clasic a arătat că 3 g pe zi aduc creatina din mușchi la același nivel în aproximativ 28 de zile (${pubmed('8828669', 'Hultman și colab., 1996')}). Pe eticheta <a href="/products/creatina-creapure">Creatinei Creapure®</a> scrie 3–5 g pe zi, cu suficiente lichide.</p>
-<p>Cum hotărăști: dacă lucrezi tracțiuni cu greutate adăugată și serii grele, creatina are sens. Dacă obiectivul tău sunt pozițiile statice, unde fiecare kilogram se simte, încearc-o o lună și compară. Nu putem verifica din studii cum afectează ea aceste poziții; nu am găsit cercetări făcute direct pe ele.</p>
+<p>Cum hotărăști: dacă lucrezi tracțiuni cu greutate adăugată și serii grele, creatina are sens. Dacă obiectivul tău sunt pozițiile statice, unde fiecare kilogram se simte, încearc-o o lună și compară. Nu avem date despre cum afectează ea aceste poziții; nu am găsit lucrări făcute direct pe ele.</p>
 
 <h2 id="ce-nu-are-rost">Ce are rar rost: gainer, pre-workout, „magneziu” pe mâini</h2>
 <p>Gainerul, pre-workout-ul și alte pudre au rar rost la calisthenics, pentru că nu rezolvă ce cere sportul.</p>
@@ -95,7 +95,7 @@ ${productBox(CREA, 'Un singur ingredient: creatină monohidrată micronizată Cr
 <h3>Ce suplimente recomanzi pentru calisthenics?</h3>
 <p>O proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare, și, opțional, creatină monohidrată, 3–5 g pe zi. Gainerul și pre-workout-ul au rar rost, pentru că la calisthenics ridici propriul corp.</p>
 <h3>Creatina te face mai greu la tracțiuni?</h3>
-<p>Poate adăuga puțină greutate, mai ales apă. Într-un studiu cu doze mari, greutatea medie a crescut cu 1,7 kg în 4 săptămâni, fără schimbarea procentului de grăsime. La 3–5 g pe zi, urmărește singur cum te simți la bară.</p>
+<p>Poate adăuga puțină greutate, mai ales apă. Într-un studiu cu doze mari, greutatea medie a crescut cu 1,7 kg în 4 săptămâni, fără schimbarea procentului de grăsime (${pubmed('14636103', 'Kutz și Gunter, 2003')}). La 3–5 g pe zi, urmărește singur cum te simți la bară.</p>
 <h3>Câtă proteină îți trebuie dacă faci calisthenics?</h3>
 <p>Poziția ISSN indică 1,4–2,0 g pe kg corp pe zi pentru cei care se antrenează. Întâi aduni proteinele din mese; pudra acoperă doar diferența.</p>
 <h3>Ai nevoie de suplimente ca să înveți tracțiuni sau flotări?</h3>
@@ -122,7 +122,7 @@ const META = {
   seoTitle: 'Suplimente pentru calisthenics: ce are sens și ce nu',
   seoDesc: 'Suplimente pentru calisthenics: proteină din zer la nevoie, creatină 3–5 g opțional. De ce contează greutatea corpului și de ce gainerul are rar rost.',
   summary: 'Pentru calisthenics ai nevoie de puține suplimente: o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare, și, opțional, creatină monohidrată, 3–5 g pe zi. Pentru că ridici propriul corp, creatina poate adăuga puțină greutate, iar un gainer are rar rost.',
-  keyword: 'suplimente calisthenics',
+  keyword: 'suplimente pentru calisthenics',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-calisthenics'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente recomanzi pentru calisthenics?'],

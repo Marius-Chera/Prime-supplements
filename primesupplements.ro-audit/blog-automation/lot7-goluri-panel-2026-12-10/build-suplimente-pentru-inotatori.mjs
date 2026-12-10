@@ -29,11 +29,11 @@ const CB = { handle: 'cluster-bomb-1000g', title: 'Cluster Bomb – intra-workou
 const SHORT = shortBox([
   'Recenziile despre nutriția în înot pun mâncarea pe primul loc: o dietă variată acoperă nevoile celor mai mulți înotători.',
   'Trei suplimente au sens la adulți: proteina din zer, dacă nu ajungi la proteine din mâncare, carbohidrații băuți la ședințele lungi și creatina monohidrată.',
-  'Creatina nu a îmbunătățit un sprint izolat în studii; poate conta la seriile repetate de sprinturi.',
+  `Creatina nu a îmbunătățit un sprint izolat ${pubmed('24198677', 'în studii')}; poate conta la seriile repetate de sprinturi.`,
   'Sub 18 ani: mâncare, nu suplimente. Eticheta creatinei noastre spune că nu se recomandă persoanelor sub 18 ani.',
 ]);
 
-const BODY = `<p><strong>Suplimentele pentru înotători care au cele mai bune dovezi sunt puține: proteina din zer, când nu ajungi la proteine din mâncare, carbohidrații băuți la antrenamentele lungi din bazin și creatina monohidrată, studiată la seriile repetate de sprint. Recenziile despre înot pun mâncarea pe primul loc, iar la juniori suplimentele nu sunt punctul de pornire.</strong></p>
+const BODY = `<p><strong>Puține suplimente pentru înotători au dovezi bune: proteina din zer, când nu ajungi la proteine din mâncare, carbohidrații băuți la antrenamentele lungi din bazin și creatina monohidrată, studiată la seriile repetate de sprint. Recenziile despre înot pun mâncarea pe primul loc, iar la juniori suplimentele nu sunt punctul de pornire.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -71,13 +71,13 @@ ${productBox(WHEY, 'Proteină din concentrat de zer: în jur de 24 g de proteine
 
 <h2 id="carbohidrati">Carbohidrați și lichide la marginea bazinului</h2>
 <p>La o ședință de până la o oră, apa din bidon ajunge; carbohidrații de băut încep să conteze la ședințele lungi sau când ai două antrenamente în aceeași zi.</p>
-<p>Recomandările generale leagă aportul de durată: cantități mici la eforturi de aproximativ o oră și până la 60 g de carbohidrați pe oră la 2–3 ore (${pubmed('24791914', 'Jeukendrup, 2014')}). O porție de <a href="/products/cluster-bomb-1000g">Cluster Bomb</a> are 19,9 g de carbohidrați, 366 mg de sodiu și 369 mg de potasiu; se amestecă cu 300–400 ml de apă și se bea treptat, între serii.</p>
-<p>Ține bidonul la capătul culoarului: poziția Colegiului American de Medicină Sportivă recomandă să eviți pierderi de peste 2% din greutatea corporală și să te cântărești înainte și după efort (${pubmed('17277604', 'Sawka și colab., 2007')}).</p>
+<p>Cantitatea depinde de durata ședinței. O porție de <a href="/products/cluster-bomb-1000g">Cluster Bomb</a> are 19,9 g de carbohidrați, 366 mg de sodiu și 369 mg de potasiu; se amestecă cu 300–400 ml de apă și se bea treptat, între serii.</p>
+<p>Ține bidonul la capătul culoarului și bea câte puțin între serii; dacă te cântărești înainte și după antrenament, vezi cât ai pierdut.</p>
 <p>Între două ședințe din aceeași zi, mâncarea de după prima contează mai mult. O recenzie despre refacere în sporturile acvatice notează că unele situații cer o masă planificată imediat după, iar altele nu (${pubmed('24901517', 'Burke și Mujika, 2014')}). Cantitățile sunt în articolul <a href="/blogs/news/carbohidrati-dupa-antrenament-refacerea-glicogenului">carbohidrați după antrenament</a>.</p>
 
 <h2 id="creatina">Creatina la înotători: ce arată studiile</h2>
 <p>Creatina nu a îmbunătățit performanța la un singur sprint de înot, dar poate ajuta la seriile repetate de sprinturi, conform unei recenzii dedicate (${pubmed('24198677', 'Hopwood și colab., 2006')}).</p>
-<p>Puterea măsurată pe ergometrul de înot a crescut, fără să fie clar cât se transferă în bazin. Limita principală: aproape toate studiile au urmărit doar stilul liber, iar recenzia este din 2006.</p>
+<p>Puterea măsurată pe ergometrul de înot a crescut, fără să fie clar cât se transferă în bazin. Limita principală: aproape toate studiile au urmărit doar stilul liber, iar ${pubmed('24198677', 'recenzia')} este din 2006.</p>
 <p>Mențiunea autorizată în UE spune același lucru, în termeni generali: „Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate” (${REG}). Efectul se obține la un consum zilnic de 3 g, iar mențiunea este pentru adulții care fac exerciții de mare intensitate. Poziția ISSN descrie creatina monohidrată ca bine tolerată la persoanele sănătoase (${pubmed('28615996', 'Kreider și colab., 2017')}).</p>
 <p>La <a href="/products/creatina-creapure">Creatina Creapure®</a>, doza de pe etichetă este de 3–5 g pe zi, cu suficiente lichide. Dacă bei și Cluster Bomb, aduni cei 2400 mg de creatină din porția lui. Ce este și cum se ia, pe larg, în <a href="/blogs/news/ce-este-creatina">ce este creatina</a>.</p>
 

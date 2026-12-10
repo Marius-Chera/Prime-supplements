@@ -29,7 +29,7 @@ const RICE = { handle: 'crema-de-orez-tort-de-ciocolata', title: 'Cremă de orez
 const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din zer, 2 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/ALL_MERCH_3_03.jpg?v=1794829000' };
 
 const SHORT = shortBox([
-  'Carbohidrații se potrivesc cu antrenamentul: între 3 și 10 g pe kilogram corp pe zi, după volum.',
+  'Alimentație înotători, pe scurt: carbohidrații se potrivesc cu antrenamentul, între 3 și 10 g pe kilogram corp pe zi, după volum.',
   'Înainte de bazinul de dimineață: o gustare mică, ușor de digerat, cu 30–60 de minute înainte.',
   'După ședințele-cheie: aproximativ 0,3 g de proteine pe kilogram, plus carbohidrați.',
   'În zilele ușoare, în pauze și în perioada de dinaintea concursului, porțiile scad odată cu efortul.',

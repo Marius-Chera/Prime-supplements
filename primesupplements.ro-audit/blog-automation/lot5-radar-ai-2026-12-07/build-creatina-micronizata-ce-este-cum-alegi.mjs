@@ -101,7 +101,7 @@ ${table(['Ce scrie pe etichetă', 'Creatină monohidrată micronizată, 300 g', 
 ${productBox(C, 'Creatină monohidrată micronizată (Creapure®), singurul ingredient. Porție de 5 g, doza zilnică recomandată 3–5 g; tub de 300 g (60 de porții) sau 500 g (100 de porții).', 'Vezi Creatina Creapure®')}
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
-<h3>Creatină micronizată la preț bun</h3>
+<h3>Cum găsești creatină micronizată la preț bun?</h3>
 <p>Împarte prețul tubului la numărul de porții și compară doar produse cu aceeași cantitate de creatină pe porție și cu un singur ingredient. Un tub cu preț mai mic, dar cu porții mai puține, poate ieși mai scump pe gramul de creatină.</p>
 <h3>Creatină micronizată sau nemicronizată?</h3>
 <p>Micronizată, dacă vrei să se amestece mai ușor în apă sau în shake. Substanța este aceeași creatină monohidrată, cu aceeași doză și aceeași mențiune UE.</p>

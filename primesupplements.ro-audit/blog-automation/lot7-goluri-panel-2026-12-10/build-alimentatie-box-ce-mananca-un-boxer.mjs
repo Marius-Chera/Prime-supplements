@@ -29,13 +29,13 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 const RICE = { handle: 'crema-de-orez-tort-de-ciocolata', title: 'Cremă de orez Prime Creamy Rice – tort de ciocolată, 1 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/7.jpg?v=1794828956' };
 
 const SHORT = shortBox([
-  'Greșeala cea mai des găsită în studii: prea puțină mâncare și prea puțini carbohidrați pentru cât se antrenează.',
+  'Greșeala cea mai des găsită în studii (' + pubmed('41901059', 'recenzie din 2026') + '): prea puțină mâncare și prea puțini carbohidrați pentru cât se antrenează.',
   'Carbohidrați: 5–8 g pe kilogram corp pe zi la 2–3 ore de antrenament intens, de 5–6 ori pe săptămână.',
   'Proteine: 1,4–2,0 g pe kilogram pe zi, în porții de 20–40 g, la 3–4 ore.',
   'Masa mare, cu câteva ore înainte de sală; în ultima oră, doar o gustare ușoară.',
 ]);
 
-const BODY = `<p><strong>Un boxer mănâncă, în perioada de antrenament, suficient cât să susțină ședințele: 5–8 g de carbohidrați pe kilogram corp pe zi când se antrenează intens 2–3 ore zilnic și 1,4–2,0 g de proteine pe kilogram, în porții de 20–40 g. Masa mare vine cu câteva ore înainte de sală, iar după antrenament urmează carbohidrați cu proteine.</strong></p>
+const BODY = `<p><strong>Alimentație box: un boxer mănâncă, în perioada de antrenament, suficient cât să susțină ședințele: 5–8 g de carbohidrați pe kilogram corp pe zi când se antrenează intens 2–3 ore zilnic și 1,4–2,0 g de proteine pe kilogram, în porții de 20–40 g. Masa mare vine cu câteva ore înainte de sală, iar după antrenament urmează carbohidrați cu proteine.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente și alimente pentru sportivi. Articolul este despre mâncarea din zilele de antrenament, nu despre suplimente; exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră.</em></p>
 
 <h2>Cuprins</h2>

@@ -24,7 +24,7 @@ const SHORT = shortBox([
   'Dacă ai uitat o capsulă, continui a doua zi cu una singură. Doza zilnică de pe etichetă nu se depășește.',
 ]);
 
-const BODY = `<p><strong>Silimarina se ia la momentul scris pe eticheta produsului. La extractul nostru de silimarină, eticheta spune: 1 capsulă pe zi, preferabil în timpul sau după masă. Nu precizează dimineața sau seara, așa că alegi masa pe care o ai în fiecare zi. Contează să fie la masă și să nu depășești doza.</strong></p>
+const BODY = `<p><strong>Silimarina când se ia? La momentul scris pe eticheta produsului. La extractul nostru de silimarină, eticheta spune: 1 capsulă pe zi, preferabil în timpul sau după masă. Nu precizează dimineața sau seara, așa că alegi masa pe care o ai în fiecare zi. Contează să fie la masă și să nu depășești doza.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc extractul nostru de silimarină, pentru că îi cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -132,7 +132,7 @@ const RELATED = related([
 
 const META = {
   handle: 'silimarina-cand-se-ia-dimineata-sau-seara',
-  title: 'Silimarina: când se ia, dimineața sau seara? Ce scrie pe etichetă',
+  title: 'Silimarina când se ia, dimineața sau seara? Ce scrie pe etichetă',
   seoTitle: 'Silimarina: când se ia, dimineața sau seara?',
   seoDesc: 'Silimarina, când se ia, dimineața sau seara: eticheta cere 1 capsulă pe zi, în timpul sau după masă, fără o oră anume. Vezi cum alegi masa și ce eviți.',
   summary: 'Silimarina se ia după etichetă: la extractul nostru, 1 capsulă pe zi, preferabil în timpul sau după masă. Eticheta nu alege între dimineață și seară, deci iei capsula la o masă pe care o ai zilnic și nu depășești doza.',

@@ -28,13 +28,13 @@ const BCAA = { handle: 'recovery-bcaa-500g', title: 'Aminoacizi Recovery BCAA 4:
 const CLUSTER = { handle: 'cluster-bomb-1000g', title: 'Cluster Bomb – intra-workout cu Cluster Dextrin™, 1 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIMECLUSTER_Pineapple_1000g_front.jpg?v=1794828955' };
 
 const SHORT = shortBox([
-  'BCAA se pot bea în timpul antrenamentului; eticheta Recovery BCAA permite orice moment al zilei.',
-  'BCAA nu au mențiuni de sănătate autorizate în UE, iar studiile nu arată că momentul „în timpul” ar aduce ceva în plus.',
+  'BCAA în timpul antrenamentului: se pot bea, iar eticheta Recovery BCAA permite orice moment al zilei.',
+  'BCAA nu au mențiuni de sănătate autorizate în UE, iar datele de până acum nu arată că momentul „în timpul” ar aduce ceva în plus.',
   'Dacă mănânci destule proteine, primești deja cei trei aminoacizi din mâncare.',
   'La antrenamente lungi, carbohidrații și sărurile minerale au mai mult rost în sticlă decât aminoacizii.',
 ]);
 
-const BODY = `<p><strong>Da, BCAA se pot lua în timpul antrenamentului: o porție amestecată în apă, băută treptat, printre serii. Eticheta Recovery BCAA permite orice moment: înainte, în timpul sau după antrenament. BCAA nu au însă mențiuni de sănătate autorizate în UE, iar studiile nu arată un avantaj al acestui moment. Rostul lor practic este o băutură cu gust, fără carbohidrați.</strong></p>
+const BODY = `<p><strong>Da, BCAA se pot lua în timpul antrenamentului: o porție amestecată în apă, băută treptat, printre serii. Eticheta Recovery BCAA permite orice moment: înainte, în timpul sau după antrenament. BCAA nu au însă mențiuni de sănătate autorizate în UE, iar datele de până acum nu arată un avantaj al acestui moment. Rostul lor practic este o băutură cu gust, fără carbohidrați.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile pudre de aminoacizi. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -65,8 +65,7 @@ ${productBox(BCAA, 'BCAA 4:1:1 cu vitamina B6: 7100 mg de aminoacizi cu catenă 
 </ul>
 
 <h2 id="studii">Ce au măsurat studiile cu BCAA băuți în timpul efortului</h2>
-<p>Studiile în care BCAA au fost băuți chiar în timpul efortului sunt puține, mici și făcute mai ales pe anduranță, nu la sală.</p>
-<p>Într-un studiu pe 7 cicliști antrenați, cu rezervele de glicogen scăzute din seara dinainte, o băutură cu BCAA în timpul a 60 de minute de pedalat a fost asociată cu un efort perceput cu 7% mai mic și cu o oboseală mentală percepută cu 15% mai mică decât la placebo. Performanța fizică din ultimele 20 de minute, pedalate la maximum, nu a diferit (${pubmed('9124069', 'Blomstrand și colab., 1997')}). Limitele: șapte oameni, un sport de anduranță, o situație pregătită special.</p>
+<p>Studiile în care BCAA au fost băuți chiar în timpul efortului sunt puține, mici și făcute mai ales pe anduranță, nu la sală. Într-un studiu pe 7 cicliști antrenați, cu rezervele de glicogen scăzute din seara dinainte, o băutură cu BCAA în timpul a 60 de minute de pedalat a fost asociată cu un efort perceput cu 7% mai mic și cu o oboseală mentală percepută cu 15% mai mică decât la placebo. Performanța fizică din ultimele 20 de minute, pedalate la maximum, nu a diferit (${pubmed('9124069', 'Blomstrand și colab., 1997')}). Limitele: șapte oameni, un sport de anduranță, o situație pregătită special.</p>
 <p>La antrenamentul cu greutăți, datele privesc momentul de după: la 10 bărbați antrenați, 5,6 g de BCAA băuți imediat după efort au crescut sinteza proteinelor miofibrilare cu 22% față de placebo, în patru ore (${pubmed('28638350', 'Jackman și colab., 2017')}). O recenzie a studiilor pe oameni atrage însă atenția că BCAA luați singuri nu pot susține un răspuns anabolic real, pentru că lipsesc ceilalți aminoacizi esențiali (${pubmed('28852372', 'Wolfe, 2017')}).</p>
 <p>O meta-analiză a 8 studii a găsit că durerea musculară de după efort a fost mai mică la cei care au primit BCAA decât la placebo (${pubmed('30938579', 'Fedewa și colab., 2019')}). Datele vin de la doar 61 de participanți, iar comparația este cu placebo, nu cu o masă cu proteine. Dacă ai dureri care nu trec, mergi la medic.</p>
 
@@ -98,7 +97,7 @@ ${productBox(CLUSTER, 'Băutură pentru timpul antrenamentului: 19,9 g de carboh
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Se pot lua BCAA în timpul antrenamentului?</h3>
-<p>Da. Eticheta Recovery BCAA permite 8 g în apă înainte, în timpul sau după antrenament, de 2–4 ori pe zi. Studiile nu arată că momentul „în timpul” ar fi mai bun decât celelalte.</p>
+<p>Da. Eticheta Recovery BCAA permite 8 g în apă înainte, în timpul sau după antrenament, de 2–4 ori pe zi. Datele de până acum nu arată că momentul „în timpul” ar fi mai bun decât celelalte.</p>
 <h3>Ce suplimente iei în timpul antrenamentului?</h3>
 <p>La o oră de sală, apa ajunge de regulă. La antrenamente lungi are rost o băutură cu carbohidrați și săruri minerale. BCAA sau EAA sunt opționale și nu au mențiuni de sănătate autorizate în UE.</p>
 <h3>BCAA sau EAA în timpul antrenamentului?</h3>

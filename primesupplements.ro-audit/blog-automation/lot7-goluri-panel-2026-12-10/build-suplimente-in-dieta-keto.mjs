@@ -39,7 +39,7 @@ const POT = { handle: 'potassium-complex-80-caps', title: 'Potassium Complex –
 const p = (handle, text) => `<a href="/products/${handle}">${text}</a>`;
 
 const SHORT = shortBox([
-  'Un supliment este compatibil cu dieta keto dacă porția lui aduce foarte puțini carbohidrați; cifra o citești în tabelul nutrițional.',
+  'Suplimente în dieta keto: un produs este compatibil dacă porția lui aduce foarte puțini carbohidrați; cifra o citești în tabelul nutrițional.',
   'De pe etichetele noastre: Pure Isolate are 0,26 g de carbohidrați la porția de 27 g, EAA 0,00 g la porția de 6 g, iar creatina monohidrată are un singur ingredient.',
   'Untul de migdale are 9,5 g de glucide la 100 g, cel de arahide 12 g, cel de caju 27 g.',
   'Dacă ai o afecțiune sau iei tratament, vorbești cu medicul înainte de o dietă restrictivă.',

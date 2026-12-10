@@ -50,7 +50,7 @@ const BODY = `<p><strong>Un pre-workout conține de obicei cafeină, L-citrulin�
 </ul>
 
 <h2 id="ce-contine">Ce conține un pre-workout</h2>
-<p>Un pre-workout este un amestec de mai multe ingrediente, iar șase dintre ele apar cel mai des: cafeina, L-citrulina, beta-alanina, taurina, creatina și glicerolul. Tabelul arată cât are o porție din două produse ale noastre, unul cu stimulente și unul fără.</p>
+<p>Un pre-workout este un amestec de mai multe ingrediente, iar șase dintre ele apar cel mai des: cafeina, L-citrulina, beta-alanina, taurina, creatina și glicerolul. Tabelul arată cât are o porție din două produse ale noastre.</p>
 ${table(['Ingredient', 'Ce este', 'Nitrox 3D (porție de 20 g)', 'Nitrox No-Stim (porție de 22 g)'], [
   ['Cafeină', 'stimulent', '200 mg', 'nu apare în lista de ingrediente'],
   ['L-citrulină', 'aminoacid neesențial; pe unele etichete apare ca citrulină malat', '6000 mg (L-citrulină, nu malat)', '3753 mg'],
@@ -59,12 +59,11 @@ ${table(['Ingredient', 'Ce este', 'Nitrox 3D (porție de 20 g)', 'Nitrox No-Stim
   ['Creatină', 'singurul ingredient din listă cu mențiune de sănătate autorizată în UE', '2000 mg tri-creatină citrat', '2200 mg creatină monohidrată'],
   ['Glicerol', 'apare de obicei ca glicerol monostearat', 'nu este în cantitățile declarate', '770 mg glicerol monostearat'],
 ])}
-<p>Lista completă de ingrediente este pe pagina fiecărui produs, de exemplu la <a href="/products/nitrox">Nitrox 3D</a>.</p>
 
 ${productBox(STIM, 'Pre-workout cu cafeină: 200 mg de cafeină, 6000 mg L-citrulină, 2000 mg beta-alanină și 1500 mg taurină pe porția de 20 g. Tub de 500 g, 25 de porții, 4 arome.', 'Vezi Nitrox 3D')}
 
 <h2 id="doze">Dozele din studii față de ce scrie pe etichetă</h2>
-<p>Dozele din studii sunt un reper pentru etichetă, nu o promisiune: în UE, dintre aceste ingrediente doar creatina are o mențiune de sănătate autorizată.</p>
+<p>Dozele de mai jos sunt un reper pentru etichetă, nu o promisiune: în UE, dintre aceste ingrediente doar creatina are o mențiune de sănătate autorizată.</p>
 <ul>
   <li><strong>Cafeină:</strong> poziția Societății Internaționale de Nutriție Sportivă (ISSN) notează că studiile au folosit de regulă 3–6 mg pe kilogram de greutate, că răspunsul diferă de la om la om și că dozele de 9 mg/kg vin cu multe efecte nedorite (${pubmed('33388079', 'Guest și colab., 2021')}). La 70 kg, 3 mg/kg înseamnă 210 mg.</li>
   <li><strong>L-citrulină:</strong> o meta-analiză pe 12 studii, cu 198 de participanți și doze de cel puțin 3 g, a găsit un efect mic; niciun studiu luat separat nu a arătat singur o diferență clară (${pubmed('30895562', 'Trexler și colab., 2019')}).</li>
@@ -75,7 +74,7 @@ ${productBox(STIM, 'Pre-workout cu cafeină: 200 mg de cafeină, 6000 mg L-citru
 </ul>
 
 <h2 id="eticheta">Cum citești eticheta: doze declarate sau amestec proprietar</h2>
-<p>O etichetă cu doze declarate scrie câte miligrame are fiecare ingredient pe porție; un „amestec proprietar” (proprietary blend) dă doar gramajul total al amestecului. În al doilea caz nu ai ce compara.</p>
+<p>O etichetă cu doze declarate scrie câte miligrame are fiecare ingredient pe porție; un „amestec proprietar” (proprietary blend) dă doar gramajul total al amestecului.</p>
 <ol>
   <li><strong>Caută tabelul cu „cantități per porție”</strong>, cu miligrame pentru fiecare ingredient activ.</li>
   <li><strong>Verifică mărimea porției:</strong> la produsele noastre, 20–22 g de pudră.</li>
@@ -115,7 +114,7 @@ ${productBox(NOSTIM, 'Fără cafeină și fără sinefrină în lista de ingredi
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Ce conține un pre-workout?</h3>
-<p>De obicei cafeină, L-citrulină, beta-alanină și taurină, uneori și creatină sau glicerol, plus arome și îndulcitori. Cantitățile diferă mult între produse, de aceea contează tabelul cu miligrame pe porție.</p>
+<p>De obicei cafeină, L-citrulină, beta-alanină și taurină, uneori și creatină sau glicerol. Cantitățile diferă mult între produse, de aceea contează tabelul cu miligrame pe porție.</p>
 <h3>Care este cel mai bun pre-workout disponibil în România?</h3>
 <p>Nu există unul singur. Cel potrivit pentru tine are dozele fiecărui ingredient declarate pe etichetă, o cantitate de cafeină pe care o tolerezi și atenționări clare. Compară miligramele pe porție și numărul de porții.</p>
 <h3>Pre-workout cu cofeină sau fără cofeină?</h3>
@@ -123,9 +122,7 @@ ${productBox(NOSTIM, 'Fără cafeină și fără sinefrină în lista de ingredi
 <h3>Câtă cafeină are un pre-workout?</h3>
 <p>Depinde de produs. La noi, Nitrox 3D are 200 mg pe porție, Combat Pro are 300 mg, iar Nitrox No-Stim și Combat Pro 2.0 nu au cafeină în lista de ingrediente.</p>
 <h3>De unde cumpăr pre-workout în România?</h3>
-<p>Dintr-un magazin care afișează eticheta completă înainte de comandă: miligramele pe porție, cafeina și atenționările. La Prime Supplements, formulele cu și fără cafeină sunt în colecția <a href="/collections/suplimente-pre-workout">Pre-workout</a>, cu livrare prin curier în toată România, de obicei în 24–72 de ore (1–3 zile lucrătoare).</p>
-
-<p>Toate formulele, cu și fără cafeină, sunt în colecția <a href="/collections/suplimente-pre-workout">Pre-workout</a>.</p>`;
+<p>Dintr-un magazin care afișează eticheta completă înainte de comandă: miligramele pe porție, cafeina și atenționările. La Prime Supplements, formulele cu și fără cafeină sunt în colecția <a href="/collections/suplimente-pre-workout">Pre-workout</a>, cu livrare prin curier în toată România, de obicei în 24–72 de ore.</p>`;
 
 const SOURCES = sources([
   src('Guest NS și colab. International society of sports nutrition position stand: caffeine and exercise performance. J Int Soc Sports Nutr. 2021;18(1):1.', '33388079', '10.1186/s12970-020-00383-4'),
@@ -150,7 +147,7 @@ const META = {
   seoTitle: 'Pre-workout: ce conține și cum alegi unul bun',
   seoDesc: 'Ce conține un pre-workout: cafeină, citrulină, beta-alanină, taurină, creatină, glicerol. Dozele din studii, cum citești eticheta și cum alegi unul.',
   summary: 'Un pre-workout conține de obicei cafeină, L-citrulină, beta-alanină și taurină, uneori și creatină sau glicerol. Unul bun are doza fiecărui ingredient declarată pe etichetă și o cantitate de cafeină pe porție pe care o tolerezi, adunată cu restul zilei.',
-  keyword: 'pre-workout ce conține',
+  keyword: 'pre-workout',
   tags: ['Pre-workout', 'hub:suplimente-pre-workout', 'intent:cum-alegi:pre-workout-ingrediente-doze'],
   imageAlt: '',
   intrebariRadar: [

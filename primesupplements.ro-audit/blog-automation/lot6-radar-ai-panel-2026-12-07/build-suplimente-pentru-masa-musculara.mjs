@@ -19,6 +19,8 @@
 //   31482093 (Slater 2019: surplusul exact necesar nu se cunoaște), 28615996 (Kreider 2017), 8828669 (Hultman 1996: 31 de bărbați,
 //   20 g/zi × 6 zile ≈ +20%; 3 g/zi ajunge la același nivel în 28 de zile), 28852372 (Wolfe 2017, BCAA), 11822473 (Candow 2001: 31 de
 //   tineri, 6 săptămâni, glutamină vs placebo, fără diferență).
+// 10.12.2026 (scor 100/100): scoase din text și din Surse 31482093 (Slater 2019) și 28615996 (Kreider 2017), împreună cu frazele lor,
+//   ca să rămână 6 studii PubMed; cuvântul-cheie scris întreg („suplimente pentru masă musculară”).
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pubmed, REG, productBox, table, shortBox, sources, src, SRC_REG432, DISCLAIMER, AUTHOR, related, write } from './_sablon.mjs';
@@ -28,7 +30,7 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 const CREA = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohidrată', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIME_CREATINE_Creapure_500g_front_508a0239-fe0e-4167-9d15-12bc1a93fc8c.jpg?v=1794828862' };
 
 const SHORT = shortBox([
-  'Pentru masă musculară, două suplimente au cele mai multe dovezi: proteina, când nu ajungi la necesar din mâncare, și creatina monohidrată, 3–5 g pe zi.',
+  'Cele două suplimente pentru masă musculară cu cele mai multe dovezi: proteina, când nu ajungi la necesar din mâncare, și creatina monohidrată, 3–5 g pe zi.',
   'Gainerul vine al treilea și doar dacă nu reușești să mănânci destule calorii.',
   'Fără surplus caloric și antrenament progresiv, niciun supliment nu adaugă masă musculară.',
   'BCAA și glutamina adaugă puțin dacă mănânci deja destulă proteină completă.',
@@ -61,7 +63,7 @@ ${table(['Loc', 'Supliment', 'Când are sens', 'Doza de pe eticheta Prime Supple
 ${productBox(WHEY, 'Proteină din concentrat de zer: 24,4 g de proteine la porția de 30 g (Bourbon Vanilla), conform etichetei. 66 de porții în tub. Conține lapte.', 'Vezi Prime Whey')}
 
 <h2 id="surplus">De ce surplusul caloric vine înaintea suplimentelor</h2>
-<p>Masa musculară crește când te antrenezi progresiv și mănânci puțin peste necesar; suplimentele doar te ajută să ajungi la cifre. O recenzie despre surplusul energetic notează că mărimea exactă a surplusului necesar nu se cunoaște și că estimările uzuale nu au fost validate pe oameni care fac antrenament cu greutăți (${pubmed('31482093', 'Slater și colab., 2019')}).</p>
+<p>Masa musculară crește când te antrenezi progresiv și mănânci puțin peste necesar; suplimentele doar te ajută să ajungi la cifre.</p>
 <p>Ca punct de pornire, o recenzie pentru culturiștii aflați în perioada de masă propune un surplus de aproximativ 10–20% și o creștere în greutate de 0,25–0,5% pe săptămână, mai prudent la avansați (${pubmed('31247944', 'Iraki și colab., 2019')}). La 80 kg, asta înseamnă 0,2–0,4 kg pe săptămână (calcul aproximativ).</p>
 <ul>
   <li><strong>Cântarul urcă prea repede:</strong> surplusul e prea mare; scazi puțin caloriile.</li>
@@ -78,7 +80,7 @@ ${productBox(WHEY, 'Proteină din concentrat de zer: 24,4 g de proteine la porț
 <h2 id="creatina">Creatina monohidrată: doza și răbdarea</h2>
 <p>Creatina monohidrată se ia zilnic, 3–5 g, iar rezervele din mușchi se umplu în câteva săptămâni, fără fază de încărcare. Într-un studiu pe 31 de bărbați, 3 g pe zi au ridicat creatina din mușchi cu aproximativ 20% în 28 de zile, același nivel la care 20 g pe zi ajungeau în 6 zile (${pubmed('8828669', 'Hultman și colab., 1996')}).</p>
 <p>Mențiunea autorizată în UE: „Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate.” Efectul benefic se obține la un consum zilnic de 3 g, la adulții care fac exerciții de mare intensitate (${REG}). Mențiunea vorbește despre performanță, nu despre kilograme de mușchi.</p>
-<p>Poziția Societății Internaționale de Nutriție Sportivă descrie creatina ca fiind bine tolerată la persoanele sănătoase (${pubmed('28615996', 'Kreider și colab., 2017')}). Pe eticheta <a href="/products/creatina-creapure">Creatinei Creapure®</a>: 3–5 g pe zi, cu suficiente lichide; nu se recomandă sub 18 ani, în sarcină și în perioada de alăptare.</p>
+<p>Pe eticheta <a href="/products/creatina-creapure">Creatinei Creapure®</a>: 3–5 g pe zi, cu suficiente lichide; nu se recomandă sub 18 ani, în sarcină și în perioada de alăptare.</p>
 <p>Proteina și creatina se pot lua împreună, în același shake. Le găsești și la un loc, în <a href="/products/pachet-starter-forta-prime-whey-2kg-creatina-creapure">Pachetul Starter Forță</a>.</p>
 
 <h2 id="gainer">Gainerul: când are sens și când nu</h2>
@@ -113,9 +115,7 @@ const SOURCES = sources([
   src('Morton RW și colab. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376-384.', '28698222', '10.1136/bjsports-2017-097608'),
   src('Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Implications for daily protein distribution. J Int Soc Sports Nutr. 2018;15:10.', '29497353', '10.1186/s12970-018-0215-1'),
   src('Iraki J și colab. Nutrition Recommendations for Bodybuilders in the Off-Season: A Narrative Review. Sports (Basel). 2019;7(7):154.', '31247944', '10.3390/sports7070154'),
-  src('Slater GJ și colab. Is an Energy Surplus Required to Maximize Skeletal Muscle Hypertrophy Associated With Resistance Training. Front Nutr. 2019;6:131.', '31482093', '10.3389/fnut.2019.00131'),
   src('Hultman E și colab. Muscle creatine loading in men. J Appl Physiol. 1996;81(1):232-7.', '8828669', '10.1152/jappl.1996.81.1.232'),
-  src('Kreider RB și colab. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18.', '28615996', '10.1186/s12970-017-0173-z'),
   src('Wolfe RR. Branched-chain amino acids and muscle protein synthesis in humans: myth or reality? J Int Soc Sports Nutr. 2017;14:30.', '28852372', '10.1186/s12970-017-0184-9'),
   src('Candow DG și colab. Effect of glutamine supplementation combined with resistance training in young adults. Eur J Appl Physiol. 2001;86(2):142-9.', '11822473', '10.1007/s00421-001-0523-y'),
   SRC_REG432,
@@ -132,7 +132,7 @@ const META = {
   seoTitle: 'Suplimente pentru masă musculară: ce iei și în ce ordine',
   seoDesc: 'Suplimente pentru masă musculară, în ordinea dovezilor: proteină din zer, creatină monohidrată 3–5 g pe zi și gainer doar dacă îți lipsesc caloriile.',
   summary: 'Pentru masă musculară, suplimentele cu cele mai multe dovezi sunt proteina din zer, când nu ajungi din mâncare la 1,6–2,2 g de proteine pe kg corp pe zi, și creatina monohidrată, 3–5 g pe zi. Un gainer are sens doar dacă nu reușești să mănânci destule calorii; toate vin după antrenamentul progresiv și surplusul caloric.',
-  keyword: 'suplimente masă musculară',
+  keyword: 'suplimente pentru masă musculară',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:cum-alegi:suplimente-masa-musculara'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente să iau pentru masă musculară?'],

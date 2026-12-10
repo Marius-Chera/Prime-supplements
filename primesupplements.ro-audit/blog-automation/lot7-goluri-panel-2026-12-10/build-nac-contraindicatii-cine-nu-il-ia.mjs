@@ -30,7 +30,7 @@ const SHORT = shortBox([
   'În UE, NAC nu are nicio mențiune de sănătate autorizată, deci „beneficiile” nu pot fi promise de un supliment.',
 ]);
 
-const BODY = `<p><strong>NAC (N-acetilcisteina) ca supliment alimentar nu are un prospect cu contraindicații; are atenționările de pe etichetă. La NAC de la Prime Supplements, eticheta spune că nu se recomandă persoanelor sub 18 ani și femeilor în perioada de sarcină și alăptare, iar cine are o afecțiune sau ia medicamente consultă medicul înainte.</strong> Doza este o capsulă de 500 mg pe zi și nu se depășește.</p>
+const BODY = `<p><strong>Pentru NAC contraindicații înseamnă atenționările de pe etichetă: ca supliment alimentar, NAC (N-acetilcisteina) nu are un prospect. La NAC de la Prime Supplements, eticheta spune că nu se recomandă persoanelor sub 18 ani și femeilor în perioada de sarcină și alăptare, iar cine are o afecțiune sau ia medicamente consultă medicul înainte.</strong> Doza este o capsulă de 500 mg pe zi și nu se depășește.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplul folosește capsulele noastre de NAC, pentru că le cunoaștem eticheta rând cu rând; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -76,10 +76,10 @@ ${productBox(P, 'N-acetilcisteină 500 mg pe capsulă, o capsulă pe zi, de pref
 <p>Sub 18 ani, în sarcină și în alăptare, răspunsul e deja pe etichetă: produsul nu se recomandă.</p>
 
 <h2 id="efecte-secundare">Ce au raportat studiile despre efectele secundare</h2>
-<p>În studii, efectele nedorite raportate cel mai des la NAC luat pe gură sunt cele digestive, iar riscul pare să crească odată cu doza. Datele vin însă din doze mult mai mari decât o capsulă pe zi.</p>
+<p>În studii, efectele nedorite raportate cel mai des la NAC luat pe gură sunt cele digestive, iar riscul pare să crească odată cu doza (${pubmed('28102488', 'Rhodes și Braakhuis, 2017')}). Datele vin însă din doze mult mai mari decât o capsulă pe zi.</p>
 <p>O meta-analiză a inclus 17 studii despre efecte secundare, cu doze între 1,2 și 20 g pe zi (doza tipică: 5,8 g). Raportul de șanse pentru efecte secundare față de placebo a fost 1,11, cu interval de încredere de la 0,88 la 1,39, adică fără o diferență clară; o sub-analiză a sugerat mai multe efecte secundare la doze mai mari, iar autoarele spun că riscul rămâne neclar (${pubmed('28102488', 'Rhodes și Braakhuis, 2017')}).</p>
 <p>O recenzie a 41 de lucrări cu NAC la cel puțin 600 mg pe zi, până la 3.000 mg, la pacienți cu boli respiratorii cronice, a găsit un profil de siguranță asemănător la dozele mari și la cele standard; simptomele gastrointestinale au apărut, dar nu mai des decât în grupurile de control (${pubmed('33326056', 'Calverley și colab., 2021')}). Limite: pacienți urmăriți de medici, iar analiza a fost sponsorizată de un producător de medicamente, conform declarației autorilor.</p>
-<p>La bărbați adulți sănătoși, o recenzie sistematică a 16 studii controlate nu a consemnat evenimente adverse grave (${pubmed('37299425', 'Fernández-Lázaro și colab., 2023')}). Niciuna dintre aceste lucrări nu a urmărit minori, femei însărcinate sau care alăptează; de aici și prudența de pe etichetă. Dacă apare ceva neobișnuit după ce începi NAC, îl oprești și vorbești cu medicul.</p>
+<p>La bărbați adulți sănătoși, o recenzie sistematică a 16 studii controlate nu a consemnat evenimente adverse grave (${pubmed('37299425', 'Fernández-Lázaro și colab., 2023')}). Niciuna dintre aceste lucrări nu a urmărit minori, femei însărcinate sau care alăptează; de aici și prudența de pe etichetă. Dacă apare ceva neobișnuit, oprești NAC și vorbești cu medicul.</p>
 
 <h2 id="beneficii">NAC: beneficii și contraindicații, ce se poate spune</h2>
 <p>Despre „beneficii” se poate spune un singur lucru sigur: în UE, NAC nu are nicio mențiune de sănătate autorizată, deci un supliment nu are voie să promită vreun efect. NAC este forma acetilată a aminoacidului cisteină; atât descrie eticheta.</p>
@@ -101,7 +101,7 @@ ${productBox(P, 'Flacon cu 80 de capsule, 500 mg de N-acetilcisteină pe capsul�
 <h3>Ce contraindicații are NAC?</h3>
 <p>Ca supliment, cele de pe etichetă: nu se recomandă persoanelor sub 18 ani și femeilor în perioada de sarcină și alăptare, iar în caz de afecțiuni sau tratament medicamentos consulți medicul. Doza zilnică nu se depășește.</p>
 <h3>Care sunt beneficiile și contraindicațiile NAC?</h3>
-<p>Beneficii nu pot fi promise: în UE, NAC nu are nicio mențiune de sănătate autorizată, iar studiile la sportivi nu arată un efect clar. Contraindicațiile sunt atenționările de pe etichetă: minori, sarcină, alăptare, afecțiuni și tratamente doar cu acordul medicului.</p>
+<p>Beneficii nu pot fi promise: în UE, NAC nu are nicio mențiune de sănătate autorizată, iar studiile la sportivi nu arată un efect clar (${pubmed('28102488', 'Rhodes și Braakhuis, 2017')}). Contraindicațiile sunt atenționările de pe etichetă: minori, sarcină, alăptare, afecțiuni și tratamente doar cu acordul medicului.</p>
 <h3>Cine nu ar trebui să ia NAC?</h3>
 <p>Persoanele sub 18 ani și femeile însărcinate sau care alăptează, conform etichetei. Cine are o afecțiune, ia medicamente zilnic sau ia deja acetilcisteină ca medicament întreabă întâi medicul.</p>
 <h3>Ce efecte secundare are NAC?</h3>
@@ -128,7 +128,7 @@ const RELATED = related([
 
 const META = {
   handle: 'nac-contraindicatii-cine-nu-il-ia',
-  title: 'NAC: contraindicații și cine nu ar trebui să îl ia',
+  title: 'NAC contraindicații: cine nu ar trebui să îl ia',
   seoTitle: 'NAC contraindicații: cine nu ar trebui să îl ia',
   seoDesc: 'NAC contraindicații: ce scrie pe eticheta unui supliment cu N-acetilcisteină, cine nu îl ia, când întrebi medicul și ce au raportat studiile.',
   summary: 'NAC (N-acetilcisteina) ca supliment nu are prospect; contraindicațiile sunt atenționările de pe etichetă: nu se recomandă sub 18 ani și femeilor în perioada de sarcină și alăptare, iar cu afecțiuni sau tratament medicamentos consulți medicul. În UE, NAC nu are mențiuni de sănătate autorizate.',

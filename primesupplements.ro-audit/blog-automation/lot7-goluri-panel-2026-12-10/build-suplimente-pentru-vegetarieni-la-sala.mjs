@@ -33,7 +33,7 @@ const SHORT = shortBox([
   'Citește și materialul capsulei: unele capsule sunt din gelatină, altele din celuloză.',
 ]);
 
-const BODY = `<p><strong>Suplimentele care au sens pentru vegetarienii care merg la sală sunt creatina monohidrată, pentru că lipsește aproape complet dintr-o dietă fără carne, și o proteină pudră, dacă mesele nu acoperă necesarul: din zer pentru lacto-vegetarieni, vegetală pentru vegani. Veganii au nevoie sigur de vitamina B12. La fiecare produs verifici și din ce este făcută capsula.</strong></p>
+const BODY = `<p><strong>Ca suplimente pentru vegetarieni care merg la sală, au sens creatina monohidrată, pentru că lipsește aproape complet dintr-o dietă fără carne, și o proteină pudră, dacă mesele nu acoperă necesarul: din zer pentru lacto-vegetarieni, vegetală pentru vegani. Veganii au nevoie sigur de vitamina B12. La fiecare produs verifici și din ce este făcută capsula.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Spunem limpede și ce nu avem: nu vindem proteină vegană, vitamina B12 separat sau omega-3 din alge. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră.</em></p>
 
 <h2>Cuprins</h2>
@@ -80,7 +80,7 @@ ${productBox(CREA, 'Un singur ingredient: creatină monohidrată micronizată (C
 <ul>
   <li><strong>B12.</strong> Nu avem un supliment doar cu B12. <a href="/products/daily-vitamin-formula">Daily Vitamin Formula</a> are 23 µg pe plic, dar capsula din plic are înveliș din gelatină.</li>
   <li><strong>Fier.</strong> Se ia doar când analizele arată un deficit și medicul îl recomandă.</li>
-  <li><strong>Omega-3.</strong> Corpul transformă doar puțin din ALA din nuci și semințe în EPA și foarte puțin în DHA (${pubmed('16188209', 'Burdge și Calder, 2005')}). Într-un studiu pe 32 de adulți, capsulele cu ulei de alge au crescut DHA din sânge la fel ca somonul gătit (${pubmed('18589030', 'Arterburn și colab., 2008')}). Produsul nostru este din ulei de pește, deci nu este vegetarian.</li>
+  <li><strong>Omega-3.</strong> EPA și DHA vin din pește și din alge. Produsul nostru este din ulei de pește, deci nu este vegetarian; omega-3 din alge nu avem.</li>
 </ul>
 
 <h2 id="capsule">Capsula: gelatină sau celuloză</h2>
@@ -117,8 +117,6 @@ const SOURCES = sources([
   src('Kaviani M, Shaw K, Chilibeck PD. Benefits of Creatine Supplementation for Vegetarians Compared to Omnivorous Athletes: A Systematic Review. Int J Environ Res Public Health. 2020;17(9):3041.', '32349356', '10.3390/ijerph17093041'),
   src('Hevia-Larraín V și colab. High-Protein Plant-Based Diet Versus a Protein-Matched Omnivorous Diet to Support Resistance Training Adaptations: A Comparison Between Habitual Vegans and Omnivores. Sports Med. 2021;51(6):1317-1330.', '33599941', '10.1007/s40279-021-01434-9'),
   src('Pawlak R și colab. How prevalent is vitamin B(12) deficiency among vegetarians? Nutr Rev. 2013;71(2):110-7.', '23356638', '10.1111/nure.12001'),
-  src('Burdge GC, Calder PC. Conversion of alpha-linolenic acid to longer-chain polyunsaturated fatty acids in human adults. Reprod Nutr Dev. 2005;45(5):581-97.', '16188209', '10.1051/rnd:2005047'),
-  src('Arterburn LM și colab. Algal-oil capsules and cooked salmon: nutritionally equivalent sources of docosahexaenoic acid. J Am Diet Assoc. 2008;108(7):1204-9.', '18589030', '10.1016/j.jada.2008.04.020'),
   SRC_REG432,
 ]);
 

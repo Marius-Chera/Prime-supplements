@@ -35,7 +35,7 @@ const BG = { handle: 'magneziu-bisglicinat-80-caps', title: 'Magneziu bisglicina
 const CIT = { handle: 'magnesium-citrate-80-caps', title: 'Citrat de magneziu – 80 capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_MAGNESIUM_80caps_front.jpg?v=1794828861' };
 
 const SHORT = shortBox([
-  'Bisglicinatul și citratul sunt amândouă forme organice de magneziu; studiile nu arată un câștigător clar între ele.',
+  'Bisglicinatul și citratul sunt amândouă forme organice de magneziu; niciuna nu iese clar câștigătoare.',
   'Citratul are mai multe date despre absorbție; bisglicinatul se alege mai ales pentru toleranța digestivă.',
   'Compari produsele după magneziul pe zi și procentul din VNR, nu după miligramele compusului.',
   'La noi: Magneziu bisglicinat Prime Health aduce 64,56% din VNR la 3 capsule pe zi, Citratul de magneziu 120% din VNR la 2 capsule pe zi.',
@@ -86,7 +86,7 @@ ${table(['Ce compari', 'Magneziu bisglicinat Prime Health', 'Citrat de magneziu'
 <p>Ambele produse trec de pragul de 15% din VNR, deci pot purta mențiunile autorizate pentru magneziu din ${REG}. Mențiunile țin de mineral, nu de formă: „Magneziul contribuie la reducerea oboselii și extenuării”, „Magneziul contribuie la funcționarea normală a sistemului muscular” și „Magneziul contribuie la funcționarea normală a sistemului nervos”.</p>
 
 <h2 id="studii">Ce arată studiile care le compară</h2>
-<p>Studiile care pun față în față bisglicinatul și citratul sunt puține și mici, iar citratul iese ușor în față la absorbție.</p>
+<p>Comparațiile directe dintre bisglicinat și citrat sunt puține și mici, iar citratul iese ușor în față la absorbție.</p>
 <ul>
   <li><strong>60 de zile, 46 de adulți sănătoși.</strong> La 300 mg de magneziu pe zi, citratul și chelatul cu aminoacizi s-au absorbit mai bine decât oxidul, iar citratul a dus la cele mai mari valori de magneziu în ser (${pubmed('14596323', 'Walker și colab., 2003')}). Limita: chelatul testat nu e descris ca bisglicinat.</li>
   <li><strong>O singură doză, 40 de voluntari.</strong> După 375 mg de magneziu, nivelul din plasmă a crescut semnificativ la 4 ore după citrat, dar nu și după bisglicinat (${pubmed('39770988', 'Pajuelo și colab., 2024')}). Limite: o singură doză, 6 ore de măsurători, iar studiul a fost finanțat de producătorul unei alte forme de magneziu.</li>
@@ -118,7 +118,7 @@ ${productBox(CIT, 'Complex de magneziu din citrat și carbonat: 225 mg magneziu 
 
 <h2 id="intrebari-frecvente">Întrebări frecvente</h2>
 <h3>Magneziu bisglicinat sau citrat?</h3>
-<p>Amândouă sunt forme organice și studiile nu arată un câștigător clar. Citratul are mai multe date despre absorbție și mai mult magneziu pe capsulă; bisglicinatul se alege mai ales pentru toleranța digestivă. Compară procentul din VNR la doza zilnică.</p>
+<p>Amândouă sunt forme organice și niciuna nu iese clar câștigătoare. Citratul are mai multe date despre absorbție și mai mult magneziu pe capsulă; bisglicinatul se alege mai ales pentru toleranța digestivă. Compară procentul din VNR la doza zilnică.</p>
 <h3>Care se absoarbe mai bine, bisglicinatul sau citratul?</h3>
 <p>În puținele studii directe, citratul a dus la valori mai mari de magneziu în sânge (${pubmed('14596323', 'Walker și colab., 2003')}). Studiile sunt mici, iar la persoanele sănătoase, fără deficit, toate formele mențin nivelurile normale (${pubmed('34111673', 'Pardo și colab., 2021')}).</p>
 <h3>Care e mai blând cu stomacul?</h3>
@@ -140,7 +140,7 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'magneziu-bisglicinat-rezultate-30-de-zile', title: 'Magneziu bisglicinat: cum îl iei și ce scrie pe etichetă', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-magneziu-bisglicinat-bucatarie-16x9.jpg?v=1795907032', summary: 'Compus, magneziu și VNR: cum citești eticheta.' },
-  { handle: 'magneziu-sportivi-necesar-pierderi-prin-transpiratie', title: 'Magneziu sportivi: necesar și pierderi prin transpirație', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-magneziu-sportivi-necesar-pierderi-prin-transpiratie-din-sedinta-foto-sala-antrenament-biceps-gantera-1.jpg?v=1795755853', summary: 'Cât magneziu pierzi la efort și ce arată studiile.' },
+  { handle: 'magneziu-sportivi-necesar-pierderi-prin-transpiratie', title: 'Magneziu sportivi: necesar și pierderi prin transpirație', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-magneziu-sportivi-necesar-pierderi-prin-transpiratie-din-sedinta-foto-sala-antrenament-biceps-gantera-1.jpg?v=1795755853', summary: 'Necesarul de magneziu la efort și pierderile prin transpirație.' },
 ]);
 
 const META = {
@@ -151,7 +151,7 @@ const META = {
   summary: 'Între magneziu bisglicinat și citrat nu există un câștigător clar: amândouă sunt forme organice. Citratul are mai multe date despre absorbție și mai mult magneziu pe capsulă, iar bisglicinatul se alege mai ales pentru toleranța digestivă; compari procentul din VNR la doza zilnică.',
   keyword: 'magneziu bisglicinat sau citrat',
   tags: ['Vitamine și minerale', 'hub:vitamine-si-minerale', 'intent:comparatie:magneziu-bisglicinat-vs-citrat'],
-  imageAlt: '',
+  imageAlt: 'Sportiv în maiou Prime împingând la un aparat de presă pentru piept',
   intrebariRadar: ['Magneziu bisglicinat sau citrat?'],
 };
 

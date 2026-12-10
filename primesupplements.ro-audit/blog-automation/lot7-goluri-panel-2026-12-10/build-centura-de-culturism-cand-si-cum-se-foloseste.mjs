@@ -38,13 +38,13 @@ const pm = (cit, pmid) => `${cit} <a href="https://pubmed.ncbi.nlm.nih.gov/${pmi
 
 const SHORT = shortBox([
   'Centura de culturism se folosește la seriile grele ale exercițiilor care încarcă trunchiul: genuflexiuni, îndreptări și variantele lor.',
-  'În studii, presiunea intraabdominală a fost mai mare cu centură decât fără, la genuflexiuni și îndreptări grele.',
+  'Presiunea intraabdominală măsurată a fost mai mare cu centură decât fără, la genuflexiuni și îndreptări grele.',
   'Se strânge înainte de serie, peste abdomen, cât să poți inspira adânc în ea, și se desface între serii.',
   'Nu există dovezi că te ferește de accidentări și nu înlocuiește tehnica.',
 ]);
 
 const BODY = `<p><strong>Centura de culturism se folosește la seriile grele ale exercițiilor care încarcă trunchiul, în primul rând genuflexiunile și îndreptările. O strângi în jurul taliei înainte de serie, inspiri adânc și împingi abdomenul în ea, apoi o desfaci între serii. Nu se poartă tot antrenamentul și nu înlocuiește tehnica.</strong></p>
-<p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde și accesorii de sală, între care o centură din piele. Datele despre centura noastră sunt de pe pagina produsului, citită pe 10 decembrie 2026; ce spunem despre presiunea intraabdominală vine din studii, cu link la fiecare.</em></p>
+<p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde și accesorii de sală, între care o centură din piele. Datele despre centura noastră sunt de pe pagina produsului, citită pe 10 decembrie 2026; ce spunem despre presiunea intraabdominală vine din studiile citate mai jos, cu link la fiecare.</em></p>
 
 <h2>Cuprins</h2>
 <ul>
@@ -65,14 +65,14 @@ const BODY = `<p><strong>Centura de culturism se folosește la seriile grele ale
 ${productBox(C, 'Centură din piele albă, cu textul „Hardcore” brodat cu roșu și închidere reglabilă pe talie. Pentru exerciții cu greutăți mari, precum genuflexiunile și îndreptările. Mărimi: S și M.', 'Vezi centura')}
 
 <h2 id="ce-face">Ce face centura: presiunea intraabdominală</h2>
-<p>Centura îi dă abdomenului un perete în care să împingă, iar în studii presiunea din abdomen (presiunea intraabdominală) a fost mai mare cu centură decât fără. Ce înseamnă asta pentru coloană este mai puțin limpede.</p>
+<p>Centura îi dă abdomenului un perete în care să împingă, iar în studii presiunea din abdomen (presiunea intraabdominală) a fost mai mare cu centură decât fără (${pubmed('2709981', 'Harman și colab., 1989')}; ${pubmed('2304406', 'Lander și colab., 1990')}). Ce înseamnă asta pentru coloană este mai puțin limpede.</p>
 ${table(['Studiu', 'Cine și ce a ridicat', 'Ce s-a măsurat'], [
   [pubmed('2709981', 'Harman și colab., 1989'), '9 persoane, îndreptări la 90% din maxim', 'presiunea a crescut mai devreme și a atins un vârf mai mare cu centură'],
   [pubmed('2304406', 'Lander și colab., 1990'), '6 persoane, genuflexiuni la 90% din maxim', 'presiune maximă de 29,2 și 29,1 kPa cu două tipuri de centură, față de 26,8 kPa fără'],
   [pubmed('2141312', 'McGill și colab., 1990'), '6 persoane, ridicări cu 72,7–90,9 kg', '120 mmHg cu centură, față de 99 mmHg fără; respirația ținută a crescut presiunea și fără centură'],
   [pubmed('17047531', 'Kingma și colab., 2006'), '9 halterofili, bare de până la 75% din greutatea corporală', 'compresie pe coloană cu aproximativ 10% mai mică, doar cu inspirație înainte de ridicare'],
 ])}
-<p>Limitele sunt mari: grupuri de 6–9 persoane, măsurători de laborator, pe câteva repetări. Autorii primului studiu au scris că presiunea mai mare ar putea reduce forțele de compresie pe discuri, ca ipoteză. La McGill, activitatea mușchilor spatelui nu a scăzut datorită centurii. La Kingma, efectul a fost pus pe seama centurii rigide în sine, nu a presiunii, și a apărut numai când sportivii au inspirat înainte să ridice.</p>
+<p>Limitele sunt mari: grupuri de 6–9 persoane, măsurători de laborator, pe câteva repetări. Autorii primului studiu (${pubmed('2709981', 'Harman și colab., 1989')}) au scris că presiunea mai mare ar putea reduce forțele de compresie pe discuri, ca ipoteză. La McGill, activitatea mușchilor spatelui nu a scăzut datorită centurii. La Kingma, efectul a fost pus pe seama centurii rigide în sine, nu a presiunii, și a apărut numai când sportivii au inspirat înainte să ridice.</p>
 <p>Un studiu recent, pe 49 de bărbați și femei, a găsit că aceștia au făcut în medie 8,1 genuflexiuni cu centură și 6,5 fără, cu aceeași greutate. S-au simțit mai stabili, dar stabilitatea măsurată pe platforma de forță nu a fost mai bună (${pubmed('41860443', 'Veltzke și colab., 2026')}).</p>
 
 <h2 id="exercitii">La ce exerciții și la ce încărcături</h2>
@@ -99,7 +99,7 @@ ${table(['Studiu', 'Cine și ce a ridicat', 'Ce s-a măsurat'], [
 <p>${p('centura-hardcore', 'Centura „Hardcore”')} vine în două mărimi, S și M, cu închidere reglabilă. Pagina produsului nu dă circumferința în centimetri pentru fiecare mărime și nici lățimea centurii. Dacă ești între mărimi sau nu ești sigur, scrie-ne măsura taliei la contact@primesupplements.ro înainte de comandă. Disponibilitatea pe mărimi se schimbă; o vezi pe pagina produsului.</p>
 
 <h2 id="ce-nu-face">Ce nu face centura</h2>
-<p>Centura nu repară o execuție greșită și nu există dovezi solide că te ferește de accidentări. Studiile au măsurat presiune, activitate musculară și forțe pe câteva repetări, nu accidentări urmărite în timp.</p>
+<p>Centura nu repară o execuție greșită și nu există dovezi solide că te ferește de accidentări. Studiile de mai sus au măsurat presiune, activitate musculară și forțe pe câteva repetări, nu accidentări urmărite în timp.</p>
 <p>Cu toate acestea, în chestionarul amintit, 90% dintre cei care purtau centură o purtau tocmai ca să evite accidentările (${pubmed('12930176', 'Finnie și colab., 2003')}). Riscul practic este falsa siguranță: pui mai mult pe bară decât poți controla. Pagina centurii noastre o spune direct: nu înlocuiește tehnica corectă de execuție și creșterea treptată a greutăților.</p>
 
 <h2 id="cum-alegi">Ce verifici la o centură din piele</h2>
@@ -147,7 +147,7 @@ const META = {
   seoTitle: 'Centura de culturism: când și cum se folosește',
   seoDesc: 'Centură culturism: la ce exerciții și încărcături se folosește, cum o strângi, cum alegi mărimea și ce arată studiile despre presiunea intraabdominală.',
   summary: 'Centura de culturism se folosește la seriile grele ale exercițiilor care încarcă trunchiul, mai ales genuflexiuni și îndreptări. Se strânge în jurul taliei înainte de serie, cât să poți inspira adânc în ea, și se desface între serii; nu înlocuiește tehnica.',
-  keyword: 'centură culturism',
+  keyword: 'centură de culturism',
   tags: ['Accesorii de sală', 'hub:accesorii-sala', 'intent:ghid:centura-culturism-cand-cum'],
   imageAlt: '',
   intrebariRadar: [

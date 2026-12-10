@@ -25,7 +25,7 @@ const P = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din zer
 const P1 = { handle: 'prime-whey-1000g', title: 'Prime Whey – proteină din zer, 1 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/ALL_MERCH_3_17_1235a8fc-184f-49c6-a7e6-071c13f20649.jpg?v=1794829000' };
 
 const SHORT = shortBox([
-  'Proteina whey nu îngrașă prin ea însăși. Greutatea crește când mănânci, în total, mai multe calorii decât consumi.',
+  'Proteina whey nu îngrașă prin ea însăși: este un aliment cu calorii. Greutatea crește când mănânci, în total, mai multe calorii decât consumi.',
   'O porție de 30 g de Prime Whey are 120,9 kcal și 24,4 g de proteine (aroma Bourbon Vanilla, tubul de 2 kg), conform etichetei.',
   'Cu apă rămân caloriile pudrei. Cu 200 ml de lapte se adaugă aproximativ 70–120 kcal, după tipul de lapte.',
   'Porția se trece în totalul zilei, ca orice aliment. Eticheta recomandă 1–4 porții pe zi, în funcție de necesarul proteic.',
@@ -92,7 +92,7 @@ ${table(['Shake (calcul aproximativ)', 'Calorii', 'Proteine'], [
 <p>Eticheta recomandă 1–4 porții pe zi; patru porții înseamnă aproximativ 484 kcal. La sportivii cu care lucrăm, una sau două sunt de obicei suficiente, pentru că mesele rămân baza.</p>
 
 <h2 id="ce-arata-studiile">Ce arată studiile despre proteine și greutate</h2>
-<p>Studiile controlate arată că grăsimea corporală urmează surplusul de calorii, nu procentul de proteine din dietă. Iată ce au găsit, cu limitele lor.</p>
+<p>Grăsimea corporală urmează surplusul de calorii, nu procentul de proteine din dietă (${pubmed('22215165', 'Bray și colab., 2012')}).</p>
 <p>Într-un studiu controlat, 25 de adulți sănătoși au fost hrăniți 8 săptămâni cu aproximativ 954 kcal pe zi peste necesar, cu 5%, 15% sau 25% din energie din proteine. Grăsimea corporală a crescut asemănător în toate cele trei grupuri, iar autorii conchid că surplusul de calorii a explicat creșterea grăsimii (${pubmed('22215165', 'Bray și colab., 2012')}). Limitele: lot mic, condiții de laborator, supraalimentare impusă.</p>
 <p>O meta-analiză cu 49 de studii și 1.863 de participanți a găsit că suplimentarea cu proteine adaugă câștiguri mici de forță și masă slabă la antrenamentul cu greutăți, fără câștig suplimentar peste aproximativ 1,6 g/kg pe zi (${pubmed('28698222', 'Morton și colab., 2018')}). Poziția ISSN recomandă 1,4–2,0 g/kg pe zi pentru cei care se antrenează (${pubmed('28642676', 'Jäger și colab., 2017')}).</p>
 

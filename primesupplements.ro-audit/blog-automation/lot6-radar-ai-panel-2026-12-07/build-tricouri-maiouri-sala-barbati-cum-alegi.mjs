@@ -39,7 +39,7 @@ const M = { handle: 'maieu-fitness-barbati-edge-prime-negru', title: 'Maiou fitn
 const p = (handle, text) => `<a href="/products/${handle}">${text}</a>`;
 
 const SHORT = shortBox([
-  'Croiala o alegi după cum vrei să stea tricoul: atletică (aproape de corp) sau supradimensionată, cu umeri căzuți.',
+  'La tricouri și maiouri de sală pentru bărbați, croiala o alegi după cum vrei să stea: atletică (aproape de corp) sau supradimensionată, cu umeri căzuți.',
   'Maioul stringer lasă umerii și brațele libere; modelele cu spate decupat lasă liber și spatele.',
   'Materialul se citește pe pagina produsului: 100% bumbac sau amestec de bumbac cu poliester, cu greutatea în grame.',
   'La bumbac, ține cont de contracția la spălare (5% la modelele care o declară) când alegi mărimea.',
@@ -126,7 +126,7 @@ ${productBox(M, 'Maiou de sală cu spate decupat și bretele în formă de Y, ma
 <p>După recomandarea de pe paginile produselor: la 30 °C, fără înălbitor și fără uscător. Așa se păstrează culoarea și imprimeul.</p>`;
 
 const SOURCES = `<h2 id="surse">Surse</h2>
-<p>Articolul este despre îmbrăcăminte, nu despre suplimente, deci nu citează studii. Datele despre material, croială, greutate, mărimi și îngrijire sunt de pe paginile produselor, citite pe 7 decembrie 2026:</p>
+<p>Articolul este despre îmbrăcăminte, nu despre suplimente. Datele despre material, croială, greutate, mărimi și îngrijire sunt de pe paginile produselor, citite pe 7 decembrie 2026:</p>
 <ol style="padding-left: 20px; color: #334155;">
   <li style="margin-bottom: 8px;">Paginile produselor din colecția <a href="/collections/echipament-sala">Haine de sală</a>: tricourile Hammer 3.0, Drop Shoulder Muscle și Suffer to Dominate, maiourile stringer și maioul Edge.</li>
   <li style="margin-bottom: 8px;">Paginile produselor din colecția <a href="/collections/haine-mnx">Haine MNX</a>: tricoul din bumbac Basix, tricoul de antrenament Hammer 3.0 și maioul stringer Edge.</li>
@@ -144,7 +144,7 @@ const META = {
   seoTitle: 'Tricouri și maiouri de sală pentru bărbați: cum alegi',
   seoDesc: 'Tricouri sală bărbați și maiouri stringer: cum alegi croiala (atletică sau oversized), materialul, mărimea simplă sau dublă și cum le speli.',
   summary: 'Tricourile și maiourile de sală pentru bărbați se aleg după croială (atletică sau supradimensionată), material (bumbac 100% sau amestec cu poliester) și mărime, simplă sau dublă. Maioul stringer lasă umerii liberi, iar tricoul supradimensionat se poartă și în afara sălii.',
-  keyword: 'tricouri sală bărbați',
+  keyword: 'tricouri și maiouri de sală pentru bărbați',
   tags: ['Haine de sală', 'hub:echipament-sala', 'intent:cum-alegi:tricouri-maiouri-sala-barbati'],
   imageAlt: '',
   intrebariRadar: [

@@ -24,7 +24,7 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'recovery-bcaa-500g', title: 'Aminoacizi Recovery BCAA 4:1:1 – 500 g', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIME_RECOVERYBCAA_Cherry_500g_front.jpg?v=1794828908' };
 
 const SHORT = shortBox([
-  'Pe eticheta unei pudre BCAA verifici cinci lucruri: miligramele de BCAA pe porție, raportul, miligramele de leucină, ce mai conține pudra și numărul de porții.',
+  'Când alegi BCAA pudră, verifici pe etichetă cinci lucruri: miligramele de BCAA pe porție, raportul, miligramele de leucină, ce mai conține pudra și numărul de porții.',
   'Raportul (2:1:1, 4:1:1) spune doar proporția; cifra de comparat sunt miligramele de leucină pe porție.',
   'Recovery BCAA de la Prime Supplements: 7100 mg BCAA 4:1:1 la porția de 8 g, din care 4733,4 mg L-leucină, 62 de porții.',
   'În UE, BCAA nu au nicio mențiune de sănătate autorizată; dacă mănânci destulă proteină completă, adaugă puțin.',
@@ -53,7 +53,7 @@ ${table(['Ce verifici', 'De ce contează', 'La Recovery BCAA'], [
   ['4. Ce mai conține', 'vitamine, îndulcitori, coloranți, alergeni', 'vitamina B6 1,5 mg; sucraloză și acesulfam de potasiu; 0,0 g zaharuri'],
   ['5. Porții pe tub', 'arată cât ține tubul la doza ta zilnică', '62 de porții în tubul de 500 g'],
 ])}
-<p>Dacă eticheta dă doar un total („amestec de aminoacizi, 8 g”), fără miligramele fiecărui aminoacid, nu ai ce compara. Ce sunt BCAA și ce arată studiile despre ei găsești în <a href="/blogs/news/bcaa-ce-sunt-si-beneficii">BCAA: ce este și ce fac aminoacizii ramificați</a>; aici rămânem la etichetă.</p>
+<p>Dacă eticheta dă doar un total („amestec de aminoacizi, 8 g”), fără miligramele fiecărui aminoacid, nu ai ce compara. Ce sunt BCAA și ce se știe despre ei găsești în <a href="/blogs/news/bcaa-ce-sunt-si-beneficii">BCAA: ce este și ce fac aminoacizii ramificați</a>; aici rămânem la etichetă.</p>
 
 <h2 id="raport">BCAA 2:1:1 sau 4:1:1: cum citești raportul</h2>
 <p>Raportul arată câte părți de leucină revin la o parte de izoleucină și una de valină; nu arată cantitatea. Ca să compari două produse, transformi raportul în miligrame.</p>
@@ -120,7 +120,7 @@ const SOURCES = sources([
 ]);
 
 const RELATED = related([
-  { handle: 'bcaa-ce-sunt-si-beneficii', title: 'BCAA: ce este, ce fac aminoacizii ramificați și efecte secundare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-bcaa-ce-este-recovery-bcaa-500g-complete-beginner-1781343293087.png?v=1781429414', summary: 'Ce sunt cei trei aminoacizi ramificați, ce arată studiile și cine nu ar trebui să îi ia.' },
+  { handle: 'bcaa-ce-sunt-si-beneficii', title: 'BCAA: ce este, ce fac aminoacizii ramificați și efecte secundare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-bcaa-ce-este-recovery-bcaa-500g-complete-beginner-1781343293087.png?v=1781429414', summary: 'Ce sunt cei trei aminoacizi ramificați, ce se știe despre ei și cine nu ar trebui să îi ia.' },
   { handle: 'bcaa-vs-eaa', title: 'BCAA vs EAA: diferențe, beneficii și ce să alegi', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/HILA_13_16_35_43_2090_cc4beccf-dba4-4ecc-9a76-ec4f00f50075.jpg?v=1791878227', summary: 'Trei aminoacizi ramificați sau toți esențialii: când are sens fiecare.' },
 ]);
 

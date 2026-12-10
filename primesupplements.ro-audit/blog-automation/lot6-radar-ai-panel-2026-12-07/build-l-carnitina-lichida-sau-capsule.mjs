@@ -23,9 +23,9 @@ const CAPS = { handle: 'l-carnitine-1000-80-caps', title: 'L-carnitină 1000 –
 const SHOT = { handle: 'fat-burning-booster', title: 'Fat Burning Booster Shot – fiole de 25 ml', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_FATBURNING_forestfruit_25ml_front.jpg?v=1794828907' };
 
 const SHORT = shortBox([
-  'Forma (lichid sau capsulă) schimbă doza pe porție, gustul și ce alte ingrediente primești, nu substanța: L-carnitina e aceeași.',
+  'Forma (lichid sau capsulă) schimbă doza pe porție, gustul și ce alte ingrediente primești, nu substanța: L-carnitina este aceeași.',
   'La noi: capsula are 1000 mg de tartrat de L-carnitină și nimic altceva activ; fiola lichidă de 25 ml are 4000 mg de L-carnitină și 117,5 mg de cafeină.',
-  'Nu am găsit un studiu pe oameni care să arate că lichidul se absoarbe mai bine decât capsula; din dozele de supliment se absoarbe oricum o parte mică.',
+  `Nu am găsit un studiu pe oameni care să arate că lichidul se absoarbe mai bine decât capsula; din dozele de supliment se absoarbe oricum o parte mică, de 5–18% (${pubmed('12908852', 'Evans și Fornasini, 2003')}).`,
   'L-carnitina nu are nicio mențiune de sănătate autorizată în UE, deci alegi după etichetă, nu după promisiuni.',
 ]);
 
@@ -67,7 +67,7 @@ ${table(['Ce compari', 'L-carnitină 1000 (capsule)', 'Fat Burning Booster Shot 
 ])}
 
 <h2 id="absorbtie">Se absoarbe mai bine L-carnitina lichidă?</h2>
-<p>Nu există o dovadă solidă că da: nu am găsit niciun studiu pe oameni care să compare direct aceeași doză de L-carnitină luată ca lichid și ca capsulă. Afirmația „lichidul se absoarbe mai repede” apare des în reclame, dar noi nu o putem susține cu o sursă.</p>
+<p>Nu există o dovadă solidă că da: nu am găsit nicio comparație directă, pe oameni, între aceeași doză de L-carnitină luată ca lichid și ca capsulă. Afirmația „lichidul se absoarbe mai repede” apare des în reclame, dar noi nu o putem susține cu o sursă.</p>
 <p>Ce se știe este că din dozele de supliment se absoarbe puțin, indiferent de formă. O recenzie de farmacocinetică arată că, după doze orale de 1–6 g, biodisponibilitatea este de 5–18%, în timp ce L-carnitina din mâncare se absoarbe în proporție de până la 75% (${pubmed('12908852', 'Evans și Fornasini, 2003')}). Cu alte cuvinte, o doză mai mare pe etichetă nu înseamnă proporțional mai multă L-carnitină ajunsă în sânge.</p>
 
 <h2 id="tartrat">Tartrat sau L-carnitină simplă: ce scrie pe etichetă</h2>

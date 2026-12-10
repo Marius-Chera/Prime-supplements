@@ -26,7 +26,7 @@ const SHORT = shortBox([
   'Nattokinaza este supliment alimentar: are etichetă, nu prospect, și nicio mențiune de sănătate autorizată în UE.',
 ]);
 
-const BODY = `<p><strong>Nattokinaza nu se recomandă persoanelor sub 18 ani, femeilor însărcinate sau care alăptează și celor alergici la soia; așa scrie pe eticheta noastră. Dacă iei anticoagulante, antiagregante ori aspirină zilnic, ai o tulburare de coagulare sau urmează o operație, nu o începi fără acordul medicului.</strong> Nattokinaza nu are mențiuni de sănătate autorizate în UE.</p>
+const BODY = `<p><strong>Nattokinaza contraindicații: nu se recomandă persoanelor sub 18 ani, femeilor însărcinate sau care alăptează și celor alergici la soia; așa scrie pe eticheta noastră. Dacă iei anticoagulante, antiagregante ori aspirină zilnic, ai o tulburare de coagulare sau urmează o operație, nu o începi fără acordul medicului.</strong> Nattokinaza nu are mențiuni de sănătate autorizate în UE.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv nattokinază în capsule. Atenționările de mai jos sunt cele de pe eticheta noastră, pentru că o cunoaștem cuvânt cu cuvânt; pe orice alt flacon, citești eticheta lui.</em></p>
 
 <h2>Cuprins</h2>
@@ -131,7 +131,7 @@ const RELATED = related([
 
 const META = {
   handle: 'nattokinaza-contraindicatii-cine-nu-o-ia',
-  title: 'Nattokinază: contraindicații și cine nu ar trebui să o ia',
+  title: 'Nattokinază contraindicații: cine nu ar trebui să o ia',
   seoTitle: 'Nattokinază: contraindicații și cine nu o ia',
   seoDesc: 'Nattokinază, contraindicații: ce scrie pe etichetă despre sarcină, alăptare, minori și soia și când întrebi medicul (anticoagulante, operații).',
   summary: 'Nattokinaza nu se recomandă persoanelor sub 18 ani, femeilor însărcinate sau care alăptează și celor alergici la soia, conform etichetei. Cu anticoagulante, antiagregante, o tulburare de coagulare sau o operație programată, se ia doar cu acordul medicului. Este supliment alimentar: are etichetă, nu prospect.',

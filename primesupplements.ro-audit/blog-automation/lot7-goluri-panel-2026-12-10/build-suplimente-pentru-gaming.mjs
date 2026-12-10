@@ -31,7 +31,7 @@ const SHOT = { handle: 'energy-pump', title: 'Energy Pump Shot – pre-workout l
 const MG = { handle: 'magneziu-bisglicinat-80-caps', title: 'Magneziu bisglicinat 300 mg – 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_MAGNEZIU_80cabs_front.jpg?v=1794828861' };
 
 const SHORT = shortBox([
-  '„Suplimentele pentru gaming” sunt, de cele mai multe ori, produse cu cafeină; cafeina nu are nicio mențiune de sănătate autorizată în UE.',
+  'Cele mai multe suplimente pentru gaming sunt produse cu cafeină; cafeina nu are nicio mențiune de sănătate autorizată în UE.',
   'Citești miligramele de cafeină pe porție și aduni tot ce bei într-o zi: reperul EFSA pentru adultul sănătos este de 400 mg.',
   'Somnul, apa și pauzele contează mai mult decât orice pudră sau fiolă.',
   'Produsele cu cafeină sunt pentru adulți; etichetele noastre nu le recomandă copiilor.',
@@ -146,7 +146,7 @@ const META = {
   seoTitle: 'Suplimente pentru gaming: cafeină, somn, etichetă',
   seoDesc: 'Suplimente pentru gaming: ce conțin, câtă cafeină scrie pe etichetă, ce arată studiile pe jucători și de ce somnul și apa contează mai mult. Doar adulți.',
   summary: 'Suplimentele pentru gaming sunt, de regulă, produse cu cafeină, un stimulent fără nicio mențiune de sănătate autorizată în UE. Un adult citește miligramele de cafeină pe porție, rămâne sub reperul EFSA de 400 mg pe zi din toate sursele și are grijă de somn și de apă; produsele cu cafeină nu sunt pentru minori.',
-  keyword: 'suplimente gaming',
+  keyword: 'suplimente pentru gaming',
   tags: ['Pre-workout', 'hub:suplimente-pre-workout', 'intent:ce-este:suplimente-gaming'],
   imageAlt: '',
   intrebariRadar: [

@@ -29,13 +29,13 @@ const DIR91 = '<a href="https://eur-lex.europa.eu/eli/dir/2011/91/oj" rel="noope
 const REG852 = '<a href="https://eur-lex.europa.eu/eli/reg/2004/852/oj" rel="noopener">Regulamentul (CE) nr. 852/2004</a>';
 
 const SHORT = shortBox([
-  '„Marcă românească” spune a cui e marca și cine răspunde de produs. „Fabricat în România” sau „fabricat în UE” spune unde a fost făcut. Sunt două informații diferite.',
+  'La suplimente românești, „marcă românească” spune a cui e marca și cine răspunde de produs. „Fabricat în România” sau „fabricat în UE” spune unde a fost făcut. Sunt două informații diferite.',
   'Pe etichetă sunt obligatorii, printre altele, numele și adresa operatorului care răspunde de produs, lotul și data durabilității minimale.',
   'ISO 22000 este un standard pentru sistemul de siguranță alimentară al unității; HACCP este metoda de control al riscurilor, cerută de legislația UE.',
   'Prime Supplements este o marcă românească (Cisnădie, Sibiu), cu toate produsele fabricate în UE și notificate în România.',
 ]);
 
-const BODY = `<p><strong>Suplimentele românești sunt cele vândute sub o marcă românească, de o firmă din România care răspunde de produs; „fabricat în UE” arată unde au fost produse. Pe etichetă cauți operatorul responsabil, lotul, termenul, ingredientele și avertismentele în română, plus notificarea. De aici afli mai mult decât din steagul de pe ambalaj.</strong></p>
+const BODY = `<p><strong>Suplimentele românești sunt cele vândute sub o marcă românească, de o firmă din România care răspunde de produs; „fabricat în UE” arată unde au fost produse. Pe etichetă cauți operatorul responsabil, lotul, termenul, ingredientele și avertismentele în română, plus notificarea.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -58,7 +58,6 @@ ${table(['Ce scrie', 'Ce înseamnă', 'Unde verifici'], [
   ['Fabricat în UE', 'produsul a fost fabricat într-un stat membru, sub regulile UE', 'eticheta sau pagina produsului'],
   ['Ingredient cu marcă', 'materia primă vine de la un producător anume, cu marca lui', 'lista ingredientelor (de exemplu Creapure®)'],
 ])}
-<p>Niciuna dintre mențiuni nu spune singură că produsul e bun; îți spun cui te adresezi și sub ce reguli a fost făcut.</p>
 
 ${productBox(W, 'Marcă românească, fabricat în UE. Concentrat proteic din zer, 24,4 g de proteine în porția de 30 g (Bourbon Vanilla), 66 de porții.', 'Vezi produsul')}
 
@@ -75,11 +74,11 @@ ${productBox(W, 'Marcă românească, fabricat în UE. Concentrat proteic din ze
 
 <h2 id="iso-haccp">Ce înseamnă ISO 22000 și HACCP</h2>
 <p>ISO 22000 este un standard internațional pentru sistemul de management al siguranței alimentelor dintr-o unitate, iar HACCP este metoda prin care unitatea își identifică și își controlează riscurile. Certificarea privește felul în care lucrează fabrica, nu fiecare cutie în parte.</p>
-<p>HACCP nu e opțional: ${REG852} cere operatorilor din sectorul alimentar proceduri permanente bazate pe aceste principii (articolul 5). Asta înseamnă identificarea riscurilor, puncte critice de control, monitorizare, măsuri corective și evidențe scrise. ISO 22000 include HACCP și adaugă un sistem de management verificat din exterior.</p>
+<p>HACCP nu e opțional: ${REG852} cere operatorilor din sectorul alimentar proceduri permanente bazate pe aceste principii (articolul 5). ISO 22000 include HACCP și adaugă un sistem de management verificat din exterior.</p>
 
 <h2 id="romana-notificare">De ce contează eticheta în română și notificarea</h2>
 <p>Eticheta în română contează pentru că acolo sunt alergenii, doza și avertismentele. Informațiile obligatorii trebuie redactate într-o limbă ușor de înțeles de consumatorii din țara în care se vinde produsul (${REG1169}, articolul 15).</p>
-<p>Notificarea este al doilea semn. ${DIR46} le permite statelor să ceară celui care pune produsul pe piață să notifice autoritatea competentă, cu modelul etichetei (articolul 10). În România, suplimentele se notifică înainte de vânzare.</p>
+<p>${DIR46} le permite statelor să ceară celui care pune produsul pe piață să notifice autoritatea competentă, cu modelul etichetei (articolul 10). În România, suplimentele se notifică înainte de vânzare.</p>
 
 <h2 id="cum-verifici">Cum verifici un supliment în cinci pași</h2>
 <p>Verificarea se face în două minute, pe pagina produsului și pe ambalaj:</p>
@@ -108,7 +107,7 @@ ${table(['Ce verifici', 'Prime Whey 2 kg', 'Creatină Creapure®'], [
 <p>Pentru corp contează ce scrie în tabelul nutrițional și câtă proteină mănânci pe zi, nu țara mărcii. Proteinele contribuie la creșterea masei musculare (${REG}), indiferent de marcă.</p>
 <p>Poziția Societății Internaționale de Nutriție Sportivă recomandă 1,4–2,0 g de proteine pe kilogram pe zi celor care se antrenează (${pubmed('28642676', 'Jäger și colab., 2017')}). O meta-analiză pe 49 de studii și 1.863 de participanți nu a găsit câștiguri suplimentare peste aproximativ 1,6 g/kg pe zi (${pubmed('28698222', 'Morton și colab., 2018')}).</p>
 <p>La creatină e la fel: forma monohidrat este cea mai studiată (${pubmed('28615996', 'Kreider și colab., 2017')}). Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate; efectul benefic se obține la un consum zilnic de 3 g de creatină (${REG}).</p>
-<p>Originea contează la eticheta în română, notificare și retur. Prețurile le compari pe gramul de proteină, cum am arătat în analiza <a href="/blogs/news/cat-costa-proteina-din-zer-romania">cât costă proteina din zer în România</a>.</p>
+<p>Prețurile le compari pe gramul de proteină, cum am arătat în analiza <a href="/blogs/news/cat-costa-proteina-din-zer-romania">cât costă proteina din zer în România</a>.</p>
 
 ${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Creapure®). Porție de 5 g, doza zilnică recomandată 3–5 g; tub de 300 g sau 500 g.', 'Vezi produsul')}
 
@@ -120,7 +119,7 @@ ${productBox(C, 'Un singur ingredient: creatină monohidrată micronizată (Crea
 <h3>Proteină românească sau din import, contează?</h3>
 <p>Pentru aportul de proteine contează cifrele de pe etichetă. Originea contează la etichetă în română, notificare, retur și contact.</p>
 <h3>Magazin românesc sau magazin din străinătate, ce aleg?</h3>
-<p>Alege-l pe cel la care poți verifica firma, eticheta în română, notificarea produsului și politica de retur. La un magazin din România, firma este mai ușor de verificat.</p>
+<p>Alege-l pe cel la care poți verifica firma, eticheta în română, notificarea produsului și politica de retur.</p>
 <h3>Unde găsesc suplimente sportive românești?</h3>
 <p>Pe site-urile mărcilor, în magazine fizice și în săli. Produsele Prime Supplements se găsesc pe primesupplements.ro, în magazinul PrimeStore din Sibiu (Strada Rahovei nr. 45A) și în sălile partenere.</p>
 <h3>Care sunt cele mai bune mărci românești de suplimente sportive?</h3>

@@ -71,7 +71,7 @@ ${productBox(PB, '100% unt de arahide din arahide prăjite: 26 g de proteine și
 <p>Combinația ca atare nu are nicio mențiune autorizată: este mâncare obișnuită, ușor de cântărit.</p>
 
 <h2 id="studii">Ce arată studiile și ce nu</h2>
-<p>Nu am găsit niciun studiu care să fi testat exact o banană cu unt de arahide mâncată înainte de sală; există studii despre fiecare aliment în parte, în alte situații.</p>
+<p>Nu am găsit niciun studiu care să fi testat exact o banană cu unt de arahide mâncată înainte de sală; există studii despre ${pubmed('22616015', 'banane')} și despre ${pubmed('42516258', 'untul de arahide')}, luate separat, în alte situații.</p>
 <p>Despre banane: 14 cicliști antrenați au făcut două probe de 75 km, o dată cu banane, o dată cu o băutură cu 6% carbohidrați, luate în timpul efortului. Timpul și glicemia nu au diferit între cele două (${pubmed('22616015', 'Nieman și colab., 2012')}). Limitele: lot mic, ciclism de anduranță, banane mâncate în timpul efortului, iar studiul a fost finanțat de un producător de banane.</p>
 <p>Despre untul de arahide: 17 adulți de 30–55 de ani au făcut 16 săptămâni de antrenament combinat și au primit după fiecare ședință un smoothie cu unt de arahide sau unul cu aceleași calorii, fără arahide. Masa slabă a crescut cu 4% în ambele grupuri, fără diferență între ele (${pubmed('42516258', 'Moon și colab., 2026')}).</p>
 <p>Pe scurt: gustarea e bună pentru că îți place și o tolerezi, nu pentru un efect special.</p>

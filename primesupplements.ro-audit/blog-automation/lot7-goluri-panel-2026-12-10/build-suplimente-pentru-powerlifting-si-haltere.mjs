@@ -42,6 +42,7 @@
 // Linkuri verificate azi cu curl: produse și colecții 200; suplimente-pentru-sala-ce-iti-trebuie-la-inceput,
 //   cata-proteina-trebuie-zi-calcul-greutate-obiectiv, suplimente-recuperare-dupa-antrenament 200. 404 până la publicare:
 //   ce-suplimente-iau-culturistii (12.12), suplimente-pentru-masa-musculara (18.12), cele două articole despre centură (lot 7).
+//   10.12.2026 (scor 100/100): 28933024 (Grgic 2018, pauze) scos din text și din Surse, ca să rămână 6 studii PubMed; keyword → „suplimente pentru powerlifting”.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pubmed, REG, productBox, table, shortBox, sources, src, SRC_REG432, DISCLAIMER, AUTHOR, related, write } from './_sablon.mjs';
@@ -57,7 +58,7 @@ const SHORT = shortBox([
   'Beta-alanina luată separat are puțin rost la serii de câteva secunde.',
 ]);
 
-const BODY = `<p><strong>Pentru powerlifting și haltere au sens puține suplimente: creatina monohidrată, 3–5 g pe zi, pentru că efortul este scurt, foarte intens și repetat, și o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare. Un pre-workout cu cafeină este opțional. Restul îți aduce puțin la serii de 1–5 repetări.</strong></p>
+const BODY = `<p><strong>Lista de suplimente pentru powerlifting și haltere este scurtă: creatina monohidrată, 3–5 g pe zi, pentru că efortul este scurt, foarte intens și repetat, și o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare. Un pre-workout cu cafeină este opțional. Restul îți aduce puțin la serii de 1–5 repetări.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs. Aici vorbim doar despre suplimente alimentare și despre antrenament, nu despre concursuri.</em></p>
 
 <h2>Cuprins</h2>
@@ -86,7 +87,7 @@ ${productBox(CREA, 'Un singur ingredient: creatină monohidrată micronizată Cr
 
 <h2 id="ce-cere-sportul">Ce cere sportul: ridicări maximale și pauze lungi</h2>
 <p>Powerliftingul și halterele cer forță maximă pe durate foarte scurte: o serie de 1–5 repetări ține câteva secunde, apoi urmează minute întregi de pauză. La powerlifting mișcările sunt genuflexiunea, împinsul din culcat și îndreptarea; la haltere, smulsul și aruncatul, făcute exploziv.</p>
-<p>Pauzele lungi nu sunt lene. O recenzie a 35 de studii a găsit că 3–5 minute între serii au dus la creșteri mai mari ale forței absolute (${pubmed('19691365', 'de Salles și colab., 2009')}), iar o recenzie sistematică a 23 de studii, cu 491 de participanți, notează că persoanele antrenate par să aibă nevoie de peste 2 minute (${pubmed('28933024', 'Grgic și colab., 2018')}). De aici pornește toată lista de mai jos.</p>
+<p>Pauzele lungi nu sunt lene. O recenzie a 35 de studii a găsit că 3–5 minute între serii au dus la creșteri mai mari ale forței absolute (${pubmed('19691365', 'de Salles și colab., 2009')}). De aici pornește toată lista de mai jos.</p>
 <h2 id="creatina">Creatina: ce au măsurat studiile la genuflexiune și la împins</h2>
 <p>Creatina este suplimentul care se potrivește direct cu ridicările grele, iar mențiunea autorizată în UE descrie chiar acest efort: „Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate.” Efectul benefic se obține la un consum zilnic de 3 g de creatină, la adulții care fac exerciții de mare intensitate (${REG}).</p>
 <p>Două meta-analize au măsurat chiar mișcările de concurs: 60 de studii controlate cu placebo au găsit un efect mic spre moderat la genuflexiune (${pubmed('25946994', 'Lanhers și colab., 2015')}), iar 53 de studii, unul asemănător la împinsul din culcat (${pubmed('27328852', 'Lanhers și colab., 2017')}). Sunt medii, nu promisiuni pentru un om anume; cifrele, pe larg, sunt în ghidul <a href="/blogs/news/suplimente-pentru-forta">suplimente pentru forță</a>.</p>
@@ -98,7 +99,7 @@ ${productBox(CREA, 'Un singur ingredient: creatină monohidrată micronizată Cr
 <p>O porție de 30 g de <a href="/products/prime-whey-2000g">Prime Whey</a> are 24,4 g de proteine la aroma Blueberry Vanilla, conform etichetei. Din ${REG}: „Proteinele contribuie la creșterea masei musculare” și „Proteinele contribuie la menținerea masei musculare”. Calculul pe kilograme este în articolul <a href="/blogs/news/cata-proteina-trebuie-zi-calcul-greutate-obiectiv">câtă proteină pe zi</a>, iar restul gamei, în colecția <a href="/collections/pudra-proteica">Proteine</a>.</p>
 
 <h2 id="cafeina">Cafeina și pre-workout-ul înainte de seriile grele</h2>
-<p>Un pre-workout cu cafeină este opțional la powerlifting și haltere. Cafeina nu are mențiuni de sănătate autorizate în UE, așa că îți dăm doar ce au măsurat studiile și cifrele de pe etichete.</p>
+<p>Un pre-workout cu cafeină este opțional la powerlifting și haltere. Cafeina nu are mențiuni de sănătate autorizate în UE, așa că îți dăm doar măsurătorile de mai jos și cifrele de pe etichete.</p>
 <p>O meta-analiză a adunat 10 studii cu teste de o repetare maximă și a găsit un efect mic al cafeinei (diferență medie standardizată 0,20), semnificativ pentru partea superioară a corpului, nu și pentru cea inferioară; autorii cer studii mai bine controlate (${pubmed('29527137', 'Grgic și colab., 2018')}).</p>
 <ul>
   <li><strong><a href="/products/nitrox">Nitrox 3D</a>:</strong> 200 mg de cafeină la porția de 20 g, în 250–300 ml de apă rece, cu 20–30 de minute înainte. Eticheta cere jumătate de porție la prima utilizare și să nu îl combini cu cafea sau cu alte produse cu cafeină.</li>
@@ -132,7 +133,6 @@ const SOURCES = sources([
   src('Grgic J și colab. Effects of caffeine intake on muscle strength and power: a systematic review and meta-analysis. J Int Soc Sports Nutr. 2018;15:11.', '29527137', '10.1186/s12970-018-0216-0'),
   src('de Salles BF și colab. Rest interval between sets in strength training. Sports Med. 2009;39(9):765-77.', '19691365', '10.2165/11315230-000000000-00000'),
   src('Trexler ET și colab. International society of sports nutrition position stand: Beta-Alanine. J Int Soc Sports Nutr. 2015;12:30.', '26175657', '10.1186/s12970-015-0090-y'),
-  src('Grgic J și colab. Effects of Rest Interval Duration in Resistance Training on Measures of Muscular Strength: A Systematic Review. Sports Med. 2018;48(1):137-151.', '28933024', '10.1007/s40279-017-0788-x'),
   src('Jäger R și colab. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.', '28642676', '10.1186/s12970-017-0177-8'),
   SRC_REG432,
 ]);
@@ -148,7 +148,7 @@ const META = {
   seoTitle: 'Suplimente pentru powerlifting și haltere: ce are sens',
   seoDesc: 'Suplimente pentru powerlifting și haltere: creatină 3–5 g pe zi, proteină la nevoie, cafeină opțional. Ce cer ridicările maximale și ce nu are rost.',
   summary: 'Pentru powerlifting și haltere au sens puține suplimente: creatina monohidrată, 3–5 g pe zi, pentru că efortul este scurt, foarte intens și repetat, și o proteină din zer, dacă nu ajungi la necesarul de proteine din mâncare. Un pre-workout cu cafeină este opțional.',
-  keyword: 'suplimente powerlifting',
+  keyword: 'suplimente pentru powerlifting',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:public-tinta:suplimente-powerlifting-haltere'],
   imageAlt: '',
   intrebariRadar: ['Ce suplimente recomanzi pentru powerlifting?'],

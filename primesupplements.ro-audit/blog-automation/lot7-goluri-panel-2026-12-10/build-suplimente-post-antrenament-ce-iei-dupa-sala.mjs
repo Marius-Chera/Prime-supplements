@@ -92,7 +92,7 @@ ${table(['Varianta', 'Ce pui', 'Ce iese'], [
   <li><strong>Băutura intra-workout.</strong> <a href="/products/cluster-bomb-1000g">Cluster Bomb</a> se bea pe parcursul antrenamentului; are 19,9 g de carbohidrați și 2400 mg de creatină pe porție, deci nu dublezi creatina fără să aduni dozele.</li>
   <li><strong>Aminoacizii în locul proteinei.</strong> Într-un studiu pe 24 de bărbați, la 3–5 ore după antrenament doar doza întreagă de 25 g de zer a mai ținut sinteza proteinelor musculare peste nivelul de repaus, față de o doză mică de zer completată cu aminoacizi (${pubmed('22451437', 'Churchward-Venne și colab., 2012')}). Aminoacizii esențiali nu au mențiuni de sănătate autorizate în UE.</li>
 </ul>
-<p>Ce au măsurat studiile despre durerea musculară, glutamină și magneziu am scris separat, în <a href="/blogs/news/suplimente-recuperare-dupa-antrenament">suplimente pentru recuperare după antrenament</a>.</p>
+<p>Ce s-a măsurat despre durerea musculară, glutamină și magneziu am scris separat, în <a href="/blogs/news/suplimente-recuperare-dupa-antrenament">suplimente pentru recuperare după antrenament</a>.</p>
 
 ${productBox(CREA, 'Un singur ingredient: creatină monohidrată micronizată (Creapure®). Porție de 5 g, doza zilnică 3–5 g, în apă sau în shake-ul proteic de după sală.', 'Vezi Creatina Creapure®')}
 
@@ -120,7 +120,7 @@ const SOURCES = sources([
 ]);
 
 const RELATED = related([
-  { handle: 'suplimente-recuperare-dupa-antrenament', title: 'Suplimente pentru recuperare după antrenament: ce are dovezi', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-plaja-recovery-shaker-masura-1.jpg?v=1796655156', summary: 'Ce are mențiuni autorizate în UE și ce au măsurat studiile despre proteină, creatină, glutamină și magneziu.' },
+  { handle: 'suplimente-recuperare-dupa-antrenament', title: 'Suplimente pentru recuperare după antrenament: ce are dovezi', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-plaja-recovery-shaker-masura-1.jpg?v=1796655156', summary: 'Ce are mențiuni autorizate în UE și ce s-a măsurat despre proteină, creatină, glutamină și magneziu.' },
   { handle: 'cand-se-ia-proteina', title: 'Când se ia proteina: înainte sau după antrenament? Ce contează', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-whey-isolate-proteina-prime-whey-go-protein-timing-1775824267307.png?v=1792129206', summary: 'Înainte sau după, rezultatele sunt asemănătoare; totalul de proteine din zi contează cel mai mult.' },
 ]);
 

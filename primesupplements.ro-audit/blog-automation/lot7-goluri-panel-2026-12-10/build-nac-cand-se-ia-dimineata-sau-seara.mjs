@@ -26,13 +26,13 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'nac-80-caps', title: 'NAC – N-acetilcisteină 500 mg, 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_NAC_80caps_front.jpg?v=1794828861' };
 
 const SHORT = shortBox([
-  'Eticheta NAC de la Prime Supplements spune: o capsulă de 500 mg pe zi, de preferat pe stomacul gol. Nu fixează o oră.',
-  'Dimineața sau seara: nu am găsit niciun studiu care să compare cele două momente. Alegi ora pe care o poți repeta zilnic.',
-  'În studii, NAC luat pe gură ajunge la vârf în sânge după 1–2 ore; despre absorbția lângă mâncare, o recenzie spune că lipsesc datele.',
+  'NAC când se ia? Eticheta NAC de la Prime Supplements spune: o capsulă de 500 mg pe zi, de preferat pe stomacul gol. Nu fixează o oră.',
+  'Dimineața sau seara: nu am găsit nicio lucrare care să compare cele două momente. Alegi ora pe care o poți repeta zilnic.',
+  `În studii, NAC luat pe gură ajunge la vârf în sânge după 1–2 ore (${pubmed('2029805', 'Holdiness, 1991')}); despre absorbția lângă mâncare, aceeași recenzie spune că lipsesc datele.`,
   'În UE, NAC nu are nicio mențiune de sănătate autorizată, deci momentul nu „activează” vreun efect.',
 ]);
 
-const BODY = `<p><strong>NAC (N-acetilcisteina) se ia așa cum scrie pe eticheta produsului tău. La NAC de la Prime Supplements, eticheta indică o capsulă de 500 mg pe zi, de preferat pe stomacul gol, și nu fixează o oră. Nu am găsit niciun studiu care să compare dimineața cu seara, așa că alegi momentul pe care îl poți repeta zilnic și păstrezi doza.</strong></p>
+const BODY = `<p><strong>NAC (N-acetilcisteina) se ia așa cum scrie pe eticheta produsului tău. La NAC de la Prime Supplements, eticheta indică o capsulă de 500 mg pe zi, de preferat pe stomacul gol, și nu fixează o oră. Nu am găsit nicio lucrare care să compare dimineața cu seara, așa că alegi momentul pe care îl poți repeta zilnic și păstrezi doza.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplul folosește capsulele noastre de NAC, pentru că le cunoaștem eticheta rând cu rând; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -47,7 +47,7 @@ const BODY = `<p><strong>NAC (N-acetilcisteina) se ia așa cum scrie pe eticheta
 </ul>
 
 <h2 id="raspuns">NAC: când se ia, pe scurt</h2>
-<p>NAC se ia o dată pe zi, în doza de pe etichetă, la ora care îți este cel mai ușor de ținut; nici eticheta, nici studiile nu indică o oră mai bună decât alta.</p>
+<p>NAC se ia o dată pe zi, în doza de pe etichetă, la ora care îți este cel mai ușor de ținut; nici eticheta, nici <a href="#dimineata-sau-seara">studiile de mai jos</a> nu indică o oră mai bună decât alta.</p>
 <p>Singura preferință tipărită pe <a href="/products/nac-80-caps">NAC 500 mg, 80 de capsule</a> este „de preferat pe stomacul gol”. Restul ține de obișnuință: o capsulă luată zilnic la aceeași oră se uită mai greu decât una luată când îți amintești.</p>
 <p>Un lucru nu depinde de oră: în UE, N-acetilcisteina nu are nicio mențiune de sănătate autorizată în ${REG}. Niciun moment al zilei nu îi dă unui supliment cu NAC dreptul să promită un efect.</p>
 
@@ -65,7 +65,7 @@ ${table(['Ce scrie pe etichetă', 'Ce înseamnă pentru momentul zilei'], [
 <p>Fiecare capsulă are 500 mg de N-acetilcisteină, iar flaconul de 80 de capsule ajunge 80 de zile. Produsul nu se recomandă persoanelor sub 18 ani și femeilor în perioada de sarcină și alăptare; lista completă este în articolul <a href="/blogs/news/nac-contraindicatii-cine-nu-il-ia">NAC: contraindicații și cine nu îl ia</a>.</p>
 
 <h2 id="dimineata-sau-seara">Dimineața sau seara: ce arată studiile</h2>
-<p>Studiile despre NAC luat pe gură au măsurat cât de repede ajunge în sânge și cât rămâne acolo, nu dacă dimineața e mai bună decât seara. Din ce am găsit, nimeni nu a comparat cele două momente.</p>
+<p>Studiile despre NAC luat pe gură, rezumate într-o recenzie de farmacocinetică (${pubmed('2029805', 'Holdiness, 1991')}), au măsurat cât de repede ajunge în sânge și cât rămâne acolo, nu dacă dimineața e mai bună decât seara. Din ce am găsit, nimeni nu a comparat cele două momente.</p>
 <ul>
   <li><strong>Cât de repede ajunge în sânge.</strong> O recenzie de farmacocinetică notează că, după o doză orală de 200–400 mg, concentrația maximă în plasmă apare în 1–2 ore (${pubmed('2029805', 'Holdiness, 1991')}). Într-un studiu pe 30 de voluntari sănătoși care au luat comprimate de 600 mg, vârful a apărut la aproximativ o oră (${pubmed('33146843', 'Papi și colab., 2021')}).</li>
   <li><strong>Cât rămâne.</strong> Într-un studiu mic, pe 10 voluntari, după o singură doză de 200 mg substanța a mai putut fi măsurată în plasmă până la 12 ore (${pubmed('1878531', 'Gabard și Mascher, 1991')}).</li>
@@ -84,8 +84,7 @@ ${table(['Ce scrie pe etichetă', 'Ce înseamnă pentru momentul zilei'], [
 </ul>
 
 <h2 id="antrenament">Înainte sau după antrenament</h2>
-<p>Nu există o regulă care să lege capsula de NAC de ora antrenamentului: eticheta nu pomenește antrenamentul, iar studiile la sportivi au folosit alte doze și alte scheme.</p>
-<p>O meta-analiză a cercetărilor pe sportivi a găsit doze între 1,2 și 20 g pe zi și a conchis că NAC nu poate fi recomandat pentru performanță (${pubmed('28102488', 'Rhodes și Braakhuis, 2017')}). O capsulă are 0,5 g, deci protocoalele din acele studii nu se pot copia cu un flacon de supliment și nici nu ar trebui.</p>
+<p>Nu există o regulă care să lege capsula de NAC de ora antrenamentului: eticheta nu pomenește antrenamentul, iar studiile la sportivi au folosit alte doze și alte scheme. O meta-analiză a cercetărilor pe sportivi a găsit doze între 1,2 și 20 g pe zi și a conchis că NAC nu poate fi recomandat pentru performanță (${pubmed('28102488', 'Rhodes și Braakhuis, 2017')}). O capsulă are 0,5 g, deci protocoalele din acele studii nu se pot copia cu un flacon de supliment și nici nu ar trebui.</p>
 <p>Ce au găsit recenziile, cu limite cu tot, am rezumat în <a href="/blogs/news/nac-sportivi-se-studiaza">NAC pentru sportivi: ce se studiază</a>. Legătura cu cisteina și glutationul este explicată în <a href="/blogs/news/nac-glutationul-legatura-exista">NAC și glutationul: ce legătură există</a>.</p>
 
 <h2 id="rutina">Cum îți alegi ora, pe situații</h2>
@@ -110,7 +109,7 @@ ${productBox(P, 'Flacon cu 80 de capsule, 500 mg de N-acetilcisteină pe capsul�
 <h3>NAC: când se ia?</h3>
 <p>O dată pe zi, în doza de pe etichetă. La NAC de la Prime Supplements: o capsulă de 500 mg, de preferat pe stomacul gol. Eticheta nu indică o oră, deci alegi una pe care o poți repeta zilnic.</p>
 <h3>NAC se ia dimineața sau seara?</h3>
-<p>Oricare. Nu am găsit niciun studiu care să compare dimineața cu seara, iar eticheta nu alege. Dimineața, înainte de micul dejun, este de obicei cel mai simplu mod de a prinde stomacul gol.</p>
+<p>Oricare. Nu am găsit nicio lucrare care să compare dimineața cu seara, iar eticheta nu alege. Dimineața, înainte de micul dejun, este de obicei cel mai simplu mod de a prinde stomacul gol.</p>
 <h3>NAC se ia pe stomacul gol sau după masă?</h3>
 <p>Eticheta spune „de preferat pe stomacul gol”. O recenzie de farmacocinetică notează că lipsesc datele despre absorbția lângă alimente (${pubmed('2029805', 'Holdiness, 1991')}). Dacă îți face rău pe nemâncate, întreabă farmacistul.</p>
 <h3>NAC se ia înainte sau după antrenament?</h3>
@@ -136,7 +135,7 @@ const RELATED = related([
 
 const META = {
   handle: 'nac-cand-se-ia-dimineata-sau-seara',
-  title: 'NAC: când se ia, dimineața sau seara, și ce scrie pe etichetă',
+  title: 'NAC când se ia: dimineața sau seara și ce scrie pe etichetă',
   seoTitle: 'NAC: când se ia, dimineața sau seara? Ce spune eticheta',
   seoDesc: 'NAC: când se ia? Eticheta indică o capsulă de 500 mg pe zi, de preferat pe stomacul gol, fără oră fixă. Vezi ce arată studiile și cum alegi momentul.',
   summary: 'NAC (N-acetilcisteina) se ia după eticheta produsului: la NAC de la Prime Supplements, o capsulă de 500 mg pe zi, de preferat pe stomacul gol. Eticheta nu fixează o oră, iar studiile nu au comparat dimineața cu seara, deci alegi momentul pe care îl poți repeta zilnic.',

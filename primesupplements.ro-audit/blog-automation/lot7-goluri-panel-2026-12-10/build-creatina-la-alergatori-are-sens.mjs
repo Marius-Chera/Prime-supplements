@@ -24,13 +24,13 @@ const CREA = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohid
 const MICRO = { handle: 'creatina-monohidrat-micronized-300g-fara-aroma', title: 'Creatină monohidrată micronizată fără aromă, 300 g', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/ALLMERCH-CREATINE300g1.jpg?v=1794828954' };
 
 const SHORT = shortBox([
-  'Creatina are sens la alergătorii care fac și intervale, sprinturi, pante sau sală; la ritm constant, studiile nu arată un câștig.',
+  `Creatina are sens la alergătorii care fac și intervale, sprinturi, pante sau sală; la ritm constant, o ${pubmed('36877404', 'meta-analiză')} nu a găsit un câștig.`,
   'Nu contează dacă o iei înainte de alergare: contează doza zilnică, 3–5 g.',
   'Poate adăuga în jur de un kilogram pe cântar, mai ales cu fază de încărcare.',
-  'Studiile controlate nu au găsit că ar strica hidratarea sau toleranța la căldură.',
+  `${pubmed('19295968', 'Studiile controlate')} nu au găsit că ar strica hidratarea sau toleranța la căldură.`,
 ]);
 
-const BODY = `<p><strong>Creatina are sens la alergători dacă pe lângă alergarea în ritm constant fac și intervale, sprinturi, repetări în pantă sau sală. Creatina înainte de alergare nu aduce nimic în plus: contează doza zilnică de 3–5 g, nu ora. Pentru anduranța propriu-zisă, o meta-analiză nu a găsit niciun câștig, iar cântarul poate urca cu aproximativ un kilogram.</strong></p>
+const BODY = `<p><strong>Creatina are sens la alergători dacă pe lângă alergarea în ritm constant fac și intervale, sprinturi, repetări în pantă sau sală. Creatina înainte de alergare nu este mai bună decât la altă oră: contează doza zilnică de 3–5 g, nu ora. Pentru anduranța propriu-zisă, o meta-analiză nu a găsit niciun câștig, iar cântarul poate urca cu aproximativ un kilogram.</strong> Sursa: ${pubmed('36877404', 'Fernández-Landa și colab., 2023')}.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv creatină. Tocmai de aceea spunem și când nu are rost; exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră.</em></p>
 
 <h2>Cuprins</h2>

@@ -33,7 +33,7 @@ const VC = { handle: 'vitamin-c-1000-80-caps', title: 'Vitamina C 1000 mg – 80
 const COL = { handle: 'complete-collagen', title: 'Colagen hidrolizat lichid Complete Collagen – 500 ml', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIMECOMPLETECOLLAGEN_500ml_front.jpg?v=1794828862' };
 
 const SHORT = shortBox([
-  'În UE nu există nicio mențiune de sănătate autorizată formulată „pentru articulații”. Există mențiuni pentru ligamente și pentru sistemul osos.',
+  'Suplimente pentru articulații: în UE nu este autorizată nicio mențiune de sănătate formulată „pentru articulații”. Există mențiuni pentru ligamente și pentru sistemul osos.',
   'Vitamina C are mențiunea despre formarea normală a colagenului; vitaminele D și K și proteinele au mențiuni despre sistemul osos.',
   'Colagenul hidrolizat și omega-3 nu au nicio mențiune autorizată legată de articulații.',
   'La sală, încărcarea crescută treptat și tehnica fac mai mult decât orice flacon.',
@@ -75,7 +75,7 @@ ${table(['Nutrient', 'Mențiunea, în formularea oficială', 'În produsele noas
   ['Proteine', '„Proteinele contribuie la menținerea sănătății sistemului osos”', 'orice aliment sau pudră care este sursă de proteine'],
 ])}
 <p>Fiecare mențiune are o condiție: produsul trebuie să fie cel puțin „sursă” de acel nutrient. La vitamine, asta înseamnă minimum 15% din valoarea nutrițională de referință (VNR) din ${REG1169}; pentru vitamina C, 12 mg din VNR-ul de 80 mg.</p>
-<p>Un detaliu de traducere: versiunea în engleză a regulamentului spune „cartilage” (cartilaj) acolo unde textul oficial în română spune „ligamentelor”. Folosim formularea în română. Legătura dintre vitamina C și colagen este explicată în articolul <a href="/blogs/news/vitamina-c-colagenul-rolul-piele-articulatii">Vitamina C și colagenul: ce spune UE și ce arată studiile</a>.</p>
+<p>Un detaliu de traducere: versiunea în engleză a textului (${REG}) spune „cartilage” (cartilaj) acolo unde textul oficial în română spune „ligamentelor”. Folosim formularea în română. Legătura dintre vitamina C și colagen este explicată în articolul <a href="/blogs/news/vitamina-c-colagenul-rolul-piele-articulatii">Vitamina C și colagenul: ce spune UE și ce arată studiile</a>.</p>
 
 <h2 id="fara-mentiuni">Colagen, omega-3 și alte ingrediente fără mențiuni</h2>
 <p>Colagenul hidrolizat, omega-3, glucozamina, condroitina, MSM și acidul hialuronic nu au în UE nicio mențiune autorizată legată de articulații. Ultimele patru nu apar deloc în lista din Reg. 432/2012.</p>
@@ -132,7 +132,7 @@ const SOURCES = sources([
 ]);
 
 const RELATED = related([
-  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Ce face vitamina C în formarea colagenului și ce au găsit studiile.' },
+  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Ce face vitamina C în formarea colagenului și ce mențiuni îi permite UE.' },
   { handle: 'colagen-hidrolizat-lichid-ce-este-cum-se-ia', title: 'Colagen hidrolizat lichid: ce este, cum îl alegi și cum se ia', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-sala-complete-collagen-2.jpg?v=1795895521', summary: 'Lichid sau pudră, ce citești pe etichetă și cum se ia.' },
 ]);
 

@@ -21,11 +21,11 @@ const P = { handle: 'turmeric-extract-80-caps', title: 'Extract de turmeric cu p
 const SHORT = shortBox([
   'Eticheta extractului nostru de turmeric cu piperină: nu se recomandă persoanelor sub 18 ani, femeilor însărcinate sau care alăptează.',
   'Întrebi medicul înainte dacă ai o afecțiune sau iei un tratament medicamentos, inclusiv anticoagulante, și înaintea unei intervenții chirurgicale.',
-  'Piperina a schimbat, într-un studiu mic, nivelurile din sânge ale unor medicamente; de aceea farmacistul trebuie să știe ce iei.',
+  `Piperina a schimbat, într-un studiu mic (${pubmed('1815977', 'Bano și colab., 1991')}), nivelurile din sânge ale unor medicamente; de aceea farmacistul trebuie să știe ce iei.`,
   'Un supliment alimentar nu are prospect. Atenționările sunt pe etichetă, iar doza zilnică nu se depășește.',
 ]);
 
-const BODY = `<p><strong>Contraindicațiile turmericului în capsule sunt cele de pe eticheta produsului. La extractul nostru de turmeric cu piperină, eticheta spune că nu se recomandă persoanelor sub 18 ani, femeilor însărcinate sau care alăptează. Dacă ai o afecțiune, iei un tratament medicamentos sau urmează o operație, întrebi medicul înainte.</strong></p>
+const BODY = `<p><strong>Turmeric contraindicații: la capsule, sunt cele de pe eticheta produsului. La extractul nostru de turmeric cu piperină, eticheta spune că nu se recomandă persoanelor sub 18 ani, femeilor însărcinate sau care alăptează. Dacă ai o afecțiune, iei un tratament medicamentos sau urmează o operație, întrebi medicul înainte.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Redăm atenționările de pe eticheta extractului nostru de turmeric cu piperină, pentru că o cunoaștem cuvânt cu cuvânt; pe orice alt produs, citești eticheta lui.</em></p>
 
 <h2>Cuprins</h2>
@@ -71,10 +71,10 @@ ${productBox(P, 'Supliment alimentar pentru adulți: 380 mg curcuminoide și 5 m
 <p>Dacă pe alt produs scrie „curcumină” și nu „turmeric”, verifici aceleași lucruri: câte miligrame pe porție, ce alte ingrediente are, pentru cine nu se recomandă. Ce este fiecare termen am explicat în ghidul <a href="/blogs/news/turmeric-cu-piperina-ce-este-cum-se-ia">turmeric cu piperină: ce este și cum se ia</a>.</p>
 
 <h2 id="medicamente">Piperina și medicamentele: ce s-a studiat</h2>
-<p>Piperina, compusul din piperul negru, a fost studiată pentru felul în care schimbă absorbția altor substanțe, inclusiv a unor medicamente. Rezultatele diferă de la un studiu la altul.</p>
+<p>Piperina, compusul din piperul negru, a fost studiată pentru felul în care schimbă absorbția altor substanțe, inclusiv a unor medicamente. Rezultatele diferă de la o lucrare la alta.</p>
 <p>Într-un studiu încrucișat, cu câte 6 voluntari sănătoși pe grup, 20 mg de piperină pe zi, timp de 7 zile, au dus la concentrații maxime și la expuneri mai mari pentru propranolol și teofilină, două medicamente (${pubmed('1815977', 'Bano și colab., 1991')}). Studiul este mic și vechi, iar doza de piperină e de patru ori mai mare decât cele 5 mg dintr-o capsulă de-a noastră.</p>
 <p>Un alt studiu, randomizat și controlat cu placebo, pe 8 voluntari sănătoși, a dat un preparat cu 4 g de curcuminoide și 24 mg de piperină înaintea a trei medicamente de test (midazolam, flurbiprofen, paracetamol). Nu a găsit schimbări semnificative ale nivelurilor acestora, iar autorii au conchis că o interacțiune importantă este puțin probabilă la folosirea pe termen scurt (${pubmed('22725836', 'Volak și colab., 2013')}). Limitele: doar trei medicamente, două zile, opt oameni.</p>
-<p>Ce reții: studiile sunt puține și mici și nu acoperă medicamentul tău. Dacă iei orice tratament, cu atât mai mult unul la care doza contează mult, cum sunt anticoagulantele, medicul sau farmacistul trebuie să știe de capsulă înainte să o începi.</p>
+<p>Ce reții: datele sunt puține, pe grupuri mici, și nu acoperă medicamentul tău. Dacă iei orice tratament, cu atât mai mult unul la care doza contează mult, cum sunt anticoagulantele, medicul sau farmacistul trebuie să știe de capsulă înainte să o începi.</p>
 
 <h2 id="ficat">Ce s-a raportat despre ficat</h2>
 <p>Sistemele de supraveghere au consemnat cazuri rare de afectare a ficatului la persoane care luau suplimente cu turmeric.</p>
@@ -122,7 +122,7 @@ const RELATED = related([
 
 const META = {
   handle: 'turmeric-contraindicatii-cine-nu-il-ia',
-  title: 'Turmeric: contraindicații și cine nu îl ia, după etichetă',
+  title: 'Turmeric contraindicații: cine nu îl ia, după etichetă',
   seoTitle: 'Turmeric: contraindicații și cine nu îl ia',
   seoDesc: 'Turmeric, contraindicații: atenționările de pe etichetă, cine nu ia capsulele (sub 18 ani, sarcină, alăptare) și când întrebi medicul sau farmacistul.',
   summary: 'Contraindicațiile turmericului în capsule sunt atenționările de pe etichetă: extractul nostru cu piperină nu se recomandă persoanelor sub 18 ani, femeilor însărcinate sau care alăptează. Cine are o afecțiune sau ia un tratament medicamentos întreabă medicul înainte.',

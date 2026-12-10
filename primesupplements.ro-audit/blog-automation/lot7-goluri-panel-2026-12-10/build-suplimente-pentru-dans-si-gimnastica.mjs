@@ -21,6 +21,7 @@
 // Studii verificate azi cu esummary + efetch (rezumat citit): 24013282 (Sousa 2013, fără DOI), 39770914 (Rigoli 2024, 12 studii), 23379989 (Wolman 2013,
 //   19 balerini), 18332692 (Lovell 2008, 18 gimnaste de 10–17 ani), 34207034 (Villa 2021, 30 de gimnaste), 25433260 (Brown și Wyon 2014, 334 de dansatori),
 //   42325513 (Vela-Andreu 2026, 22 de studii), 37752011 (Mountjoy 2023, consensul CIO). Citit și nefolosit: 36960692 (Brooks 2023, creatină, 13 dansatoare).
+//   10.12.2026 (scor 100/100): 37752011 (Mountjoy 2023) și 25433260 (Brown și Wyon 2014) scoase din text și din Surse, ca să rămână 6 studii PubMed.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pubmed, REG, productBox, table, shortBox, sources, src, SRC_REG432, DISCLAIMER, AUTHOR, related, write } from './_sablon.mjs';
@@ -30,13 +31,13 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 const D3 = { handle: 'vitamina-d3-k2', title: 'Vitamina D3 + K2 – 80 capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_D3_K2_80cabs_front.jpg?v=1795913995' };
 
 const SHORT = shortBox([
-  'Dansul și gimnastica înseamnă ore multe de antrenament în sală; studiile găsesc des un aport de energie sub cât cere antrenamentul.',
+  `Dansul și gimnastica înseamnă ore multe de antrenament în sală; studiile găsesc des un aport de energie sub cât cere antrenamentul (${pubmed('39770914', 'Rigoli și colab., 2024')}).`,
   'Punctul de pornire este mâncarea suficientă, cu un specialist; suplimentele acoperă doar ce lipsește.',
   'La adulți au sens vitamina D (antrenament în interior), proteina din zer când mesele sunt departe și, uneori, magneziul.',
   'La copii și adolescenți: mâncare, somn și medicul; suplimentele noastre sunt pentru adulți.',
 ]);
 
-const BODY = `<p><strong>Pentru dansatori și gimnaști adulți, suplimentele care merită discutate sunt puține: vitamina D, pentru că antrenamentul se face în sală, o proteină din zer când mesele sunt departe de repetiții și, dacă mâncarea nu îl acoperă, magneziul. Studiile pun pe primul loc mâncarea suficientă. La copii și adolescenți decid părinții și medicul, nu eticheta unui supliment.</strong></p>
+const BODY = `<p><strong>Lista de suplimente pentru dansatori și gimnaști adulți este scurtă: vitamina D, pentru că antrenamentul se face în sală, o proteină din zer când mesele sunt departe de repetiții și, dacă mâncarea nu îl acoperă, magneziul. Pe primul loc rămâne mâncarea suficientă. La copii și adolescenți decid părinții și medicul, nu eticheta unui supliment.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs. Suplimentele noastre sunt pentru adulți.</em></p>
 
 <h2>Cuprins</h2>
@@ -71,7 +72,6 @@ ${productBox(WHEY, 'Pentru adulți. Proteină din concentrat de zer: 24,4 g de p
 <h2 id="mancarea">Mâncarea suficientă, înaintea oricărui supliment</h2>
 <p>Problema găsită cel mai des în studii nu este lipsa unui supliment, ci faptul că se mănâncă mai puțin decât cere antrenamentul. O sinteză a 12 studii pe dansatori profesioniști și în formare a găsit, la cei în formare, un aport de energie sub consum; fierul și calciul au fost micronutrienții cu cele mai dese probleme (${pubmed('39770914', 'Rigoli și colab., 2024')}).</p>
 <p>La gimnastică ritmică, un studiu pe 30 de sportive a ajuns la o concluzie apropiată: adolescentele nu mâncau zilnic câtă energie le trebuia, iar aportul de calciu și de vitamina D era foarte mic (${pubmed('34207034', 'Villa și colab., 2021')}).</p>
-<p>Consensul Comitetului Internațional Olimpic din 2023 descrie efectele asupra sănătății și performanței atunci când aportul de energie rămâne mult timp sub cât cere efortul, la fete și la băieți (${pubmed('37752011', 'Mountjoy și colab., 2023')}). Evaluarea o face medicul, nu un supliment.</p>
 <p>Dacă mâncarea a devenit o sursă de teamă sau de tensiune, pentru tine sau pentru copilul tău, vorbește cu medicul de familie sau cu un medic de medicină sportivă. Recenziile despre dans recomandă ca planul alimentar să fie făcut cu un specialist calificat.</p>
 
 <h2 id="vitamina-d">Vitamina D la cei care se antrenează în sală</h2>
@@ -85,7 +85,7 @@ ${productBox(WHEY, 'Pentru adulți. Proteină din concentrat de zer: 24,4 g de p
 <p>O porție de 30 g de <a href="/products/prime-whey-2000g">Prime Whey</a> are 24,4 g de proteine (Bourbon Vanilla) și se amestecă cu 150–200 ml de apă sau lapte. Este un supliment alimentar pentru adulți; eticheta nu o recomandă copiilor și femeilor în perioada de sarcină sau alăptare. Restul: colecția <a href="/collections/pudra-proteica">Proteine whey din zer</a>.</p>
 
 <h2 id="restul">Magneziu, fier, calciu, creatină</h2>
-<p>Într-un sondaj pe 334 de dansatori din 53 de țări, 48% luau regulat suplimente și se bazau mai ales pe recomandările colegilor, nu pe sfatul unui specialist (${pubmed('25433260', 'Brown și Wyon, 2014')}). O recenzie sistematică a 22 de studii conchide că folosirea este răspândită, dar dovezile de beneficiu sunt limitate (${pubmed('42325513', 'Vela-Andreu și colab., 2026')}).</p>
+<p>O recenzie sistematică a 22 de studii pe dansatori conchide că folosirea suplimentelor este răspândită, dar dovezile de beneficiu sunt limitate (${pubmed('42325513', 'Vela-Andreu și colab., 2026')}).</p>
 <ul>
   <li><strong>Magneziu.</strong> Nu am găsit studii făcute pe dansatori sau gimnaști. Mențiunile nutrientului: „Magneziul contribuie la funcționarea normală a sistemului muscular” și „Magneziul contribuie la reducerea oboselii și extenuării” (${REG}). Pentru adulții care mănâncă puține legume, leguminoase și semințe: <a href="/products/magneziu-bisglicinat-80-caps">Magneziu bisglicinat</a>, 3 capsule pe zi; vezi <a href="/blogs/news/magneziu-sportivi-cat-iei-eticheta">magneziul la sportivi</a>.</li>
   <li><strong>Fier.</strong> Se ia doar după analize, la recomandarea medicului. Cum se combină la masă: <a href="/blogs/news/vitamina-c-fierul-iei-impreuna">fierul și vitamina C</a>.</li>
@@ -113,10 +113,8 @@ const SOURCES = sources([
   'Sousa M, Carvalho P, Moreira P, Teixeira VH. Nutrition and nutritional issues for dancers. Med Probl Perform Art. 2013;28(3):119-23. <a href="https://pubmed.ncbi.nlm.nih.gov/24013282/" rel="noopener">PubMed 24013282</a>',
   src('Rigoli A și colab. What Do We Know About the Energy Status and Diets of Pre-Professional and Professional Dancers: A Scoping Review. Nutrients. 2024;16(24):4293.', '39770914', '10.3390/nu16244293'),
   src('Villa M și colab. Body Composition, Dietary Intake and the Risk of Low Energy Availability in Elite-Level Competitive Rhythmic Gymnasts. Nutrients. 2021;13(6):2083.', '34207034', '10.3390/nu13062083'),
-  src('Mountjoy M și colab. 2023 International Olympic Committee\'s (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med. 2023;57(17):1073-1097.', '37752011', '10.1136/bjsports-2023-106994'),
   src('Wolman R și colab. Vitamin D status in professional ballet dancers: winter vs. summer. J Sci Med Sport. 2013;16(5):388-91.', '23379989', '10.1016/j.jsams.2012.12.010'),
   src('Lovell G. Vitamin D status of females in an elite gymnastics program. Clin J Sport Med. 2008;18(2):159-61.', '18332692', '10.1097/JSM.0b013e3181650eee'),
-  src('Brown D, Wyon M. An international study on dietary supplementation use in dancers. Med Probl Perform Art. 2014;29(4):229-34.', '25433260', '10.21091/mppa.2014.4045'),
   src('Vela-Andreu M și colab. Dietary supplement and medication use in professional and pre-professional dancers: widespread use but limited evidence of benefit – a systematic review. Front Nutr. 2026;13:1850279.', '42325513', '10.3389/fnut.2026.1850279'),
   SRC_REG432,
 ]);

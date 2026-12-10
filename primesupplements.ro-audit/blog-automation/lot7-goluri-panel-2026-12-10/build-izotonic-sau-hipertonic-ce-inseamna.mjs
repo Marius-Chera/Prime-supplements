@@ -27,11 +27,11 @@ const CB = { handle: 'cluster-bomb-1000g', title: 'Cluster Bomb – intra-workou
 const SHORT = shortBox([
   'Izotonic înseamnă o băutură cu aproximativ aceeași concentrație de particule dizolvate ca sângele. Hipertonic înseamnă mai concentrată, hipotonic mai diluată.',
   'Concentrația se măsoară prin osmolalitate (mOsm/kg). Pe etichetă apare rar, așa că te uiți la gramele de carbohidrați la 100 ml.',
-  'Pentru hidratarea din timpul efortului, într-o meta-analiză au ieșit cel mai bine băuturile hipotonice; între izotonice și hipertonice diferența nu a fost clară.',
+  `Pentru hidratarea din timpul efortului, într-o ${pubmed('34716905', 'meta-analiză')} au ieșit cel mai bine băuturile hipotonice; între izotonice și hipertonice diferența nu a fost clară.`,
   'Aceeași pudră poate da o băutură mai diluată sau mai concentrată, după câtă apă pui.',
 ]);
 
-const BODY = `<p><strong>Izotonic înseamnă că o băutură are aproximativ aceeași concentrație de particule dizolvate ca sângele. O băutură hipertonică este mai concentrată, iar una hipotonică este mai diluată. Diferența contează în timpul efortului: o băutură mai concentrată aduce mai mulți carbohidrați, dar iese mai încet din stomac, iar pentru hidratare studiile favorizează băuturile mai diluate.</strong></p>
+const BODY = `<p><strong>Izotonic sau hipertonic: izotonic înseamnă că o băutură are aproximativ aceeași concentrație de particule dizolvate ca sângele. O băutură hipertonică este mai concentrată, iar una hipotonică este mai diluată. Diferența contează în timpul efortului: o băutură mai concentrată aduce mai mulți carbohidrați, dar iese mai încet din stomac, iar pentru hidratare au ieșit mai bine băuturile mai diluate.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv o pudră pentru băutura de antrenament. Exemplele folosesc eticheta ei, pentru că o cunoaștem cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -108,7 +108,7 @@ ${productBox(CB, 'Tub de 1 kg, 33 de porții de 30 g. Aromele Pineapple, Raspber
 <h3>Izotonic sau hipertonic?</h3>
 <p>Pentru hidratare în timpul efortului, niciuna nu a ieșit clar în față într-o meta-analiză pe 28 de studii; cel mai bine au ieșit băuturile hipotonice (${pubmed('34716905', 'Rowlands și colab., 2022')}). O băutură hipertonică aduce mai mulți carbohidrați, dar iese mai încet din stomac.</p>
 <h3>Ce înseamnă hipotonic?</h3>
-<p>O băutură mai diluată decât sângele, sub 275 mOsm/kg în aceeași meta-analiză. Apa plată este exemplul cel mai simplu.</p>
+<p>O băutură mai diluată decât sângele, sub 275 mOsm/kg în aceeași ${pubmed('34716905', 'meta-analiză')}. Apa plată este exemplul cel mai simplu.</p>
 <h3>Cluster Bomb este izotonic?</h3>
 <p>Nu putem spune: eticheta nu declară osmolalitatea. Știm doar concentrația: aproximativ 5,0–6,6 g de carbohidrați la 100 ml, după câtă apă pui (calcul din cifrele de pe etichetă).</p>
 <h3>Pot face băutura mai concentrată?</h3>
@@ -124,7 +124,7 @@ const SOURCES = sources([
 ]);
 
 const RELATED = related([
-  { handle: 'dextrina-ciclica-vs-maltodextrina', title: 'Dextrina ciclică: ce este și diferența față de maltodextrină', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/hila_1119_154251_3490_24109f2c-4cae-4646-b02f-0b503c8f48b3.jpg?v=1791866874', summary: 'Ce este dextrina ciclică și ce arată studiile despre ea.' },
+  { handle: 'dextrina-ciclica-vs-maltodextrina', title: 'Dextrina ciclică: ce este și diferența față de maltodextrină', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/hila_1119_154251_3490_24109f2c-4cae-4646-b02f-0b503c8f48b3.jpg?v=1791866874', summary: 'Ce este dextrina ciclică și prin ce diferă de maltodextrină.' },
   { handle: 'antrenamente-peste-90-minute-carbohidrati-hidratare', title: 'Antrenamente de peste 90 de minute: carbohidrați și hidratare', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-antrenamente-peste-90-minute-carbohidrati-hidratare.jpg?v=1792665179', summary: 'Ce bei și ce mănânci când antrenamentul trece de o oră și jumătate.' },
 ]);
 

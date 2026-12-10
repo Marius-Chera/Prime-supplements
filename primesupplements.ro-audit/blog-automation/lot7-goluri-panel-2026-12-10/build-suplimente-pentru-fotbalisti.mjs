@@ -28,12 +28,12 @@ const WHEY = { handle: 'prime-whey-2000g', title: 'Prime Whey – proteină din 
 
 const SHORT = shortBox([
   'La fotbal, baza este mâncarea: carbohidrați în jurul meciului, proteine zilnic și lichide după cât transpiri.',
-  'Creatina monohidrată are mențiune autorizată în UE la 3 g pe zi, pentru eforturi scurte, repetate, de mare intensitate; studiile pe fotbaliști sunt încă neconcludente.',
+  'Creatina monohidrată are mențiune autorizată în UE la 3 g pe zi, pentru eforturi scurte, repetate, de mare intensitate; dovezile pe fotbaliști sunt încă neconcludente.',
   'La dozele mari de încărcare, greutatea poate urca cu aproximativ 1 kg; cu 3–5 g pe zi nu ai nevoie de încărcare.',
   'Creatina noastră nu se recomandă sub 18 ani; la juniori, mâncarea vine întâi.',
 ]);
 
-const BODY = `<p><strong>Suplimentele pentru fotbaliști care au rost sunt puține: creatina monohidrată, 3–5 g pe zi, pentru sprinturile repetate, o proteină din zer, dacă nu ajungi la proteine din mâncare, și o băutură cu carbohidrați și săruri la meciuri sau antrenamente lungi. Magneziul are rost doar când mănânci puțin din alimentele care îl conțin.</strong></p>
+const BODY = `<p><strong>Sunt puține suplimente pentru fotbaliști care au rost: creatina monohidrată, 3–5 g pe zi, pentru sprinturile repetate, o proteină din zer, dacă nu ajungi la proteine din mâncare, și o băutură cu carbohidrați și săruri la meciuri sau antrenamente lungi. Magneziul are rost doar când mănânci puțin din alimentele care îl conțin.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>

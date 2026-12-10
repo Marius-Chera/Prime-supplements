@@ -24,11 +24,11 @@ const P = { handle: 'complete-collagen', title: 'Colagen hidrolizat lichid Compl
 const SHORT = shortBox([
   'Iei colagenul cum scrie pe eticheta produsului tău. La Complete Collagen: 15 ml pe zi, simplu sau în apă, de preferat pe stomacul gol.',
   'Practic, „pe stomacul gol” înseamnă înainte de masă, de exemplu dimineața, înainte de micul dejun.',
-  'Eticheta nu fixează o oră. Studiile de absorbție nu au comparat dimineața cu seara; contează doza zilnică, luată constant.',
+  'Eticheta nu fixează o oră. Studiile de absorbție citate mai jos nu au comparat dimineața cu seara; contează doza zilnică, luată constant.',
   'În UE, colagenul nu are mențiuni de sănătate autorizate, deci niciun moment al zilei nu vine cu o promisiune.',
 ]);
 
-const BODY = `<p><strong>Colagenul se ia o dată pe zi, în doza de pe eticheta produsului; ora nu este fixată. La Complete Collagen, eticheta spune 15 ml pe zi, simplu sau diluat într-un pahar de apă, de preferat pe stomacul gol, adică înainte de masă, nu după. Dimineața sau seara rămâne alegerea ta: contează să fie zilnic și să nu depășești doza.</strong></p>
+const BODY = `<p><strong>Colagen când se ia? O dată pe zi, în doza de pe eticheta produsului; ora nu este fixată. La Complete Collagen, eticheta spune 15 ml pe zi, simplu sau diluat într-un pahar de apă, de preferat pe stomacul gol, adică înainte de masă, nu după. Dimineața sau seara rămâne alegerea ta: contează să fie zilnic și să nu depășești doza.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriul colagen lichid. Exemplele folosesc produsul nostru, pentru că îi cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice colagen.</em></p>
 
 <h2>Cuprins</h2>
@@ -43,7 +43,7 @@ const BODY = `<p><strong>Colagenul se ia o dată pe zi, în doza de pe eticheta 
 </ul>
 
 <h2 id="raspuns">Colagen: când se ia, pe scurt</h2>
-<p>Colagenul se ia zilnic, la momentul indicat pe eticheta produsului tău; dacă eticheta nu indică unul, alegi un moment pe care îl poți repeta. Nu există o „oră a colagenului” stabilită de vreun regulament sau de vreun studiu.</p>
+<p>Colagenul se ia zilnic, la momentul indicat pe eticheta produsului tău; dacă eticheta nu indică unul, alegi un moment pe care îl poți repeta. Nu există o „oră a colagenului” stabilită de vreun regulament sau de vreo lucrare științifică.</p>
 ${table(['Întrebarea ta', 'Răspunsul scurt', 'De unde vine'], [
   ['Înainte sau după masă?', 'înainte, pe stomacul gol', 'eticheta Complete Collagen: „de preferat pe stomacul gol”'],
   ['Dimineața sau seara?', 'oricare, dar același în fiecare zi', 'eticheta nu fixează o oră'],
@@ -51,7 +51,7 @@ ${table(['Întrebarea ta', 'Răspunsul scurt', 'De unde vine'], [
   ['De câte ori pe zi?', 'o dată, 15 ml', 'doza zilnică de pe etichetă, care nu se depășește'],
   ['Înainte de antrenament?', 'se poate, fără promisiuni', 'un singur studiu mic, cu gelatină'],
 ])}
-<p>Ce este colagenul hidrolizat, cum îl alegi și ce spun studiile despre el am explicat în ghidul <a href="/blogs/news/colagen-hidrolizat-lichid-ce-este-cum-se-ia">Colagen hidrolizat lichid: ce este, cum îl alegi și cum se ia</a>. Aici rămânem la moment.</p>
+<p>Ce este colagenul hidrolizat, cum îl alegi și ce arată datele publicate despre el am explicat în ghidul <a href="/blogs/news/colagen-hidrolizat-lichid-ce-este-cum-se-ia">Colagen hidrolizat lichid: ce este, cum îl alegi și cum se ia</a>. Aici rămânem la moment.</p>
 
 ${productBox(P, 'Colagen hidrolizat lichid din gama Prime Health: 6 g de peptide din colagen bovin Peptan în doza zilnică de 15 ml. Se ia simplu sau în apă, de preferat pe stomacul gol.', 'Vezi Complete Collagen')}
 
@@ -67,13 +67,13 @@ ${productBox(P, 'Colagen hidrolizat lichid din gama Prime Health: 6 g de peptide
 <p>Alte produse au alte reguli. Un colagen pudră se amestecă de obicei într-o băutură, iar unele etichete cer să fie luat la masă. Regula generală: citești modul de administrare de pe produsul tău, nu de pe al altcuiva.</p>
 
 <h2 id="absorbtie">Ce arată studiile despre absorbție</h2>
-<p>Studiile arată că peptidele de colagen ajung în sânge în una până la două ore, fie că sunt luate în apă, în cafea sau într-un produs lactat; niciunul nu arată că un anumit moment schimbă ceva ce poți simți.</p>
+<p>Lucrările de mai jos arată că peptidele de colagen ajung în sânge în una până la două ore, fie că sunt luate în apă, în cafea sau într-un produs lactat; niciuna nu arată că un anumit moment schimbă ceva ce poți simți.</p>
 <ul>
   <li><strong>Cât de repede.</strong> La voluntari sănătoși care au luat 9,4–23 g de gelatină hidrolizată, peptidele cu hidroxiprolină au atins vârful în sânge la 1–2 ore (${pubmed('16076145', 'Iwai și colab., 2005')}).</li>
   <li><strong>În cafea.</strong> Un studiu încrucișat a comparat colagen bovin hidrolizat dizolvat în apă cu același colagen dizolvat în cafea, luat pe nemâncate. Aminoacizii liberi au avut curbe diferite în timp, dar absorbția peptidelor a fost similară (${pubmed('40356137', 'Virgilio și colab., 2025')}). Limită: autorii lucrează pentru un producător de colagen.</li>
   <li><strong>Într-un produs lactat.</strong> La 15 bărbați sănătoși, 10 g de colagen hidrolizat într-un lapte fermentat au dus la concentrații maxime mai mari ale aminoacizilor urmăriți decât aceeași cantitate în apă, diferența venind de la prolină (${pubmed('18707117', 'Walrand și colab., 2008')}).</li>
 </ul>
-<p>Ce reții: mâncarea sau băutura în care pui colagenul nu îl „blochează”. Toate aceste studii măsoară doar ce ajunge în sânge după o singură doză, nu un efect. De aceea urmăm eticheta, nu o teorie despre fereastra perfectă.</p>
+<p>Ce reții: mâncarea sau băutura în care pui colagenul nu îl „blochează”. Toate aceste lucrări măsoară doar ce ajunge în sânge după o singură doză, nu un efect. De aceea urmăm eticheta, nu o teorie despre fereastra perfectă.</p>
 
 <h2 id="dimineata-sau-seara">Dimineața sau seara</h2>
 <p>Nici eticheta, nici studiile de mai sus nu aleg între dimineață și seară. Alegi momentul în care ai cel mai des stomacul gol și în care nu uiți sticla.</p>
@@ -82,7 +82,7 @@ ${productBox(P, 'Colagen hidrolizat lichid din gama Prime Health: 6 g de peptide
 <h2 id="antrenament">Înainte de antrenament are sens?</h2>
 <p>Poți lua colagenul înainte de antrenament, dar dovezile pentru acest moment sunt subțiri și nu se transformă într-o promisiune.</p>
 <p>Ideea vine dintr-un studiu pe 8 bărbați sănătoși: 15 g de gelatină cu vitamina C, luate cu o oră înainte de 6 minute de sărit coarda, au dublat un marker din sânge al sintezei de colagen față de placebo (${pubmed('27852613', 'Shaw și colab., 2017')}). Limitele sunt mari: opt participanți, gelatină în loc de colagen hidrolizat lichid, o doză de peste două ori mai mare decât cele 6 g din Complete Collagen și un marker de laborator, nu un rezultat pe care îl vezi.</p>
-<p>Despre legătura dintre vitamina C și colagen, inclusiv mențiunea autorizată în UE pentru vitamina C, am scris în <a href="/blogs/news/vitamina-c-colagenul-rolul-piele-articulatii">Vitamina C și colagenul: ce spune UE și ce arată studiile</a>. Complete Collagen are vitamina C în lista de ingrediente, dar cantitatea nu este declarată, deci nu îi atribuim nicio mențiune.</p>
+<p>Despre legătura dintre vitamina C și colagen, inclusiv mențiunea autorizată în UE pentru vitamina C, am scris în <a href="/blogs/news/vitamina-c-colagenul-rolul-piele-articulatii">ghidul despre vitamina C și colagen</a>. Complete Collagen are vitamina C în lista de ingrediente, dar cantitatea nu este declarată, deci nu îi atribuim nicio mențiune.</p>
 
 <h2 id="rutina">Cum îți faci o rutină cu colagenul lichid</h2>
 <p>O rutină bună cu colagenul lichid are trei lucruri fixe: aceeași doză, același moment, aceeași măsură.</p>
@@ -110,7 +110,7 @@ ${productBox(P, 'Sticlă de 500 ml, aproximativ 33 de doze de 15 ml, cu 6 g de c
 <h3>Colagen lichid: când se ia?</h3>
 <p>Colagenul lichid se ia de obicei o dată pe zi, cu doza măsurată în mililitri. La al nostru, 15 ml simplu sau într-un pahar de apă, de preferat înainte de masă.</p>
 <h3>Colagenul se ia dimineața sau seara?</h3>
-<p>Oricare. Eticheta nu alege, iar studiile de absorbție nu au comparat cele două momente. Dimineața, înainte de micul dejun, e cel mai ușor de ținut minte.</p>
+<p>Oricare. Eticheta nu alege, iar lucrările despre absorbție citate mai sus nu au comparat cele două momente. Dimineața, înainte de micul dejun, e cel mai ușor de ținut minte.</p>
 <h3>Pot pune colagenul în cafea?</h3>
 <p>Un studiu a găsit o absorbție similară a peptidelor din colagen dizolvat în cafea și în apă (${pubmed('40356137', 'Virgilio și colab., 2025')}). Eticheta Complete Collagen indică însă apa, așa că recomandăm varianta de pe etichetă.</p>
 <h3>Ce fac dacă am uitat o doză?</h3>
@@ -128,12 +128,12 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'colagen-hidrolizat-lichid-ce-este-cum-se-ia', title: 'Colagen hidrolizat lichid: ce este, cum îl alegi și cum se ia', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-sala-complete-collagen-2.jpg?v=1795895521', summary: 'Ce este colagenul hidrolizat și ce verifici pe etichetă.' },
-  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Mențiunea autorizată a vitaminei C și limitele studiilor.' },
+  { handle: 'vitamina-c-colagenul-rolul-piele-articulatii', title: 'Vitamina C și colagenul: ce spune UE și ce arată studiile', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-vitamina-c-colagenul-rolul-piele-articulatii-din-sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1796101418', summary: 'Mențiunea autorizată a vitaminei C și limitele datelor.' },
 ]);
 
 const META = {
   handle: 'colagen-cand-se-ia-inainte-sau-dupa-masa',
-  title: 'Colagen: când se ia, înainte sau după masă, dimineața ori seara',
+  title: 'Colagen când se ia: înainte sau după masă, dimineața ori seara',
   seoTitle: 'Colagen: când se ia, înainte sau după masă',
   seoDesc: 'Colagen: când se ia? Înainte de masă, pe stomacul gol, cum scrie pe eticheta Complete Collagen. Dimineața sau seara, în apă sau cafea: ce arată studiile.',
   summary: 'Colagenul se ia o dată pe zi, în doza de pe etichetă; ora nu este fixată. La Complete Collagen, eticheta spune 15 ml pe zi, simplu sau diluat în apă, de preferat pe stomacul gol, adică înainte de masă. Dimineața sau seara e alegerea ta, cât timp e zilnic.',

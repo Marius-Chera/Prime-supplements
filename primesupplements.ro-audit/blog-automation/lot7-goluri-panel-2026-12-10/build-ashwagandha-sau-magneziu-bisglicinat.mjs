@@ -32,7 +32,7 @@ const SHORT = shortBox([
   'Etichetele nu interzic să le iei în aceeași zi. Cu sarcină, alăptare, afecțiuni sau tratament, întrebi întâi medicul, mai ales pentru ashwagandha.',
 ]);
 
-const BODY = `<p><strong>Între ashwagandha și magneziu bisglicinat nu alegi ca între două forme ale aceluiași supliment: magneziul este un mineral esențial, cu doză de referință și mențiuni de sănătate autorizate în UE, iar ashwagandha este un extract de plantă fără nicio mențiune autorizată. Dacă alimentația ta e săracă în magneziu, începi cu el; ashwagandha o discuți cu medicul dacă ai afecțiuni sau tratament.</strong></p>
+const BODY = `<p><strong>Ashwagandha sau magneziu bisglicinat? Nu alegi ca între două forme ale aceluiași supliment: magneziul este un mineral esențial, cu doză de referință și mențiuni de sănătate autorizate în UE, iar ashwagandha este un extract de plantă fără nicio mențiune autorizată. Dacă alimentația ta e săracă în magneziu, începi cu el; ashwagandha o discuți cu medicul dacă ai afecțiuni sau tratament.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv ambele produse din acest articol. Exemplele folosesc produsele noastre, pentru că le cunoaștem eticheta cifră cu cifră; aceleași verificări le poți face pe orice flacon.</em></p>
 
 <h2>Cuprins</h2>

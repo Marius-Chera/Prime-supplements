@@ -30,13 +30,13 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const K = { handle: 'potassium-complex-80-caps', title: 'Potassium Complex – potasiu și magneziu, 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/ALL_MERCH3.png?v=1794828955' };
 
 const SHORT = shortBox([
-  'La saună pierzi mai ales apă. Într-un studiu, patru reprize de câte 10 minute au însemnat în medie 0,65 kg pe cântar, adică apă.',
+  'La saună pierzi mai ales apă. La 45 de bărbați tineri, patru reprize de câte 10 minute au însemnat în medie 0,65 kg pe cântar, adică apă.',
   'Odată cu apa pleacă și electroliți, în primul rând sodiu. Potasiul și magneziul se pierd în cantități mult mai mici.',
   'După o ședință obișnuită, apa și o masă normală, cu sare, pun de regulă la loc ce ai pierdut.',
   'Dacă ai probleme de inimă sau de tensiune ori iei tratament, întrebi medicul înainte de saună.',
 ]);
 
-const BODY = `<p><strong>După saună ai nevoie în primul rând de apă. Prin transpirație pierzi și electroliți, mai ales sodiu, dar după o ședință obișnuită îi pui la loc cu apă și o masă normală, cu sare. Un produs cu electroliți are rost după reprize multe sau când sauna vine după un antrenament lung. Cu probleme de inimă sau tensiune, întrebi întâi medicul.</strong></p>
+const BODY = `<p><strong>După saună ai nevoie în primul rând de apă. Un produs cu electroliți după saună este rar necesar: prin transpirație pierzi mai ales sodiu, iar după o ședință obișnuită îl pui la loc cu apă și o masă normală, cu sare. Produsul are rost după reprize multe sau când sauna vine după un antrenament lung. Cu probleme de inimă sau tensiune, întrebi întâi medicul.</strong></p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente, inclusiv capsule cu potasiu și magneziu. Exemplele folosesc etichetele noastre, pentru că le cunoaștem cifră cu cifră; aceleași verificări le poți face pe orice produs.</em></p>
 
 <h2>Cuprins</h2>
@@ -58,10 +58,9 @@ const BODY = `<p><strong>După saună ai nevoie în primul rând de apă. Prin t
 ${productBox(K, 'Capsule cu potasiu și magneziu, pentru fiecare zi: 324 mg de potasiu (16,2% VNR) și 240 mg de magneziu (63,9% VNR) la 3 capsule, de preferat în timpul mesei. Nu conțin sodiu.', 'Vezi Potassium Complex')}
 
 <h2 id="cat-pierzi">Cât pierzi la saună, în studii</h2>
-<p>În studiile pe adulți tineri, câteva reprize de saună uscată au însemnat câteva sute de grame de apă pierdute, cu diferențe mari de la o persoană la alta.</p>
+<p>La adulții tineri măsurați, câteva reprize de saună uscată au însemnat câteva sute de grame de apă pierdute, cu diferențe mari de la o persoană la alta.</p>
 ${table(['Studiul', 'Cine și cum', 'Ce a găsit'], [
   [pubmed('30800676', 'Podstawski și colab., 2019'), '45 de bărbați tineri, supraponderali; 4 reprize de 10 minute la 90–91 °C, cu pauze de 5 minute', 'în medie 0,65 kg mai puțin pe cântar după cele 60 de minute'],
-  [pubmed('25614882', 'Podstawski și colab., 2014'), '674 de studenți; 2 reprize de 10 minute, cu o pauză de 5 minute', 'pierderea a crescut odată cu indicele de masă corporală; autorii cer atenție la lichide'],
   [pubmed('3218897', 'Ahonen și Nousiainen, 1988'), 'articol de sinteză despre saună și lichidele corpului', 'pierderea nu este de obicei severă, dar se înlocuiește cât mai devreme'],
 ])}
 <p>Limitele: participanți tineri, saună uscată, protocoale fixe. Cifra ta o afli cântărindu-te înainte și după: diferența este aproape toată apă.</p>
@@ -69,7 +68,7 @@ ${table(['Studiul', 'Cine și cum', 'Ce a găsit'], [
 <h2 id="ce-electroliti">Ce electroliți pleacă odată cu transpirația</h2>
 <p>Transpirația conține mai ales sodiu, mult mai puțin potasiu și foarte puțin calciu și magneziu.</p>
 <p>Nu am găsit un studiu care să fi măsurat mineralele din transpirație chiar în saună, așa că folosim unul de efort în căldură, pe 7 persoane: sodiu aproximativ 863 mg pe litru de transpirație, potasiu 222 mg, calciu 16 mg și magneziu în jur de 1,3 mg (${pubmed('18156662', 'Montain și colab., 2007')}).</p>
-<p>Un calcul orientativ, cu aceste valori și cu cei 0,65 litri din studiul de saună: aproximativ 560 mg de sodiu, cât în 1,4 g de sare, în jur de 144 mg de potasiu și sub 1 mg de magneziu. Sunt cifre orientative: compoziția transpirației diferă mult între oameni.</p>
+<p>Un calcul orientativ, cu aceste valori și cu cei 0,65 litri din studiul de saună (${pubmed('30800676', 'Podstawski și colab., 2019')}): aproximativ 560 mg de sodiu, cât în 1,4 g de sare, în jur de 144 mg de potasiu și sub 1 mg de magneziu. Sunt cifre orientative: compoziția transpirației diferă mult între oameni.</p>
 <p>De aici vine și ordinea: întâi apa, apoi sodiul din mâncare. Despre magneziu am scris separat în <a href="/blogs/news/magneziu-sportivi-necesar-pierderi-prin-transpiratie">Magneziu la sportivi: necesar și pierderi prin transpirație</a>.</p>
 
 <h2 id="ce-bei">Ce bei și ce mănânci după saună</h2>
@@ -120,7 +119,6 @@ ${productBox(K, 'Flacon cu 80 de capsule, cât pentru aproximativ 26 de zile: 3 
 
 const SOURCES = sources([
   src('Podstawski R, Borysławski K, Clark CCT, Choszcz D, Finn KJ, Gronek P. Correlations between Repeated Use of Dry Sauna for 4 x 10 Minutes, Physiological Parameters, Anthropometric Features, and Body Composition in Young Sedentary and Overweight Men: Health Implications. Biomed Res Int. 2019;2019:7535140.', '30800676', '10.1155/2019/7535140'),
-  src('Podstawski R, Boraczyński T, Boraczyński M, Choszcz D, Mańkowski S, Markowski P. Sauna-induced body mass loss in young sedentary women and men. ScientificWorldJournal. 2014;2014:307421.', '25614882', '10.1155/2014/307421'),
   'Ahonen E, Nousiainen U. The sauna and body fluid balance. Ann Clin Res. 1988;20(4):257-61. <a href="https://pubmed.ncbi.nlm.nih.gov/3218897/" rel="noopener">PubMed 3218897</a>',
   src('Hannuksela ML, Ellahham S. Benefits and risks of sauna bathing. Am J Med. 2001;110(2):118-26.', '11165553', '10.1016/s0002-9343(00)00671-9'),
   src('Montain SJ, Cheuvront SN, Lukaski HC. Sweat mineral-element responses during 7 h of exercise-heat stress. Int J Sport Nutr Exerc Metab. 2007;17(6):574-82.', '18156662', '10.1123/ijsnem.17.6.574'),
@@ -131,7 +129,7 @@ const SOURCES = sources([
 
 const RELATED = related([
   { handle: 'sarea-si-retentia-de-apa-cat-sodiu', title: 'Sarea și retenția de apă: cât sodiu e prea mult', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/sedinta-foto-sala-produse-potassium-complex-l-carnitina-1.jpg?v=1795906083', summary: 'Cât sodiu aduce mâncarea de zi cu zi și care este limita recomandată.' },
-  { handle: 'magneziu-sportivi-necesar-pierderi-prin-transpiratie', title: 'Magneziu sportivi: necesar și pierderi prin transpirație', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-magneziu-sportivi-necesar-pierderi-prin-transpiratie-din-sedinta-foto-sala-antrenament-biceps-gantera-1.jpg?v=1795755853', summary: 'Cât magneziu pierzi la efort și ce arată studiile.' },
+  { handle: 'magneziu-sportivi-necesar-pierderi-prin-transpiratie', title: 'Magneziu sportivi: necesar și pierderi prin transpirație', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/articles/blog-magneziu-sportivi-necesar-pierderi-prin-transpiratie-din-sedinta-foto-sala-antrenament-biceps-gantera-1.jpg?v=1795755853', summary: 'Cât magneziu pierzi la efort și cât îți trebuie.' },
 ]);
 
 const META = {

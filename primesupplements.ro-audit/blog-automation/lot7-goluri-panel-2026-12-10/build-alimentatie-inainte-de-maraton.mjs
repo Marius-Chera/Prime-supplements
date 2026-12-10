@@ -24,7 +24,7 @@ const RICE = { handle: 'crema-de-orez-tort-de-ciocolata', title: 'Cremă de orez
 const CB = { handle: 'cluster-bomb-1000g', title: 'Cluster Bomb – intra-workout cu Cluster Dextrin™, 1 kg', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIMECLUSTER_Pineapple_1000g_front.jpg?v=1794828955' };
 
 const SHORT = shortBox([
-  'Încărcarea cu carbohidrați ține 36–48 de ore, nu o săptămână: peste 8 g pe kilogram corp pe zi.',
+  'Alimentație înainte de maraton: încărcarea cu carbohidrați ține 36–48 de ore, nu o săptămână, cu peste 8 g pe kilogram corp pe zi.',
   'Nu ai nevoie de faza de „golire”: reduci antrenamentul și crești carbohidrații.',
   'Mai puține fibre, grăsimi și proteine în ultimele mese; nimic nou.',
   'Micul dejun: 1–4 g de carbohidrați pe kilogram, cu câteva ore înainte de start.',
@@ -122,7 +122,7 @@ const META = {
   handle: 'alimentatie-inainte-de-maraton',
   title: 'Alimentație înainte de maraton: ce mănânci în ultimele zile',
   seoTitle: 'Alimentație înainte de maraton: ultimele 2 zile și startul',
-  seoDesc: 'Alimentație înainte de maraton: câți carbohidrați pe kilogram în ultimele două zile, ce scoți din farfurie, cina de dinainte și micul dejun din ziua cursei.',
+  seoDesc: 'Alimentație înainte de maraton: câți carbohidrați pe kilogram în ultimele două zile, ce scoți din farfurie, cina dinainte și micul dejun din ziua cursei.',
   summary: 'Înainte de maraton mănânci, în ultimele 36–48 de ore, peste 8 g de carbohidrați pe kilogram corp pe zi, cu antrenament redus, fără faza de „golire” din protocoalele vechi. În dimineața cursei, un mic dejun cunoscut, cu 1–4 g de carbohidrați pe kilogram, cu câteva ore înainte de start. Scad fibrele și grăsimile și nu încerci nimic nou.',
   keyword: 'alimentație înainte de maraton',
   tags: ['Cremă de orez', 'hub:crema-de-orez', 'intent:ghid:alimentatie-inainte-de-maraton'],

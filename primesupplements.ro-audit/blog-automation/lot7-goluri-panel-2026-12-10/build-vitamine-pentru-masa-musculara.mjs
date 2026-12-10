@@ -38,7 +38,7 @@ const DVF = { handle: 'daily-vitamin-formula', title: 'Daily Vitamin Formula –
 
 const SHORT = shortBox([
   'Nicio vitamină nu construiește mușchi. Masa musculară vine din antrenament, destule calorii și destule proteine.',
-  'În UE, mențiunea despre creșterea masei musculare aparține proteinelor, nu vreunei vitamine.',
+  'În UE, mențiunea despre creșterea masei musculare este a proteinelor, nu a vreunei vitamine.',
   'Vitamina D, magneziul, zincul și vitamina B6 au mențiuni despre funcționarea normală a mușchilor și a metabolismului proteinelor.',
   'Un supliment de vitamine are rost când mâncarea nu acoperă necesarul sau când o analiză arată o lipsă.',
 ]);
@@ -94,8 +94,8 @@ ${table(['Nutrient', 'Mențiunea oficială', 'Pe etichetele noastre'], [
 <p>Dacă iei deja un complex, verifică suprapunerile: plicul are și vitamina D, și zinc, și 650 mg de vitamina C.</p>
 
 <h2 id="c-e">Dozele mari de vitamina C și E</h2>
-<p>Dozele mari de vitamine antioxidante nu ajută la creșterea mușchilor, iar un studiu sugerează prudență. Timp de 10 săptămâni, 32 de persoane care se antrenau cu greutăți au primit zilnic 1000 mg de vitamina C și 235 mg de vitamina E sau placebo: creșterea masei musculare a fost la fel în ambele grupuri, iar unele creșteri de forță au fost mai mici la cei cu vitamine (${pubmed('25384788', 'Paulsen și colab., 2014')}).</p>
-<p>Este un singur studiu, mic, cu o combinație anume. Vitamina C se ia pentru mențiunile ei autorizate, în doza de pe etichetă, nu cu ideea că adaugă mușchi. Ce spune UE despre ea la efort găsești în <a href="/blogs/news/vitamina-c-sportivi-doza-ce-spune-ue">vitamina C pentru sportivi</a>.</p>
+<p>Dozele mari de vitamine antioxidante nu ajută la creșterea mușchilor, iar un studiu sugerează prudență. Timp de 10 săptămâni, 32 de persoane care se antrenau cu greutăți au primit zilnic 1000 mg de vitamina C și 235 mg de vitamina E sau placebo: creșterea masei musculare a fost la fel în ambele grupuri, iar unele creșteri de forță au fost mai mici la cei cu vitamine (${pubmed('25384788', 'Paulsen și colab., 2014')}). Este un singur studiu, mic, cu o combinație anume.</p>
+<p>Vitamina C se ia pentru mențiunile ei autorizate, în doza de pe etichetă, nu cu ideea că adaugă mușchi. Ce spune UE despre ea la efort găsești în <a href="/blogs/news/vitamina-c-sportivi-doza-ce-spune-ue">vitamina C pentru sportivi</a>.</p>
 
 <h2 id="ordinea">Ce contează, de fapt, în ordine</h2>
 <p>Pentru masă musculară, vitaminele vin la sfârșitul listei, după lucrurile care fac diferența.</p>

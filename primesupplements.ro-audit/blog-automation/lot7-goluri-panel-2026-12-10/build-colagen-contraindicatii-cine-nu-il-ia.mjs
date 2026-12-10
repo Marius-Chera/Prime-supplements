@@ -27,7 +27,7 @@ const SHORT = shortBox([
   'Dacă ai o afecțiune, iei un tratament sau medicul ți-a limitat proteinele, întrebi medicul sau farmacistul înainte.',
 ]);
 
-const BODY = `<p><strong>Colagenul hidrolizat nu are un prospect cu contraindicații, pentru că este supliment alimentar; contraindicațiile sunt atenționările de pe eticheta produsului. La Complete Collagen, eticheta spune că nu este recomandat persoanelor alergice la oricare dintre ingrediente, iar femeile însărcinate sau care alăptează cer sfatul unui specialist înainte de utilizare.</strong> Restul ține de lista de ingrediente și de situația ta: alergii, tratamente, afecțiuni.</p>
+const BODY = `<p><strong>Pentru colagen contraindicații înseamnă atenționările de pe eticheta produsului: colagenul hidrolizat este supliment alimentar și nu are un prospect. La Complete Collagen, eticheta spune că nu este recomandat persoanelor alergice la oricare dintre ingrediente, iar femeile însărcinate sau care alăptează cer sfatul unui specialist înainte de utilizare.</strong> Restul ține de lista de ingrediente și de situația ta: alergii, tratamente, afecțiuni.</p>
 <p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Exemplul folosește colagenul nostru lichid, pentru că îi cunoaștem eticheta rând cu rând; aceleași verificări le poți face pe orice colagen.</em></p>
 
 <h2>Cuprins</h2>
@@ -125,7 +125,7 @@ const RELATED = related([
 
 const META = {
   handle: 'colagen-contraindicatii-cine-nu-il-ia',
-  title: 'Colagen: contraindicații și cine nu ar trebui să îl ia',
+  title: 'Colagen contraindicații: cine nu ar trebui să îl ia',
   seoTitle: 'Colagen contraindicații: cine nu ar trebui să îl ia',
   seoDesc: 'Colagen contraindicații: ce scrie pe eticheta unui colagen lichid, alergii la sursa bovină și la plante, sarcină, alăptare și când întrebi medicul.',
   summary: 'Colagenul este supliment alimentar, deci contraindicațiile sunt atenționările de pe etichetă: la Complete Collagen, nu este recomandat persoanelor alergice la oricare dintre ingrediente, iar femeile însărcinate sau care alăptează cer sfatul unui specialist. Cu afecțiuni sau tratament, întrebi medicul înainte.',

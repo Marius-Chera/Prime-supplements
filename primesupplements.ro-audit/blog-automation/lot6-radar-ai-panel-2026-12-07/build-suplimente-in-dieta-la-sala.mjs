@@ -22,8 +22,8 @@ const ISO = { handle: 'pure-isolate-2000g', title: 'Izolat proteic din zer Pure 
 const CREA = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohidrată', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_PRIME_CREATINE_Creapure_500g_front_508a0239-fe0e-4167-9d15-12bc1a93fc8c.jpg?v=1794828862' };
 
 const SHORT = shortBox([
-  'Când ții dietă la sală, lista scurtă este: o pudră proteică (dacă nu ajungi la proteine din mâncare), creatină monohidrată și, la nevoie, un complex de vitamine și minerale.',
-  'Proteinele contribuie la menținerea masei musculare; în deficit caloric, studiile pe sportivi au folosit aporturi mai mari decât în mod obișnuit.',
+  'Lista scurtă de suplimente în dietă la sală este: o pudră proteică (dacă nu ajungi la proteine din mâncare), creatină monohidrată și, la nevoie, un complex de vitamine și minerale.',
+  'Proteinele contribuie la menținerea masei musculare; în deficit caloric, o recenzie pe sportivi a ajuns la aporturi mai mari decât în mod obișnuit (' + pubmed('24092765', 'Helms și colab., 2014') + ').',
   'Creatina nu se scoate în dietă: mențiunea autorizată (3 g pe zi) nu depinde de câte calorii mănânci.',
   'EAA și BCAA sunt opționale. Niciun supliment nu are o mențiune autorizată în UE pentru pierderea de grăsime.',
 ]);
@@ -81,7 +81,7 @@ ${productBox(ISO, 'Izolat proteic din zer microfiltrat: 23,5 g de proteine și 9
   <li><strong>Produsele cu stimulente</strong> (cafeină, sinefrină), vândute ca „arzătoare”: nu fac parte din lista de mai sus și nu le recomandăm ca parte a unei diete. Cafeina nu are mențiuni de sănătate autorizate.</li>
   <li><strong>Mai multe pudre cu același rol:</strong> o proteină plus EAA plus BCAA înseamnă de trei ori aceiași aminoacizi.</li>
 </ul>
-<p>Pentru imaginea de ansamblu, vezi și <a href="/blogs/news/suplimente-pentru-sala-ce-iti-trebuie-la-inceput">suplimente pentru sală: ce îți trebuie la început</a> sau toată colecția de <a href="/collections/suplimente-sala">suplimente de sală</a>.</p>
+<p>Vezi și <a href="/blogs/news/suplimente-pentru-sala-ce-iti-trebuie-la-inceput">suplimente pentru sală: ce îți trebuie la început</a> sau colecția de <a href="/collections/suplimente-sala">suplimente de sală</a>.</p>
 
 ${productBox(CREA, 'Un singur ingredient: creatină monohidrată micronizată (Creapure®), fără arome sau îndulcitori. Porție de 5 g; doza zilnică recomandată este de 3–5 g.', 'Vezi Creatina Creapure®')}
 
@@ -114,13 +114,13 @@ const RELATED = related([
 
 const META = {
   handle: 'suplimente-in-dieta-la-sala',
-  title: 'Suplimente când ții dietă la sală: ce păstrezi și ce nu',
+  title: 'Suplimente în dietă la sală: ce păstrezi și ce nu',
   seoTitle: 'Suplimente în dietă la sală: ce păstrezi și ce nu',
-  seoDesc: 'Ce suplimente iei când ții dietă la sală: proteină, creatină, vitamine și minerale. Câtă proteină în deficit caloric, când au rost EAA și ce nu îți trebuie.',
+  seoDesc: 'Ce suplimente iei când ții dietă la sală: proteină, creatină, vitamine și minerale. Câtă proteină în deficit caloric, când au rost EAA și ce nu trebuie.',
   summary: 'Când ții dietă la sală, își păstrează rostul o pudră proteică (proteinele contribuie la menținerea masei musculare), creatina monohidrată, 3–5 g pe zi, și un complex de vitamine și minerale, dacă meniul e restrâns. EAA și BCAA sunt opționale, iar deficitul caloric vine din mâncare, nu dintr-un supliment.',
-  keyword: 'suplimente dietă sală',
+  keyword: 'suplimente în dietă la sală',
   tags: ['Suplimente de sală', 'hub:suplimente-sala', 'intent:cum-alegi:suplimente-in-dieta'],
-  imageAlt: '',
+  imageAlt: 'Sportivă în echipament roșu Prime, în sala de forță, cu un produs Prime în mână și brațul flexat',
   intrebariRadar: ['Ce suplimente să iau când țin dietă la sală?'],
 };
 

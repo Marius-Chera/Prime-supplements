@@ -25,14 +25,14 @@ const C = { handle: 'creatina-creapure', title: 'Creatină Creapure® monohidrat
 const P = { handle: 'creatina-monohidrat-micronized-300g-fara-aroma', title: 'Creatină monohidrată micronizată fără aromă, 300 g', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/ALLMERCH-CREATINE300g1.jpg?v=1794828954' };
 
 const SHORT = shortBox([
-  'Creatina monohidrat este forma cu cele mai multe studii. Două analize, din 2011 și 2022, nu au găsit o altă formă dovedită mai eficientă.',
-  'În studiile care au comparat direct formele, HCl, creatina tamponată și etil esterul nu au ieșit peste monohidrat.',
-  'Pentru creatina malat nu am găsit pe PubMed un studiu care să o compare direct cu monohidratul.',
+  `Creatina monohidrat este forma cu cele mai multe studii. Două analize (${pubmed('21424716', 'Jäger și colab., 2011')}; ${pubmed('35268011', 'Kreider și colab., 2022')}) nu au găsit o altă formă dovedită mai eficientă.`,
+  'În comparațiile directe, HCl, creatina tamponată și etil esterul nu au ieșit peste monohidrat.',
+  'Pentru creatina malat nu am găsit pe PubMed nicio comparație directă cu monohidratul.',
   'Mențiunea de sănătate autorizată în UE se referă la creatină, la 3 g pe zi, nu la o formă „nouă”.',
 ]);
 
-const BODY = `<p><strong>Dintre formele de creatină, monohidratul rămâne alegerea susținută de dovezi: este forma cea mai studiată, iar în comparațiile directe creatina HCl, cea tamponată și etil esterul nu au dat rezultate mai bune. Pentru malat lipsesc studiile comparative. Alegi monohidrat, cu un singur ingredient și cu gramele de creatină scrise pe porție.</strong></p>
-<p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Toate creatinele noastre sunt monohidrat și nu vindem HCl, malat, tamponată sau etil ester, deci avem un interes în subiect; de aceea fiecare afirmație are lângă ea studiul, cu limitele lui.</em></p>
+const BODY = `<p><strong>Dintre formele de creatină, monohidratul rămâne alegerea susținută de dovezi: este forma cea mai studiată, iar în comparațiile directe creatina HCl, cea tamponată și etil esterul nu au dat rezultate mai bune. Pentru malat lipsesc comparațiile directe. Alegi monohidrat, cu un singur ingredient și cu gramele de creatină scrise pe porție.</strong></p>
+<p><em>Cine scrie: Prime Supplements, brand românesc din Sibiu, care vinde propriile suplimente. Toate creatinele noastre sunt monohidrat și nu vindem HCl, malat, tamponată sau etil ester, deci avem un interes în subiect; de aceea fiecare afirmație are lângă ea sursa, cu limitele ei.</em></p>
 
 <h2>Cuprins</h2>
 <ul>
@@ -47,13 +47,12 @@ const BODY = `<p><strong>Dintre formele de creatină, monohidratul rămâne aleg
 
 <h2 id="forme">Ce înseamnă „formă” de creatină</h2>
 <p>O „formă” de creatină este molecula de creatină legată de altceva: o moleculă de apă (monohidrat), un acid (HCl, malat, citrat), un alcool (etil ester) sau amestecată cu un agent alcalin (tamponată). Partea activă este aceeași creatină; se schimbă însoțitorul.</p>
-<p>Formele noi vin de obicei cu trei promisiuni: se dizolvă mai bine, ajung mai mult în mușchi și merg la doze mai mici. Ultimele două se pot verifica doar în studii pe oameni.</p>
+<p>Formele noi vin de obicei cu trei promisiuni: se dizolvă mai bine, ajung mai mult în mușchi și merg la doze mai mici. Ultimele două se pot verifica doar prin măsurători pe oameni.</p>
 <p>„Micronizată” descrie cât de fin e măcinată pulberea, iar Creapure® este o marcă de creatină monohidrată; ambele sunt tot monohidrat. Nici pudra, capsulele sau plicurile nu sunt forme chimice, ci feluri de ambalare, despre care am scris în <a href="/blogs/news/creatina-pastile-sau-praf">creatina pastile, praf sau plicuri</a>.</p>
 
 <h2 id="studii">Monohidrat față de celelalte forme: ce arată studiile</h2>
-<p>Studiile de până acum nu arată că vreo altă formă ar fi mai eficientă decât creatina monohidrat. Aceasta este concluzia a două analize ale formelor de pe piață.</p>
-<p>Prima, din 2011, notează că monohidratul este forma cea mai studiată și că aproape 99 % din creatina înghițită este fie preluată de mușchi, fie eliminată prin urină; pentru formele mai noi a găsit „puține sau deloc” dovezi că ar fi mai eficiente sau mai sigure (${pubmed('21424716', 'Jäger și colab., 2011')}). A doua, din 2022, conchide că monohidratul rămâne singura sursă de creatină cu dovezi substanțiale de biodisponibilitate, eficacitate și siguranță (${pubmed('35268011', 'Kreider și colab., 2022')}).</p>
-<p>Limita: autorii declară legături cu industria creatinei, inclusiv cu un producător de monohidrat. De aceea contează și studiile individuale:</p>
+<p>Studiile de până acum nu arată că vreo altă formă ar fi mai eficientă decât creatina monohidrat. Aceasta este concluzia a două analize ale formelor de pe piață. Prima, din 2011, notează că monohidratul este forma cea mai studiată și că aproape 99 % din creatina înghițită este fie preluată de mușchi, fie eliminată prin urină; pentru formele mai noi a găsit „puține sau deloc” dovezi că ar fi mai eficiente sau mai sigure (${pubmed('21424716', 'Jäger și colab., 2011')}). A doua, din 2022, conchide că monohidratul rămâne singura sursă de creatină cu dovezi substanțiale de biodisponibilitate, eficacitate și siguranță (${pubmed('35268011', 'Kreider și colab., 2022')}).</p>
+<p>Limita: autorii declară legături cu industria creatinei, inclusiv cu un producător de monohidrat. De aceea contează și comparațiile individuale:</p>
 ${table(['Forma', 'Studiul', 'Ce a comparat', 'Ce a găsit'], [
   ['HCl (clorhidrat)', pubmed('39545789', 'Eghbali și colab., 2024'), '40 de tineri, 8 săptămâni: HCl, monohidrat, placebo', 'HCl fără avantaj față de monohidrat la forță și masă musculară'],
   ['Tamponată', pubmed('22971354', 'Jagim și colab., 2012'), '36 de persoane antrenate, 28 de zile: tamponată față de monohidrat', 'fără diferențe la creatina din mușchi și la forță'],
@@ -64,18 +63,18 @@ ${table(['Forma', 'Studiul', 'Ce a comparat', 'Ce a găsit'], [
 ${productBox(C, 'Creatină monohidrată micronizată (Creapure®), singurul ingredient. Porție de 5 g, doza zilnică recomandată 3–5 g de creatină; tub de 300 g (60 de porții) sau 500 g (100 de porții).', 'Vezi Creatina Creapure®')}
 
 <h2 id="hcl">Creatină monohidrat sau HCl</h2>
-<p>Între creatina monohidrat și creatina HCl, studiul comparativ pe care l-am găsit nu arată un avantaj pentru HCl. Creatina HCl este creatină legată de acid clorhidric, prezentată de obicei ca mai solubilă.</p>
+<p>Între creatina monohidrat și creatina HCl, ${pubmed('39545789', 'studiul comparativ pe care l-am găsit')} nu arată un avantaj pentru HCl. Creatina HCl este creatină legată de acid clorhidric, prezentată de obicei ca mai solubilă.</p>
 <p>În studiul din 2024, 40 de tineri de 18–25 de ani au fost împărțiți în patru grupuri de câte 10: HCl, monohidrat cu încărcare, monohidrat fără încărcare și placebo. După opt săptămâni de antrenament, grupurile cu creatină au avut creșteri mai mari de forță și de masă musculară decât placebo, iar HCl nu a adus niciun beneficiu față de monohidrat (${pubmed('39545789', 'Eghbali și colab., 2024')}).</p>
-<p>Limitele: grupuri de 10 persoane, un singur studiu. Ideea că HCl ar merge la doze mai mici nu a fost verificată aici: grupul HCl și grupul monohidrat fără încărcare au primit aceeași doză, 0,03 g pe kilogram corp pe zi.</p>
+<p>Limitele: grupuri de 10 persoane, o singură lucrare. Ideea că HCl ar merge la doze mai mici nu a fost verificată aici: grupul HCl și grupul monohidrat fără încărcare au primit aceeași doză, 0,03 g pe kilogram corp pe zi.</p>
 
 <h2 id="tamponata">Creatina tamponată, etil esterul și malatul</h2>
-<p>Nici creatina tamponată, nici etil esterul nu au ieșit mai bine decât monohidratul în studiile care le-au comparat direct, iar malatul nu a fost comparat direct.</p>
+<p>Nici creatina tamponată, nici etil esterul nu au ieșit mai bine decât monohidratul în comparațiile directe, iar malatul nu a fost comparat direct.</p>
 <ul>
   <li><strong>Tamponată (cu pH alcalin).</strong> Într-un studiu dublu-orb pe 36 de persoane antrenate, nici doza recomandată de producător (1,5 g pe zi), nici doza egală cu a monohidratului nu au dus la mai multă creatină în mușchi sau la mai multă forță. Nu s-au raportat efecte secundare în niciun grup (${pubmed('22971354', 'Jagim și colab., 2012')}).</li>
   <li><strong>Etil ester.</strong> La 30 de bărbați neantrenați, după șapte săptămâni, creatina din mușchi a crescut la fel ca la monohidrat, dar creatina din sânge a fost mai mică, iar creatinina mai mare; autorii conchid că etil esterul nu a fost la fel de eficient (${pubmed('19228401', 'Spillane și colab., 2009')}).</li>
   <li><strong>Malat.</strong> Există studii față de placebo, de exemplu unul de șase săptămâni pe sprinteri și alergători de fond (${pubmed('25804393', 'Tyka și colab., 2015')}). În căutarea făcută pe PubMed la 7 decembrie 2026 nu am găsit niciun studiu care să compare malatul direct cu monohidratul.</li>
 </ul>
-<p>Studiile sunt puține, scurte și mici. Nu dovedesc că formele noi „nu funcționează”; arată că avantajele promise nu au fost confirmate.</p>
+<p>Comparațiile sunt puține, scurte și mici. Nu dovedesc că formele noi „nu funcționează”; arată că avantajele promise nu au fost confirmate.</p>
 
 <h2 id="mentiune">Ce spune mențiunea autorizată în UE</h2>
 <p>Mențiunea de sănătate autorizată în UE se referă la creatină și la doza zilnică, nu la o formă anume: „Creatina crește performanța fizică în eforturi succesive din timpul exercițiilor fizice de scurtă durată și de mare intensitate” (${REG}). Efectul benefic se obține la un consum zilnic de 3 g de creatină, iar mențiunea se adresează adulților care fac exerciții fizice de mare intensitate.</p>
@@ -96,9 +95,9 @@ ${productBox(P, 'Creatină monohidrată (100%), pulbere micronizată, un singur 
 <h3>Creatină monohidrat sau alte forme de creatină, care e mai bună?</h3>
 <p>Monohidratul, după dovezile de până acum: este forma cea mai studiată (${pubmed('35268011', 'Kreider și colab., 2022')}), iar în comparațiile directe HCl, creatina tamponată și etil esterul nu au ieșit peste ea.</p>
 <h3>Creatină monohidrat sau HCl?</h3>
-<p>Monohidrat. Într-un studiu de opt săptămâni pe 40 de tineri, creatina HCl nu a adus niciun beneficiu față de monohidrat la forță și masă musculară. Chiar dacă se dizolvă mai ușor, asta ține de pahar, nu de rezultat.</p>
+<p>Monohidrat. Într-un ${pubmed('39545789', 'studiu de opt săptămâni')} pe 40 de tineri, creatina HCl nu a adus niciun beneficiu față de monohidrat la forță și masă musculară. Chiar dacă se dizolvă mai ușor, asta ține de pahar, nu de rezultat.</p>
 <h3>Creatina HCl se ia în doză mai mică?</h3>
-<p>Așa este prezentată, dar studiul comparativ din 2024 a folosit aceeași doză pentru HCl și pentru monohidratul fără încărcare. Mențiunea autorizată în UE cere 3 g de creatină pe zi, indiferent de formă.</p>
+<p>Așa este prezentată, dar ${pubmed('39545789', 'studiul comparativ din 2024')} a folosit aceeași doză pentru HCl și pentru monohidratul fără încărcare. Mențiunea autorizată în UE cere 3 g de creatină pe zi, indiferent de formă.</p>
 <h3>Creapure® este o altă formă de creatină?</h3>
 <p>Nu. Creapure® este o marcă înregistrată de creatină monohidrată, deci aceeași formă chimică. Detalii în <a href="/blogs/news/creapure-vs-creatina-monohidrata-obisnuita">Creapure® vs creatină monohidrată obișnuită</a>.</p>
 

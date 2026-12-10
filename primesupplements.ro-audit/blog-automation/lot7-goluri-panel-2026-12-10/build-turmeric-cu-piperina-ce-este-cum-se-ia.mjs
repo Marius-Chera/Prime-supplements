@@ -25,7 +25,7 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'turmeric-extract-80-caps', title: 'Extract de turmeric cu piperină – 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_TURMERIC_80caps_front.jpg?v=1794828861' };
 
 const SHORT = shortBox([
-  'Turmericul cu piperină pune în aceeași capsulă extract din rădăcină de turmeric (Curcuma longa) și extract de piper negru.',
+  'Un supliment de turmeric cu piperină pune în aceeași capsulă extract din rădăcină de turmeric (Curcuma longa) și extract de piper negru.',
   'Piperina se adaugă pentru că, luată singură, curcumina ajunge în sânge în cantități foarte mici.',
   'La noi, o capsulă are 400 mg de extract de turmeric (380 mg curcuminoide) și 5 mg de piperină; eticheta indică o capsulă pe zi, preferabil în timpul mesei.',
   'Turmericul, curcumina și piperina nu au mențiuni de sănătate autorizate în UE. Dacă urmezi un tratament, întrebi medicul sau farmacistul înainte.',
@@ -51,7 +51,7 @@ const BODY = `<p><strong>Turmericul cu piperină este un supliment alimentar car
 <p>Piperina este substanța care dă gustul iute al piperului negru. Turmericul face parte din familia ghimbirului, la fel ca galangalul, despre care am scris în <a href="/blogs/news/alpinia-galanga-beneficii">Alpinia galanga: ce este și ce scrie pe etichetă</a>.</p>
 
 <h2 id="de-ce-piperina">De ce se combină turmericul cu piperina</h2>
-<p>Turmericul se combină cu piperina pentru că, înghițită singură, curcumina ajunge în sânge în cantități foarte mici, iar într-un studiu pe voluntari piperina a crescut aceste cantități.</p>
+<p>Turmericul se combină cu piperina pentru că, înghițită singură, curcumina ajunge în sânge în cantități foarte mici, iar într-un studiu pe voluntari piperina le-a crescut (${pubmed('9619120', 'Shoba și colab., 1998')}).</p>
 <p>O recenzie a datelor arată trei motive: curcumina se absoarbe slab, este transformată repede de organism și este eliminată repede (${pubmed('17999464', 'Anand și colab., 2007')}). Piperina este prima soluție de pe lista celor încercate.</p>
 <p>Studiul de la care a pornit combinația a dat unor voluntari sănătoși 2 g de curcumină, singură sau împreună cu 20 mg de piperină. Fără piperină, nivelurile din sânge au fost nedetectabile sau foarte mici. Cu piperină au fost mult mai mari în prima oră, iar biodisponibilitatea a crescut cu 2000% (${pubmed('9619120', 'Shoba și colab., 1998')}).</p>
 <p>Limitele: o singură doză, urmărită câteva ore, cu alte cantități decât cele dintr-o capsulă obișnuită, deci procentul nu se mută pe orice produs. S-a măsurat câtă curcumină apare în sânge, nu un efect asupra sănătății.</p>
@@ -69,7 +69,7 @@ ${table(['Ce scrie pe etichetă', 'Valoare'], [
   ['Cui nu i se recomandă', 'persoanelor sub 18 ani, femeilor însărcinate sau care alăptează'],
   ['Alergeni', 'produs într-o unitate care procesează lapte, ou, soia, gluten și pește'],
 ])}
-<p>În practică, alegi o masă din zi și iei capsula atunci. Dacă ai sărit o zi, nu iei două capsule a doua zi.</p>
+<p>Alegi o masă din zi și iei capsula atunci. Dacă ai sărit o zi, nu iei două capsule a doua zi.</p>
 <p>Pagina produsului arată și notificarea ca supliment alimentar la Ministerul Sănătății (nr. AC 6203/2026). Toate produsele Prime Supplements sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP).</p>
 
 <h2 id="cum-citesti">Cum citești eticheta oricărui turmeric cu piperină</h2>
@@ -81,7 +81,7 @@ ${table(['Ce scrie pe etichetă', 'Valoare'], [
   <li><strong>Doza zilnică și câte zile ține flaconul.</strong> Împarți numărul de capsule la doza zilnică.</li>
   <li><strong>Capsula, alergenii și atenționările.</strong> Gelatină sau capsulă vegetală, urme de alergeni, limita de vârstă, sarcina și alăptarea.</li>
 </ol>
-<p>Aceeași logică de standardizare o găsești la alte extracte din plante, de exemplu în ghidul <a href="/blogs/news/ashwagandha-ce-este-eticheta">Ashwagandha: ce este și cum citești eticheta</a>. Celelalte capsule ale noastre sunt în categoria <a href="/collections/vitamine-si-minerale">vitamine și minerale</a>.</p>
+<p>Aceeași logică de standardizare o găsești în ghidul <a href="/blogs/news/ashwagandha-ce-este-eticheta">Ashwagandha: ce este și cum citești eticheta</a>. Celelalte capsule ale noastre sunt în categoria <a href="/collections/vitamine-si-minerale">vitamine și minerale</a>.</p>
 
 <h2 id="studii">Ce s-a studiat și de ce nu există mențiuni de sănătate</h2>
 <p>Curcumina este una dintre cele mai studiate substanțe din plante, dar rezultatele nu au dus la nicio mențiune de sănătate autorizată în UE. În ${REG}, lista mențiunilor permise, nu apare niciuna pentru turmeric, curcumină sau piperină.</p>
@@ -93,7 +93,7 @@ ${table(['Ce scrie pe etichetă', 'Valoare'], [
 <ul>
   <li><strong>Tratament medicamentos.</strong> În laborator, pe celule și pe probe de ficat uman, piperina a blocat o enzimă (CYP3A4) și un transportor (glicoproteina P) prin care trec multe medicamente; autorii spun că piperina din alimentație ar putea schimba concentrația din sânge a unor medicamente luate pe gură (${pubmed('12130727', 'Bhardwaj și colab., 2002')}). E un studiu de laborator, nu pe oameni, dar e suficient ca să întrebi.</li>
   <li><strong>Anticoagulante și alte medicamente cu doza reglată după analize.</strong> Nu adaugi niciun extract din plante fără acordul medicului care îți urmărește tratamentul.</li>
-  <li><strong>Sarcină, alăptare, sub 18 ani.</strong> Eticheta spune clar că produsul nu se recomandă.</li>
+  <li><strong>Sarcină, alăptare, sub 18 ani.</strong> Eticheta spune că produsul nu se recomandă.</li>
   <li><strong>Intervenție chirurgicală programată.</strong> Spui medicului și anestezistului ce suplimente iei și întrebi când le oprești.</li>
   <li><strong>Boli de ficat sau de bilă.</strong> Un registru american a descris zece cazuri de afectare a ficatului asociate cu produse cu turmeric, toate înscrise din 2011 încoace; trei dintre cele șapte produse analizate conțineau și piperină (${pubmed('36252717', 'Halegoua-DeMarzio și colab., 2023')}). Sunt puține cazuri, dar unele au fost grave.</li>
 </ul>
@@ -111,7 +111,7 @@ ${productBox(P, 'Extract de turmeric standardizat la 95% curcuminoide, cu 5 mg d
 <h3>Turmeric sau curcuma: este același lucru?</h3>
 <p>Da. Turmeric și curcuma sunt două nume pentru aceeași plantă, Curcuma longa, și pentru condimentul galben făcut din rădăcina ei.</p>
 <h3>Pot lua turmeric cu piperină dacă iau anticoagulante?</h3>
-<p>Doar cu acordul medicului care îți urmărește tratamentul. În studii de laborator, piperina a influențat enzime și transportori prin care trec multe medicamente, deci întrebarea se pune înainte de prima capsulă, nu după.</p>
+<p>Doar cu acordul medicului care îți urmărește tratamentul. În studii de laborator, piperina a influențat enzime și transportori prin care trec multe medicamente (${pubmed('12130727', 'Bhardwaj și colab., 2002')}), deci întrebarea se pune înainte de prima capsulă, nu după.</p>
 `;
 
 const SOURCES = sources([

@@ -3680,3 +3680,8 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - coada pentru loturi mari;
   - facturarea prin Shopify (planurile).
 - 11.12: Marius: „Da, pornește” → **14 postări programate pe Facebook pe 14–20.12** (10:00 și 20:00, cu imaginea principală a articolului; ID-urile sunt în `social/facebook-articole-saptamanal/saptamani/2026-12-14.md`; evidența are acum 43 de articole). **Rutina cloud creată și pornită:** „Facebook – 14 articole de blog pe săptămână (duminică 17:00)”, `trig_01H5pJKdwtqco6LDpoxoc69f` (Shopify + Zernio). Prima săptămână programată de rutină: 21–27.12, la rularea din 20.12.
+- 11.12 (după-amiază): **programul de facturare se alege din aplicație** (Marius: „caută cele mai cunoscute pe lângă SmartBill și Oblio și creează infrastructura să se poată conecta foarte ușor”).
+  - Cercetarea: `livrare/TOTAL-ADMIN-PUBLIC-PROGRAME-FACTURARE-2026-12-11.md`. Ordinea propusă e SmartBill → FGO → factureaza.ro → Facturis → Keez. SAGA, Ciel și WinMentor n-au un API utilizabil.
+  - Ce s-a construit (commit `2d479fc`): în Setări a apărut cardul „Program de facturare”. Magazinul alege programul din listă, vede sub fiecare câmp unde găsește cheia în contul lui, iar aplicația verifică conexiunea unde se poate (SmartBill, factureaza.ro, Keez). Cheile se salvează criptat și nu se mai afișează.
+  - Deocamdată doar Oblio emite. Dacă magazinul alege alt program, aplicația oprește emiterea cu mesajul „vine în curând”, ca factura să nu plece prin alt program. Emiterea prin celelalte e etapa c și cere conturi de test la fiecare firmă.
+  - 235 de teste trec.

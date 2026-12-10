@@ -1061,3 +1061,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Marius: „caută automat un design simplu, original, nu în culorile Prime” → **făcut**: aspect neutru (alb, verde-petrol #0f766e, fontul sistemului) pentru versiunea publică; Prime rămâne negru-roșu (`APP_THEME=prime`).
 - Termene de păstrare propuse de Claude (de confirmat de Marius): 13 luni pentru urmărirea coletelor și corecturi, 3 ani pentru retururi, 24 de luni pentru jurnalul de audit (date anonimizate sau șterse).
 - Deschis: urcarea reparațiilor de securitate și la Prime (doar cu „da”); cheia Cargus și parola WebExpress (le schimbă Marius).
+- 10.12 (seara): Marius: „Da, urcă-le la mine” → reparațiile de securitate rulează și la Prime (fără schimbarea aspectului). Termenele de păstrare (13 luni / 3 ani / 24 luni) sunt active; le schimbăm dacă Marius vrea altele.

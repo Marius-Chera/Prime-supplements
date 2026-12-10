@@ -10,10 +10,13 @@
   "hub:prime-health",
   "intent:dozaj-si-cand-se-ia:banana-cu-unt-de-arahide-inainte-de-sala"
  ],
- "imageAlt": "",
+ "imageAlt": "Banană feliată cu unt de arahide pe o farfurie, pe blatul din bucătărie, cu geanta de sală în fundal",
  "intrebariRadar": [
   "Ce beneficii are banana cu unt de arahide?",
   "Câte calorii are o banană cu unt de arahide?",
   "Banană cu unt de arahide înainte sau după antrenament?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789788535",
+ "publishDate": "2027-01-02T08:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-banana-cu-unt-de-arahide-gustare-inainte-de-sala.png?v=1796918029"
 }

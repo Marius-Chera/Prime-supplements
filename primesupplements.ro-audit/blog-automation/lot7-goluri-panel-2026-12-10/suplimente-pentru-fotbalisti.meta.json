@@ -10,9 +10,12 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-fotbalisti"
  ],
- "imageAlt": "",
+ "imageAlt": "Farfurie cu pui la grătar, orez și legume, lângă ghete de fotbal și o minge, înainte de meci",
  "intrebariRadar": [
   "Ce suplimente recomanzi pentru fotbaliști?",
   "Este bună creatina pentru fotbaliști?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790574967",
+ "publishDate": "2026-12-25T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-ce-mananca-un-fotbalist-inainte-de-meci.png?v=1796918029"
 }

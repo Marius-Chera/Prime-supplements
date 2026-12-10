@@ -10,7 +10,10 @@
   "hub:vitamine-si-minerale",
   "intent:cum-alegi:vitamine-pentru-sportivi"
  ],
- "imageAlt": "",
+ "id": "gid://shopify/Article/1025789264247",
+ "publishDate": "2027-01-08T08:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-instant-oats-prime-health-1.jpg?v=1794343796",
+ "imageAlt": "Sportivă în echipament alb, așezată pe o bancă din sală, lângă un tub de Instant Oats și un flacon de capsule Prime Health",
  "intrebariRadar": [
   "Care sunt cele mai bune vitamine pentru sportivi?",
   "Ce complex de vitamine pentru sportivi alegi?"

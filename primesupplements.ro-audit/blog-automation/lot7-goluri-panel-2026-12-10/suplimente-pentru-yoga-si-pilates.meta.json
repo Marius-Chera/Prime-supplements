@@ -10,8 +10,11 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-yoga-pilates"
  ],
- "imageAlt": "",
+ "imageAlt": "Persoană văzută din spate, într-o poziție de yoga pe saltea, într-un studio luminos, cu un cerc de pilates alături",
  "intrebariRadar": [
   "Ce suplimente recomanzi pentru yoga și pilates?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790738807",
+ "publishDate": "2027-01-15T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-yoga-si-pilates.png?v=1796918068"
 }

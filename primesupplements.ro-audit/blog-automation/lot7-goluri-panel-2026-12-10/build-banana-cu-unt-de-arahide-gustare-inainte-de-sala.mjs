@@ -24,7 +24,7 @@ import { pubmed, REG, REG1169, productBox, table, shortBox, sources, src, SRC_RE
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const PB = { handle: 'unt-de-arahide', title: 'Unt de arahide Prime Health, 600 g', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_UNTDEARAHIDE_600g_front.jpg?v=1794828908' };
-const USDA = '<a href="https://fdc.nal.usda.gov/" rel="noopener">USDA FoodData Central</a>';
+const USDA = 'USDA FoodData Central';
 
 const SHORT = shortBox([
   'O banană medie (118 g) cu o lingură de 16 g de unt de arahide are aproximativ 198 kcal, 26 g de carbohidrați, 4 g de fibre, 5,5 g de proteine și 7,8 g de grăsimi (calcul aproximativ).',
@@ -114,7 +114,7 @@ ${productBox(PB, 'Un singur ingredient pe etichetă, 581 kcal și 26 g de protei
 <p>Nu ea în sine; contează totalul de calorii din zi. Untul de arahide este dens în calorii, 581 kcal la 100 g, așa că îl cântărești.</p>`;
 
 const SOURCES = sources([
-  'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: Bananas, raw (SR Legacy, FDC ID 173944). <a href="https://fdc.nal.usda.gov/" rel="noopener">fdc.nal.usda.gov</a>',
+  'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: Bananas, raw (SR Legacy, FDC ID 173944). fdc.nal.usda.gov',
   src('Nieman DC și colab. Bananas as an energy source during exercise: a metabolomics approach. PLoS One. 2012;7(5):e37479.', '22616015', '10.1371/journal.pone.0037479'),
   src('Moon Z și colab. Concurrent Exercise Training Adaptations Over 16 Weeks in Sedentary, Middle-Aged Adults With and Without Post-Exercise Peanut Butter Consumption. Int J Exerc Sci. 2026;19(2):2013.', '42516258', '10.70252/IJES2026213'),
   src('de Oliveira EP, Burini RC, Jeukendrup A. Gastrointestinal complaints during exercise: prevalence, etiology, and nutritional recommendations. Sports Med. 2014;44 Suppl 1:S79-85.', '24791919', '10.1007/s40279-014-0153-2'),

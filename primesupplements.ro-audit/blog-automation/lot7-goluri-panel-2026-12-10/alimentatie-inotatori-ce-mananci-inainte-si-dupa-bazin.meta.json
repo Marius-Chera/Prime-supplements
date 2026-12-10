@@ -10,8 +10,11 @@
   "hub:crema-de-orez",
   "intent:ghid:alimentatie-inotatori-inainte-si-dupa-bazin"
  ],
- "imageAlt": "",
+ "imageAlt": "Înotător văzut de sus, în stil craul, pe un culoar al unui bazin acoperit",
  "intrebariRadar": [
   "Alimentație înotători: ce mănânci într-o zi cu antrenament?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789460855",
+ "publishDate": "2027-01-06T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-inotatori.png?v=1796918068"
 }

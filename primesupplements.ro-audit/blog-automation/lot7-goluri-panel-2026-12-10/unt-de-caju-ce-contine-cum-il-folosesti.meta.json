@@ -10,10 +10,13 @@
   "hub:prime-health",
   "intent:ce-este:unt-de-caju"
  ],
- "imageAlt": "",
+ "imageAlt": "Borcan de sticlă cu unt de caju cremos și o lingură, printre caju întregi, lângă o felie de pâine unsă",
  "intrebariRadar": [
   "Ce conține untul de caju?",
   "Câte calorii are untul de caju?",
   "De unde cumpăr unt de caju?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789362551",
+ "publishDate": "2027-01-01T18:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-unt-de-caju-ce-contine-cum-il-folosesti.png?v=1796918080"
 }

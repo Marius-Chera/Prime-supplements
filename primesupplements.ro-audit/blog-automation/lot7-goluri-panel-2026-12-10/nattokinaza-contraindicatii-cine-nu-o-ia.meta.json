@@ -10,9 +10,12 @@
   "hub:vitamine-si-minerale",
   "intent:efecte-secundare:nattokinaza-contraindicatii"
  ],
- "imageAlt": "",
+ "imageAlt": "Bol ceramic cu natto, boabe de soia fermentate, cu bețișoare de lemn, pe o masă de lemn închis la culoare",
  "intrebariRadar": [
   "Nattokinaza: ce contraindicații are?",
   "Nattokinaza prospect: unde îl găsesc?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790804343",
+ "publishDate": "2026-12-28T18:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-nattokinaza-ce-este-cum-se-ia.png?v=1796918041"
 }

@@ -10,8 +10,11 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-calisthenics"
  ],
- "imageAlt": "",
+ "imageAlt": "Sportiv văzut din spate la tracțiuni pe o bară din parc, în lumina apusului",
  "intrebariRadar": [
   "Ce suplimente recomanzi pentru calisthenics?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790607735",
+ "publishDate": "2027-01-15T08:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-calisthenics.png?v=1796918054"
 }

@@ -10,8 +10,11 @@
   "hub:crema-de-orez",
   "intent:ghid:alimentatie-inainte-de-maraton"
  ],
- "imageAlt": "",
+ "imageAlt": "Alergători de maraton văzuți din spate pe un bulevard, în lumina dimineții",
  "intrebariRadar": [
   "Alimentație înainte de maraton: ce mănânci în ultimele zile?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789919607",
+ "publishDate": "2027-01-06T18:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-alergatori-maraton.png?v=1796918054"
 }

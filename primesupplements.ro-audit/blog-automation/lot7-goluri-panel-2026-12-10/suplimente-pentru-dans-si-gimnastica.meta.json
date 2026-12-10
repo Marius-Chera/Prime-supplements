@@ -10,8 +10,11 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-dans-gimnastica"
  ],
- "imageAlt": "",
+ "imageAlt": "Picioarele unei dansatoare în poante, pe parchetul unei săli de dans, lângă bara de balet",
  "intrebariRadar": [
   "Ce suplimente recomanzi pentru dansatori și gimnaști?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790411127",
+ "publishDate": "2027-01-14T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-dans-si-gimnastica.png?v=1796918068"
 }

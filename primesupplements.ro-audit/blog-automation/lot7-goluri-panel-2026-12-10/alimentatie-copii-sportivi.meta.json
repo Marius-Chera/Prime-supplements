@@ -10,9 +10,12 @@
   "hub:crema-de-orez",
   "intent:public-tinta:alimentatie-copii-sportivi"
  ],
- "imageAlt": "",
+ "imageAlt": "Cutie cu sandviș, fructe tăiate și nuci, lângă o sticlă cu apă și o minge, pe o bancă de la marginea terenului de sport",
  "intrebariRadar": [
   "Alimentație copii sportivi: ce mănâncă un copil care face sport?",
   "Nutriție copii sportivi: de ce are nevoie un copil activ?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790214519",
+ "publishDate": "2027-01-07T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-alimentatie-copii-sportivi.png?v=1796918029"
 }

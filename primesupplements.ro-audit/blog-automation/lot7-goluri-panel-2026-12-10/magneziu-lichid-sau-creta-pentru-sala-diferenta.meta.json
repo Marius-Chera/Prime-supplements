@@ -10,11 +10,14 @@
   "hub:accesorii-sala",
   "intent:comparatie:creta-de-sala-vs-supliment-magneziu"
  ],
- "imageAlt": "",
+ "imageAlt": "Mâini acoperite cu cretă albă deasupra unui bol cu magneziu pentru sală, cu o bară de haltere în prim-plan",
  "intrebariRadar": [
   "Magneziu lichid pentru sală: ce este?",
   "Magneziu pentru haltere: este același cu suplimentul?",
   "Magneziu pentru gimnastică: ce se pune pe mâini?",
   "Magneziu pentru escaladă: pudră sau lichid?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790673271",
+ "publishDate": "2027-01-09T08:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-magneziu-lichid-sau-creta-pentru-sala-diferenta.png?v=1796918042"
 }

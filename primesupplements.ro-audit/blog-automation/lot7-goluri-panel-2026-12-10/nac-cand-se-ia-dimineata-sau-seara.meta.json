@@ -10,11 +10,14 @@
   "hub:vitamine-si-minerale",
   "intent:cand-se-ia:nac"
  ],
- "imageAlt": "",
+ "imageAlt": "Capsulele NAC, Vitamina C 1000, Water Out și L-carnitină de la Prime Supplements pe o masă de lemn, pe plajă, la apus",
  "intrebariRadar": [
   "NAC: când se ia?",
   "NAC se ia dimineața sau seara?",
   "NAC se ia pe stomacul gol sau după masă?",
   "NAC se ia înainte sau după antrenament?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025788838263",
+ "publishDate": "2027-01-12T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1792070499"
 }

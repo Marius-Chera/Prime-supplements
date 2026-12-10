@@ -10,8 +10,11 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-adolescenti-sportivi"
  ],
- "imageAlt": "",
+ "imageAlt": "Minge de baschet, de handbal și de volei pe parchetul unei săli de sport, cu panoul și fileul în fundal",
  "intrebariRadar": [
   "Ce suplimente poate lua un adolescent de 16–17 ani care merge la sală?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790771575",
+ "publishDate": "2026-12-26T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-baschet-handbal-volei.png?v=1796918054"
 }

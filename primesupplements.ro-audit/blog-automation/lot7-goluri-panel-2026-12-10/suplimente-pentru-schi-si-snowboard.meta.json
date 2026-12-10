@@ -10,8 +10,11 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-schi-snowboard"
  ],
- "imageAlt": "",
+ "imageAlt": "Schior și snowboarder văzuți din spate, în vârful unei pârtii însorite, cu un termos în zăpadă alături",
  "intrebariRadar": [
   "Ce suplimente recomanzi pentru schi?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790148983",
+ "publishDate": "2027-01-14T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-schi-si-snowboard.png?v=1796918068"
 }

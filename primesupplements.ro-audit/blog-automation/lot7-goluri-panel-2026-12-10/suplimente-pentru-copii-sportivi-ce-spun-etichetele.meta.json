@@ -10,11 +10,14 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-copii-sportivi"
  ],
- "imageAlt": "",
+ "imageAlt": "Cutie cu sandviș, fructe tăiate și nuci, lângă o sticlă cu apă și o minge, pe o bancă de la marginea terenului de sport",
  "intrebariRadar": [
   "Suplimente pentru copii sportivi: are nevoie copilul de ele?",
   "Vitamine pentru copii sportivi: când se dau?",
   "Magneziu pentru copii sportivi: este indicat?",
   "Proteine pentru copii sportivi: pudră sau mâncare?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790443895",
+ "publishDate": "2027-01-07T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-alimentatie-copii-sportivi.png?v=1796918029"
 }

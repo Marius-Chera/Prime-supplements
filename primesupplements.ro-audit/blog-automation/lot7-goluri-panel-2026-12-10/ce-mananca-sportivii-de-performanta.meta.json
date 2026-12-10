@@ -10,7 +10,10 @@
   "hub:suplimente-sala",
   "intent:ghid:alimentatie-sportivi-de-performanta"
  ],
- "imageAlt": "",
+ "id": "gid://shopify/Article/1025788805495",
+ "publishDate": "2027-01-07T18:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-fandare-instant-oats-1.jpg?v=1794335673",
+ "imageAlt": "Sportivă făcând fandări laterale cu gantera, cu un tub de Instant Oats alături, în sală",
  "intrebariRadar": [
   "Ce mănâncă sportivii de performanță?",
   "Dieta pentru sportivi: cum arată o zi de mese?"

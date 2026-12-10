@@ -10,8 +10,11 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-box-sporturi-de-lupta"
  ],
- "imageAlt": "",
+ "imageAlt": "Sportivă în echipament alb, lângă sacul de box, cu un tub de Nitrox No-Stim în mână",
  "intrebariRadar": [
   "Ce suplimente recomanzi pentru sporturi de luptă (box, MMA)?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025788477815",
+ "publishDate": "2026-12-25T18:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-sac-box-nitrox-no-stim-1.jpg?v=1794343796"
 }

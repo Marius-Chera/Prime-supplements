@@ -10,10 +10,13 @@
   "hub:vitamine-si-minerale",
   "intent:dozaj-si-cand-se-ia:turmeric-capsule-sau-pudra"
  ],
- "imageAlt": "",
+ "imageAlt": "Lingură cu pudră de turmeric și boabe de piper negru, una lângă alta, pe o placă de ardezie",
  "intrebariRadar": [
   "turmeric când se ia",
   "turmeric capsule",
   "turmeric pudră"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790017911",
+ "publishDate": "2026-12-27T18:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-turmeric-cu-piperina-ce-este-cum-se-ia.png?v=1796918080"
 }

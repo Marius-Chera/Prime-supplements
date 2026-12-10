@@ -10,11 +10,14 @@
   "hub:vitamine-si-minerale",
   "intent:cand-se-ia:electroliti-dupa-sauna"
  ],
- "imageAlt": "",
+ "imageAlt": "Interiorul unei saune din lemn, cu un prosop alb și o găleată de lemn pe bancă, și un pahar cu apă cu lămâie alături",
  "intrebariRadar": [
   "Electroliți după saună: sunt necesari?",
   "Ce bei după saună?",
   "Câtă apă pierzi la saună?",
   "Poți lua potasiu și magneziu după saună?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790968183",
+ "publishDate": "2027-01-15T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-electroliti-dupa-sauna.png?v=1796918041"
 }

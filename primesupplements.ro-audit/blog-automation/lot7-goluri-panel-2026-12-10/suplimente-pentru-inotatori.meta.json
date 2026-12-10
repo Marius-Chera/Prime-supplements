@@ -10,9 +10,12 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-inotatori"
  ],
- "imageAlt": "",
+ "imageAlt": "Înotător văzut de sus, în stil craul, pe un culoar al unui bazin acoperit",
  "intrebariRadar": [
   "Ce suplimente sunt bune pentru înotători?",
   "Este bună creatina pentru înotători?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790116215",
+ "publishDate": "2027-01-02T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-inotatori.png?v=1796918068"
 }

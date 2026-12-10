@@ -10,10 +10,13 @@
   "hub:vitamine-si-minerale",
   "intent:cand-se-ia:zinc"
  ],
- "imageAlt": "",
+ "imageAlt": "Semințe de dovleac, stridii, carne de vită, linte și caju pe o masă de lemn, lângă două comprimate și un pahar cu apă",
  "intrebariRadar": [
   "Când se ia zincul?",
   "Zincul se ia dimineața sau seara?",
   "Zincul se ia înainte sau după masă?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025791000951",
+ "publishDate": "2026-12-31T08:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-zinc-cand-se-ia-dimineata-sau-seara.png?v=1796918081"
 }

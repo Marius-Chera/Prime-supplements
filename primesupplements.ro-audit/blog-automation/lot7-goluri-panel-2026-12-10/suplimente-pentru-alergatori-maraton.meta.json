@@ -10,10 +10,13 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-alergatori-maraton"
  ],
- "imageAlt": "",
+ "imageAlt": "Alergători de maraton văzuți din spate pe un bulevard, în lumina dimineții",
  "intrebariRadar": [
   "Ce suplimente recomanzi pentru alergare și ciclism?",
   "Se ia creatină înainte de alergare?",
   "Ce electroliți iei după alergare?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790083447",
+ "publishDate": "2026-12-25T08:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-alergatori-maraton.png?v=1796918054"
 }

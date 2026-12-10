@@ -10,9 +10,12 @@
   "hub:vitamine-si-minerale",
   "intent:comparatie:turmeric-sau-curcuma"
  ],
- "imageAlt": "",
+ "imageAlt": "Rădăcini întregi de turmeric, felii și pudră măcinată, așezate în șir pe o masă de lemn",
  "intrebariRadar": [
   "turmeric sau curcuma este același lucru",
   "curcuma sau curcumina"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789657463",
+ "publishDate": "2026-12-27T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-turmeric-sau-curcuma-este-acelasi-lucru.png?v=1796918081"
 }

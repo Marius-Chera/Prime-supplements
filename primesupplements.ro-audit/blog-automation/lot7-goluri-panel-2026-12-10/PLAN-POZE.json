@@ -1,0 +1,603 @@
+[
+ {
+  "handle": "alergare-inainte-sau-dupa-masa-ce-mananci",
+  "image": null,
+  "imageAlt": "Alergător văzut din spate, legându-și șireturile pe o bancă din parc, cu o banană și un bol cu ovăz alături",
+  "genereaza": true,
+  "prompt": "A runner seen from behind tying running shoes on a park bench in early morning, with a banana and a small bowl of oatmeal beside them. Quiet tree-lined path in the background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "alimentatie-box-ce-mananca-un-boxer",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-cluster-3.jpg?v=1794335673",
+  "imageAlt": "Sportivă zâmbind, cu un tub de carbohidrați Cluster în mână, lângă sacul de box din sală",
+  "genereaza": false
+ },
+ {
+  "handle": "alimentatie-copii-sportivi",
+  "image": null,
+  "imageAlt": "Cutie cu sandviș, fructe tăiate și nuci, lângă o sticlă cu apă și o minge, pe o bancă de la marginea terenului de sport",
+  "genereaza": true,
+  "prompt": "A lunch box with a whole-grain sandwich, sliced fruit, nuts and a plain water bottle on a wooden bench at the edge of an empty sports field. A small sports bag and a ball lie next to it; no people in the frame. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "alimentatie-inainte-de-maraton",
+  "image": null,
+  "imageAlt": "Farfurie cu paste, orez, banane și un pahar cu apă pe masă, cu pantofii de alergare pregătiți în fundal",
+  "genereaza": true,
+  "prompt": "A table set the evening before a race: a plate of pasta with tomato sauce, a bowl of rice, bananas and a glass of water, with running shoes and a blank race bib folded on a chair in the background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "alimentatie-inotatori-ce-mananci-inainte-si-dupa-bazin",
+  "image": null,
+  "imageAlt": "Prosop, ochelari de înot, o banană și o sticlă cu apă pe marginea unui bazin, cu un înotător în fundal",
+  "genereaza": true,
+  "prompt": "Poolside scene at an indoor lap pool: a towel, swim goggles, a banana and a plain water bottle on the tiled edge, with a swimmer far in the background mid-stroke, face in the water. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "aminoacizi-pentru-energie",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-eaa-1.jpg?v=1794336057",
+  "imageAlt": "Prim-plan cu o cutie de aminoacizi esențiali Prime EAA ținută de o sportivă în echipament roșu Prime Supplements",
+  "genereaza": false
+ },
+ {
+  "handle": "ashwagandha-cand-se-ia-dimineata-sau-seara",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-produse-prime-health-instant-oats-gantera-2.jpg?v=1791921766",
+  "imageAlt": "Flacoane din gama Prime Health și un tub de Instant Oats cu ciocolată pe podeaua sălii, lângă o ganteră",
+  "genereaza": false
+ },
+ {
+  "handle": "ashwagandha-contraindicatii-cine-nu-o-ia",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-produse-prime-health-instant-oats-gantera-2.jpg?v=1791921766",
+  "imageAlt": "Flacoane din gama Prime Health și un tub de Instant Oats cu ciocolată pe podeaua sălii, lângă o ganteră",
+  "genereaza": false
+ },
+ {
+  "handle": "ashwagandha-sau-magneziu-bisglicinat",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-produse-prime-health-instant-oats-1.jpg?v=1791921766",
+  "imageAlt": "Gama Prime Health în sală: Citrus Bergamot, Cardio Calm, Liver Protect, Ashwagandha și Water Out, alături de Instant Oats",
+  "genereaza": false
+ },
+ {
+  "handle": "banana-cu-unt-de-arahide-gustare-inainte-de-sala",
+  "image": null,
+  "imageAlt": "Banană feliată cu unt de arahide pe o farfurie, pe blatul din bucătărie, cu geanta de sală în fundal",
+  "genereaza": true,
+  "prompt": "Close-up of a sliced banana topped with peanut butter on a small plate, a spoon with peanut butter beside it, on a wooden kitchen counter. A gym bag is softly blurred in the background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "bcaa-in-timpul-antrenamentului",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-produse-recovery-eaa-shaker-1.jpg?v=1794336094",
+  "imageAlt": "Cutiile Prime Recovery și EAA cu shakerul Prime Supplements pe o bancă, cu raftul de gantere în fundal",
+  "genereaza": false
+ },
+ {
+  "handle": "ce-mananca-sportivii-de-performanta",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-fandare-instant-oats-1.jpg?v=1794335673",
+  "imageAlt": "Sportivă făcând fandări laterale cu gantera, cu un tub de Instant Oats alături, în sală",
+  "genereaza": false
+ },
+ {
+  "handle": "ce-mananca-un-fotbalist-inainte-de-meci",
+  "image": null,
+  "imageAlt": "Farfurie cu pui la grătar, orez și legume, lângă ghete de fotbal și o minge, înainte de meci",
+  "genereaza": true,
+  "prompt": "A pre-match meal on a table: grilled chicken with rice and vegetables, a glass of water and a banana, with football boots and a plain ball on the floor nearby. Locker room bench softly blurred behind. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "ce-mananci-si-ce-bei-dupa-alergare",
+  "image": null,
+  "imageAlt": "Alergător așezat pe trepte după alergare, cu o sticlă cu apă în mână și un bol cu iaurt și fructe alături",
+  "genereaza": true,
+  "prompt": "A runner sitting on steps after a run, seen from the shoulders down, holding a plain water bottle, with a bowl of yogurt and fruit beside them. Warm late-afternoon light on a city park path. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "centura-de-culturism-cand-si-cum-se-foloseste",
+  "image": null,
+  "imageAlt": "Sportiv văzut din spate strângându-și centura de piele înainte de genuflexiuni cu bara, în sala de forță",
+  "genereaza": true,
+  "prompt": "Close-up from behind of a lifter tightening a plain black leather weightlifting belt around the waist, standing in front of a loaded barbell in a squat rack. Dark gym interior with chalk dust in the air. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "centura-lombara-sau-centura-de-haltere-diferenta",
+  "image": null,
+  "imageAlt": "Centură de haltere din piele și centură lombară elastică, așezate una lângă alta pe o bancă din sală",
+  "genereaza": true,
+  "prompt": "Two belts laid side by side on a gym bench: a thick plain leather weightlifting belt and a soft elastic lumbar support belt with velcro. Barbell plates softly blurred in the background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "colagen-bovin-sau-marin-diferenta",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-complete-collagen-1.jpg?v=1794335672",
+  "imageAlt": "Sticlă de Complete Collagen, colagen lichid Prime Supplements, ținută în palmă de o sportivă în sală",
+  "genereaza": false
+ },
+ {
+  "handle": "colagen-cand-se-ia-inainte-sau-dupa-masa",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-complete-collagen-2.jpg?v=1794335672",
+  "imageAlt": "Sportivă așezată pe bancă, în sală, desfăcând o sticlă de colagen lichid Complete Collagen",
+  "genereaza": false
+ },
+ {
+  "handle": "colagen-contraindicatii-cine-nu-il-ia",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-complete-collagen-1.jpg?v=1794335672",
+  "imageAlt": "Sticlă de Complete Collagen, colagen lichid Prime Supplements, ținută în palmă de o sportivă în sală",
+  "genereaza": false
+ },
+ {
+  "handle": "colagen-lichid-sau-pudra-sau-capsule",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-complete-collagen-2.jpg?v=1794335672",
+  "imageAlt": "Sportivă așezată pe bancă, în sală, desfăcând o sticlă de colagen lichid Complete Collagen",
+  "genereaza": false
+ },
+ {
+  "handle": "colagen-sau-gelatina-diferenta",
+  "image": null,
+  "imageAlt": "Foi de gelatină și un bol cu pudră de colagen, lângă un pahar cu apă, pe blatul din bucătărie",
+  "genereaza": true,
+  "prompt": "A kitchen counter with clear gelatin sheets, a small bowl of white collagen powder with a spoon, and a glass of water. Soft daylight from a window, neutral background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "creatina-fara-antrenament-are-sens",
+  "image": null,
+  "imageAlt": "Măsură cu pudră albă lângă un pahar cu apă, pe un birou de acasă, departe de sala de forță",
+  "genereaza": true,
+  "prompt": "A measuring scoop of fine white powder next to a glass of water on a home office desk, with a laptop and notebook softly blurred behind. Calm daylight, no gym equipment in sight. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "creatina-iti-da-energie",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-shaker-prime-1.jpg?v=1794335673",
+  "imageAlt": "Prim-plan cu shakerul Prime Supplements negru cu roșu, ținut de o sportivă în sala de forță",
+  "genereaza": false
+ },
+ {
+  "handle": "creatina-la-16-ani",
+  "image": null,
+  "imageAlt": "Măsură cu pudră albă și un pahar cu apă pe masa din bucătărie, lângă un ghiozdan și o pereche de pantofi de sport",
+  "genereaza": true,
+  "prompt": "A plain unlabeled scoop of white powder and a glass of water on a kitchen table, next to a school backpack and a pair of training shoes. No people in the frame. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "creatina-la-alergatori-are-sens",
+  "image": null,
+  "imageAlt": "Alergător văzut din spate, în plin efort, pe o pistă de atletism, în lumina dimineții",
+  "genereaza": true,
+  "prompt": "A runner on an athletics track seen from behind at low angle, mid-stride, with the red track lanes leading into the distance. Early morning light and empty stands. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "electroliti-ce-sunt-cand-se-iau",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-shaker-prime-3.jpg?v=1794335673",
+  "imageAlt": "Sportivă așezată, în pauza dintre serii, cu shakerul Prime Supplements în mâini",
+  "genereaza": false
+ },
+ {
+  "handle": "electroliti-dupa-sauna",
+  "image": null,
+  "imageAlt": "Interiorul unei saune din lemn, cu un prosop alb și o găleată de lemn pe bancă, și un pahar cu apă cu lămâie alături",
+  "genereaza": true,
+  "prompt": "Interior of a wooden sauna with a folded white towel, a wooden bucket and ladle on the bench, and a tall glass of water with a slice of lemon just outside the glass door. Warm, steamy light, no people. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "electroliti-fara-zahar-ce-verifici-pe-eticheta",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-shaker-prime-2.jpg?v=1794335673",
+  "imageAlt": "Sportivă în echipament Prime Supplements agitând shakerul, lângă ferestrele sălii",
+  "genereaza": false
+ },
+ {
+  "handle": "geluri-energizante-sau-bautura-cu-carbohidrati",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-cluster-2.jpg?v=1794335673",
+  "imageAlt": "Prim-plan cu un tub de Cluster, carbohidrați Prime Supplements, ținut de o sportivă în sala de forță",
+  "genereaza": false
+ },
+ {
+  "handle": "izotonic-sau-hipertonic-ce-inseamna",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-cluster-shaker-de-sus.jpg?v=1794335672",
+  "imageAlt": "Tub de Cluster și shaker Prime Supplements văzute de sus, lângă o sportivă care se pregătește de un exercițiu cu bara",
+  "genereaza": false
+ },
+ {
+  "handle": "magneziu-inainte-sau-dupa-antrenament",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-shaker-prime-prosop-4.jpg?v=1794335673",
+  "imageAlt": "Sportivă cu prosopul pe umăr și shakerul Prime Supplements în mână, după antrenament, lângă sacul de box",
+  "genereaza": false
+ },
+ {
+  "handle": "magneziu-lichid-sau-creta-pentru-sala-diferenta",
+  "image": null,
+  "imageAlt": "Mâini acoperite cu cretă albă deasupra unui bol cu magneziu pentru sală, cu o bară de haltere în prim-plan",
+  "genereaza": true,
+  "prompt": "Close-up of two hands covered in white gym chalk above a chalk bowl, with a knurled barbell in the foreground. Dark gym background with fine chalk dust floating in the light. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "magneziu-pentru-crampe-musculare",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-instant-oats-prime-health-2.jpg?v=1794343796",
+  "imageAlt": "Flacon de capsule Prime Health și tub de Instant Oats în prim-plan, pe o bancă, cu o sportivă în fundal",
+  "genereaza": false
+ },
+ {
+  "handle": "nac-cand-se-ia-dimineata-sau-seara",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1792070499",
+  "imageAlt": "Capsulele NAC, Vitamina C 1000, Water Out și L-carnitină de la Prime Supplements pe o masă de lemn, pe plajă, la apus",
+  "genereaza": false
+ },
+ {
+  "handle": "nac-contraindicatii-cine-nu-il-ia",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-plaja-capsule-nac-vitamina-c-water-out-2.jpg?v=1792070499",
+  "imageAlt": "Capsulele NAC, Vitamina C 1000, Water Out și L-carnitină de la Prime Supplements pe o masă de lemn, pe plajă, la apus",
+  "genereaza": false
+ },
+ {
+  "handle": "nattokinaza-ce-este-cum-se-ia",
+  "image": null,
+  "imageAlt": "Bol ceramic cu natto, boabe de soia fermentate, cu bețișoare de lemn, pe o masă de lemn închis la culoare",
+  "genereaza": true,
+  "prompt": "A small ceramic bowl of natto, Japanese fermented soybeans with their sticky strands, with wooden chopsticks resting on it, on a dark wooden table. A few dry soybeans scattered beside the bowl. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "nattokinaza-contraindicatii-cine-nu-o-ia",
+  "image": null,
+  "imageAlt": "Capsule într-un vas alb, lângă un bol cu natto și un pahar cu apă, cu un stetoscop în fundal",
+  "genereaza": true,
+  "prompt": "Plain unmarked capsules in a small white dish next to a bowl of fermented soybeans (natto) and a glass of water on a light kitchen table. A stethoscope lies softly blurred in the background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "potasiu-cand-se-ia-cine-nu-il-ia",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-produse-potassium-complex-l-carnitina-1.jpg?v=1794336094",
+  "imageAlt": "Flacoanele de capsule Potassium Complex și L-Carnitine de la Prime Supplements, pe un aparat de forță",
+  "genereaza": false
+ },
+ {
+  "handle": "potasiu-sau-magneziu-diferenta",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-produse-potassium-complex-l-carnitina-1.jpg?v=1794336094",
+  "imageAlt": "Flacoanele de capsule Potassium Complex și L-Carnitine de la Prime Supplements, pe un aparat de forță",
+  "genereaza": false
+ },
+ {
+  "handle": "pre-workout-inainte-de-alergare",
+  "image": null,
+  "imageAlt": "Alergător văzut din spate, la răsărit, uitându-se la ceasul sport înainte de alergare, cu un shaker pe bordură",
+  "genereaza": true,
+  "prompt": "A runner seen from behind at the start of an empty road at sunrise, checking a sports watch, with a plain shaker bottle standing on the curb. Long shadows and cool morning light. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "pre-workout-inainte-de-meci-fotbal",
+  "image": null,
+  "imageAlt": "Minge și ghete de fotbal la marginea unui teren luminat de nocturnă, lângă o sticlă cu apă",
+  "genereaza": true,
+  "prompt": "Low-angle view of a football pitch under evening floodlights, with a plain ball on the grass and a pair of boots at the touchline next to a plain water bottle. Empty stands in the background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "pregatire-semimaraton-alimentatie-hidratare",
+  "image": null,
+  "imageAlt": "Pantofi de alergare, bidon cu apă, ceas sport, o banană și un bol cu ovăz, pregătite pe podea înainte de cursă",
+  "genereaza": true,
+  "prompt": "Running gear laid out flat on a wooden floor: running shoes, a plain water flask, a sports watch, a banana and a bowl of oats. Morning light from the side, no people. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "prosop-de-sala-ce-marime-si-material",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-prosop-prime-aparat-1.jpg?v=1794336094",
+  "imageAlt": "Prosop negru Prime Supplements agățat de un aparat de forță, în sală",
+  "genereaza": false
+ },
+ {
+  "handle": "proteine-la-16-ani",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-plic-prime-whey-2.jpg?v=1794335672",
+  "imageAlt": "Plic de Prime Whey de 30 g ținut în mâini, în sala de forță",
+  "genereaza": false
+ },
+ {
+  "handle": "scortisoara-ceylon-cata-pe-zi-contraindicatii",
+  "image": null,
+  "imageAlt": "Batoane subțiri de scorțișoară de Ceylon și o linguriță de lemn cu scorțișoară măcinată, pe un tocător de lemn",
+  "genereaza": true,
+  "prompt": "Thin, layered Ceylon cinnamon quills and a small wooden spoon of ground cinnamon on a rustic wooden board. Warm side light, dark neutral background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "silimarina-cand-se-ia-dimineata-sau-seara",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-produse-capsule-omega-silymarin-spirulina-1.jpg?v=1794336094",
+  "imageAlt": "Flacoane de capsule Prime Supplements, printre care Silymarin, Spirulina și Omega, pe banca de lângă o halteră",
+  "genereaza": false
+ },
+ {
+  "handle": "silimarina-prospect-mod-de-administrare-contraindicatii",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-produse-capsule-omega-silymarin-spirulina-1.jpg?v=1794336094",
+  "imageAlt": "Flacoane de capsule Prime Supplements, printre care Silymarin, Spirulina și Omega, pe banca de lângă o halteră",
+  "genereaza": false
+ },
+ {
+  "handle": "silimarina-sau-armurariu-diferenta",
+  "image": null,
+  "imageAlt": "Floare mov de armurariu, cu frunze cu nervuri albe, și o lingură de lemn cu semințe de armurariu în prim-plan",
+  "genereaza": true,
+  "prompt": "Close-up of a purple milk thistle flower with its spiny leaves marked by white veins, in a sunny field. A small heap of milk thistle seeds on a wooden spoon in the foreground. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-dupa-40-de-ani",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-produse-prime-health-instant-oats-1.jpg?v=1791921766",
+  "imageAlt": "Gama Prime Health în sală: Citrus Bergamot, Cardio Calm, Liver Protect, Ashwagandha și Water Out, alături de Instant Oats",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-dupa-50-de-ani",
+  "image": null,
+  "imageAlt": "Bărbat de peste 50 de ani, cu părul grizonat, văzut din spate, antrenându-se cu gantere în sala de forță",
+  "genereaza": true,
+  "prompt": "A fit man in his fifties with grey hair, seen from behind, lifting dumbbells in front of a gym rack. Bright, clean gym with natural light from large windows. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-in-dieta-keto",
+  "image": null,
+  "imageAlt": "Somon, avocado, ouă fierte, nuci și frunze verzi așezate pe o tavă de ardezie, o masă potrivită pentru dieta keto",
+  "genereaza": true,
+  "prompt": "A keto-style meal on a dark table: salmon fillet, avocado halves, boiled eggs, olive oil, nuts and leafy greens arranged on a slate board. Overhead view, soft daylight. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-adolescenti-sportivi",
+  "image": null,
+  "imageAlt": "Geantă de sport, sticlă cu apă, prosop și pantofi de antrenament pe o bancă, într-o sală de sport goală",
+  "genereaza": true,
+  "prompt": "A sports bag, a plain water bottle, a towel and training shoes on a wooden bench in an empty school gym hall, with a basketball hoop softly blurred behind. No people in the frame. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-alergatori-maraton",
+  "image": null,
+  "imageAlt": "Alergători de maraton văzuți din spate pe un bulevard, în lumina dimineții",
+  "genereaza": true,
+  "prompt": "A group of marathon runners seen from behind on a wide city boulevard, legs and shoes in focus, with soft morning light. Blank race bibs and no visible signage. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-articulatii-la-sala",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-gantera-instant-oats-3.jpg?v=1794335673",
+  "imageAlt": "Sportivă ridicând o ganteră din genuflexiune sumo, cu un tub de Instant Oats pe sacul de antrenament",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-atletism-sprint",
+  "image": null,
+  "imageAlt": "Sprinter așezat în blocstarturi pe pista de atletism, văzut din spate, cu mâinile pe linia de start",
+  "genereaza": true,
+  "prompt": "A sprinter crouched in starting blocks on a red athletics track, seen from behind and low to the ground, hands on the white line. Empty stadium in soft evening light. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-baschet-handbal-volei",
+  "image": null,
+  "imageAlt": "Minge de baschet, de handbal și de volei pe parchetul unei săli de sport, cu panoul și fileul în fundal",
+  "genereaza": true,
+  "prompt": "An indoor sports hall with polished wooden floor: a plain basketball, a handball and a volleyball resting together near the court line, with a hoop and a net softly blurred behind. No people. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-box-si-sporturi-de-lupta",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-sac-box-nitrox-no-stim-1.jpg?v=1794343796",
+  "imageAlt": "Sportivă în echipament alb, lângă sacul de box, cu un tub de Nitrox No-Stim în mână",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-calisthenics",
+  "image": null,
+  "imageAlt": "Sportiv văzut din spate la tracțiuni pe o bară din parc, în lumina apusului",
+  "genereaza": true,
+  "prompt": "An athlete seen from behind doing a pull-up on an outdoor calisthenics bar in a city park, back muscles engaged. Parallel bars and trees in the background, golden hour light. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-cardio",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-franghii-cluster-1.jpg?v=1794335673",
+  "imageAlt": "Sportivă la antrenament cu frânghiile de luptă, cu un tub de Cluster și un shaker Prime Supplements alături",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-ciclism",
+  "image": null,
+  "imageAlt": "Ciclist văzut din spate urcând un drum de munte, cu două bidoane în suporturile bicicletei",
+  "genereaza": true,
+  "prompt": "A road cyclist seen from behind climbing a winding mountain road, with two plain water bottles in the bike's cages. Green hills and morning haze in the distance. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-copii-sportivi-ce-spun-etichetele",
+  "image": null,
+  "imageAlt": "Mâinile unui părinte care întorc un flacon alb pentru a citi eticheta, pe masa din bucătărie, lângă o geantă de sport",
+  "genereaza": true,
+  "prompt": "An adult's hands holding a plain white supplement jar and turning it to read the back, with a magnifying glass on the kitchen table next to a small sports bag and a plain football. No label text visible, no people's faces. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-crossfit",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-franghii-cluster-shaker-2.jpg?v=1794335673",
+  "imageAlt": "Sportivă trăgând de frânghiile de luptă, cu Cluster și shakerul Prime Supplements așezate lângă ea",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-dans-si-gimnastica",
+  "image": null,
+  "imageAlt": "Picioarele unei dansatoare în poante, pe parchetul unei săli de dans, lângă bara de balet",
+  "genereaza": true,
+  "prompt": "A dancer's feet in worn ballet shoes on a wooden studio floor next to a ballet barre, with gymnastic rings softly blurred in the background. Soft window light, only legs visible. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-definire-musculara",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-nitrox-3d-prime-whey-2.jpg?v=1794343796",
+  "imageAlt": "Nitrox 3D și Prime Whey pe o bancă de antrenament, cu o sportivă așezată în spatele lor",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-drumetii-si-munte",
+  "image": null,
+  "imageAlt": "Drumeț văzut din spate, odihnindu-se pe o stâncă, cu rucsacul deschis, nuci, fructe uscate și un bidon cu apă alături",
+  "genereaza": true,
+  "prompt": "A hiker seen from behind resting on a rock on a mountain trail, an open backpack beside them with nuts, dried fruit, a sandwich and a plain water flask laid out. Wide view of forested Carpathian-style ridges. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-energie-la-sala",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-nitrox-no-stim-3.jpg?v=1794335673",
+  "imageAlt": "Prim-plan cu un tub de Nitrox No-Stim Ice Blueberry, pre-workout fără cofeină, ținut în palmă de o sportivă",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-febra-musculara",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-produse-recovery-eaa-shaker-1.jpg?v=1794336094",
+  "imageAlt": "Cutiile Prime Recovery și EAA cu shakerul Prime Supplements pe o bancă, cu raftul de gantere în fundal",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-forta",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-kettlebell-prime-whey.jpg?v=1791921696",
+  "imageAlt": "Sportivă care ridică un kettlebell, cu două tuburi de Prime Whey lângă ea, în sala de forță",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-fotbalisti",
+  "image": null,
+  "imageAlt": "Picioarele unui fotbalist care conduce mingea pe gazon, cu jaloane și poarta în fundal",
+  "genereaza": true,
+  "prompt": "A football player's legs and boots dribbling a plain ball on a green pitch, shot from knee height. Training cones and a goal softly blurred in the background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-gaming",
+  "image": null,
+  "imageAlt": "Birou de gaming seara, cu tastatură, mouse și căști, lângă o cană de cafea și un pahar cu apă",
+  "genereaza": true,
+  "prompt": "A gaming desk at night seen from behind the chair: a mechanical keyboard, a mouse and headphones lit by soft coloured light, with a cup of coffee and a glass of water next to the keyboard. The monitor shows only abstract blurred colours. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-imunitate-ce-mentiuni-sunt-autorizate",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-instant-oats-prime-health-1.jpg?v=1794343796",
+  "imageAlt": "Sportivă în echipament alb, așezată pe o bancă din sală, lângă un tub de Instant Oats și un flacon de capsule Prime Health",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-inotatori",
+  "image": null,
+  "imageAlt": "Înotător văzut de sus, în stil craul, pe un culoar al unui bazin acoperit",
+  "genereaza": true,
+  "prompt": "A swimmer in a swim cap seen from above and behind, mid freestyle stroke in a lane of an indoor pool. Blue water, lane ropes and splashes, face in the water. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-oboseala-ce-mentiuni-sunt-autorizate",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-shaker-prime-3.jpg?v=1794335673",
+  "imageAlt": "Sportivă așezată, în pauza dintre serii, cu shakerul Prime Supplements în mâini",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-pompare-musculara",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-glycerol-max-pump-shaker-1.jpg?v=1794335673",
+  "imageAlt": "Tub de Glycerol Max Pump întins spre cameră de o sportivă care bea din shakerul Prime Supplements, în sală",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-powerlifting-si-haltere",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-cluster-shaker-de-sus.jpg?v=1794335672",
+  "imageAlt": "Tub de Cluster și shaker Prime Supplements văzute de sus, lângă o sportivă care se pregătește de un exercițiu cu bara",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-rugby",
+  "image": null,
+  "imageAlt": "Minge de rugby pe gazonul ud, în fața buturilor, cu jucători neclari în fundal",
+  "genereaza": true,
+  "prompt": "A plain rugby ball lying on a muddy grass pitch in front of tall H-shaped goal posts, under an overcast sky. Players softly blurred far in the background, seen from behind. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-schi-si-snowboard",
+  "image": null,
+  "imageAlt": "Schior și snowboarder văzuți din spate, în vârful unei pârtii însorite, cu un termos în zăpadă alături",
+  "genereaza": true,
+  "prompt": "A skier and a snowboarder seen from behind at the top of a snowy slope, looking down a sunny valley with pine trees. Helmets and goggles on, a plain thermos standing in the snow beside them. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-somn-la-sportivi",
+  "image": null,
+  "imageAlt": "Dormitor liniștit seara, cu un pahar cu apă, două capsule și un ceas pe noptieră, și pantofii de antrenament lângă pat",
+  "genereaza": true,
+  "prompt": "A calm bedroom at night with a neatly made bed, a bedside table holding a glass of water, a small dish with two plain capsules and an analog alarm clock. Training shoes sit by the bed, warm dim lamp light, no people. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-tenis-si-padel",
+  "image": null,
+  "imageAlt": "Rachetă de tenis, rachetă de padel și mingi galbene pe un teren de zgură, lângă un prosop și o sticlă cu apă",
+  "genereaza": true,
+  "prompt": "A tennis racket, a padel racket and three plain yellow balls lying on a clay court next to a towel and a plain water bottle. Net and baseline softly blurred behind, bright daylight. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-triatlon",
+  "image": null,
+  "imageAlt": "Zonă de tranziție la triatlon: bicicletă de șosea, pantofi de alergare, cască și ochelari de înot pe un prosop",
+  "genereaza": true,
+  "prompt": "A triathlon transition area at dawn: a road bike on a rack, running shoes, a swim cap and goggles on a towel, and plain water bottles. Lake and misty light in the background, no people. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-pentru-vegetarieni-la-sala",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-instant-oats-banca-3.jpg?v=1794343796",
+  "imageAlt": "Sportivă în echipament alb, pe o bancă din sala de forță, cu un tub de Instant Oats alături",
+  "genereaza": false
+ },
+ {
+  "handle": "suplimente-pentru-yoga-si-pilates",
+  "image": null,
+  "imageAlt": "Persoană văzută din spate, într-o poziție de yoga pe saltea, într-un studio luminos, cu un cerc de pilates alături",
+  "genereaza": true,
+  "prompt": "A person seen from behind in a seated yoga pose on a mat in a bright studio with wooden floor, a pilates ring and a plain water bottle beside the mat. Soft morning light through large windows. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "suplimente-post-antrenament-ce-iei-dupa-sala",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-shaker-prime-prosop-4.jpg?v=1794335673",
+  "imageAlt": "Sportivă cu prosopul pe umăr și shakerul Prime Supplements în mână, după antrenament, lângă sacul de box",
+  "genereaza": false
+ },
+ {
+  "handle": "turmeric-cand-se-ia-capsule-sau-pudra",
+  "image": null,
+  "imageAlt": "Bol de lemn cu pudră de turmeric, lângă un vas cu capsule și un pahar cu apă, pe masa din bucătărie",
+  "genereaza": true,
+  "prompt": "A wooden bowl of bright orange turmeric powder next to a small dish of plain capsules and a glass of water on a light kitchen table. Fresh turmeric roots softly blurred behind. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "turmeric-contraindicatii-cine-nu-il-ia",
+  "image": null,
+  "imageAlt": "Rădăcini proaspete de turmeric, una tăiată, pe o suprafață de marmură albă, lângă câteva capsule",
+  "genereaza": true,
+  "prompt": "Fresh turmeric roots, one cut open to show the deep orange flesh, on a white marble surface beside a few plain capsules. A notepad and pen softly blurred in the background. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "turmeric-cu-piperina-ce-este-cum-se-ia",
+  "image": null,
+  "imageAlt": "Lingură cu pudră de turmeric și boabe de piper negru, una lângă alta, pe o placă de ardezie",
+  "genereaza": true,
+  "prompt": "Close-up of a spoon of golden turmeric powder and a small heap of whole black peppercorns side by side on a dark slate board. Dramatic side light, a pepper mill blurred behind. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "turmeric-sau-curcuma-este-acelasi-lucru",
+  "image": null,
+  "imageAlt": "Rădăcini întregi de turmeric, felii și pudră măcinată, așezate în șir pe o masă de lemn",
+  "genereaza": true,
+  "prompt": "Whole turmeric roots, sliced turmeric and a mound of ground turmeric arranged in a row on a rustic wooden table, showing the same plant in three forms. Green turmeric leaves at the edge of the frame. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "unt-de-caju-ce-contine-cum-il-folosesti",
+  "image": null,
+  "imageAlt": "Borcan de sticlă cu unt de caju cremos și o lingură, printre caju întregi, lângă o felie de pâine unsă",
+  "genereaza": true,
+  "prompt": "A plain glass jar of creamy cashew butter with a spoon lifted out of it, surrounded by whole cashews on a wooden board. A slice of toast spread with cashew butter in the foreground. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "unt-de-migdale-ce-contine-cum-il-alegi",
+  "image": null,
+  "imageAlt": "Borcan de sticlă cu unt de migdale, cu migdale întregi în jur și felii de măr pe o farfurie",
+  "genereaza": true,
+  "prompt": "A plain glass jar of almond butter with a knife resting on its rim, whole almonds scattered around it and apple slices on a small plate. Light wooden kitchen table, soft daylight. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ },
+ {
+  "handle": "vitamine-pentru-masa-musculara",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-biceps-produs-prime-1.jpg?v=1794336057",
+  "imageAlt": "Sportivă în echipament roșu Prime Supplements, în sala de forță, cu un produs în mână și brațul flexat",
+  "genereaza": false
+ },
+ {
+  "handle": "vitamine-pentru-sportivi-cum-alegi",
+  "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-sportiva-instant-oats-prime-health-1.jpg?v=1794343796",
+  "imageAlt": "Sportivă în echipament alb, așezată pe o bancă din sală, lângă un tub de Instant Oats și un flacon de capsule Prime Health",
+  "genereaza": false
+ },
+ {
+  "handle": "zinc-cand-se-ia-dimineata-sau-seara",
+  "image": null,
+  "imageAlt": "Semințe de dovleac, stridii, carne de vită, linte și caju pe o masă de lemn, lângă două comprimate și un pahar cu apă",
+  "genereaza": true,
+  "prompt": "Foods naturally containing zinc arranged on a wooden table: pumpkin seeds, oysters on ice, beef, lentils and cashews, with two plain tablets in a small dish and a glass of water. Overhead view in soft daylight. Realistic photograph, 16:9, natural light, shallow depth of field. No text, no logos, no product packaging, no recognizable faces, no children."
+ }
+]

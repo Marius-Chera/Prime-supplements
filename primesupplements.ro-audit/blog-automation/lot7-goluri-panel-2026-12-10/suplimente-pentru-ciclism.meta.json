@@ -10,9 +10,12 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-ciclism"
  ],
- "imageAlt": "",
+ "imageAlt": "Ciclist văzut din spate urcând un drum de munte, cu două bidoane în suporturile bicicletei",
  "intrebariRadar": [
   "Ce suplimente sunt utile la ciclism?",
   "Ce bei pe bicicletă la ture lungi?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790345591",
+ "publishDate": "2026-12-25T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-ciclism.png?v=1796918054"
 }

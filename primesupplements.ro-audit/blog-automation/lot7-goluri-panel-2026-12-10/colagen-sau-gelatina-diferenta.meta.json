@@ -10,11 +10,14 @@
   "hub:prime-health",
   "intent:comparatie:colagen-sau-gelatina"
  ],
- "imageAlt": "",
+ "imageAlt": "Foi de gelatină și un bol cu pudră de colagen, lângă un pahar cu apă, pe blatul din bucătărie",
  "intrebariRadar": [
   "Colagen sau gelatină?",
   "Care este diferența dintre colagen și gelatină?",
   "Gelatina este colagen?",
   "Pot înlocui colagenul hidrolizat cu gelatină?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789133175",
+ "publishDate": "2027-01-12T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-colagen-sau-gelatina-diferenta.png?v=1796918029"
 }

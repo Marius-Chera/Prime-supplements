@@ -10,8 +10,11 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-dupa-50-de-ani"
  ],
- "imageAlt": "",
+ "imageAlt": "Bărbat de peste 50 de ani, cu părul grizonat, văzut din spate, antrenându-se cu gantere în sala de forță",
  "intrebariRadar": [
   "suplimente după 50 ani"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790706039",
+ "publishDate": "2027-01-04T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-dupa-50-de-ani.png?v=1796918054"
 }

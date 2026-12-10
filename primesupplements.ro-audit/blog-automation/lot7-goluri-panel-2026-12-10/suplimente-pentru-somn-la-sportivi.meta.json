@@ -10,8 +10,11 @@
   "hub:suplimente-sala",
   "intent:public-tinta:suplimente-somn-sportivi"
  ],
- "imageAlt": "",
+ "imageAlt": "Dormitor liniștit seara, cu un pahar cu apă, două capsule și un ceas pe noptieră, și pantofii de antrenament lângă pat",
  "intrebariRadar": [
   "Ce suplimente recomanzi sportivilor pentru somn?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789329783",
+ "publishDate": "2026-12-27T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-suplimente-pentru-somn-la-sportivi.png?v=1796918068"
 }

@@ -1,4 +1,4 @@
-# Publicarea unui articol din lotul 5 (aprobată de proprietar pe 7.12.2026)
+# Publicarea unui articol din lotul 7 (aceeași procedură ca la loturile 5 și 6)
 
 Faci EXACT acești pași pentru articolul indicat în mesaj, nimic altceva în magazin.
 

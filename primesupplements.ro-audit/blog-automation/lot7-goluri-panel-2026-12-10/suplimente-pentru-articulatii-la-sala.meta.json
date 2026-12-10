@@ -10,9 +10,12 @@
   "hub:suplimente-sala",
   "intent:cum-alegi:suplimente-articulatii"
  ],
- "imageAlt": "",
+ "imageAlt": "Sportivă ridicând o ganteră din genuflexiune sumo, cu un tub de Instant Oats pe sacul de antrenament",
  "intrebariRadar": [
   "Ce suplimente recomanzi pentru articulații la sală?",
   "Colagen lichid sau colagen pudră?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789067639",
+ "publishDate": "2026-12-27T08:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/sedinta-foto-sala-gantera-instant-oats-3.jpg?v=1794335673"
 }

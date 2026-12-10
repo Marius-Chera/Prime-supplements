@@ -10,9 +10,12 @@
   "hub:suplimente-sala",
   "intent:dozaj-si-cand-se-ia:dupa-alergare-lichide-electroliti-masa"
  ],
- "imageAlt": "",
+ "imageAlt": "Alergător așezat pe trepte după alergare, cu o sticlă cu apă în mână și un bol cu iaurt și fructe alături",
  "intrebariRadar": [
   "Suplimente după alergare: ce are rost să iei?",
   "Electroliți după alergare: ai nevoie de ei?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025790542199",
+ "publishDate": "2027-01-02T15:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-ce-mananci-si-ce-bei-dupa-alergare.png?v=1796918029"
 }

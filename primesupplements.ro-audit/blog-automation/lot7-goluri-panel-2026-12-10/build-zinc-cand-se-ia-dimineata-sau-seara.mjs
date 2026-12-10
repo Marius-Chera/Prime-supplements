@@ -25,7 +25,7 @@ import { pubmed, REG, REG1169, productBox, table, shortBox, sources, src, SRC_RE
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const P = { handle: 'zinc-citrate-80-caps', title: 'Citrat de zinc 40 mg – 80 de capsule', img: 'https://cdn.shopify.com/s/files/1/0917/5138/3415/files/01_ZINC_80caps_front.jpg?v=1794828861' };
-const EFSA_UL = '<a href="https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf" rel="noopener">tabelul EFSA al limitelor superioare</a>';
+const EFSA_UL = 'tabel EFSA al limitelor superioare';
 
 const SHORT = shortBox([
   'Zincul se ia o dată pe zi, la ora pe care o poți repeta; nici eticheta, nici studiile nu arată un avantaj pentru dimineață sau seară.',
@@ -127,7 +127,7 @@ const SOURCES = sources([
   src('Polk RE și colab. Effect of ferrous sulfate and multivitamins with zinc on absorption of ciprofloxacin in normal volunteers. Antimicrob Agents Chemother. 1989;33(11):1841-4.', '2610494', '10.1128/AAC.33.11.1841'),
   src('Penttilä O, Hurme H, Neuvonen PJ. Effect of zinc sulphate on the absorption of tetracycline and doxycycline in man. Eur J Clin Pharmacol. 1975;9(2-3):131-4.', '786686', '10.1007/BF00614009'),
   src('Schoofs H, Schmit J, Rink L. Zinc Toxicity: Understanding the Limits. Molecules. 2024;29(13):3130.', '38999082', '10.3390/molecules29133130'),
-  'Autoritatea Europeană pentru Siguranța Alimentară (EFSA). Overview on Tolerable Upper Intake Levels as derived by the Scientific Committee on Food (SCF) and the EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA), versiunea 11, august 2025 (tabelul 1, zinc). <a href="https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf" rel="noopener">EFSA</a>',
+  'Autoritatea Europeană pentru Siguranța Alimentară (EFSA). Overview on Tolerable Upper Intake Levels as derived by the Scientific Committee on Food (SCF) and the EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA), versiunea 11, august 2025 (tabelul 1, zinc). efsa.europa.eu',
   SRC_REG432,
   SRC_REG1169,
 ]);

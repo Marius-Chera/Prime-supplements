@@ -10,9 +10,12 @@
   "hub:crema-de-orez",
   "intent:ghid:ce-mananca-un-fotbalist-inainte-de-meci"
  ],
- "imageAlt": "",
+ "imageAlt": "Farfurie cu pui la grătar, orez și legume, lângă ghete de fotbal și o minge, înainte de meci",
  "intrebariRadar": [
   "Ce mănâncă un fotbalist înainte de meci?",
   "Ce mănâncă fotbaliștii?"
- ]
+ ],
+ "id": "gid://shopify/Article/1025789100407",
+ "publishDate": "2027-01-06T11:00:00Z",
+ "image": "https://cdn.shopify.com/s/files/1/0917/5138/3415/files/blog-lot7-ce-mananca-un-fotbalist-inainte-de-meci.png?v=1796918029"
 }

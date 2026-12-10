@@ -91,3 +91,54 @@ Regulile de scriere sunt EXACT cele din `../lot5-radar-ai-2026-12-07/BRIEF.md`. 
 | 52 | `creatina-la-16-ani` | creatină la 16 ani · pot lua creatină la 16 ani | creatină (consecvent cu blocul FAQ din lotul 6) |
 | 53 | `centura-lombara-sau-centura-de-haltere-diferenta` | centură lombară culturism · centură haltere · centură sală femei | centura-hardcore |
 | 54 | `prosop-de-sala-ce-marime-si-material` | prosop pentru sală · prosop sală | prosop-negru |
+
+## Extinderea a doua din 10.12.2026 (cerută de Marius: „toate sporturile, ce suplimente au nevoie, absolut tot ce se caută pe Google; poți face și 100 de articole”)
+
+Încă 39 de articole (55–93). Se aplică toate regulile de mai sus, inclusiv cele din prima extindere (dubluri, contraindicații, produse pe care nu le vindem, vârste). În plus:
+- **Rulezi DOAR build-urile tale** (`node build-<handle-ul tău>.mjs`), niciodată `for f in build-*.mjs`: în folder lucrează în paralel alți agenți.
+- **Copii (sub 16 ani):** suplimentele noastre nu sunt pentru copii; citezi atenționările de pe etichete și vorbești despre mâncare, hidratare, somn și despre medicul pediatru sau medicul de medicină sportivă. Nicio casetă de produs pe supliment; doar pe alimente (cremă de orez, ovăz, unt de arahide), dacă se potrivește.
+- **Articolele pe sporturi (81–91) nu au cerere măsurabilă în sugestiile Google România**; sunt scrise pentru întrebările puse asistenților AI. Fiecare pornește de la ce cere efectiv sportul (durată, intensitate, pauze, contact, frig, altitudine, categorii) și NU repetă aceeași listă de produse cu alt titlu: dacă pentru un sport un supliment nu are rost, spui asta. Fără cluburi, competiții, federații sau sportivi reali.
+- **Crampe, febră musculară, concentrare, energie, definire, pompare:** doar mențiuni autorizate în formularea oficială (verificată) și studii la timpul prudent, cu limite; fără „scapă de”, „previne”, „arde”, „topește”. Crampele repetate și durerile care nu trec se trimit la medic.
+- **Gaming:** cafeina nu are mențiuni autorizate; nimic despre reflexe sau performanță garantată; doze de cafeină de pe etichete, somn, hidratare; fără minori.
+
+| Nr. | Handle | Căutări (Google) / întrebare AI | Produse de legat |
+|---|---|---|---|
+| 55 | `ce-mananca-un-fotbalist-inainte-de-meci` | ce mănâncă un fotbalist înainte de meci · ce mănâncă fotbaliștii | cremă de orez, Cluster Bomb |
+| 56 | `alimentatie-inotatori-ce-mananci-inainte-si-dupa-bazin` | alimentație înotători | cremă de orez / ovăz, Prime Whey |
+| 57 | `alimentatie-inainte-de-maraton` | alimentație înainte de maraton | cremă de orez, Cluster Bomb |
+| 58 | `alimentatie-box-ce-mananca-un-boxer` | alimentație box | Prime Whey, cremă de orez (fără tăiere de greutate) |
+| 59 | `alimentatie-copii-sportivi` | alimentație copii sportivi · nutriție copii sportivi | doar alimente |
+| 60 | `suplimente-pentru-copii-sportivi-ce-spun-etichetele` | suplimente pentru copii sportivi · vitamine pentru copii sportivi · magneziu pentru copii sportivi · proteine pentru copii sportivi | fără casete pe suplimente |
+| 61 | `ce-mananca-sportivii-de-performanta` | ce mănâncă sportivii de performanță · dieta pentru sportivi | cremă de orez, Prime Whey |
+| 62 | `vitamine-pentru-sportivi-cum-alegi` | cele mai bune vitamine pentru sportivi · complex vitamine pentru sportivi | Daily Vitamin Formula, D3+K2, vitamina C |
+| 63 | `magneziu-pentru-crampe-musculare` | ce magneziu pentru crampe musculare · suplimente pentru crampe musculare | magneziu bisglicinat, citrat, Potassium Complex |
+| 64 | `suplimente-pentru-febra-musculara` | suplimente pentru febră musculară · magneziu febră musculară · creatina ajută la febră musculară | Prime Whey, EAA, magneziu |
+| 65 | `magneziu-inainte-sau-dupa-antrenament` | magneziu înainte de antrenament · magneziu după sală | magneziu bisglicinat |
+| 66 | `magneziu-lichid-sau-creta-pentru-sala-diferenta` | magneziu lichid sală · magneziu haltere · magneziu gimnastică · magneziu escaladă (= cretă/magnezie; nu o vindem) | magneziu bisglicinat (supliment), prosop |
+| 67 | `suplimente-pentru-forta` | suplimente pentru forță · creștere forță · creatina pentru forță | creatină, Prime Whey |
+| 68 | `suplimente-pentru-definire-musculara` | suplimente pentru definire · proteine pentru definire | Pure Isolate, EAA (fără promisiuni de slăbire) |
+| 69 | `suplimente-pentru-pompare-musculara` | suplimente pentru pomparea musculară | Glycerol Max Pump, Nitrox No-Stim |
+| 70 | `bcaa-in-timpul-antrenamentului` | bcaa în timpul antrenamentului · suplimente în timpul antrenamentului | Recovery BCAA, EAA, Cluster Bomb |
+| 71 | `creatina-fara-antrenament-are-sens` | creatină fără antrenament · creatină fără sală | creatină |
+| 72 | `creatina-iti-da-energie` | creatina îți dă energie · creatina pentru energie | creatină |
+| 73 | `aminoacizi-pentru-energie` | aminoacizi pentru energie · aminoacizi energie | EAA, Recovery BCAA |
+| 74 | `suplimente-pentru-cardio` | suplimente cardio · pre workout cardio | Cluster Bomb, L-carnitină (fără promisiuni) |
+| 75 | `pre-workout-inainte-de-alergare` | pre workout alergare | Nitrox 3D, Nitrox No-Stim, Energy Pump Shot |
+| 76 | `pre-workout-inainte-de-meci-fotbal` | pre workout fotbal | idem |
+| 77 | `suplimente-pentru-gaming` | suplimente gaming | Energy Pump Shot, magneziu (adulți) |
+| 78 | `vitamine-pentru-masa-musculara` | cele mai bune vitamine pentru masă musculară | D3+K2, Daily Vitamin Formula, magneziu |
+| 79 | `nac-cand-se-ia-dimineata-sau-seara` | nac când se ia (vechiul `cand-se-ia-nac-dimineata-sau-seara` e nepublicat și redirecționat) | nac-80-caps |
+| 80 | `colagen-sau-gelatina-diferenta` | colagen sau gelatină | complete-collagen |
+| 81 | `suplimente-pentru-tenis-si-padel` | Ce suplimente recomanzi pentru tenis? | Cluster Bomb, Potassium Complex, Prime Whey |
+| 82 | `suplimente-pentru-baschet-handbal-volei` | Ce suplimente recomanzi pentru baschet, handbal sau volei? | creatină, Prime Whey, Cluster Bomb |
+| 83 | `suplimente-pentru-rugby` | Ce suplimente recomanzi pentru rugby? | creatină, Prime Whey, gainer Emperor Mass |
+| 84 | `suplimente-pentru-atletism-sprint` | Ce suplimente recomanzi pentru sprinteri? | creatină, Prime Whey |
+| 85 | `suplimente-pentru-triatlon` | Ce suplimente recomanzi pentru triatlon? | Cluster Bomb, Potassium Complex, Prime Whey |
+| 86 | `suplimente-pentru-drumetii-si-munte` | Ce iei cu tine pe munte: suplimente și gustări pentru drumeții? | batoane proteice, unt de arahide, Cluster Bomb, Prime Whey Go |
+| 87 | `suplimente-pentru-schi-si-snowboard` | Ce suplimente recomanzi pentru schi? | batoane proteice, D3+K2, Prime Whey Go |
+| 88 | `suplimente-pentru-dans-si-gimnastica` | Ce suplimente recomanzi pentru dansatori și gimnaști? | Prime Whey, D3+K2, magneziu (adulți) |
+| 89 | `suplimente-pentru-powerlifting-si-haltere` | Ce suplimente recomanzi pentru powerlifting? | creatină, Prime Whey, pre-workout, centură |
+| 90 | `suplimente-pentru-calisthenics` | Ce suplimente recomanzi pentru calisthenics? | creatină, Prime Whey |
+| 91 | `suplimente-pentru-yoga-si-pilates` | Ce suplimente recomanzi pentru yoga și pilates? | proteine, magneziu, D3+K2 (spune cinstit cât de puțin e nevoie) |
+| 92 | `electroliti-dupa-sauna` | electroliți după saună | Potassium Complex (fără saună pentru scădere în greutate) |
+| 93 | `electroliti-fara-zahar-ce-verifici-pe-eticheta` | electroliți fără zahăr · fără zahăr sau îndulcitori | Potassium Complex |

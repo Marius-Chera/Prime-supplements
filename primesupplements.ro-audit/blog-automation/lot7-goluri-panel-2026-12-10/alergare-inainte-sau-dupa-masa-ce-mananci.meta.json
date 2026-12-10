@@ -1,0 +1,18 @@
+{
+ "handle": "alergare-inainte-sau-dupa-masa-ce-mananci",
+ "title": "Alergare înainte sau după masă: ce mănânci și cât aștepți",
+ "seoTitle": "Alergare înainte sau după masă, dimineața sau seara",
+ "seoDesc": "Alergare înainte sau după masă: cât aștepți după ce mănânci, ce arată studiile despre alergarea pe stomacul gol și dacă e mai bine dimineața sau seara.",
+ "summary": "O alergare ușoară, sub o oră, merge la fel de bine înainte sau după masă. Înaintea unei alergări lungi sau intense e mai bine să mănânci: o masă completă cu 3–4 ore înainte ori o gustare mică, săracă în fibre și grăsimi, cu 30–60 de minute înainte. Dimineața sau seara contează mai puțin decât regularitatea.",
+ "keyword": "alergare înainte sau după masă",
+ "tags": [
+  "Cremă de orez",
+  "hub:crema-de-orez",
+  "intent:dozaj-si-cand-se-ia:alergare-inainte-sau-dupa-masa"
+ ],
+ "imageAlt": "",
+ "intrebariRadar": [
+  "Alergare înainte sau după masă: care e mai bine?",
+  "Alergare dimineața sau seara: când e mai bine?"
+ ]
+}

@@ -1062,3 +1062,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Termene de păstrare propuse de Claude (de confirmat de Marius): 13 luni pentru urmărirea coletelor și corecturi, 3 ani pentru retururi, 24 de luni pentru jurnalul de audit (date anonimizate sau șterse).
 - Deschis: urcarea reparațiilor de securitate și la Prime (doar cu „da”); cheia Cargus și parola WebExpress (le schimbă Marius).
 - 10.12 (seara): Marius: „Da, urcă-le la mine” → reparațiile de securitate rulează și la Prime (fără schimbarea aspectului). Termenele de păstrare (13 luni / 3 ani / 24 luni) sunt active; le schimbăm dacă Marius vrea altele.
+- 10.12 (seara), **decis de Marius**: în versiunea publică fiecare firmă își alege curierul și programul de facturare și își pune singură cheile API. Noi oferim doar alegerea (adaptoarele) și păstrăm cheile criptate separat pe fiecare magazin (ca în raport, cap. 6, punctul 2). Cheia Cargus de schimbat e doar cea a Prime.

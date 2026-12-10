@@ -20,7 +20,7 @@ Orele 10:00 și 20:00 au fost alese după datele Zernio despre cele mai bune ore
 
 ## Ce mai trebuie hotărât (Marius)
 1. ~~„Da” pentru pornire~~: primit pe 11.12.
-2. **Facebook în Prime Vizibilitate:** recomand să rămână bifat acolo doar Instagram. Altfel, un articol aprobat acolo după ce rutina l-a programat apare de două ori pe Facebook.
+2. ~~Facebook în Prime Vizibilitate~~: **Marius, 11.12: „Lasă cum e”**. Facebook rămâne bifat acolo. Rutina sare peste articolele deja puse din aplicație, dar aplicația nu știe de rutină. Înainte de „Publică” în aplicație, verifici dacă articolul e deja în .
 
 ## Stare
 - 11.12.2026: pregătite promptul, evidența (29 de articole deja postate, luate din istoricul Zernio) și programul pe 14–20.12.

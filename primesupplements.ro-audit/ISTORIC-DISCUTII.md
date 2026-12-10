@@ -1081,4 +1081,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 ## 11.12.2026 – Articolele de blog pe Facebook, săptămânal
 - Marius vrea pe pagina de Facebook ~14 articole de blog pe săptămână (2 pe zi). A aprobat („Da, pornește”) rutina cloud de duminică la 17:00, care programează în Zernio săptămâna următoare la 10:00 și 20:00. Regulile: întâi articolele din ultimele 7 zile, fără repetare 90 de zile, fără subiecte despre slăbit, detox, retenție sau boli, doar mențiuni UE, fără prețuri și concurenți. Detalii: `social/facebook-articole-saptamanal/README.md`.
-- Încă nehotărât: dacă se debifează Facebook în Prime Vizibilitate → Social (recomandarea: rămâne doar Instagram).
+- Facebook rămâne bifat în Prime Vizibilitate → Social (Marius, 11.12: „Lasă cum e”).

@@ -3689,3 +3689,4 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Primele trei: **Dispecto** (risc mic), **Trimio** (mic-mediu), **Gestiq** (mediu).
   - „Livrat” nu mai e recomandat: livrat.ro e un magazin activ, iar LIVAT e marca UE a IKEA.
   - Nimic înregistrat. E nevoie de o căutare făcută de un consilier, inclusiv la OSIM.
+- 11.12: Marius: „Lasă cum e” → Facebook rămâne bifat în Prime Vizibilitate → Social, alături de rutina săptămânală.

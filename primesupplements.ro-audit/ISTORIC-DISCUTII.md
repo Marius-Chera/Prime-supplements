@@ -1055,3 +1055,9 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - **10.12 – ETAPA 1 făcută:** Marius: „Da, pornește-o” (sesiunea de audit). Raport: `livrare/TOTAL-ADMIN-PRODUS-PUBLIC-AUDIT-2026-12-10.md`. **Nicio decizie nouă luată încă**; ETAPA 2 (cod) așteaptă „da”.
 - Propus de Claude (neconfirmat): nu direct spre App Store, ci întâi reparațiile de securitate (inclusiv regenerarea cheii Cargus și a parolei WebExpress, de Marius) și un test de cerere cu 3 piloți instalați manual; prețuri revizuite Gratuit (umbră + 50 de comenzi live) / Pro 29,99 $ / Business 59,99 $ cu partea de bani, fără Start de 14,99 $; ordinea integrărilor SmartBill → Sameday → FAN → FGO → DPD → GLS; nume de evitat Expedio, Expedit, Ordino, „Colet…” („Livrat” pare liber); firmă separată dacă ținta trece de 20 de magazine.
 - De decis de Marius: calea (test de cerere / App Store / stop), „da” pentru reparații, firma, numele, prețurile, ordinea integrărilor, contabilitatea în v1 sau v2, cine face asistența, avocatul și consilierul de marcă, WhatsApp pentru alte magazine.
+
+## 10.12.2026 – Total Admin produs public: reparațiile, separat de Prime
+- Marius: „nu umbli la ea cum e acum, da?” → **decis**: lucrul pentru versiunea publică stă pe branch-ul `produs-public` din `prime-expediere`; aplicația live a Prime nu se schimbă fără „da” separat.
+- Marius: „caută automat un design simplu, original, nu în culorile Prime” → **făcut**: aspect neutru (alb, verde-petrol #0f766e, fontul sistemului) pentru versiunea publică; Prime rămâne negru-roșu (`APP_THEME=prime`).
+- Termene de păstrare propuse de Claude (de confirmat de Marius): 13 luni pentru urmărirea coletelor și corecturi, 3 ani pentru retururi, 24 de luni pentru jurnalul de audit (date anonimizate sau șterse).
+- Deschis: urcarea reparațiilor de securitate și la Prime (doar cu „da”); cheia Cargus și parola WebExpress (le schimbă Marius).

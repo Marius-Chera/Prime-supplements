@@ -3655,3 +3655,27 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - Marius vrea ~14 articole de blog pe săptămână pe pagina de Facebook (2 pe zi). **Ce exista:** Prime Vizibilitate → Social (fiecare articol nou pe FB + IG, doar la „Publică”; 23 publicate, 18 în așteptare pe 11.12) și calendarul zilnic din Zernio, cu o postare la 18:00, până pe 10.01.2027.
 - **Pregătit** în `social/facebook-articole-saptamanal/`: promptul rutinei cloud (`RUTINA-PROMPT.md`), care rulează duminică la 17:00 și programează în Zernio 14 articole pe săptămâna următoare, la 10:00 și 20:00. Ordinea e: întâi articolele din ultimele 7 zile, apoi cele mai vechi. Un articol nu se repetă mai devreme de 90 de zile, iar verificarea se face în evidență și în Zernio. Articolele despre slăbit, detox, retenție și boli nu intră. Imaginea principală merge cu `format=pjpg`. Tot acolo: evidența `postate.json` (29 de articole deja postate, din istoricul Zernio) și propunerea pe 14–20.12 cu toate cele 14 texte (`saptamani/2026-12-14.md`; imaginile JPEG și linkurile verificate, toate 200).
 - **Nimic programat și nicio rutină creată** până la „da”-ul lui Marius.
+
+## 2026-12-10/11 – Total Admin varianta de vânzare: etapa b (mai multe magazine), pe branch separat
+- Lucrul e pe branch-ul nou **`total-admin-public`** din `prime-expediere` (GitHub), folder local `total-admin-public`. Nu pe `produs-public`, care a ajuns în `main` și pe care îl folosește Prime. **Prime n-a fost atins**: fără deploy, fără schimbări în D1, Shopify, Oblio sau Cargus. Commituri: `532ed9e`, `3f4a8a7`, `13e9771`, `d348c5b`.
+- **Scos din varianta publică ce ține doar de Prime**: eMAG, comenzi B2B, magazinul fizic, feed ChatGPT, etichete, scriptul Gmail de pe contact@, extrase BT, cheltuieli, SPV, contracte. La Prime rămân toate. Contabilitatea (decizia 7) e pusă deoparte. Ruta publică ANAF și webhook-ul WhatsApp au fost scoase deocamdată.
+- **Fiecare magazin își vede doar datele lui**: schemă nouă (`migrations/0001_public.sql`) cu coloana `shop` pe fiecare tabel și tabelul `shops`. Stratul `src/db.ts` adaugă singur filtrul pe magazin și refuză orice interogare fără el.
+- **Chei separate pe magazin**: fiecare magazin are cheia lui de criptare, derivată din cheia-mamă. Cheia lui B nu deschide datele lui A.
+- **Cerințele Shopify**: tokenuri care expiră (1 oră) și se reînnoiesc singure (refresh 90 de zile); verificarea completă a sesiunii; webhook-urile de dezinstalare și de confidențialitate cu semnătură HMAC; `shopify.app.toml` (doar cu valori provizorii).
+- **Dezinstalarea** șterge imediat toate datele magazinului: baza de date și fișierele din R2.
+- **Roluri**: primul utilizator care deschide aplicația e admin. Doar adminul poate trece pe „live”, schimba cheile, curierii, setările sensibile și echipa.
+- **Limite de cereri** pe magazin: 300 pe minut, 30 pe minut la operațiile grele.
+- **Cron pe coadă**: un mesaj pe fiecare magazin, cu reîncercări și coadă de erori.
+- **Teste: 224 trec**, plus typecheck curat. Printre ele:
+  - un test cu magazinele A și B pe o bază SQLite reală: A nu vede nimic din B;
+  - dezinstalarea semnată șterge tot A și lasă B neatins; o semnătură greșită nu șterge nimic;
+  - un test care pică la orice interogare fără magazin;
+  - autentificarea pe mai multe magazine și reînnoirea tokenului.
+- Pașii pentru Marius (cum o vede pe un magazin de test și drumul până în App Store): `livrare/TOTAL-ADMIN-PUBLIC-PASI-MARIUS.md`.
+- **Urmează**:
+  - interfața de conectare a programelor de facturare și a curierilor (magazinul alege din listă și își lipește cheile);
+  - SmartBill, apoi celelalte programe de facturare găsite în cercetare;
+  - Sameday, FAN, DPD, GLS;
+  - pagina „Echipa” în interfață;
+  - coada pentru loturi mari;
+  - facturarea prin Shopify (planurile).

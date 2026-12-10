@@ -1067,3 +1067,14 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ## 10.12.2026 – Blog: lotul 8 și pozele cu Gemini
 - Marius a cerut încă 20 de articole 100/100 despre CrossFit și sporturi practicate de oameni obișnuiți (padel, hiking, mers pe munte etc.) → lotul 8, programat 7–11.01.2027, 4 pe zi.
 - Marius: „fă-le tu cu Gemini” → pozele lipsă se fac cu Gemini prin rulări cloud (cheia plătită e doar în cloud; cheia gratuită de pe PC nu generează imagini). Regula: fără sigle de marcă în poze – Claude le verifică vizual și le estompează sau le regenerează.
+
+## 11.12.2026 – Total Admin varianta de vânzare: decizii
+- Claude a ales (tehnic) un **branch separat `total-admin-public`** pentru varianta pe mai multe magazine, ca nimic să nu ajungă din greșeală în aplicația Prime (`produs-public` a intrat deja în `main`).
+- Pusă deoparte în varianta publică: contabilitatea (extras bancar, cheltuieli, SPV, facturi furnizori), legată de conturile Prime. Decizia 7 (v1 sau v2) rămâne a lui Marius. WhatsApp pentru alte magazine vine după aprobarea Meta.
+- Dezinstalarea șterge imediat datele magazinului. Shopify cere ștergerea în 30 de zile; noi o facem pe loc. Riscul: o dezinstalare din greșeală pierde setările.
+- **Decis de Marius (11.12)**:
+  - numele rămâne **„Total Admin”**;
+  - prețurile sunt cele propuse de Claude: Gratuit (umbră nelimitat + 50 de comenzi live pe lună, 1 curier și 1 facturator), Pro 29,99 $, Business 59,99 $, fără Start;
+  - ordinea curierilor e cea propusă de Claude: Sameday, FAN, DPD, GLS (Cargus există deja);
+  - programele de facturare: „caută cele mai cunoscute pe lângă SmartBill și Oblio și creează infrastructura să se poată conecta foarte ușor de către utilizatori”.
+- Marius vrea să vadă aplicația și drumul spre App Store → pașii lui sunt în `livrare/TOTAL-ADMIN-PUBLIC-PASI-MARIUS.md`. Crearea resurselor Cloudflare separate (`ta-public`) se face doar cu „da”.

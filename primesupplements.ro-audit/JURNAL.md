@@ -3685,3 +3685,7 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Ce s-a construit (commit `2d479fc`): în Setări a apărut cardul „Program de facturare”. Magazinul alege programul din listă, vede sub fiecare câmp unde găsește cheia în contul lui, iar aplicația verifică conexiunea unde se poate (SmartBill, factureaza.ro, Keez). Cheile se salvează criptat și nu se mai afișează.
   - Deocamdată doar Oblio emite. Dacă magazinul alege alt program, aplicația oprește emiterea cu mesajul „vine în curând”, ca factura să nu plece prin alt program. Emiterea prin celelalte e etapa c și cere conturi de test la fiecare firmă.
   - 235 de teste trec.
+- 11.12 (seara): **nume alternative pentru „Total Admin”, cu riscul de marcă** (Marius: „ce alte nume sugerezi… să nu avem probleme cu marca?”). Raport: `livrare/TOTAL-ADMIN-PUBLIC-NUME-MARCA-2026-12-11.md`.
+  - Primele trei: **Dispecto** (risc mic), **Trimio** (mic-mediu), **Gestiq** (mediu).
+  - „Livrat” nu mai e recomandat: livrat.ro e un magazin activ, iar LIVAT e marca UE a IKEA.
+  - Nimic înregistrat. E nevoie de o căutare făcută de un consilier, inclusiv la OSIM.

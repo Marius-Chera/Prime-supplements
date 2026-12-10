@@ -3679,3 +3679,4 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - pagina „Echipa” în interfață;
   - coada pentru loturi mari;
   - facturarea prin Shopify (planurile).
+- 11.12: Marius: „Da, pornește” → **14 postări programate pe Facebook pe 14–20.12** (10:00 și 20:00, cu imaginea principală a articolului; ID-urile sunt în `social/facebook-articole-saptamanal/saptamani/2026-12-14.md`; evidența are acum 43 de articole). **Rutina cloud creată și pornită:** „Facebook – 14 articole de blog pe săptămână (duminică 17:00)”, `trig_01H5pJKdwtqco6LDpoxoc69f` (Shopify + Zernio). Prima săptămână programată de rutină: 21–27.12, la rularea din 20.12.

@@ -146,6 +146,104 @@
       "handle": "creapure-vs-creatina-monohidrata-obisnuita",
       "data": "2026-10-22",
       "sursa": "istoric Zernio (inainte de rutina)"
+    },
+    {
+      "handle": "proteina-whey-1-kg-sau-2-kg-cum-alegi",
+      "data": "2026-12-14",
+      "ora": "10:00",
+      "zernioId": "6b1b2480c52b65e1b407f894",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "suplimente-pentru-fotbalisti",
+      "data": "2026-12-14",
+      "ora": "20:00",
+      "zernioId": "6b1b2487c52b65e1b407f8c5",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "zinc-cand-se-ia-dimineata-sau-seara",
+      "data": "2026-12-15",
+      "ora": "10:00",
+      "zernioId": "6b1b248b50eacb4f72cf0b63",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "crema-de-orez-vs-ovaz-instant",
+      "data": "2026-12-15",
+      "ora": "20:00",
+      "zernioId": "6b1b248ef79d00c3d3e8bc93",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "creatina-fara-aroma-amesteci-fara-cocoloase",
+      "data": "2026-12-16",
+      "ora": "10:00",
+      "zernioId": "6b1b249250eacb4f72cf0b87",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "suplimente-pentru-alergatori-maraton",
+      "data": "2026-12-16",
+      "ora": "20:00",
+      "zernioId": "6b1b2496f79d00c3d3e8bcba",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "proteina-whey-gust-arome-cum-alegi",
+      "data": "2026-12-17",
+      "ora": "10:00",
+      "zernioId": "6b1b24a1e504ff345ac11265",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "unt-de-migdale-ce-contine-cum-il-alegi",
+      "data": "2026-12-17",
+      "ora": "20:00",
+      "zernioId": "6b1b24a9de3b3de7eafda058",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "turmeric-cu-piperina-ce-este-cum-se-ia",
+      "data": "2026-12-18",
+      "ora": "10:00",
+      "zernioId": "6b1b24ad8680c78dd32196fe",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "suplimente-pentru-box-si-sporturi-de-lupta",
+      "data": "2026-12-18",
+      "ora": "20:00",
+      "zernioId": "6b1b24b14dd3062e109d4923",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "silimarina-prospect-mod-de-administrare-contraindicatii",
+      "data": "2026-12-19",
+      "ora": "10:00",
+      "zernioId": "6b1b24b54dd3062e109d4934",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "suplimente-pentru-ciclism",
+      "data": "2026-12-19",
+      "ora": "20:00",
+      "zernioId": "6b1b24bae6ce2bedb9b819d5",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "magazin-online-suplimente-cum-alegi-unul-de-incredere",
+      "data": "2026-12-20",
+      "ora": "10:00",
+      "zernioId": "6b1b24beb03026e7b05a62db",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
+    },
+    {
+      "handle": "scortisoara-ceylon-cata-pe-zi-contraindicatii",
+      "data": "2026-12-20",
+      "ora": "20:00",
+      "zernioId": "6b1b24c21c0b3d1714553368",
+      "sursa": "programat manual 11.12 (aprobat de Marius)"
     }
   ]
 }

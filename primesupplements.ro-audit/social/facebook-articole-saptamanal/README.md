@@ -18,9 +18,10 @@ O rutină cloud care rulează **duminică la 17:00** și programează săptămâ
 
 Orele 10:00 și 20:00 au fost alese după datele Zernio despre cele mai bune ore (dimineața și seara, în zilele lucrătoare) și ca să nu se suprapună cu postarea de la 18:00.
 
-## Ce trebuie hotărât (Marius)
-1. **„Da” pentru pornire.** Rutina se creează și programează săptămâna 14–20.12 (`saptamani/2026-12-14.md`).
+## Ce mai trebuie hotărât (Marius)
+1. ~~„Da” pentru pornire~~: primit pe 11.12.
 2. **Facebook în Prime Vizibilitate:** recomand să rămână bifat acolo doar Instagram. Altfel, un articol aprobat acolo după ce rutina l-a programat apare de două ori pe Facebook.
 
 ## Stare
-- 11.12.2026: pregătite promptul, evidența (29 de articole deja postate, luate din istoricul Zernio) și exemplul pe 14–20.12. **Nimic programat și nicio rutină pornită** până la „da”.
+- 11.12.2026: pregătite promptul, evidența (29 de articole deja postate, luate din istoricul Zernio) și programul pe 14–20.12.
+- 11.12.2026, după „da”-ul lui Marius: **cele 14 postări pe 14–20.12 sunt programate în Zernio** (ID-urile sunt în `saptamani/2026-12-14.md`). **Rutina e creată și pornită:** „Facebook – 14 articole de blog pe săptămână (duminică 17:00)”, `trig_01H5pJKdwtqco6LDpoxoc69f`, conectori Shopify + Zernio, mediul „Prime supplements”. Prima rulare e pe 13.12: găsește săptămâna 14–20.12 deja programată și doar verifică. Prima săptămână programată de rutină: 21–27.12, pe 20.12. Oprire: https://claude.ai/code/routines/trig_01H5pJKdwtqco6LDpoxoc69f.

@@ -1078,3 +1078,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - ordinea curierilor e cea propusă de Claude: Sameday, FAN, DPD, GLS (Cargus există deja);
   - programele de facturare: „caută cele mai cunoscute pe lângă SmartBill și Oblio și creează infrastructura să se poată conecta foarte ușor de către utilizatori”.
 - Marius vrea să vadă aplicația și drumul spre App Store → pașii lui sunt în `livrare/TOTAL-ADMIN-PUBLIC-PASI-MARIUS.md`. Crearea resurselor Cloudflare separate (`ta-public`) se face doar cu „da”.
+
+## 11.12.2026 – Articolele de blog pe Facebook, săptămânal
+- Marius vrea pe pagina de Facebook ~14 articole de blog pe săptămână (2 pe zi). A aprobat („Da, pornește”) rutina cloud de duminică la 17:00, care programează în Zernio săptămâna următoare la 10:00 și 20:00. Regulile: întâi articolele din ultimele 7 zile, fără repetare 90 de zile, fără subiecte despre slăbit, detox, retenție sau boli, doar mențiuni UE, fără prețuri și concurenți. Detalii: `social/facebook-articole-saptamanal/README.md`.
+- Încă nehotărât: dacă se debifează Facebook în Prime Vizibilitate → Social (recomandarea: rămâne doar Instagram).

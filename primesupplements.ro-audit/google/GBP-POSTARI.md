@@ -8,6 +8,7 @@ Rutina locală `prime-gbp-postare-saptamanala` rulează joia la 09:00. Pregăte�
 |---|---|---|---|
 | 26.11.2026 (propusă) | Program 1 Decembrie (marți 1.12, 10–16) | La mulți ani, România! Program special 10–16 | DA – publicată 26.11 (Marius: „da”), fără fraza despre ridicarea comenzilor din magazin (nu e valabilă) |
 | 03.12.2026 (propusă) | Produsul săptămânii: Creatină Creapure® 300 g, 115 lei | Creatină monohidrată Creapure®, 60 de porții, link spre produs | DA – publicată 4.12 (Marius: „Da, publică”), cu poza generată `prime-creatina-creapure-500g-sala-1.jpg` în loc de packshot |
+| 10.12.2026 (propusă) | Sfat scurt: cremă de orez sau ovăz înainte de antrenament | Sub o oră până la sală: cremă de orez; cu 2–3 ore înainte merg amândouă; link spre articolul de pe blog | NU încă – așteaptă „da”-ul lui Marius |
 
 **Regulă (Marius, 4.12):** pe GBP se folosesc poze frumoase generate (ambalaj real în decor), nu packshot simplu; întâi refolosește biblioteca din `pagina-produs-vizuala/poze/POZE-PRODUSE.md`.
 
@@ -39,3 +40,16 @@ Rutina locală `prime-gbp-postare-saptamanala` rulează joia la 09:00. Pregăte�
 
 - **Rotația mai departe:** 10.12 sfat scurt cu link spre blog; 17.12 programul de Crăciun (24.12 10–16; 25–26.12 închis); 24.12 sau 31.12 programul de Anul Nou (31.12 10–16; 1–2.01 închis).
 
+## Postarea din 10.12.2026 (PROPUSĂ, nepublicată – așteaptă „da”)
+
+- **Tip:** Noutate (update) · **Buton:** Află mai multe → https://primesupplements.ro/blogs/news/crema-de-orez-vs-ovaz-instant (articol publicat pe 8.12)
+- **Poza:** `sedinta-foto-sala-crema-de-orez-4.jpg` (Shopify Files; Mihai Diaconu cu tubul Prime Creamy Rice Maple Sugar pe braț, orizontală 2000 × 1333, eticheta lizibilă). Copie de previzualizare: `google/gbp-postari/2026-12-10-crema-de-orez-mihai-diaconu.jpg`. E poză reală din ședința foto, nu generată: am ales-o pentru că e bărbat (primele două postări nu au avut oameni), e persoană identificată și nu costă credite. Variantă generată, dacă Marius o preferă: `prime-crema-de-orez-sirop-de-artar-1kg-mic-dejun-2.jpg` (tubul pe blat de marmură, lângă un bol).
+- **Verificat în Shopify pe 10.12 (doar citire):** articolul e publicat; crema de orez fără aromă 60 lei (45 buc. online), aromele 65–70 lei (sirop de arțar 65 lei, 192 buc.). Stocul și prețul din magazinul fizic nu au fost verificate.
+- **Text (≈560 de caractere):**
+
+> Sfatul săptămânii de la PrimeStore 🍚
+> Cremă de orez sau ovăz înainte de antrenament? Contează în primul rând cât timp ai până la sală. Dacă ai sub o oră, crema de orez e varianta practică: are foarte puține fibre și grăsimi și se prepară în shaker, cu apă sau lapte rece. Cu 2–3 ore înainte merg la fel de bine amândouă.
+> Am scris pe larg pe blog, cu exemple pe situații.
+> Dacă vrei să alegi o aromă, te așteptăm în magazinul din Piața Rahovei (Str. Rahovei 45A, Sibiu): Prime Creamy Rice de la Prime Supplements, de la 60 de lei tubul de 1 kg.
+
+- **Rotația mai departe:** 17.12 programul de Crăciun (24.12 10–16; 25–26.12 închis); 24.12 programul de Anul Nou (31.12 10–16; 1–2.01 închis); 31.12 produsul săptămânii.

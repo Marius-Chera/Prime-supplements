@@ -1,7 +1,7 @@
 {
- "data": "2026-12-10",
+ "data": "2026-12-11",
  "produse_active": 209,
- "nota": "Produsele MNX/haine cu stoc mic (<=11) nu sunt listate individual; sunt excluse oricum din campanii. Produsele absente din snapshot sunt tratate ca stoc 0. Variantele pe arome nu mai sunt salvate (se compară doar totalInventory). Pachetele neindividualizate din snapshotul vechi (pachet-trio..., pachet-rutina-zilnica..., etc.) nu mai sunt active azi. Actualizat 03.12: suplimentele/alimentele reîmprospătate din Shopify; hainele nu au fost reîmprospătate individual (excluse oricum). Actualizat 07.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 08.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 09.12: comparație completă, valori principale reîmprospătate. Actualizat 10.12: suplimente/alimente reîmprospătate din Shopify; nicio revenire.",
+ "nota": "Produsele MNX/haine cu stoc mic (<=11) nu sunt listate individual; sunt excluse oricum din campanii. Produsele absente din snapshot sunt tratate ca stoc 0. Variantele pe arome nu mai sunt salvate (se compară doar totalInventory). Pachetele neindividualizate din snapshotul vechi (pachet-trio..., pachet-rutina-zilnica..., etc.) nu mai sunt active azi. Actualizat 03.12: suplimentele/alimentele reîmprospătate din Shopify; hainele nu au fost reîmprospătate individual (excluse oricum). Actualizat 07.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 08.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 09.12: comparație completă, valori principale reîmprospătate. Actualizat 10.12: suplimente/alimente reîmprospătate din Shopify; nicio revenire. Actualizat 11.12: suplimente/alimente reîmprospătate din Shopify; nicio revenire.",
  "produse": {
   "baton-proteic-capsuni": {
    "totalInventory": 16,
@@ -12,15 +12,15 @@
    "publishedAt": "2026-03-09"
   },
   "citrus-bergamot": {
-   "totalInventory": 164,
+   "totalInventory": 163,
    "publishedAt": "2025-05-05"
   },
   "ashwagandha-ksm-66": {
-   "totalInventory": 408,
+   "totalInventory": 406,
    "publishedAt": "2025-05-05"
   },
   "vitamina-d3-k2": {
-   "totalInventory": 905,
+   "totalInventory": 902,
    "publishedAt": "2025-11-19"
   },
   "testo-revive-500-ml": {
@@ -36,15 +36,15 @@
    "publishedAt": "2025-05-05"
   },
   "thermo-core-120-caps": {
-   "totalInventory": 74,
+   "totalInventory": 73,
    "publishedAt": "2025-05-05"
   },
   "complete-collagen": {
-   "totalInventory": 14,
+   "totalInventory": 13,
    "publishedAt": "2025-05-05"
   },
   "supliment-alimentar-chromium-picolinate-80-caps": {
-   "totalInventory": 102,
+   "totalInventory": 100,
    "publishedAt": "2025-05-05"
   },
   "l-carnitine-1000-80-caps": {
@@ -56,23 +56,23 @@
    "publishedAt": "2025-05-05"
   },
   "nac-80-caps": {
-   "totalInventory": 304,
+   "totalInventory": 303,
    "publishedAt": "2025-05-05"
   },
   "taurine-80-caps": {
-   "totalInventory": 39,
+   "totalInventory": 38,
    "publishedAt": "2025-05-05"
   },
   "turmeric-extract-80-caps": {
-   "totalInventory": 27,
+   "totalInventory": 26,
    "publishedAt": "2025-05-05"
   },
   "zinc-citrate-80-caps": {
-   "totalInventory": 109,
+   "totalInventory": 105,
    "publishedAt": "2025-05-05"
   },
   "vitamin-c-1000-80-caps": {
-   "totalInventory": 109,
+   "totalInventory": 106,
    "publishedAt": "2025-05-05"
   },
   "scortisoara-ceylon-bio-200g": {
@@ -84,7 +84,7 @@
    "publishedAt": "2025-05-05"
   },
   "magneziu-bisglicinat-80-caps": {
-   "totalInventory": 725,
+   "totalInventory": 721,
    "publishedAt": "2025-05-05"
   },
   "daily-vitamin-formula": {
@@ -92,7 +92,7 @@
    "publishedAt": "2025-10-30"
   },
   "creatina-creapure": {
-   "totalInventory": 138,
+   "totalInventory": 134,
    "publishedAt": "2025-05-05"
   },
   "eaa-aminoacizi-esentiali": {
@@ -108,7 +108,7 @@
    "publishedAt": "2025-05-05"
   },
   "omega-3": {
-   "totalInventory": 72,
+   "totalInventory": 71,
    "publishedAt": "2025-05-05"
   },
   "pure-isolate-2000g": {
@@ -128,11 +128,11 @@
    "publishedAt": "2025-05-05"
   },
   "maiou-stringer": {
-   "totalInventory": 33,
+   "totalInventory": 32,
    "publishedAt": "2025-05-05"
   },
   "maiou-stringer-white": {
-   "totalInventory": 12,
+   "totalInventory": 14,
    "publishedAt": "2025-05-05"
   },
   "centura-hardcore": {
@@ -140,11 +140,11 @@
    "publishedAt": "2025-05-05"
   },
   "energy-pump": {
-   "totalInventory": 376,
+   "totalInventory": 368,
    "publishedAt": "2025-05-05"
   },
   "fat-burning-booster": {
-   "totalInventory": 427,
+   "totalInventory": 426,
    "publishedAt": "2025-05-05"
   },
   "prosop-negru": {
@@ -164,7 +164,7 @@
    "publishedAt": "2025-05-05"
   },
   "unt-de-migdale": {
-   "totalInventory": 3,
+   "totalInventory": 2,
    "publishedAt": "2025-05-05"
   },
   "prime-bodybuilding-classic-pants": {
@@ -180,11 +180,11 @@
    "publishedAt": "2025-05-05"
   },
   "prime-whey-1000g": {
-   "totalInventory": 466,
+   "totalInventory": 465,
    "publishedAt": "2025-05-05"
   },
   "prime-whey-2000g": {
-   "totalInventory": 628,
+   "totalInventory": 623,
    "publishedAt": "2025-05-05"
   },
   "cluster-bomb-1000g": {
@@ -196,31 +196,31 @@
    "publishedAt": "2025-05-05"
   },
   "combat-pro-2-0-660g-30-serv": {
-   "totalInventory": 65,
+   "totalInventory": 64,
    "publishedAt": "2025-05-05"
   },
   "instant-oat-cream-800g-25-serv": {
-   "totalInventory": 65,
+   "totalInventory": 63,
    "publishedAt": "2025-05-05"
   },
   "spirulina-80-caps": {
-   "totalInventory": 109,
+   "totalInventory": 108,
    "publishedAt": "2025-05-05"
   },
   "silimarina-80-caps": {
-   "totalInventory": 67,
+   "totalInventory": 66,
    "publishedAt": "2025-05-05"
   },
   "enzima-nattokinaza-80-caps": {
-   "totalInventory": 74,
+   "totalInventory": 73,
    "publishedAt": "2025-05-05"
   },
   "potassium-complex-80-caps": {
-   "totalInventory": 110,
+   "totalInventory": 109,
    "publishedAt": "2025-05-05"
   },
   "glycerol-max-pump-500g-125-serv": {
-   "totalInventory": 62,
+   "totalInventory": 60,
    "publishedAt": "2025-05-05"
   },
   "fiber-blood-orange": {
@@ -236,7 +236,7 @@
    "publishedAt": "2026-03-03"
   },
   "creatine-ready-to-go-plicuri-prime-supplements": {
-   "totalInventory": 93,
+   "totalInventory": 86,
    "publishedAt": "2026-03-08"
   },
   "mnx-ribbed-shorts-hammer-3-0-black": {
@@ -260,19 +260,19 @@
    "publishedAt": "2026-03-29"
   },
   "crema-de-orez-blueberry-muffin": {
-   "totalInventory": 203,
+   "totalInventory": 200,
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-biscuiti-cu-crema": {
-   "totalInventory": 191,
+   "totalInventory": 190,
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-plactina-cu-cocos": {
-   "totalInventory": 166,
+   "totalInventory": 165,
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-tort-de-ciocolata": {
-   "totalInventory": 140,
+   "totalInventory": 138,
    "publishedAt": "2026-07-02"
   },
   "instant-drink-frutilu-almond-10g": {
@@ -280,7 +280,7 @@
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-apricot-10g": {
-   "totalInventory": 115,
+   "totalInventory": 105,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-chocolate-10g": {
@@ -288,7 +288,7 @@
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-cola-10g": {
-   "totalInventory": 2,
+   "totalInventory": 13,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-energy-cranberry-10g": {
@@ -300,39 +300,39 @@
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-green-apple-10g": {
-   "totalInventory": 49,
+   "totalInventory": 46,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-ice-tea-peach-10g": {
-   "totalInventory": 41,
+   "totalInventory": 31,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-ice-tea-lemon-10g": {
-   "totalInventory": 83,
+   "totalInventory": 73,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-lemon": {
-   "totalInventory": 171,
+   "totalInventory": 161,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-lemon-lime-10g": {
-   "totalInventory": 15,
+   "totalInventory": 5,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-mango-10g": {
-   "totalInventory": 21,
+   "totalInventory": 11,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-orange-10g": {
-   "totalInventory": 61,
+   "totalInventory": 51,
    "publishedAt": "2026-07-24"
   },
   "frutilu-instant-drink-tropic-10-g": {
-   "totalInventory": 104,
+   "totalInventory": 94,
    "publishedAt": "2026-07-24"
   },
   "instant-drink-frutilu-watermelon-10g": {
-   "totalInventory": 97,
+   "totalInventory": 87,
    "publishedAt": "2026-07-24"
   },
   "frutilu-instant-drink-sport-red-orange-10-g": {
@@ -408,19 +408,19 @@
    "publishedAt": "2025-05-05"
   },
   "crema-de-orez-fara-aroma": {
-   "totalInventory": 46,
+   "totalInventory": 45,
    "publishedAt": "2025-05-05"
   },
   "crema-de-orez-caramel-sarat": {
-   "totalInventory": 189,
+   "totalInventory": 188,
    "publishedAt": "2025-05-05"
   },
   "crema-de-orez-sirop-de-artar": {
-   "totalInventory": 194,
+   "totalInventory": 192,
    "publishedAt": "2025-05-05"
   },
   "instant-drink-frutilu-pineapple-10g": {
-   "totalInventory": 6,
+   "totalInventory": 5,
    "publishedAt": "2025-05-05"
   },
   "frutilu-instant-drink-strawberry-10-g": {

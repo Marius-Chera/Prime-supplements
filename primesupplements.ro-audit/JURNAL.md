@@ -3791,3 +3791,4 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Copii în `theme-fixes/intreaba-asistent-2026-12-13/`.
 - Verificat în previzualizare: pe desktop și pe telefon (375 px, fără depășire), iar butonul deschide chatul.
 - **De publicat de Marius:** tema 194654470519.
+- 13.12: **Marius a publicat tema „Prime – buton Întreabă asistentul (13.12)” (194654470519), acum MAIN.** Verificat pe site-ul live, fără previzualizare (Prime Whey 2 kg): butonul se vede, deschide chatul, iar coșul nu îl conține.

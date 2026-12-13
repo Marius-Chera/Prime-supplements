@@ -3909,3 +3909,10 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - `CHRISTMAS10` va fi un singur cod pe comandă (nu se combină cu codurile sportivilor).
   - Fișiere: `christmas-sale-2026/PRETURI-PE-MARJA.md` + CSV-urile pe SKU.
   - Nimic schimbat în magazin.
+
+## 2026-12-13 – Prime Store: comanda de la depozit se ia din notele de transfer din Oblio
+- La cererea lui Marius, aplicația nu mai ține cont de butonul „Am trimis-o” la Comanda Depozit Prime.
+- Scriptul de sincronizare din Oblio trimite acum și notele de transfer din ultimele 90 de zile. Ele intră în tabelul nou `oblio_transferuri` (migrarea 0008).
+- Ultima comandă de la depozit = ultima notă validată din online (228124) în SHOP (229951). Cardul arată „Ultimul transfer din Oblio: GES0193 din 11.12.2026 (4.821,71 lei)”, iar următoarea comandă e pe 18.12. Notificarea „de trimis azi” folosește aceeași dată.
+- Butonul a fost scos la depozit și rămâne la Muscle Shop, Frutilu și Born Winner.
+- Cod: commit-ul `c642ba5` din repo-ul local `prime-store`. Migrarea e aplicată pe baza live, aplicația e publicată, iar sincronizarea a rulat din Oblio (38 de note, 25 spre magazin). Verificat în aplicație.

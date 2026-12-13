@@ -59,7 +59,7 @@ Cât timp o zi nu e sincronizată, profitul ei se **estimează** din Z (÷1,18; 
 - Cheia de sincronizare se lipește acum într-un panou din pagina Oblio (căsuța „prompt” era închisă automat cât Claude lucra în tab). Prima sincronizare (1.01 → 27.11) pornită pe 27.11; durează ~1 oră, tab-ul Oblio rămâne deschis.
 
 ## Comenzile (27.11)
-- **Stoc & comenzi** (văzut și de angajată): „Comanda Depozit Prime” (săptămânal) și „Comanda Muscle Shop” (la 2 săptămâni), fiecare cu produsele care nu ajung până la livrarea următoare, cantitatea propusă (depozit ~10 zile, Muscle Shop ~3 săptămâni de vânzări), bifă, cantitate editabilă, „Adaugă un produs”, textul comenzii, „Copiază comanda” și „Am trimis-o” (salvează data; arată următoarea dată sau „de trimis azi”).
+- **Stoc & comenzi** (văzut și de angajată): „Comanda Depozit Prime” (săptămânal) și „Comanda Muscle Shop” (la 2 săptămâni), fiecare cu produsele care nu ajung până la livrarea următoare, cantitatea propusă (depozit ~10 zile, Muscle Shop ~3 săptămâni de vânzări), bifă, cantitate editabilă, „Adaugă un produs”, textul comenzii, „Copiază comanda” și „Am trimis-o” (salvează data; arată următoarea dată sau „de trimis azi”). **Din 13.12.2026, la depozit nu mai există butonul:** ultima comandă e ultima notă de transfer din Oblio (online → SHOP), adusă de scriptul de sincronizare.
 - Furnizorul: produsele Prime (cod 6421766…, haine 400…, „Prime” în nume) → depozit; restul → Muscle Shop. Se schimbă pe produs din coloana „De la” (o poate face și angajata).
 - Comanda pentru depozit arată și stocul din depozitul online (gestiunea Oblio 228124), adus la sincronizare.
 

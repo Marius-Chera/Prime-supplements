@@ -1112,3 +1112,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - **Codul:** `CHRISTMAS10` în locul lui `BF10`, 10 %. Clientul folosește fie `CHRISTMAS10`, fie codul unui sportiv, iar sportivii își primesc comisionul.
   - **Prețurile:** reduse pe site cu 10–20 % pe fiecare produs, calculate de Claude pe marjă (minimum 10 %).
   - Excepția de la regula „fără coduri noi” se trece în `CLAUDE.md` când se creează codul.
+
+## 13.12.2026 – Prime Store: comanda de la depozit după Oblio, nu după buton
+- Marius: „nu mai lua în considerare dacă a fost apăsat butonul «Am trimis-o»; ține cont de stocul din Oblio mereu și de notele de transfer”.
+- Decizie: comanda pentru depozitul Prime se bazează doar pe stocul gestiunii SHOP din Oblio și pe notele de transfer din depozitul online (228124) în SHOP (229951). Ultima comandă e ultima notă validată, iar următoarea vine la 7 zile după ea. La depozit butonul a fost scos.
+- La Muscle Shop, Frutilu și Born Winner butonul rămâne: comenzile de la ei nu au notă de transfer în Oblio.

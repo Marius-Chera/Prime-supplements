@@ -25,9 +25,17 @@ Numele sunt în varianta locală `D:\Prime Supplements\rapoarte-private\SPORTIVI
 
 | Categorie | Sportivi | Ce înseamnă |
 |---|---:|---|
-| Se merită clar | 12 | Profitul adus e de 1,5–4 ori costul voucherului. |
+| Se merită clar | 13 | Profitul adus e de 1,5–4 ori costul voucherului. |
 | Vând, dar voucherul e prea mare | 5 | Profitul acoperă un voucher de 500–1.300 lei, nu pe cel de 1.000–1.500. De renegociat. |
-| Nu se merită pe vânzări | 7 (+1 de lămurit: care Eduard) | 0–200 lei vânzări pe lună sau niciun cod. Rămân doar dacă îi ținem pentru imagine. |
+| Nu se merită pe vânzări | 6 (+1 prea nou) | 0–200 lei vânzări pe lună sau niciun cod. Rămân doar dacă îi ținem pentru imagine. |
 
 ## Recalculare
 `calcul-vouchere-contract/merita-sportivi.mjs`. Folosește aceleași exporturi ca `calc-vouchere.mjs`, plus `referrals` și `referral_items` din D1 `prime-afiliati`.
+
+## Lămurit pe 13.12.2026
+Voucherul „EDUARD400” e al sportivului cu codul `Edu10`. Marius: îl primește „doar dacă vinde de peste 3000 lei cu codul lui conform contractului”.
+
+- **Vânzările cu codul (cu TVA):** septembrie 1.746 lei, octombrie 3.187, noiembrie 3.912, decembrie (până pe 13) 1.490.
+- **Pragul de 3.000 lei:** a fost atins în octombrie și noiembrie. În septembrie nu a fost atins, dar voucherul s-a dat totuși.
+- **TVA:** dacă pragul se socotește fără TVA, octombrie are 2.634 lei, deci sub prag.
+- **Concluzie:** se merită. La vânzări peste 3.000 lei aduce ~490 lei profit, iar voucherul de 400 ne costă ~194.

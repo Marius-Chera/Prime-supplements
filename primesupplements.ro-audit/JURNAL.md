@@ -3859,3 +3859,9 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Am aflat din comenzile 5–7.11 că la Black Friday prețurile au fost scăzute direct pe produse (de exemplu Prime Whey 2 kg 369 în loc de 390, Combat Pro 115 în loc de 140), iar codurile afiliaților s-au aplicat peste ele.
   - Tema de Black Friday nu mai există în Shopify. Planul e actualizat.
 - 13.12, seara: **devizul 1448 (dosarul 1086, Magneziu shot) PLĂTIT de Marius** (BT, 200 lei, Efectuată) și **dovada trimisă dr. Dinulescu** din Yahoo (redirecționat din mailul lui Marius către Adelina „Platit deviz craiova”, cu subiect și text noi). Verificat în Trimise. Urmează notificarea pentru magneziu.
+- 13.12 (seara): **planul pas cu pas pentru plicul Whey Go la bucată și cadoul la 400 de lei**, cerut de Marius. Detalii: `produse/punct2-card-cadou-2026-12-13/PUNCT-2.md`.
+  - Coduri interne propuse: 4002026600017 … 600079.
+  - Nu avem cutii de desfăcut la Chocolate Coconut și Bourbon Vanilla.
+  - Două SKU-uri de cutie au 12 cifre.
+  - Cadoul costă ~3,36 lei pe plic și se combină cu codurile sportivilor.
+  - Nimic modificat încă.

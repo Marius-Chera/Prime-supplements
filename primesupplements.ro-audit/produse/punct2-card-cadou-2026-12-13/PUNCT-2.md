@@ -16,3 +16,24 @@ Marius: „modifică-le azi te rog, și apoi treci la punctul 2”.
 - Mecanismul propus: o reducere automată (nu cod nou), „cumperi de minimum 300 de lei → plicul gratuit (100 %), 1 bucată pe comandă”, combinabilă cu codurile de afiliat și cu transportul gratuit.
   - Shopify nu pune singur plicul în coș: clientul îl adaugă, iar prețul devine 0 în coș.
   - Ca să se pună automat, e nevoie de o modificare în temă (bara din coș), care se face doar cu aprobarea designului.
+
+## Plicul Whey Go la bucată + cadoul la 400 de lei – planul pas cu pas (13.12, cerut de Marius)
+Marius: plicurile nu au SKU; trebuie create și în Oblio, ca lumea să poată comanda un singur plic. Din inventar: minus o cutie, plus 15 plicuri la fiecare aromă. Cadou: un plic la comenzile peste **400 de lei**.
+
+Fapte verificate pe 13.12:
+- În Shopify, variantele „Plic 30g” (10 lei) există la toate 7 aromele, fără SKU, cu stoc 0. Cutia de 15 costă 150 de lei, deci tot 10 lei pe plic.
+- Stocul de cutii în Shopify: Blueberry Vanilla 79, Toffee Chocolate 59, White Chocolate Raspberry 11, Strawberry Cheesecake 5, Salted Caramel 3, Chocolate Coconut 0, Bourbon Vanilla 0. **La Chocolate Coconut și Bourbon Vanilla nu avem cutii de desfăcut.**
+- Două SKU-uri de cutie au 12 cifre în loc de 13 (EAN greșit): Chocolate Coconut `642176606347` și Toffee Chocolate `642176606343`. De corectat cu codul de pe cutie, la fel și în Oblio.
+- Costul unei cutii e 50,43 lei fără TVA (Oblio), deci ~3,36 lei pe plic. Atât costă un cadou.
+- Codurile sportivilor (de ex. Emi10, Darius10) se combină cu reducerile pe produs, deci plicul cadou merge și pe comenzile cu cod de sportiv. Codurile PP- (puncte) nu se combină cu el.
+- Stocul trece din Oblio în Shopify la 30 de minute, prin Total Admin, potrivit după SKU.
+
+Pași:
+1. **Codul plicului.** Dacă plicul are un cod de bare tipărit, diferit de cel al cutiei, acela devine SKU. Dacă nu are, folosim coduri interne din blocul liber 6000x (regula „SKU = EAN”; nu sunt coduri GS1):
+   Chocolate Coconut 4002026600017 · Bourbon Vanilla 4002026600024 · Strawberry Cheesecake 4002026600031 · White Chocolate Raspberry 4002026600048 · Toffee Chocolate 4002026600055 · Salted Caramel 4002026600062 · Blueberry Vanilla 4002026600079. Nu există în Shopify (verificat).
+2. **Oblio (Marius sau Claude, cu „da”):** 7 produse noi „Prime Whey Go plic 30 g – <aromă>”, cu codul de la pasul 1, UM buc, TVA 21 %, preț 10 lei, în gestiunea ONLINE.
+3. **Desfacerea cutiilor în Oblio (documentul îl confirmă contabila):** pentru fiecare aromă, o cutie iese pe **bon de consum**, cu mențiunea „desfăcută în 15 plicuri”. Cele 15 plicuri intră pe o **notă de intrare-recepție**, la 3,36 lei fără TVA bucata, ca valoarea să rămână aceeași. Nu prin inventar: contabila a cerut deja să nu mai folosim inventarul pentru așa ceva.
+4. **Shopify (Claude):** SKU-ul și codul de bare se trec pe cele 7 variante „Plic 30g”. La următoarea sincronizare (30 de minute) apar cele 15 bucăți, iar plicul se poate cumpăra singur.
+5. **Cadoul (Claude):** reducere automată „Cumpără X, primești Y”: comanda are minimum 400 de lei → 1 plic Prime Whey Go, la alegere din aromele cu stoc, gratuit (100 %), o dată pe comandă, combinabil cu codurile sportivilor și cu transportul gratuit. Nu e cod nou.
+6. **Anunțul (cu aprobarea designului):** o bară în coș, „Ai peste 400 de lei: adaugă plicul Whey Go cadou”, plus textul pe pagina Whey Go și în bannerul de sus. Fără bară, clientul trebuie să știe singur să adauge plicul.
+7. **Verificare:** coș de test sub 400 de lei (plicul costă 10 lei) și peste 400 de lei (plicul costă 0), cu și fără cod de sportiv. Fără plasare de comandă.

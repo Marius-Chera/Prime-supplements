@@ -3932,3 +3932,11 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Excepția e trecută în `CLAUDE.md`.
   - Prețurile nu sunt încă schimbate.
 - 13.12, seara: **campania „Pachet NAC + Zinc 69 lei” PROGRAMATĂ pe 14.12.2026 la 18:00** (16:00 UTC), la cererea lui Marius („Mâine la 18:00”), id 6b1ed70717ad54e00e09dff0; toți abonații fără Reactivare v2 și Abonați noi 10 zile, smart sending 24 h.
+- 13.12 (noapte): **Christmas Sale: prețurile programate** (Marius: „Da, programează”).
+  - **Backup:** `christmas-sale-2026/modificari-preturi-21-12.json` + `MODIFICARI-PRETURI-21-12.md` (64 de variante, 40 de produse). Toate prețurile și prețurile tăiate au fost citite live din Shopify și coincid.
+  - **Rotunjirea:** reducerea finală e între 10 % și 20 % pe fiecare variantă. Plicurile Creatina RTG și fiolele au prețul rotunjit la 10 bani, ca să nu iasă sub 10 % (de exemplu 4,40 → 3,60). Câteva prețuri au crescut cu 1 leu ca să nu treacă de 20 % (Ashwagandha și Vitamina C 48, Water Out tinctură 59, Combat Pro 2.0 184, creatina micronizată 56).
+  - **Sarcini locale, o singură rulare:**
+    - `prime-christmas-sale-preturi-start-21-12` (21.12, 00:00) pune prețurile de Crăciun, cu prețul de azi tăiat.
+    - `prime-christmas-sale-preturi-final-28-12` (28.12, 00:00) pune înapoi valorile din backup.
+    - Ambele verifică prețul live înainte de orice schimbare și nu ating variantele modificate între timp.
+  - Nimic schimbat încă în magazin.

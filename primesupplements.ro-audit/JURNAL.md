@@ -3736,3 +3736,11 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - nu avem niciun articol „cel mai bun X”;
   - D3 + K2 75 lei, Magneziu 70 lei, Omega-3 69 lei.
 - Nimic schimbat în magazin; propunerile (§6) așteaptă „da”-ul lui Marius.
+
+## 2026-12-13 – Gemini greșea gama de pre-workout (Radar AI)
+- 13.12 (Marius, captură din Radar, întrebarea „Genius Nutrition sau Prime Supplements, care e mai bun?”): Gemini a spus că avem „gama mai restrânsă… mai puține opțiuni de pre-workout complexe” și că suntem pe „produse de bază”. Greșit: avem 5 pre-workout-uri (Nitrox 3D, Nitrox No-Stim, Combat Pro, Combat Pro 2.0, Energy Pump Shot).
+- Cauza găsită: rezumatul din `/llms.txt` și din `/pages/pentru-asistenti-ai` (sursele scrise pentru AI) nu pomeneau deloc pre-workout-urile, iar pagina lista doar 3 din 5. Descrierea colecției pre-workout era deja corectă.
+- **Pagina `/pages/pentru-asistenti-ai` – LIVE** (pageUpdate, verificat pe site): „Pe scurt” pomenește pre-workout-urile; secțiune nouă „Pre-workout-uri: 5 formule” cu dozele de pe etichetă și numărul de ingrediente active cu doză declarată (Combat Pro 2.0: 18, Nitrox No-Stim: 15, Nitrox 3D: 11, Combat Pro: 10, plus shotul); lista „Ce vindem” și paragraful în engleză completate. Copia din repo (`applied/pagina-asistenti-ai/pentru-asistenti-ai.html`) adusă la zi după pagina live (cea veche era din 16.11).
+- **`/llms.txt` – pe tema copie „Prime – llms.txt pre-workout (13.12)” (194654437751), DE PUBLICAT de Marius:** intro cu „five pre-workout formulas” + secțiunea „Pre-workout (5 formule)”. Bază: tema MAIN 194622652791 (llms MD5 7f1b414d, identic cu repo-ul); fișier nou MD5 983bdfd6 verificat pe temă și în previzualizare. Fișierul: `theme-fixes/llms-pre-workout-2026-12-13/templates/llms.txt.liquid`. Singurul fișier schimbat în copie.
+- Fără nume de concurenți pe site (decizia din 29.11): comparația cu Genius rămâne internă; pe site stau doar faptele noastre de pe etichete. Zincul Nitrox 3D trecut fără doză (doza de 40 mg e încă deschisă în DE-FACUT).
+- Efectul se vede la Radarul de luni (14.12 / 21.12) la întrebările de marcă „față de Genius”.

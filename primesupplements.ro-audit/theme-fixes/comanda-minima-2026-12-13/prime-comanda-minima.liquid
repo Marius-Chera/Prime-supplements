@@ -1,0 +1,65 @@
+{%- comment -%}
+  Prime – comanda minimă de 100 lei (13.12.2026, cerută de Marius).
+  Regula: valoarea produselor din coș, înainte de orice reducere (cart.original_total_price), trebuie să fie de minimum 100 lei.
+  Excepție: comenzile cu un VOUCHER (cod de reducere cu sumă fixă, de exemplu voucherele sportivilor sau AF- de comision).
+  Nu sunt vouchere: codurile Prime Puncte (PP-), cupoanele Judge.me (RECENZIE-) și codurile procentuale (afiliați 10 %, WELCOME5, CHRISTMAS10).
+  Sub prag și fără voucher: mesaj + butoanele de finalizare și plată rapidă dezactivate (în sertarul coșului și în pagina coșului).
+  Parametru: mod = 'sertar' (sertarul coșului) sau 'cos' (pagina /cart, unde e caseta de cod).
+{%- endcomment -%}
+{%- liquid
+  assign prag = 10000
+  assign are_voucher = false
+  for da in cart.discount_applications
+    if da.type == 'discount_code' and da.value_type == 'fixed_amount'
+      assign cod = da.title | upcase
+      assign inceput_pp = cod | slice: 0, 3
+      assign inceput_rec = cod | slice: 0, 8
+      if inceput_pp != 'PP-' and inceput_rec != 'RECENZIE'
+        assign are_voucher = true
+      endif
+    endif
+  endfor
+  assign blocat = false
+  if cart.item_count > 0 and cart.original_total_price < prag and are_voucher == false
+    assign blocat = true
+  endif
+  assign lipsa = prag | minus: cart.original_total_price
+-%}
+{%- if blocat -%}
+  <div class="prime-min" role="status" data-prime-min-blocat>
+    <p class="prime-min__titlu">Comanda minimă pe site este de 100 lei.</p>
+    <p class="prime-min__text">Mai adaugă produse de <strong>{{ lipsa | money }}</strong> ca să poți finaliza comanda.</p>
+    {%- if mod == 'sertar' -%}
+      <p class="prime-min__text">Ai un voucher? <a href="{{ routes.cart_url }}" class="prime-min__link" data-no-instant>Aplică-l în coș</a> și comanda merge fără minim.</p>
+    {%- else -%}
+      <p class="prime-min__text">Ai un voucher? Scrie-l mai sus, la „Ai un cod de reducere?”, și comanda merge fără minim.</p>
+    {%- endif -%}
+  </div>
+  <style>
+    .prime-min{padding:14px 16px;border-radius:14px;background:#fdeaea;color:#1a1a1a;border:1px solid #e91d23}
+    .prime-min__titlu{margin:0 0 4px;font-weight:700;font-size:15px}
+    .prime-min__text{margin:0;font-size:14px;line-height:1.45}
+    .prime-min__text + .prime-min__text{margin-top:6px}
+    .prime-min__link{color:#c4161c;text-decoration:underline;font-weight:700}
+    {%- if mod == 'sertar' -%}
+    #cart-drawer button[name="checkout"]{opacity:.45;pointer-events:none;cursor:not-allowed}
+    {%- else -%}
+    .shopify-section--main-cart button[name="checkout"]{opacity:.45;pointer-events:none;cursor:not-allowed}
+    .shopify-section--main-cart .additional-checkout-buttons{display:none}
+    {%- endif -%}
+  </style>
+  <script>
+    (function () {
+      var sel = {% if mod == 'sertar' %}'#cart-drawer button[name="checkout"]'{% else %}'.shopify-section--main-cart button[name="checkout"]'{% endif %};
+      document.querySelectorAll(sel).forEach(function (b) { b.disabled = true; b.setAttribute('aria-disabled', 'true'); });
+      document.querySelectorAll('form[action$="/cart"]').forEach(function (f) {
+        if (f.dataset.primeMin) return;
+        f.dataset.primeMin = '1';
+        f.addEventListener('submit', function (e) {
+          var s = e.submitter;
+          if (s && s.name === 'checkout' && document.querySelector('[data-prime-min-blocat]')) { e.preventDefault(); }
+        });
+      });
+    })();
+  </script>
+{%- endif -%}

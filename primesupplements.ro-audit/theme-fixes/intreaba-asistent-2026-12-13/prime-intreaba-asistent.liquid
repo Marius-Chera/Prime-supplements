@@ -1,0 +1,39 @@
+{%- comment -%}
+  Buton „Întreabă despre acest produs” (13.12.2026), sub „Adaugă în coș”.
+  Deschide asistentul de cumpărături Shopify (chatul din stânga-jos, elementul <shopify-chat>), care știe pe ce produs e clientul.
+  Butonul rămâne ascuns dacă chatul nu se încarcă (de ex. Inbox oprit), ca să nu existe un buton care nu face nimic.
+  Motiv: concurenții au intrarea în asistent la vedere pe pagina de produs (Nutriland, Balkan, MyProtein),
+  analiza-concurenta-2026-12-13/INOVATII-CONCURENTI.md.
+{%- endcomment -%}
+<div class="prime-intreaba" data-prime-intreaba hidden>
+  <button type="button" class="button button--outline w-full prime-intreaba__btn" data-prime-intreaba-btn aria-label="Întreabă despre acest produs în chat">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg>
+    <span>Întreabă despre acest produs</span>
+  </button>
+  <p class="prime-intreaba__nota">Răspuns pe loc: porții, arome, cum se folosește și ce se potrivește cu el.</p>
+</div>
+<style>
+  .prime-intreaba { margin-top: 0.75rem; }
+  .prime-intreaba[hidden] { display: none; }
+  .prime-intreaba__btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; }
+  .prime-intreaba__nota { margin-top: 0.4rem; font-size: 0.8125rem; opacity: 0.7; text-align: center; }
+</style>
+<script>
+  (function () {
+    var box = document.currentScript.previousElementSibling.previousElementSibling;
+    if (!box || !box.hasAttribute('data-prime-intreaba')) return;
+    function chat() {
+      var c = document.querySelector('shopify-chat');
+      return c && typeof c.open === 'function' ? c : null;
+    }
+    function arata() { if (chat()) { box.hidden = false; return true; } return false; }
+    if (!arata()) {
+      if (window.customElements) customElements.whenDefined('shopify-chat').then(arata);
+      setTimeout(arata, 4000);
+    }
+    box.querySelector('[data-prime-intreaba-btn]').addEventListener('click', function () {
+      var c = chat();
+      if (c) c.open();
+    });
+  })();
+</script>

@@ -3715,3 +3715,7 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - webhook-ul fără semnătură răspunde 401;
   - aplicația Prime (prime-expediere) răspunde la fel ca înainte și n-a fost atinsă.
 - Urmează la Marius: aplicația „Dispecto” în Dev Dashboard (îmi dă Client ID-ul), secretul `SHOPIFY_API_SECRET` cu o comandă, magazinul de test, apoi `shopify app deploy` și instalarea. Pașii: `livrare/TOTAL-ADMIN-PUBLIC-PASI-MARIUS.md`.
+
+## 2026-12-13 – WhatsApp App Review (Meta): APROBAT
+- 13.12: **Meta a aprobat App Review-ul pentru „Prime Total Admin” (28828799866802107).** Citit în Meta for Developers (Chrome, contul lui Marius, doar citire, nimic schimbat): în Previous submissions apare **„Submission approved – Our review is complete and your requests and app settings were approved”**. Toate trei sunt **Approved**: whatsapp_business_messaging, whatsapp_business_management și public_profile. Meta afișează data „Submitted on December 12, 2026 at 04:40”, deși trimiterea e din 23.11. Alert Inbox (3 necitite): „Your App Review results are ready” și „Data access renewal is complete”, ambele de ieri (12.12), plus cea din 23.11. Required actions: 0. Aplicația e încă **Unpublished**, adică în modul de dezvoltare.
+- Urmează la Marius, din `livrare/WHATSAPP-CONFIRMARE-RAMBURS-PASI-2026-11-17.md`: F.3 aplicația trecută pe Live (comutatorul Publish), apoi pașii G–M (datele în Total Admin → Setări → WhatsApp, „Conectează numărul”, plata în EUR, șablonul, tokenul, testul, Umbră, apoi Live cu TRIMITE).

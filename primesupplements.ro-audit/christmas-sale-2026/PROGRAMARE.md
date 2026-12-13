@@ -3,7 +3,7 @@
 ## theMarketer – PROGRAMATE pe 13.12 (Marius: maximum 4 e-mailuri: 3 clienți + 1 sportivi, și 2 SMS-uri)
 | Campanie | ID | Trimitere | Public | Stare |
 |---|---|---|---|---|
-| E-mail sportivi „începe luni” | 6b1ee1d22e4dd580340f6e4e | 19.12 10:00 | Sportivi BF 2026 1–4 din 4 (64) | PROGRAMAT |
+| E-mail sportivi „începe luni” | ~~6b1ee1d22e4dd580340f6e4e~~ anulată | 19.12 10:00 | **mutat în Prime Afiliați**: toți afiliații activi (84 pe 13.12), vezi mai jos | PROGRAMAT în Prime Afiliați |
 | 1 Teaser | 6b1ee22e99b2c164c50398ef | 20.12 18:00 | toți abonații (2.414) | ciornă, nu pleacă |
 | 2 Lansare | 6b1ee28ab061533efe051a3d | 21.12 09:00 | toți abonații | PROGRAMAT |
 | E-mail sportivi „live” | 6b1ee200a7f912da570cb58e | 21.12 11:00 | Sportivi BF 2026 1–4 din 4 | ciornă, nu pleacă |
@@ -16,6 +16,9 @@
 Publicul confirmat de Marius pe 13.12. Fără test A/B, fără retrimitere. Credit SMS la creare: 42,11 € (ajunge pentru ambele, 35,70 €).
 Teste trimise pe 13.12 la marius.chera@yahoo.com și adelina.chera@gmail.com (toate cele 7 e-mailuri). SMS-urile nu au test (testul costă).
 HTML: `emailuri/*.html`, generat cu `emailuri/build.mjs`.
+
+## E-mailul către sportivi: din Prime Afiliați, nu din theMarketer (13.12)
+Segmentele „Sportivi BF 2026” prindeau doar 64 din cei 84 de sportivi activi (12 intrați după Black Friday nu erau în reguli, ~9 nu sunt abonați în theMarketer). La cererea lui Marius („Da, la toți 84”), campania theMarketer a fost ștearsă, iar e-mailul pleacă din aplicația Prime Afiliați: tabelul  (id 2, 19.12 08:00 UTC = 10:00 RO), cron , e-mail tranzacțional theMarketer pe adresa fiecărui afiliat activ, citit la momentul trimiterii, câte o dată fiecare. Testul (id 1) pleacă la Marius și Adelina la prima oră fixă. Linkul de dezabonare a fost înlocuit cu „răspunde la acest mesaj”.
 
 ## Zernio – 13 postări PROGRAMATE
 | Când (ora RO) | Ce | ID |

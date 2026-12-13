@@ -1189,3 +1189,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - **Rezultat:** 97.195 lei minus real din iunie 2025, pentru vouchere cu valoare nominală de 200.456 lei. Acum sunt ~6.450 lei pe lună, ceea ce înseamnă ~75.000–80.000 lei pe 2027.
 - **Detalii:** în `afiliati/COST-REAL-VOUCHERE-CONTRACT-2026-12-13.md`. Defalcarea pe sportivi e doar în chat, din cauza regulii despre datele personale.
 - **Deschis:** contabilul trebuie să spună cum se tratează TVA-ul la marfa dată ca plată în natură.
+- 13.12.2026: Marius: e-mailurile către sportivi merg la **toți afiliații activi din Prime Afiliați** (84), nu la segmentele manuale din theMarketer (64). Se trimit din aplicație (`email_afiliati`).

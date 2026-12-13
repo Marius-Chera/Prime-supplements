@@ -4059,3 +4059,8 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Minus real: 97.195 lei.** Se compune din marfa la preț de achiziție (113.949), plus transport și ambalaj (4.147), minus ce au plătit sportivii peste voucher (20.803). Pe ani: 40.792 lei în 2025 și 56.404 lei în 2026.
   - **Ritmul de acum:** ~6.450 lei pe lună, adică ~75.000–80.000 lei pe an în 2027. Un leu de voucher ne costă ~0,48 lei.
   - **De întrebat contabilul:** riscul de TVA la plata în natură, până la ~24.000 lei.
+- 13.12 (seara): **Christmas Sale: e-mailul către sportivi ajunge la toți cei 84 de afiliați activi**, nu doar la cei 64 din segmentul theMarketer.
+  - Campania din theMarketer a fost ștearsă.
+  - Prime Afiliați poate acum trimite e-mailuri programate către toți afiliații activi (tabelul `email_afiliati`, cron la fiecare oră fixă). Primul pleacă pe 19.12 la 10:00.
+  - Testul pleacă automat la Marius și Adelina.
+  - Detalii în `christmas-sale-2026/PROGRAMARE.md`.

@@ -3834,3 +3834,7 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - 13.12 (continuare): **analiză de preț pentru Omega-3, Magneziu bisglicinat și D3 + K2**, cu costul din Oblio și cazul cel mai rău cu cod de sportiv (10 % reducere + 10 % comision). Fișier: `produse/incredere-2026-12-13/PRETURI-PROPUNERE-2026-12-13.md`.
   - Propunere: D3 + K2 de la 75 la 59 lei; Magneziu de la 70 la 65 lei (nu sub prețul B2B de 62,92); Omega-3 rămâne la 69, cel mult 65.
   - Niciun preț schimbat; aștept „da”.
+- 13.12 (seara): Marius: „ieftinește cât consideri… prețul vechi tăiat cu negru, cel nou cu roșu”, „nu te interesează prețul de B2B”.
+  - Decis: **55 lei la D3 + K2, Magneziu și Omega-3**, cu prețul vechi tăiat 75 / 70 / 69. Rămân pe profit și cu cod de sportiv: 18,59 / 12,03 / 9,04 lei pe bucată.
+  - **Programat pe 17.12, 00:05** (task local `prime-ieftinire-d3-magneziu-omega-17-12`): până pe 15.11 s-au vândut cu 60/55/55 lei, iar prețul tăiat trebuie să fie cel mai mic din ultimele 30 de zile.
+  - Detalii: `produse/incredere-2026-12-13/PRETURI-PROPUNERE-2026-12-13.md`.

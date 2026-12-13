@@ -41,3 +41,11 @@ Partenerii cumpără de la noi cu TVA la: D3 + K2 55,66; Magneziu 62,92; Omega-3
    - Pe doză suntem de ~2× mai scumpi pentru că avem 300 mg EPA + DHA pe capsulă, față de 750 mg la ei. Asta se rezolvă cu un Omega-3 mai concentrat, nu din preț.
 
 La toate trei: fără preț tăiat inventat. Dacă prețul scade, „prețul vechi” afișat trebuie să respecte regula celor 30 de zile (cel mai mic preț din ultimele 30 de zile).
+
+## Decizia lui Marius (13.12, seara)
+„ieftinește cât consideri, dar să rămânem profitabili și cu cod de sportiv și să atragem publicul de la Nutriland… să tai cu negru prețul actual și să pui prețul nou cu roșu”; „nu te interesează prețul de B2B”.
+- **Prețuri noi: 55 lei la toate trei.** Prețul vechi tăiat: 75 (D3 + K2), 70 (Magneziu), 69 (Omega-3).
+  - Profit pe bucată la 55 de lei, normal / cu cod de sportiv: D3 + K2 27,97 / 18,59; Magneziu 21,41 / 12,03; Omega-3 18,42 / 9,04 lei. Toate rămân pe profit.
+  - Și cu un cod Prime Puncte de 20 %, Omega-3 lasă ~9,5 lei.
+- **Pe zi, față de Nutriland:** D3 + K2 0,34 lei la noi, față de 0,61 lei la ei; Omega-3 0,69 lei, față de 0,88 lei. Magneziu 2,12 lei, față de 1,84 lei la ei în promoție și 2,30 lei la preț normal.
+- **De ce pe 17.12:** din comenzile Shopify, până pe 15.11 prețurile au fost 60 lei (D3 + K2), 55 lei (Magneziu) și 55 lei (Omega-3); din 16.11 sunt 75 / 70 / 69. Prețul tăiat trebuie să fie cel mai mic preț din ultimele 30 de zile (Omnibus), deci 75 / 70 / 69 tăiat e corect abia din 17.12. Schimbarea e programată în task-ul local `prime-ieftinire-d3-magneziu-omega-17-12` (17.12, 00:05). Task-ul actualizează și rândurile „Cost:” de pe pagini (0,34 și 0,69 lei).

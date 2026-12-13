@@ -1117,3 +1117,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Marius: „nu mai lua în considerare dacă a fost apăsat butonul «Am trimis-o»; ține cont de stocul din Oblio mereu și de notele de transfer”.
 - Decizie: comanda pentru depozitul Prime se bazează doar pe stocul gestiunii SHOP din Oblio și pe notele de transfer din depozitul online (228124) în SHOP (229951). Ultima comandă e ultima notă validată, iar următoarea vine la 7 zile după ea. La depozit butonul a fost scos.
 - La Muscle Shop, Frutilu și Born Winner butonul rămâne: comenzile de la ei nu au notă de transfer în Oblio.
+
+## 13.12.2026 – Total Admin: mai puține detalii pe ecran
+- Marius: aplicația are „prea multe detalii, fură din concentrarea ochiului”; trebuie să fie mai ușor de citit și elementele mai ușor de găsit.
+- Decizie: textele lungi de ajutor stau pe un singur rând, iar click arată tot textul. Tabelele nu mai au linii verticale și rânduri alternante. Butoanele sunt grupate pe rol, iar ce se folosește rar stă sub „Mai multe”. Asta înlocuiește cerința din 13.11 („linii și coloane mai evidente”).
+- Facturile primite fără plată în extras stau jos de tot (tabelul 5), strânse implicit.

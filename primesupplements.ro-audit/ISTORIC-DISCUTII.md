@@ -1127,7 +1127,19 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   2. **NU facem încă Clear Whey sau creatină gummies.**
   3. Comparatorul lei/porție: a întrebat cum se face → propunere în `analiza-concurenta-2026-12-13/PROPUNERI-PACHETE-WINTER-ARC-COMPARATOR-2026-12-13.md` §D.
   4. **NU facem locker** („nu avem easybox”).
-  5. **Prime Puncte: „recomandă un prieten” + nivelul „Client Prime”, de acum** (1.000 de puncte fiecare; prag 1.500 lei/12 luni pentru transport gratuit, ales de Claude după modelul Balkan).
+  5. **Prime Puncte: „recomandă un prieten” + nivelul „Client Prime”, de acum** (1.000 de puncte fiecare; prag **3.000 lei**/12 luni pentru transport gratuit, cerut de Marius; Claude propusese 1.500).
   6. „Winter Arc”: a întrebat ce e → explicat în același document, §C.
   7. Pachete: „vino cu propuneri” → §A–B. Problemă găsită: Duo Magneziu e mai scump decât 2 bucăți separat, după prețul de 55 de lei.
   8. **20 de articole „cel mai bun X”, publicate toate până pe 1 ianuarie** → `blog-automation/cel-mai-bun-x-2026-12-13/BRIEF.md`.
+
+## 13.12.2026 – Plățile cash ale magazinului închid facturile din SPV (Prime Store → Total Admin)
+- Marius: Total Admin să preia plățile urcate de Claudia în Prime Store (cheltuielile magazinului, de cele mai multe ori cash), să le asocieze cu facturile furnizorilor din SPV (Oblio) și să le închidă ca achitate pe baza pozei, bonului sau chitanței. Ce a fost urcat de mână în Total Admin (de el și de Adelina) se scoate, ca plățile cash să nu se dubleze.
+- Decizie (construit și publicat 13.12):
+  - plățile „din casă” din Prime Store intră singure, la 5 minute, în Cheltuieli → Plăți cash, cu poza (insigna „Prime Store”);
+  - o plată cash scrisă de mână cu aceeași sumă în 3 zile e ascunsă (nu ștearsă), iar legăturile ei trec pe plata din Prime Store;
+  - plata cash închide factura din SPV dacă: are aceeași sumă (singura factură cu suma asta sau singura cu numele magazinului în explicație); 2–3 facturi adunate dau suma; diferența e de rotunjire (≤ 0,10 lei, sau ≤ 1 leu cu numele magazinului);
+  - fereastra e de ±12 zile, iar banca are întâietate;
+  - ce nu e sigur rămâne sugestie, cu butonul „Leagă”;
+  - în tabelul facturilor din SPV, lângă factură apare „cash <data>” cu „📷 bon”.
+- Oblio nu se atinge, ca până acum (Total Admin doar citește din Oblio).
+- Plata cash scrisă de Claude pentru rambursurile la curier nu se înlocuiește. Combustibilul agentului (Rompetrol 399,85, 25.11) nu e în Prime Store, așa că rămâne.

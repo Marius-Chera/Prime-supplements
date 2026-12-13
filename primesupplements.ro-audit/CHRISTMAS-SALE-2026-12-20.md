@@ -18,6 +18,8 @@ Marius: „reducem prețurile pe site cu 10–20 % în funcție de produs, ca s�
 
 - **Perioada:** luni 21.12, 00:00 – duminică 27.12, 23:59. Prețurile revin pe 28.12 la 00:00.
 - **Prețurile:** reduse cu 10–20 % pe fiecare produs, calculate pe marjă, nu copiate de la Black Friday. Calculul și tabelul: `christmas-sale-2026/PRETURI-PE-MARJA.md`. Produsele care nu suportă 10 % rămân la prețul de azi.
+- **CREAT pe 13.12:** `CHRISTMAS10` (`gid://shopify/DiscountCodeNode/2427524841847`), SCHEDULED, 21.12 00:00 – 27.12 23:59:59 ora României (2026-12-20T22:00Z – 2026-12-27T21:59:59Z). Setări: 10 %, colecția „Eligibile coduri reducere (intern)”, fără limită per client, nu se combină cu reduceri de produs sau de comandă (deci nici cu codurile sportivilor), se combină cu transportul. Setările au fost citite înapoi din Shopify. În Prime Afiliați e pe lista „coduri fără comision” (versiunea ec28a8eb, commit 4c7c8df).
+- **Pragul (Marius, 13.12: „Da, prag 15 %”):** marjă minimă 15 %. Prime Whey 1/2 kg, Pure Isolate, Gainer, Creamy Rice (5 arome) și celelalte produse care nu suportă −10 % rămân la prețul de azi. Se reduc 40 de produse, conform tabelului din `christmas-sale-2026/PRETURI-PE-MARJA.md` (coloana cu marjă 15 %).
 - **Codul:** `CHRISTMAS10`, 10 %, fără limită per client, dar **un singur cod pe comandă**: clientul folosește fie `CHRISTMAS10`, fie codul unui sportiv. Sportivii își primesc comisionul ca de obicei. `CHRISTMAS10` e fără comision.
 - **Calendarul, mutat pe 21–27.12:**
   - **19.12:** e-mail către sportivi la 10:00 (kitul; filmează până duminică, postează luni dimineață), teaser pe IG/FB la 12:00.

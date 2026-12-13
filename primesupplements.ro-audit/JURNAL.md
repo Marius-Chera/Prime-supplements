@@ -3925,3 +3925,9 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - Reparat: „taxe” intră în potrivirea automată, dar **doar cu același furnizor** (IBAN sau nume: număr factură / sumă exactă), niciodată doar după sumă – o plată de impozit la ANAF nu poate închide o factură oarecare și nu primește nici sugestii. Test nou în `test/spv.test.ts` (INSP leagă, „Bugetul de stat” cu aceeași sumă nu); 337/337 teste trec.
 - Deploy prime-expediere, versiunea `6929db23`. Starea se calculează la fiecare încărcare, deci factura apare „plătită” la reîncărcarea paginii Facturi (verificat în D1: factura are chiar IBAN-ul Trezoreriei din OP).
 - 13.12: verificat după sincronizare: 45 de plicuri pe aromă în Shopify; testul de coș arată plicul gratuit peste 400 de lei și plătit sub 400 (fără checkout).
+- 13.12 (noapte): **Christmas Sale: prag 15 % (Marius: „Da, prag 15 %”) și codul `CHRISTMAS10` CREAT.**
+  - Codul e programat (SCHEDULED) pentru 21.12 00:00 – 27.12 23:59 și dă 10 % pe colecția eligibilă, fără limită per client. Nu se combină cu codurile sportivilor, doar cu transportul.
+  - Setările au fost citite înapoi din Shopify.
+  - Prime Afiliați: `CHRISTMAS10` e pe lista „fără comision” (deploy ec28a8eb, commit 4c7c8df în repo-ul prime-afiliati). Testele trec: 46/46.
+  - Excepția e trecută în `CLAUDE.md`.
+  - Prețurile nu sunt încă schimbate.

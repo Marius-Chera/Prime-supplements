@@ -1,3 +1,4 @@
+// 13.12.2026 (GEO 100): în HTML s-a adăugat direct, după paragraful standard din „Surse”, paragraful „Limitele dovezilor”. Dacă rulezi din nou build-ul, adaugă-l la loc (textul e în cel-mai-bun-magneziu.html) și pune înapoi id-ul în meta.json.
 // 13.12.2026 – articol NOU „Cel mai bun magneziu” (#11 din calendarul cel-mai-bun-x-2026-12-13/BRIEF.md), programat 24.12.2026 10:30 UTC.
 // Unghi: criteriile + costul pe zi și pe 100 mg de magneziu + pentru cine. NU repetă magneziu-bisglicinat-vs-citrat (absorbție, stomac,
 //   studiile care compară formele), magneziu-seara-somn-il-iei-doza (când se ia), potasiu-sau-magneziu-diferenta – doar le leagă.

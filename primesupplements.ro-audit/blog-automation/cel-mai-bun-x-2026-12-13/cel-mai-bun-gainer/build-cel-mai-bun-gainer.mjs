@@ -1,3 +1,4 @@
+// 13.12.2026 (GEO 100): în HTML s-a adăugat direct, după paragraful standard din „Surse”, paragraful „Limitele dovezilor”. Dacă rulezi din nou build-ul, adaugă-l la loc (textul e în cel-mai-bun-gainer.html) și pune înapoi id-ul în meta.json.
 // 13.12.2026 – articol NOU #3 din seria „cel mai bun X” (BRIEF.md din folderul-părinte). Model: cea-mai-buna-creatina-2026-12-13.
 // Unghi: criteriile după care compari gainerele (procentul de proteină, costul pe gramul de proteină, ce mai conține)
 //   + costul pe porție și pe zi + pentru cine. NU repetă gainer-cu-proteina-sau-gainer-cu-zahar-cum-alegi,

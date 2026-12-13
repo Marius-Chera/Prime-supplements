@@ -1,5 +1,8 @@
 // Punctaj automat pentru un articol de blog Prime Supplements (cerut de proprietar pe 13.11.2026).
-// Două scoruri din 100: SEO (Google) și AI (cât de ușor îl citează ChatGPT, Gemini, Copilot, Perplexity).
+// Trei scoruri din 100: SEO (Google), AI (cât de ușor îl citează ChatGPT, Gemini, Copilot, Perplexity) și GEO
+// (adăugat 13.12.2026 la cererea lui Marius: „100/100 în scorurile SEO, GEO și AI”): semnalele pe care motoarele generative
+// le folosesc ca să aleagă și să citeze o sursă – dată la vedere, entitate clară, tabel comparativ, secțiuni care se citesc
+// singure, cifre legate de surse, interes declarat, limite spuse, sursă oficială, întrebări în titluri.
 // Folosire: node scor-articol.mjs articol.html meta.json
 //   meta.json: {"title":"...","seoTitle":"...","seoDesc":"...","keyword":"...","imageAlt":"..."}
 //   (keyword lipsă = partea titlului dinaintea „:”)
@@ -70,4 +73,27 @@ const ai = score([
   [10, forbiddenHits.length === 0, `cuvinte interzise: ${forbiddenHits.join(', ')}`],
 ]);
 
-console.log(JSON.stringify({ seo: seo.total, ai: ai.total, cuvinte: words.length, pubmed: pubmed.size, lipsuri_seo: seo.lipsuri, lipsuri_ai: ai.lipsuri }, null, 1));
+// GEO: fiecare H2 (în afară de cuprins, întrebări, surse, similare) începe cu un paragraf care răspunde singur (20–90 de cuvinte).
+const sections = [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>([\s\S]*?)(?=<h2|$)/g)].map(m => ({ t: m[1].replace(/<[^>]+>/g, ''), body: m[2] }));
+const contentSecs = sections.filter(x => !/cuprins|întrebări frecvente|intrebari frecvente|surse|similare/i.test(x.t));
+const selfContained = contentSecs.filter(x => { const p = x.body.match(/^\s*<p[^>]*>([\s\S]*?)<\/p>/); if (!p) return false; const n = p[1].replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length; return n >= 20 && n <= 90; });
+const tables = [...html.matchAll(/<table[\s\S]*?<\/table>/g)].map(m => m[0]);
+const goodTable = tables.some(t => /<th/.test(t) && (t.match(/<tr/g) || []).length >= 4);
+const sentences = paras.flatMap(p => p.split(/(?<=[.!?])\s+/));
+const numberWithSource = sentences.filter(x => /\d/.test(x.replace(/<[^>]+>/g, '').replace(/\b(19|20)\d\d\b/g, '')) && /pubmed\.ncbi|eur-lex|efsa\.europa|href="#surse/.test(x)).length;
+const brandCount = (text.match(/Prime Supplements/g) || []).length;
+const qHeads = [...html.matchAll(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/g)].map(m => m[1].replace(/<[^>]+>/g, '').trim()).filter(t => /\?$|^(cum|care|cât|câtă|câte|ce|când|de ce|cine|e |este )/i.test(t));
+const qHeadsOutsideFaq = qHeads.filter(t => !faqQ.includes(t));
+const geo = score([
+  [15, /\b\d{1,2} (ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie) 20\d\d\b/.test(text), 'lipsește o dată la vedere („la prețurile din 13 decembrie 2026”, „actualizat pe …”)'],
+  [15, brandCount >= 2, `entitatea „Prime Supplements” apare de ${brandCount} ori (minim 2)`],
+  [15, goodTable, 'lipsește un tabel comparativ cu cap de tabel și minim 3 rânduri de date'],
+  [10, contentSecs.length > 0 && selfContained.length >= Math.min(4, contentSecs.length), `doar ${selfContained.length} secțiuni H2 încep cu un paragraf care răspunde singur (20–90 de cuvinte; minim 4)`],
+  [10, numberWithSource >= 3, `doar ${numberWithSource} propoziții cu cifre au sursa lângă ele (minim 3)`],
+  [10, /Cine scrie|Avem un interes|interes în subiect/i.test(text), 'lipsește nota „Cine scrie” cu interesul declarat'],
+  [10, /(?<!\p{L})limit(a|ele|ă|ări|ările)(?!\p{L})|nu (e|este) dovedit|dovezi(le)? (sunt )?(puține|limitate|slabe)/iu.test(text), 'nu sunt spuse limitele dovezilor'],
+  [5, /eur-lex\.europa\.eu|efsa\.europa\.eu/.test(html), 'lipsește o sursă oficială (EUR-Lex/EFSA)'],
+  [10, qHeadsOutsideFaq.length >= 2, `doar ${qHeadsOutsideFaq.length} titluri de secțiune formulate ca întrebări din căutări, în afara întrebărilor frecvente (minim 2)`],
+]);
+
+console.log(JSON.stringify({ seo: seo.total, ai: ai.total, geo: geo.total, cuvinte: words.length, pubmed: pubmed.size, lipsuri_seo: seo.lipsuri, lipsuri_ai: ai.lipsuri, lipsuri_geo: geo.lipsuri }, null, 1));

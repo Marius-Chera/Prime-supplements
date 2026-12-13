@@ -1,3 +1,4 @@
+// 13.12.2026 (GEO 100): în HTML s-a adăugat direct, după paragraful standard din „Surse”, paragraful „Limitele dovezilor”. Dacă rulezi din nou build-ul, adaugă-l la loc (textul e în cel-mai-bun-pre-workout.html) și pune înapoi id-ul în meta.json.
 // 13.12.2026 – articol NOU „Cel mai bun pre-workout” (#9 din cel-mai-bun-x-2026-12-13/BRIEF.md).
 // Model: blog-automation/cea-mai-buna-creatina-2026-12-13/. Unghi: comparație finală (stimulente pe porție) + cost pe porție + pentru cine.
 // NU repetă: pre-workout-ce-contine-cum-alegi (ingredientele, cum citești eticheta), combat-pro-combat-pro-2-0-diferente-alegi,

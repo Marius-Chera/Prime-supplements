@@ -1,17 +1,17 @@
 # Christmas Sale 2026 – ce e construit și unde (13.12.2026)
 
-## theMarketer – ciorne create, testate, NEPROGRAMATE (se programează după „da” pe teste)
-| Campanie | ID | Trimitere | Public |
-|---|---|---|---|
-| E-mail sportivi „începe luni” | 6b1ee1d22e4dd580340f6e4e | 19.12 10:00 | Sportivi BF 2026 1–4 din 4 (64) |
-| 1 Teaser | 6b1ee22e99b2c164c50398ef | 20.12 18:00 | toți abonații (2.414) |
-| 2 Lansare | 6b1ee28ab061533efe051a3d | 21.12 09:00 | toți abonații |
-| E-mail sportivi „live” | 6b1ee200a7f912da570cb58e | 21.12 11:00 | Sportivi BF 2026 1–4 din 4 |
-| 3 Reamintire | 6b1ee2ce646615b90a055449 | 23.12 10:00 | toți abonații |
-| 4 Ultimele 48 de ore | 6b1ee30374c5fee2830ddfff | 26.12 10:00 | toți abonații |
-| 5 Mulțumire | 6b1ee3224797b8c02d0b3a1e | 30.12 10:00 | toți abonații |
-| SMS lansare | 6b1ee34b31f0a64fe90671bd | 21.12 10:00 | SMS BF 2026 (510), 17,85 € |
-| SMS ultima zi | 6b1ee3551ecccc99f80a2138 | 27.12 10:00 | SMS BF 2026 (510), 17,85 € |
+## theMarketer – PROGRAMATE pe 13.12 (Marius: maximum 4 e-mailuri: 3 clienți + 1 sportivi, și 2 SMS-uri)
+| Campanie | ID | Trimitere | Public | Stare |
+|---|---|---|---|---|
+| E-mail sportivi „începe luni” | 6b1ee1d22e4dd580340f6e4e | 19.12 10:00 | Sportivi BF 2026 1–4 din 4 (64) | PROGRAMAT |
+| 1 Teaser | 6b1ee22e99b2c164c50398ef | 20.12 18:00 | toți abonații (2.414) | ciornă, nu pleacă |
+| 2 Lansare | 6b1ee28ab061533efe051a3d | 21.12 09:00 | toți abonații | PROGRAMAT |
+| E-mail sportivi „live” | 6b1ee200a7f912da570cb58e | 21.12 11:00 | Sportivi BF 2026 1–4 din 4 | ciornă, nu pleacă |
+| 3 Reamintire | 6b1ee2ce646615b90a055449 | 23.12 10:00 | toți abonații | PROGRAMAT |
+| 4 Ultimele 48 de ore | 6b1ee30374c5fee2830ddfff | 26.12 10:00 | toți abonații | PROGRAMAT |
+| 5 Mulțumire | 6b1ee3224797b8c02d0b3a1e | 30.12 10:00 | toți abonații | ciornă, nu pleacă |
+| SMS lansare | 6b1ee34b31f0a64fe90671bd | 21.12 10:00 | SMS BF 2026 (510), 17,85 € | PROGRAMAT |
+| SMS ultima zi | 6b1ee3551ecccc99f80a2138 | 27.12 10:00 | SMS BF 2026 (510), 17,85 € | PROGRAMAT |
 
 Publicul confirmat de Marius pe 13.12. Fără test A/B, fără retrimitere. Credit SMS la creare: 42,11 € (ajunge pentru ambele, 35,70 €).
 Teste trimise pe 13.12 la marius.chera@yahoo.com și adelina.chera@gmail.com (toate cele 7 e-mailuri). SMS-urile nu au test (testul costă).

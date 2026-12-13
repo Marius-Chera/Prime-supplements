@@ -4035,3 +4035,7 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **„Client Prime” (3.000 lei/12 luni → transport gratuit) e gata, dar OPRIT.** Shopify are deja 25 de reduceri automate, maximul permis. Detalii: `puncte/RECOMANDARE-SI-CLIENT-PRIME-2026-12-13.md`.
 - 13.12 (noapte): **Comparator lei/porție pe copia temei** `194655060343`, nepublicată (publicarea o face Marius). Metafield nou `custom.portii`, completat la 57 de produse. Detalii: `analiza-concurenta-2026-12-13/COMPARATOR-LEI-PE-PORTIE-PAS1.md`.
 - 13.12 (noapte): **Provocarea de 30 de zile pregătită:** PDF-ul, pagina nepublicată `provocarea-prime-30-de-zile`, e-mailurile, calendarul social, reclamele. Totul în `marketing/provocarea-30-zile-2027/`.
+- 13.12 (noapte): **Christmas Sale: campaniile programate în theMarketer.** La cererea lui Marius, maximum 4 e-mailuri și 2 SMS-uri (7 e-mailuri erau prea multe).
+  - Programate: e-mail sportivi 19.12 10:00, Lansare 21.12 09:00, SMS 21.12 10:00, Mai ai 5 zile 23.12 10:00, Mai ai 48 de ore 26.12 10:00, SMS 27.12 10:00.
+  - Rămân ciorne și nu pleacă: Teaser 20.12, al doilea e-mail către sportivi 21.12, Mulțumire 30.12.
+  - Detalii în `christmas-sale-2026/PROGRAMARE.md`.

@@ -1166,3 +1166,6 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - calculul folosește mereu prețul curent, nu prețul tăiat; codurile din coș nu intră;
   - la bucățile individuale (baton, plic, fiolă) rândul nu apare, ca să nu repete prețul; pachetele sunt excluse;
   - publicarea o face Marius; pasul 2 (media pieței) rămâne neaprobat.
+
+### 13.12.2026 – Christmas Sale: câte mesaje trimitem
+- Marius: „prea multe erau 7”. Pe campanie: **maximum 4 e-mailuri (3 către clienți + 1 către sportivi) și 2 SMS-uri.** Teaserul, al doilea e-mail către sportivi și mulțumirea au rămas ciorne.

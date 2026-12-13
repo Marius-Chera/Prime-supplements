@@ -4008,3 +4008,9 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Plan 2027, P0–P10** (profit, farmacii, formate mari, revânzători, eMAG complet, o lansare pe lună, concursuri și Sibiu, pachete cu cadou, social, export). Depășirea la cifra totală în 2027 nu e realistă; ținta propusă: 4 mil. lei și profit. Nimic aplicat; 4 decizii așteaptă răspunsul lui Marius.
   - Fișier: `analiza-concurenta-2026-12-13/VITABOLIC-DE-CE-VAND-MAI-MULT.md`.
 - 13.12 (seara): pornite cele 4 lucruri aprobate: pachetele refăcute și noi (`produse/pachete-2026-12-13/`), provocarea de 30 de zile (`marketing/provocarea-30-zile-2027/`), comparatorul lei/porție pe copia temei (`analiza-concurenta-2026-12-13/COMPARATOR-LEI-PE-PORTIE-PAS1.md`).
+- 13.12 (noapte): **Christmas Sale: e-mailuri, SMS-uri și postări** (detalii și ID-uri în `christmas-sale-2026/PROGRAMARE.md`).
+  - **theMarketer:** 7 e-mailuri în designul Black Friday (5 către toți abonații, 2 către sportivi) și 2 SMS-uri (17,85 € fiecare).
+    - Toate sunt salvate ca ciorne, cu publicul confirmat de Marius.
+    - Testele au plecat la Marius și Adelina. Programarea se face după „da” pe teste.
+  - **Zernio:** 13 postări programate (4 FB, 4 IG, 5 story-uri IG) pe 19–27.12.
+    - Lansarea a fost mutată la 08:00 și ultima zi la 12:00, ca să nu se suprapună cu articolele FB zilnice de la 10:00.

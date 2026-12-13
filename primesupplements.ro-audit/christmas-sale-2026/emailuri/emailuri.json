@@ -1,0 +1,37 @@
+{
+ "1-sportivi-incepe-luni": {
+  "subject": "Christmas Sale începe luni: reduceri de până la 28% cu codul tău",
+  "preview": "Ce ai de făcut până luni dimineață, în 3 pași",
+  "chars": 4968
+ },
+ "2-teaser": {
+  "subject": "Christmas Sale începe mâine la Prime Supplements",
+  "preview": "Reduceri de până la 28%, 21–27 decembrie",
+  "chars": 3179
+ },
+ "3-lansare": {
+  "subject": "Christmas Sale a început: reduceri de până la 28%",
+  "preview": "Prețuri reduse pe site, plus 10% cu CHRISTMAS10. Până duminică, 27 decembrie.",
+  "chars": 10394
+ },
+ "4-sportivi-live": {
+  "subject": "Christmas Sale e live: codul tău e activ",
+  "preview": "Reduceri de până la 28% cu codul tău, până duminică",
+  "chars": 3091
+ },
+ "5-reamintire": {
+  "subject": "Mai ai 5 zile de Christmas Sale",
+  "preview": "Prețurile reduse țin până duminică. Ultima predare înainte de Crăciun: joi, la 14:00.",
+  "chars": 7363
+ },
+ "6-ultimele-48h": {
+  "subject": "Mai ai 48 de ore de Christmas Sale",
+  "preview": "Duminică la 23:59 se termină. Prețurile revin la normal.",
+  "chars": 5039
+ },
+ "7-multumire": {
+  "subject": "Mulțumim pentru Christmas Sale",
+  "preview": "Comenzile pleacă pe rând, în 1–2 zile lucrătoare",
+  "chars": 2255
+ }
+}

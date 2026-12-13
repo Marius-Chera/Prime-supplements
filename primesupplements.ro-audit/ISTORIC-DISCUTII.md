@@ -1184,6 +1184,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - La 4 mil., profitul net e ~19.500 lei/lună.
 - **Deschise pentru Marius:** confirmarea țintei, farmaciile extinse, marjele formatelor mari, pagina „Devino revânzător” și sursa celor ~300.000–400.000 lei pentru stoc.
 - **Marius (seara):** „nu suntem multumiti de agentul de vanzare, unde gasim unul care sa reuseasca sa mareasca numarul de firme si de magazine online care sa ne revanda si farmacii etc?”. Răspunsul e în `agenti/AGENT-NOU-UNDE-GASIM-2026-12-13.md`. Nu s-a decis încă nimic: modelul de plată, soarta contractului cu Trif și discuțiile cu distribuitorii de farma rămân la Marius.
+- **Decizie Marius (13.12, seara):** „Amândouă”, adică un vânzător de birou cu fix mic + comision **și** agenți zonali doar pe comision. Condițiile propuse și anunțurile sunt în `agenti/RECRUTARE-VANZARI-2027.md`. Sumele, zonele și publicarea anunțurilor așteaptă „da”-ul lui.
 
 ### 13.12.2026 – Cât ne costă voucherele din contractele sportivilor
 - Marius a cerut minusul real al voucherelor date sportivilor conform contractelor, fără cele generate de ei în Prime Afiliați.

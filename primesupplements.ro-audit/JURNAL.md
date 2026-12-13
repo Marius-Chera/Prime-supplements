@@ -3803,3 +3803,18 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - **Cauza principală:** Creapure® 500 g e fără stoc din 29.11. În 5.10–29.11 a adus 103 bucăți și 12.251 lei, ~64 % din încasările din creatină. Cauze secundare: micronizata la 69 lei și reclamele reduse pe 30.11.
   - Google organic nu e cauza: la căutările cu „creatin” sunt 21 de clicuri față de 18, cu afișări stabile; poziția medie a coborât de la 15 la 19, mai ales pentru că Google arată acum pagina produsului micronizat la „creatina monohidrata”. Articolele rescrise pe 28.11 se măsoară pe 26.12.
   - Nimic stricat pe pagini: la Creapure® e preselectată varianta de 300 g, iar coșul merge. Nu am modificat nimic pe site la creatină.
+
+## 2026-12-13 – Punctul 1 din analiza concurenței: rânduri de încredere pe 3 produse + articolul „Cea mai bună creatină”
+- Marius: „Da, începe” (punctul 1 din `analiza-concurenta-2026-12-13/INOVATII-CONCURENTI.md` §6).
+- **Omega-3, Magneziu bisglicinat, D3 + K2:** în tab-ul „Detalii produs” (`custom.detalii_produs`) am adăugat, înainte de „Notificare:”:
+  - pe toate 3: „Calitate: toate produsele Prime Supplements sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP)” (formularea aprobată pe 8.12);
+  - D3 + K2: „Cost: aproximativ 0,47 lei pe zi”; Omega-3: „Cost: aproximativ 0,86 lei pe porție”;
+  - Magneziu: rezumatul analizei microbiologice RENAR (lotul 0707, raport din 03.09.2026). Doar textul, fără poza raportului: pe el apare fabrica.
+  - Rezervă cu valorile vechi și ce s-a trimis: `produse/incredere-2026-12-13/`. Verificat live pe toate 3 pagini.
+  - Pe Magneziu nu am pus cost pe zi: 2,69 lei pe zi față de 1,84 la Nutriland.
+- **Cele 3 articole despre doze NU s-au mai scris:** există deja (magneziu: mai multe publicate și programate; omega-3: epa-dha-explicate…, omega-3-sportivi…, cand-se-ia-omega-3…; D3 + K2: cand-se-ia-vitamina-d3-k2). Ar fi fost dubluri.
+- **Articol nou `cea-mai-buna-creatina`** (gid://shopify/Article/1025813315959), programat pe **15.12.2026 la 13:00**.
+  - Conține doar creatinele noastre, cu costul pe 5 g și pe 3 g la prețurile din 13.12, cu data scrisă în text.
+  - Scor 100/100 SEO și 100/100 AI; 4 surse PubMed verificate.
+  - Poza e din ședința foto (`sedinta-foto-exterior-creatina-combat-pro-shaker-1.jpg`), nu packshot.
+  - Build: `blog-automation/cea-mai-buna-creatina-2026-12-13/`. La o schimbare de preț la creatine se actualizează `PRETURI` din script și articolul.

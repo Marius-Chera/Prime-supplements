@@ -3996,3 +3996,14 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Propuneri (P1–P3, toate 0 lei, nimic făcut):** întrebări pentru chat pe pagina produsului, bloc „Ce proteină ți se potrivește?”, totalul în „Merge perfect cu”.
   - Fișier: `analiza-concurenta-2026-11-25/NATURAL-PLUS-VS-PRIME-2026-12-13.md`.
 - 13.12 (seara): **prețurile a 4 pachete corectate** după ieftinirea la 55 de lei (Marius: „Da, corectează”): Duo Magneziu 99/110, Cura de Iarnă 149/165, Rutina Zilnică 152/169, Iarnă Complet 152/169 (preț/tăiat). Verificat pe site.
+- 13.12: **Audit Vitabolic: de ce vând mai mult și cum îi depășim în 2027** (Marius: „fa un audit la site-ul celor de la vitabolic si studiaza de ce vand mai mult ca noi ? cauta motive si sugestii cum putem sa ii depasim la vanzari in 2027”). Doar citire: suplimente-vitabolic.ro și drmax.ro, din browserul aplicației; bilanțurile de pe totalfirme.ro; Similarweb. Actualizează fișa din 25.11.
+  - **Cifre 2025:** Vitabolic 20,67 mil. lei (+9,3 %), profit 3,64 mil., 10 angajați. Prime 2,22 mil. (+44 %), cu pierdere. Vitabolic e de ~9,3 ori mai mare. Trafic în noiembrie (Similarweb): ~98.500 vizite față de ~6.100, cu 55,6 % trafic direct la ei.
+  - **Concluzia:** nu vând mai mult din cauza site-ului (al lor are 0 recenzii, nu are schema Product, categoriile se încarcă din JS, LCP 19 s). Vând mai mult prin distribuție și marcă:
+    - 188 de produse la Dr. Max, eMAG, en-gros public;
+    - 2 magazine, export în ~30 de țări;
+    - ~500 de produse, cu ~30 de mărci importate și wellness;
+    - transport gratuit la orice comandă de la 100 lei;
+    - formate mari: creatină 1 kg la 150 lei, whey 4 kg la 645 lei; cremă de orez la 45 lei;
+    - lansări lunare, 200+ ambasadori, 41K pe Instagram.
+  - **Plan 2027, P0–P10** (profit, farmacii, formate mari, revânzători, eMAG complet, o lansare pe lună, concursuri și Sibiu, pachete cu cadou, social, export). Depășirea la cifra totală în 2027 nu e realistă; ținta propusă: 4 mil. lei și profit. Nimic aplicat; 4 decizii așteaptă răspunsul lui Marius.
+  - Fișier: `analiza-concurenta-2026-12-13/VITABOLIC-DE-CE-VAND-MAI-MULT.md`.

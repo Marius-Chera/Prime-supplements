@@ -1143,3 +1143,16 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - în tabelul facturilor din SPV, lângă factură apare „cash <data>” cu „📷 bon”.
 - Oblio nu se atinge, ca până acum (Total Admin doar citește din Oblio).
 - Plata cash scrisă de Claude pentru rambursurile la curier nu se înlocuiește. Combustibilul agentului (Rompetrol 399,85, 25.11) nu e în Prime Store, așa că rămâne.
+
+## 13.12.2026 – Vitabolic: de ce vând mai mult
+- Marius: „fa un audit la site-ul celor de la vitabolic si studiaza de ce vand mai mult ca noi ? cauta motive si sugestii cum putem sa ii depasim la vanzari in 2027”.
+- Răspuns: `analiza-concurenta-2026-12-13/VITABOLIC-DE-CE-VAND-MAI-MULT.md`.
+  - Vitabolic are o cifră de afaceri de ~9,3 ori mai mare (20,67 față de 2,22 mil. lei în 2025) și face profit.
+  - Avantajul lor vine din distribuție (Dr. Max cu 188 de produse, eMAG, en-gros, 2 magazine, export), catalog, formate mari și vechimea mărcii, nu din site.
+- Propunere: în 2027 nu țintim depășirea la cifra totală, ci creștere și profit, plus canalele care ne lipsesc.
+- Nimic decis încă. Deciziile deschise:
+  1. Farmaciile: extindem de la „doar Prime Health” (decizia din 25.11) și la crema de orez, Whey 1 kg și Creapure?
+  2. Calculul marjei pentru creatina de 1 kg, whey 4 kg și crema de orez 2 kg.
+  3. Pagina „Devino revânzător”, doar pentru magazine (en-gros-ul pentru săli rămâne închis).
+  4. Calendarul cu 12 lansări în 2027 și pachetele cu cadou.
+- Pragul de transport de 300 lei rămâne decis (nu redeschis).

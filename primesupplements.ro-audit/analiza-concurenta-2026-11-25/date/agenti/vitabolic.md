@@ -2,6 +2,8 @@
 
 Data colectării: 24–25.11.2026. Doar pagini publice, fără cont/coș. Prețurile sunt cele normale de pe site.
 
+> **Actualizat 13.12.2026:** cifre de afaceri, trafic, 188 de produse la Dr. Max, creatină 1 kg / whey 4 kg și planul 2027 în `../../../analiza-concurenta-2026-12-13/VITABOLIC-DE-CE-VAND-MAI-MULT.md`.
+
 ## 1. Cine sunt
 - **Tip:** **ambele**: marcă proprie Vitabolic (whey, izolat, creatină, Creapure sub licență, EAA, pre-workout, vitamine, cremă de orez, shakere, tricouri) + revânzător pentru ~30 de mărci (Applied Nutrition, BSN, BioTech, Cellucor, Dymatize, EFX, MuscleTech, Mutant, NOW Foods, Optimum Nutrition, Rich Piana, Scitec, USP Labs, Universal, Weider, Trec etc.) (https://www.suplimente-vitabolic.ro/producatori).
 - **Firmă:** Vitabolic SRL, Timișoara, înființată în 2009 (schema Organization de pe https://www.suplimente-vitabolic.ro/; https://www.suplimente-vitabolic.ro/contact).

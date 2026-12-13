@@ -50,3 +50,11 @@ Pași:
     - Totalul liniilor trebuie să fie exact cât pe factură. Dacă împărțirea la 15 nu iese exact, rotunjirea de câțiva bani se pune pe linia de plicuri.
     - Contabila confirmă formatul NIR-ului.
     - Pentru cadourile de acum (fără o livrare nouă) tot trebuie desfăcută câte o cutie din stocul existent.
+
+## 13.12 – în Oblio plicurile există deja (găsit înainte de creare)
+Nomenclatorul Oblio (citit 13.12) are deja:
+- 7 produse **„Prime Whey Go - plic - <aromă>”**, câte unul pe aromă (id-uri 87454705…87455725). Nu au cod, au TVA „Scutită”, preț 0, stoc 0 și apar doar la SHOP.
+- 1 produs generic **„Prime Whey Go - plic”**, cod 6421766063438, **81 de bucăți în SHOP** (magazinul fizic), fără aromă.
+- Cutiile, cu stocul ONLINE: White Choc Raspberry 11, Chocolate Coconut 0, Strawberry 5 (+1 SHOP), Blueberry Vanilla 79, Salted Caramel 3, Toffee 59, Bourbon Vanilla 0 (+1 SHOP).
+
+Nu am creat nimic: a crea încă 7 produse ar dubla nomenclatorul. Propunerea este să completez cele 7 existente: codul 40020266000x, TVA 21 %, preț 10 lei. Aștept decizia lui Marius.

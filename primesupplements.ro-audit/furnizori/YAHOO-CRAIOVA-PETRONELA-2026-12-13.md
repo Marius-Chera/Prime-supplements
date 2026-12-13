@@ -65,3 +65,4 @@ Devizul nr. 1448 din 23.07.2026 (CRSP Craiova, întocmit de dr. Ramona Dinulescu
 - **Explicații:** „Deviz nr. 1448/23.07.2026, Craiova” (la D3+K2 s-a scris „Deviz 1420”).
 - Factura o emit după ce văd plata în extras.
 - După plată: dovada (PDF de la BT) se trimite ca răspuns în firul „Re: Status dosare de notificare nr. 1086/12.06.2026” către ramona.dinulescu@insp.gov.ro.
+- **PLĂTIT 13.12.2026** de Marius din BT (ordin nr. 547, 200 lei, „Plată bugetară”, descriere „Deviz 1448/23.07.2026, Craiova”, CUI 26347241, status Efectuată, ref. 2634718066809000). Dovada a fost **trimisă dr. Dinulescu pe 13.12** (subiect „Dovadă plată deviz nr. 1448/23.07.2026 – dosar de notificare nr. 1086/12.06.2026 – PRIME SPORT SUPPLEMENTS SRL”, PDF-ul BT atașat; Yahoo a lăsat dedesubt, ascuns, antetul mailului lui Marius către Adelina din care a fost redirecționat). Verificat în Trimise. Se așteaptă emiterea notificării pentru magneziu.

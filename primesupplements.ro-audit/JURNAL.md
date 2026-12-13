@@ -3831,3 +3831,6 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 ## 2026-12-13 – Citrus Bergamot / Bergamonte®: Urban Body tot n-a răspuns
 - Marius: „urban body a raspuns legat de citrus bergamot ?”. Verificat contact@ (Gmail, Chrome /u/1/, toate dosarele) și Yahoo (marius.chera@): firul „Citrus Bergamot – materia primă Bergamonte® (întrebare de la HP Ingredients)” trimis pe 01.12 către Beatrice Pristavu (urbanbodystudios@outlook.com) are tot doar mailul nostru. Niciun alt mail de la Urban Body (Beatrice/Andrada) după 01.12. Nici lui Blake (HP Ingredients) nu i-am răspuns încă (12 zile de la mesajul lui).
 - Rămâne deschis: răspunsul Urban Body (loturi/factură HP 2024, valabilitate, stoc, alt furnizor), apoi răspunsul către Blake; mențiunile „Bergamonte® licențiat” de pe site rămân de reverificat.
+- 13.12 (continuare): **analiză de preț pentru Omega-3, Magneziu bisglicinat și D3 + K2**, cu costul din Oblio și cazul cel mai rău cu cod de sportiv (10 % reducere + 10 % comision). Fișier: `produse/incredere-2026-12-13/PRETURI-PROPUNERE-2026-12-13.md`.
+  - Propunere: D3 + K2 de la 75 la 59 lei; Magneziu de la 70 la 65 lei (nu sub prețul B2B de 62,92); Omega-3 rămâne la 69, cel mult 65.
+  - Niciun preț schimbat; aștept „da”.

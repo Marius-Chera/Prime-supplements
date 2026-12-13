@@ -39,3 +39,9 @@ Pași:
 5. **Cadoul (Claude):** reducere automată „Cumpără X, primești Y”: comanda are minimum 400 de lei → 1 plic Prime Whey Go, la alegere din aromele cu stoc, gratuit (100 %), o dată pe comandă, combinabil cu codurile sportivilor și cu transportul gratuit. Nu e cod nou.
 6. **Anunțul (cu aprobarea designului):** o bară în coș, „Ai peste 400 de lei: adaugă plicul Whey Go cadou”, plus textul pe pagina Whey Go și în bannerul de sus. Fără bară, clientul trebuie să știe singur să adauge plicul.
 7. **Verificare:** coș de test sub 400 de lei (plicul costă 10 lei) și peste 400 de lei (plicul costă 0), cu și fără cod de sportiv. Fără plasare de comandă.
+
+## 13.12 – plicul nu are cod de bare → codurile interne sunt puse în Shopify
+- Pe cele 7 variante „Plic 30g” de Prime Whey Go sunt acum SKU-ul și codul de bare 4002026600017 … 4002026600079 (în ordinea de la pasul 1). Stocul a rămas 0.
+- **Recepția (întrebarea lui Marius: „dacă primim 100 de cutii dintr-o aromă?”):** marfa se recepționează o singură dată, ori la cutie, ori la plic, niciodată pe ambele.
+  - **A (recomandat): la cutie, ca acum.** NIR: 100 de cutii × prețul de pe factură, la fel ca factura. Plicurile se fac doar când e nevoie: se desface câte o cutie dintr-o aromă (proces-verbal: 1 cutie → 15 plicuri, aceeași valoare), iar documentul din Oblio îl alege contabila. Nu schimbă nimic la cutiile de pe site sau la sincronizare.
+  - **B: totul la plic.** NIR: 100 de cutii = 1.500 de plicuri, la prețul cutiei împărțit la 15 (de ex. 50,43 / 15 = 3,362 lei; 1.500 × 3,362 = 5.043 lei, la fel ca 100 × 50,43). Pe NIR apare mențiunea „100 de cutii × 15 plicuri”. Dar cutia de pe site ar trebui să devină un pachet Shopify de 15 plicuri (ca pachetele din Reduceri), iar sincronizarea stocului din Total Admin ar trebui adaptată. E mai multă muncă, așa că B are sens doar dacă plicurile se vând mult.

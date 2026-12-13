@@ -3769,3 +3769,10 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - Găsit: colecția Creatină (11.12) și produsul EAA (12.12) au deja textele din planul de după Black Friday (FAQ, tabele, ghid, schema). Nu le-am rescris.
 - Search Console (Chrome, contact@, `authuser=1`; în browserul aplicației sesiunea Google a expirat): la „creatina” apare aproape doar articolul `ce-este-creatina` (locul 25), colecția are 3 afișări; la „aminoacizi eaa” produsul (23,5) și articolul (17,4) își împart afișările cu încă 3 pagini.
 - Concluzie și propunere: `seo/ALERTE-POZITII-CREATINA-EAA-2026-12-13.md`. La „creatina” ajută colecțiile dedicate (pasul 12, ianuarie) și autoritatea externă, nu mai mult text. La EAA: titlul SEO al produsului cu exact „Aminoacizi EAA”, așteaptă „da”.
+- 13.12 (Facebook, Marius: „da anulează unul din ele”): ștearsă din Zernio postarea Facebook dublă despre `suplimente-pentru-box-si-sporturi-de-lupta` din 14.12, 09:00 (ID 6b1eb12d…, titlu + rezumat, din afara rutinei). Rămâne cea din rutină, 18.12, 20:00 (ID 6b1b24b1…, cu text și poză). Postarea Instagram din Prime Vizibilitate despre același articol (14.12, ID 6b1eb12e…) nu a fost atinsă.
+
+## 2026-12-13 – Radar AI: unde ne văd ChatGPT și Gemini mai slabi (doar citire)
+- Marius: „studiază prin radar în ce subiecte legate de produse ne văd motoarele AI mai inferioare”. Raport: `seo/RADAR-AI-PUNCTE-SLABE-PRODUSE-2026-12-13.md` (rundele 1–3, 183 de răspunsuri cu noi, 23 cu „puncte slabe”).
+- Greșit: gama „de bază” fără formule complexe (pre-workout reparat azi); ChatGPT descrie Prime Whey după produsul **Z-Konzept „Prime Whey Protein”** (blend, lecitină de soia, stevia; surse fitnessshop.cz și recosport.ro); confuzia cu QNT; livrarea 700 lei / Netopia dintr-o copie veche a Termenilor.
+- Adevărat sau parțial: mai puține arome decât MyProtein (7 + 7), fără buletine de analiză publice, puține recenzii externe, prețuri mediu–premium, Creapure 500 g fără stoc azi.
+- De verificat intern: glicina și L-lizina din Prime Whey față de cele 24,4 g de proteine din tabel. Nimic schimbat; propunerile așteaptă „da”.

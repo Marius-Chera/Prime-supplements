@@ -3969,3 +3969,22 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - 13.12 (seara): pornite **20 de articole „cel mai bun X”**, programate zilnic 14–31.12 la 12:30, plus două la 16:30 pe 20 și 27.12 (`blog-automation/cel-mai-bun-x-2026-12-13/`). Pornită și extinderea **Prime Puncte** („recomandă un prieten” + „Client Prime”).
   - Scrise propunerile pentru pachete, Winter Arc și comparator (`analiza-concurenta-2026-12-13/PROPUNERI-PACHETE-WINTER-ARC-COMPARATOR-2026-12-13.md`).
   - Găsit: pachetul Duo Magneziu (115 lei) e mai scump decât 2 bucăți (110 lei). Prețurile tăiate ale pachetelor cu D3 + K2, Magneziu și Omega-3 sunt încă cele vechi.
+- 13.12, seara: **Total Admin ↔ Prime Store: plățile cash ale magazinului închid singure facturile din SPV (construit și publicat, cerut de Marius).**
+  - **Prime Store** (commit 827991e, versiunea baf83908): entrypoint nou `CheltuieliPentruTA` (doar citire), cu plățile „din casă” urcate în aplicație și pozele lor. Nu intră plățile din bancă/card, costurile fixe, salariile și importul vechi.
+  - **Total Admin** (prime-expediere, commit b139ecf, versiunea 6df110ad, migrarea 0026 aplicată pe D1):
+    - `src/store-cash.ts`: la 5 minute, plățile intră în Cheltuieli → Plăți cash, cu poza și insigna „Prime Store”. Modificările din Prime Store se rescriu, iar ștergerile se ascund;
+    - o plată scrisă de mână cu aceeași sumă în 3 zile e ascunsă (marcată „[înlocuită de plata din Prime Store #…]”), iar legăturile ei trec pe plata nouă;
+    - `src/spv.ts` (`matchCash`): plata cash închide factura din SPV la aceeași sumă, la 2–3 facturi adunate sau la o diferență de rotunjire, în ±12 zile, după bancă; ce e nesigur rămâne sugestie cu „Leagă”;
+    - în tabelul SPV apare „cash <data> · 📷 bon”.
+    - Teste: 16 noi (`test/store-cash.test.ts`); în total 353 trec în Total Admin și 27 în Prime Store.
+    - Publicat dintr-o copie curată a commit-ului. Modificările nepublicate ale sesiunii „Admin interface design cleanup” (`page.ts`, `test/inbox.test.ts`) nu au fost urcate; sesiunea a fost anunțată.
+  - **Prima rulare (13.12):**
+    - 16 plăți preluate, cu poze;
+    - plățile scrise de mână pe 2.12 (#4 și #5 de Marius, #6 și #7 de Adelina) sunt ascunse, ca să nu se dubleze;
+    - nu s-au atins: combustibilul agentului (Rompetrol 399,85, 25.11, nu e în Prime Store) și cele 2 rambursuri la curier.
+  - **Facturi închise sau legate cu poza bonului:**
+    - Mir Go Shop 249,90 + Altex 24,90 = aerotermă 274,80;
+    - Mirciogu 116; Dedeman 165,88; Global Serv 232,32; Wolt 16,56;
+    - Slaviani 200,03 ↔ 200 „Oasis Floral” (rotunjire);
+    - noi: Carrefour 29,97 ↔ 30 și Wolt 4,99 (erau „de plată”).
+  - Marcajul „numerar” pus de Marius rămâne la facturi; acum au și plata cu poza. Oblio nu e atins.

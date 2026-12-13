@@ -3876,3 +3876,9 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - 13.12, seara: **devizul CRSP nr. 1448 trimis Adelinei** pentru contabilitate (justifică plata de 200 lei de azi). Verificat în Trimise.
 - 13.12, seara: **propunere de ofertă Zinc Citrate + NAC** (Marius: „pret super avantajos … ok ca si profit … chiar daca se comanda cu codurile sportivilor”): NAC 59 → **49 lei** (tăiat 85), Zinc 55 → **39 lei** (tăiat 55); cu cod 10 % + comision 10 % rămân ~10 lei/buc. la ambele (achiziție 4,75 / 3,25 EUR, curs 5,10, TVA 11 %). Nimic schimbat în Shopify, așteaptă „da”. `furnizori/OFERTA-ZINC-NAC-2026-12-13.md`.
 - 13.12: **Marta Nagy – Digezyme®**: singurul răspuns e cel din 2.12 („O să le trimit mail la Sabinsa ca să vă pună în contact să semnezi contractul”); în Yahoo nu există nimic de la Sabinsa sau de la Marta după 2.12. Nici la întrebarea despre Ajinomoto nu i-am răspuns.
+- 13.12 (noapte): **Black Friday 2026 refăcut din theMarketer, Zernio și Shopify** (în repo nu exista; Marius: „caută în repo cum a fost Black Friday … fă planul asemănător … cu tema de Crăciun”).
+  - Textele celor 9 e-mailuri, 2 SMS-uri și postările: `black-friday-2026-referinta/BLACK-FRIDAY-2026-TEXTE.md`.
+  - Prețurile din 30.10–15.11, pe fiecare variantă, din 417 comenzi: `black-friday-2026-referinta/preturi-black-friday-2026.csv`. 80 de variante au fost reduse cu 3–22 %, iar prețurile nu s-au schimbat în timpul campaniei.
+  - Cele 19 pachete Black Friday sunt DRAFT.
+  - `CHRISTMAS-SALE-2026-12-20.md` e rescris ca o copie a Black Friday, cu temă de Crăciun: `CHRISTMAS10` setat ca `BF10`, aceleași prețuri, pachetele de Crăciun, tema, kitul pentru sportivi, 9 e-mailuri, 2 SMS-uri și postările din 18.12 până pe 4.01.
+  - Nimic creat încă.

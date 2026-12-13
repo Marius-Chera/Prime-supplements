@@ -1183,3 +1183,9 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - Diferența vine din canale noi (B2B cu agentul, revânzători, eMAG, farmacii), nu din reclame.
   - La 4 mil., profitul net e ~19.500 lei/lună.
 - **Deschise pentru Marius:** confirmarea țintei, farmaciile extinse, marjele formatelor mari, pagina „Devino revânzător” și sursa celor ~300.000–400.000 lei pentru stoc.
+
+### 13.12.2026 – Cât ne costă voucherele din contractele sportivilor
+- Marius a cerut minusul real al voucherelor date sportivilor conform contractelor, fără cele generate de ei în Prime Afiliați.
+- **Rezultat:** 97.195 lei minus real din iunie 2025, pentru vouchere cu valoare nominală de 200.456 lei. Acum sunt ~6.450 lei pe lună, ceea ce înseamnă ~75.000–80.000 lei pe 2027.
+- **Detalii:** în `afiliati/COST-REAL-VOUCHERE-CONTRACT-2026-12-13.md`. Defalcarea pe sportivi e doar în chat, din cauza regulii despre datele personale.
+- **Deschis:** contabilul trebuie să spună cum se tratează TVA-ul la marfa dată ca plată în natură.

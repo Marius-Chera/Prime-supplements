@@ -3902,3 +3902,10 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Avansul nu e în extrasele încărcate (încep din 01.09). Singura mișcare Sunimprof din extrase: „Restituire avans” încasată pe 12.11, 1.086,82 lei.
   - N-am folosit „achitată (OP / card)”, pentru că aplicația ar fi scris „plata se leagă când apare în extras”, iar plata asta nu va apărea.
   - Neverificat vizual în Shopify Admin; verificat în D1 și în codul paginii (starea devine „achitată altfel”, fără „întârziere”, și iese din totalul „De plată”).
+- 13.12 (noapte): **Christmas Sale mutat pe 21–27.12, cu prețuri calculate pe marjă** (Marius: „reducem prețurile pe site cu 10–20 % în funcție de produs … fie cu CHRISTMAS10, fie cu codurile de sportivi … din 21 până în 27 … să avem încă marjă de profit … și plătim și comision”).
+  - Am folosit costurile din Prime Afiliați (NIR-urile Oblio din octombrie) și TVA-ul din comenzile reale. Am calculat comanda cea mai scumpă pentru noi: codul sportivului de 10 %, comision de 10 % din suma cu TVA, 2 % taxă de plată, 1 leu ambalaj. Marja minimă e 15 %.
+  - **40 de produse se reduc** (30 cu 20 %). **21 de produse nu suportă 10 %**, printre ele Prime Whey 1 și 2 kg, Pure Isolate, Gainer și Creamy Rice (5 din 7 arome). **133 de produse nu au cost** (haine, Frutilu).
+  - **De verificat:** untul de caju (50 lei, cost 54,80) și Coenzima Q10 (25 lei, cost 27,26) se vând sub cost.
+  - `CHRISTMAS10` va fi un singur cod pe comandă (nu se combină cu codurile sportivilor).
+  - Fișiere: `christmas-sale-2026/PRETURI-PE-MARJA.md` + CSV-urile pe SKU.
+  - Nimic schimbat în magazin.

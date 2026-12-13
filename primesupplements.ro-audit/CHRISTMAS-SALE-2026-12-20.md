@@ -12,6 +12,26 @@
 - Textele: `black-friday-2026-referinta/BLACK-FRIDAY-2026-TEXTE.md`.
 - Prețurile pe fiecare variantă: `black-friday-2026-referinta/preturi-black-friday-2026.csv`.
 
+## ACTUALIZARE 13.12 (noapte) – deciziile noi ale lui Marius înlocuiesc perioada, prețurile și codul de mai jos
+
+Marius: „reducem prețurile pe site cu 10–20 % în funcție de produs, ca să poată comanda clienții fie cu CHRISTMAS10, fie cu codurile de sportivi, și să fie oferta din 21 până în 27; calculezi tu cu cât reduci anumite produse (minim 10 %), ca să avem încă marjă de profit și la produsele cumpărate cu codurile sportivilor, și automat plătim și comision pentru sportivi”.
+
+- **Perioada:** luni 21.12, 00:00 – duminică 27.12, 23:59. Prețurile revin pe 28.12 la 00:00.
+- **Prețurile:** reduse cu 10–20 % pe fiecare produs, calculate pe marjă, nu copiate de la Black Friday. Calculul și tabelul: `christmas-sale-2026/PRETURI-PE-MARJA.md`. Produsele care nu suportă 10 % rămân la prețul de azi.
+- **Codul:** `CHRISTMAS10`, 10 %, fără limită per client, dar **un singur cod pe comandă**: clientul folosește fie `CHRISTMAS10`, fie codul unui sportiv. Sportivii își primesc comisionul ca de obicei. `CHRISTMAS10` e fără comision.
+- **Calendarul, mutat pe 21–27.12:**
+  - **19.12:** e-mail către sportivi la 10:00 (kitul; filmează până duminică, postează luni dimineață), teaser pe IG/FB la 12:00.
+  - **20.12:** teaser pe e-mail la 18:00, plus story.
+  - **21.12:** lansare: e-mail la 09:00, IG/FB/story la 09:30, SMS la 10:00, e-mail către sportivi „codul tău e activ” la 11:00.
+  - **23.12:** reamintire „mai ai 5 zile” la 10:00, pe e-mail și IG/FB.
+  - **26.12:** „ultimele 48 de ore” la 10:00, pe e-mail și story.
+  - **27.12:** SMS „ultima zi” la 10:00, plus IG/FB/story.
+  - **30.12:** e-mail de mulțumire la 10:00.
+  - Textele rămân cele din §8, cu datele noi.
+- **Livrarea:** comenzile din 24.12 (după 14:00) până pe 27.12 pleacă luni, 28.12. Cargus nu livrează pe 25–26.12.
+- **Pachetele de Crăciun (§6):** de decis dacă le mai facem. Pachetele nu sunt în colecția eligibilă pentru coduri.
+
+
 ## 1. Cum a fost Black Friday 2026 (ce copiem)
 
 | Element | Black Friday 2026 | Christmas Sale 2026 |

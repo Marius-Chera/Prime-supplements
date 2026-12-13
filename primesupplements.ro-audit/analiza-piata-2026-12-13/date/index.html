@@ -1,0 +1,372 @@
+<meta name='dash-one-writer'>
+<meta name='dash-form' content='freeform'>
+<style>
+  .ps { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+  .ps h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .ps h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .ps .lead { font-size: var(--cds-font-size-body); line-height: 1.55; margin: var(--cds-gap-sm) 0 0; max-width: 70ch; }
+  .ps .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; line-height: 1.5; }
+  .ps .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ps .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--cds-gap-md); }
+  .ps .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .ps .tile .lbl { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-xs); }
+  .ps .tile .big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .ps .tile .sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
+  .ps .good { color: var(--color-ok); }
+  .ps .bad { color: var(--color-bad); }
+  .ps .chart { position: relative; min-height: 260px; }
+  .ps .chart.tall { min-height: 420px; }
+  .ps .chart svg { display: block; width: 100%; overflow: visible; }
+  .ps .chart text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); font-family: var(--font-anthropic-sans); }
+  .ps .chart .val { fill: var(--color-fg); font-variant-numeric: tabular-nums; }
+  .ps .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; }
+  .ps .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+  .ps .tw { overflow-x: auto; }
+  .ps table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
+  .ps th, .ps td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .ps th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .ps td.r, .ps th.r { text-align: right; font-variant-numeric: tabular-nums; }
+  .ps tr.me td { font-weight: var(--cds-font-weight-medium); background: color-mix(in srgb, var(--color-ok) 10%, transparent); }
+  .ps .bar-head { display: flex; justify-content: space-between; align-items: center; gap: var(--cds-gap-sm); flex-wrap: wrap; }
+  .ps ul { margin: var(--cds-gap-xs) 0 0; padding-left: 1.2em; line-height: 1.55; font-size: var(--cds-font-size-body); }
+  .ps details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+</style>
+
+<div class='ps' lang='ro'>
+  <header id='sus'>
+    <h1>Prime Supplements: unde suntem pe piață și ce iese în 2027</h1>
+    <p class='lead' data-read lang='ro'>Din <b class='num' data-draw='nr_sport' data-source='sport_stats' data-field='nr_sport' data-row='0'>—</b> firme românești de nutriție sportivă cu bilanț pe 2025, suntem pe locul <b class='num' data-draw='loc_prime' data-source='sport_stats' data-field='loc_prime' data-row='0'>—</b>, cu <b class='num' data-draw='cota_prime' data-source='sport_stats' data-field='cota_prime' data-row='0'>—</b> din vânzările lor. Am crescut însă de patru ori mai repede decât nișa în 2025 (<b class='num' data-draw='cr_prime_25' data-source='prime_ani' data-field='crestere_pct' data-where='an=2025'>—</b> față de <b class='num' data-draw='cr_nisa' data-source='sport_stats' data-field='crestere_nisa' data-row='0'>—</b>). Cu reclamele plafonate la 4.000 lei pe lună și vânzări cu 10 % mai mari, 2027 iese pe profit, dar la limită: <b class='num' data-draw='net27' data-source='scenarii' data-field='rezultat_net' data-row='1'>—</b> pe an.</p>
+  </header>
+
+  <section class='tiles' id='cifre-cheie'>
+    <div class='card tile' id='tile-ca25' data-embeddable>
+      <p class='lbl'>Cifra de afaceri Prime, 2025</p>
+      <div class='big' data-draw='ca25' data-source='prime_ani' data-field='cifra_afaceri' data-where='an=2025'>—</div>
+      <p class='sub'>bilanț ANAF; locul <span class='num' data-draw='loc_prime2' data-source='sport_stats' data-field='loc_prime' data-row='0'>—</span> în nutriția sportivă</p>
+    </div>
+    <div class='card tile' id='tile-26' data-embeddable>
+      <p class='lbl'>2026 estimat (ianuarie–noiembrie din SAGA + decembrie estimat)</p>
+      <div class='big' data-draw='ca26' data-source='prime_ani' data-field='cifra_afaceri' data-where='an=2026E'>—</div>
+      <p class='sub'><span class='num good' data-draw='cr26' data-source='prime_ani' data-field='crestere_pct' data-where='an=2026E'>—</span> față de 2025, cam cât crește nișa</p>
+    </div>
+    <div class='card tile' id='tile-27' data-embeddable>
+      <p class='lbl'>Profit net 2027 (reclame 4.000 lei/lună, vânzări +10 %)</p>
+      <div class='big' data-draw='net27b' data-source='scenarii' data-field='rezultat_net' data-row='1'>—</div>
+      <p class='sub'>adică <span class='num' data-draw='net27luna' data-source='scenarii' data-field='rezultat_net_luna' data-row='1'>—</span> pe lună; în 2026 estimăm <span class='num bad' data-draw='net26' data-source='scenarii' data-field='rezultat_net' data-row='0'>—</span></p>
+    </div>
+    <div class='card tile' id='tile-prag' data-embeddable>
+      <p class='lbl'>Pragul de rentabilitate 2027 (cu reclame 4.000 lei/lună)</p>
+      <div class='big' data-draw='prag' data-source='prag'>—</div>
+      <p class='sub'>cifră de afaceri pe an sub care suntem pe pierdere</p>
+    </div>
+  </section>
+
+  <section class='card' id='crestere-prime' data-embeddable>
+    <h2>Cum au crescut vânzările Prime, an de an</h2>
+    <p class='muted'>Cifra de afaceri netă și creșterea față de anul anterior. 2022 e anul înființării (fără vânzări), deci creșterea se poate calcula de la 2024. Barele deschise sunt estimări.</p>
+    <div class='chart' data-draw='chart_ani' data-source='prime_ani'></div>
+  </section>
+
+  <section class='two'>
+    <div class='card' id='nisa-sport' data-embeddable>
+      <h2>Nutriție sportivă: cifra de afaceri 2025</h2>
+      <p class='muted'>Firmele care vând suplimente pentru sport, după bilanțul depus la ANAF. Prime e evidențiat.</p>
+      <div class='chart tall' data-draw='chart_sport' data-source='firme'></div>
+    </div>
+    <div class='card' id='crestere-nisa' data-embeddable>
+      <h2>Cine a crescut cel mai repede în 2025</h2>
+      <p class='muted'>Creșterea cifrei de afaceri 2025 față de 2024, aceleași firme.</p>
+      <div class='chart tall' data-draw='chart_crestere' data-source='firme'></div>
+    </div>
+  </section>
+
+  <section class='card' id='scenarii-2027' data-embeddable>
+    <h2>Estimarea 2027: ce se întâmplă dacă reclamele scad la 4.000 lei pe lună</h2>
+    <p class='muted'>Model pe structura de costuri din ianuarie–octombrie 2026 (SAGA). În 2026 reclama a costat în medie ~15.400 lei pe lună. Impozit pe profit 16 %, cu pierderile din 2024–2026 deduse din maximum 70 % din profit.</p>
+    <div class='tw'>
+      <table data-source='scenarii' data-row-key='scenariu'>
+        <thead><tr>
+          <th data-field='scenariu'>Scenariu</th>
+          <th class='r' data-field='cifra_afaceri'>Cifra de afaceri</th>
+          <th class='r' data-field='marja_bruta'>Marjă brută</th>
+          <th class='r' data-field='reclame'>Reclame</th>
+          <th class='r' data-field='costuri_fixe'>Costuri fixe</th>
+          <th class='r' data-field='costuri_variabile'>Curier, ambalaje</th>
+          <th class='r' data-field='impozit_profit'>Impozit profit</th>
+          <th class='r' data-field='rezultat_net'>Rezultat net</th>
+          <th class='r' data-field='rezultat_net_luna'>Pe lună</th>
+        </tr></thead>
+        <tbody data-draw='tabel_scenarii'></tbody>
+      </table>
+    </div>
+    <ul>
+      <li>Reducerea reclamelor de la ~184.000 la 48.000 lei pe an aduce singură ~136.000 lei. Fără creșterea de 10 %, tot rămânem pe minus.</li>
+      <li>Vânzările nu trebuie să scadă când tăiem reclama. Din octombrie în noiembrie, reclama a scăzut cu 36 %, iar vânzările doar cu 5 %.</li>
+      <li>Profitul ajunge la ținta din planul de profit (20.000–25.000 lei pe lună) doar dacă aplicăm și celelalte soluții din plan: marja, B2B, mașinile, serviciile de la terți.</li>
+    </ul>
+  </section>
+
+  <section class='card' id='toate-firmele' data-embeddable>
+    <div class='bar-head'>
+      <h2>Toate firmele verificate</h2>
+      <select class='dash-select' id='filtru-segment' aria-label='Segment'>
+        <option value=''>Toate (sport și suplimente generale)</option>
+        <option value='sport'>Doar nutriție sportivă</option>
+        <option value='general'>Doar suplimente generale</option>
+      </select>
+    </div>
+    <p class='muted'>Producători și distribuitori români de suplimente, după cifra de afaceri 2025. La firmele mari de suplimente generale (Sun Wave, Biofarm, Fiterman, Adams), cifra include și medicamente, cosmetice sau alte activități.</p>
+    <div class='tw'>
+      <table data-source='firme' data-row-key='cui'>
+        <thead><tr>
+          <th class='r' data-field='loc_total'>Loc</th>
+          <th data-field='marca'>Marca</th>
+          <th data-field='firma'>Firma</th>
+          <th data-field='segment'>Segment</th>
+          <th data-field='cui'>CUI</th>
+          <th class='r' data-field='ca2023'>2023</th>
+          <th class='r' data-field='ca2024'>2024</th>
+          <th class='r' data-field='ca2025'>2025</th>
+          <th class='r' data-field='crestere2025'>Creștere 2025</th>
+          <th class='r' data-field='profit2025'>Profit net 2025</th>
+          <th class='r' data-field='angajati2025'>Angajați</th>
+        </tr></thead>
+        <tbody data-draw='tabel_firme'></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class='card' id='note'>
+    <summary>Surse, ipoteze și limite</summary>
+    <ul>
+      <li>Bilanțurile vin direct de la ANAF (serviciul public de bilanțuri), citite pe 13.12.2026. Bilanțurile pe 2026 se depun abia în 2027.</li>
+      <li>„Toate firmele” înseamnă cele identificabile cu marca și CUI-ul: 38 de firme. Nu sunt incluse lanțurile de farmacii, eMAG, GymBeam, MyProtein sau alte firme străine fără firmă în România, nici sute de magazine foarte mici.</li>
+      <li>Nu am găsit firma românească pentru Sponser, Olimp și Natur Produkt. Walmark România e radiată din 2024.</li>
+      <li>2026: ianuarie–octombrie sunt luni închise în SAGA. Noiembrie are doar facturile de vânzare, iar decembrie e estimat la 205.000 lei (media lunară).</li>
+      <li>2027: costurile fixe rămân ca în 2026 (amortizare, salarii, servicii, chirie). Costul mărfii rămâne 66,5 % din vânzări, iar curierul și ambalajele 5,4 %.</li>
+      <li>Fondurile asociaților (~1,52 mil. lei) nu intră în calcul. Estimări din evidența contabilă, nu o opinie contabilă.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+  window.psFmt = (() => {
+    const loc = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['', ' lei'] });
+    const int = loc.format(',.0f');
+    const one = loc.format(',.1f');
+    const two = loc.format(',.2f');
+    return {
+      lei: (v) => v == null ? '—' : int(v) + ' lei',
+      int: (v) => v == null ? '—' : int(v),
+      short: (v) => {
+        if (v == null) return '—';
+        const a = Math.abs(v);
+        if (a >= 1e6) return (a >= 1e8 ? int(v / 1e6) : a >= 1e7 ? one(v / 1e6) : two(v / 1e6)) + ' mil.';
+        if (a >= 1e3) return int(v / 1e3) + ' mii';
+        return int(v);
+      },
+      pct: (v, sign = true) => v == null ? '—' : (sign && v > 0 ? '+' : '') + one(v) + ' %',
+      signedLei: (v) => v == null ? '—' : (v > 0 ? '+' : '') + int(v) + ' lei'
+    };
+  })();
+
+  dash.calc('sport_stats', {
+    title: 'Prime în nișa de nutriție sportivă',
+    description: 'Locul, cota și creșterea Prime față de firmele de nutriție sportivă, pe 2025.',
+    inputs: ['firme'],
+    fn: (firme) => {
+      const sport = firme.filter((r) => r.segment === 'sport').map((r) => ({ ...r, ca2025: +r.ca2025, ca2024: r.ca2024 == null ? null : +r.ca2024 }));
+      sport.sort((a, b) => b.ca2025 - a.ca2025);
+      const total = d3.sum(sport, (r) => r.ca2025);
+      const prime = sport.find((r) => String(r.cui) === '46260823');
+      const cu24 = sport.filter((r) => r.ca2024 > 0);
+      const crestere = (d3.sum(cu24, (r) => r.ca2025) / d3.sum(cu24, (r) => r.ca2024) - 1) * 100;
+      return [{
+        nr_sport: sport.length,
+        loc_prime: sport.indexOf(prime) + 1,
+        total_sport_2025: total,
+        cota_prime: Math.round(prime.ca2025 / total * 10000) / 100,
+        crestere_nisa: Math.round(crestere * 10) / 10
+      }];
+    }
+  });
+
+  dash.calc('prag', {
+    title: 'Prag de rentabilitate 2027',
+    description: 'Cifra de afaceri la care rezultatul 2027 e zero, cu reclame de 4.000 lei pe lună.',
+    inputs: ['scenarii'],
+    fn: (scenarii) => {
+      const r = scenarii[2]; // reclame 4.000/lună, vânzări la fel ca în 2026
+      const ca = +r.cifra_afaceri;
+      const contributiePeLeu = (+r.marja_bruta - +r.costuri_variabile) / ca;
+      return Math.round(ca - +r.rezultat_brut / contributiePeLeu);
+    }
+  });
+</script>
+
+<script>
+  (() => {
+    const F = window.psFmt;
+    const text = (name, src, pick, fmt) => dash.draw(name, (el) => {
+      const d = dash.data(src);
+      el.classList.toggle('dash-skeleton', d.status === 'loading');
+      if (d.status !== 'ok' || d.data == null) { el.textContent = '—'; return; }
+      const v = pick(d.data);
+      el.textContent = v == null ? '—' : fmt(v);
+    });
+    const row0 = (f) => (rows) => rows[0] ? rows[0][f] : null;
+    const byYear = (an, f) => (rows) => { const r = rows.find((x) => x.an === an); return r ? r[f] : null; };
+    text('nr_sport', 'sport_stats', row0('nr_sport'), F.int);
+    text('loc_prime', 'sport_stats', row0('loc_prime'), F.int);
+    text('loc_prime2', 'sport_stats', row0('loc_prime'), F.int);
+    text('cota_prime', 'sport_stats', row0('cota_prime'), (v) => F.pct(v, false));
+    text('cr_nisa', 'sport_stats', row0('crestere_nisa'), F.pct);
+    text('cr_prime_25', 'prime_ani', byYear('2025', 'crestere_pct'), F.pct);
+    text('ca25', 'prime_ani', byYear('2025', 'cifra_afaceri'), F.lei);
+    text('ca26', 'prime_ani', byYear('2026E', 'cifra_afaceri'), F.lei);
+    text('cr26', 'prime_ani', byYear('2026E', 'crestere_pct'), F.pct);
+    text('net27', 'scenarii', (r) => r[1] && r[1].rezultat_net, F.signedLei);
+    text('net27b', 'scenarii', (r) => r[1] && r[1].rezultat_net, F.signedLei);
+    text('net27luna', 'scenarii', (r) => r[1] && r[1].rezultat_net_luna, F.signedLei);
+    text('net26', 'scenarii', (r) => r[0] && r[0].rezultat_net, F.signedLei);
+    text('prag', 'prag', (v) => v, F.lei);
+  })();
+</script>
+
+<script>
+  (() => {
+    const F = window.psFmt;
+    function tipFor(el) {
+      const t = document.createElement('div');
+      t.className = 'tip'; t.hidden = true; el.appendChild(t);
+      return {
+        show(ev, lines) {
+          t.replaceChildren(...lines.map((l, i) => { const d = document.createElement('div'); d.textContent = l; if (i === 0) d.style.fontWeight = '600'; return d; }));
+          t.hidden = false;
+          const box = el.getBoundingClientRect();
+          let x = ev.clientX - box.left + 12, y = ev.clientY - box.top + 12;
+          if (x + t.offsetWidth > box.width) x = Math.max(0, ev.clientX - box.left - t.offsetWidth - 12);
+          t.style.left = x + 'px'; t.style.top = y + 'px';
+        },
+        hide() { t.hidden = true; }
+      };
+    }
+    function placeholder(el, d, msg) {
+      el.classList.toggle('dash-skeleton', d.status === 'loading');
+      const p = document.createElement('p'); p.className = 'muted';
+      p.textContent = d.status === 'error' ? msg : '—';
+      el.replaceChildren(p);
+    }
+
+    // Creșterea Prime pe ani
+    dash.draw('chart_ani', (el) => {
+      const d = dash.data('prime_ani');
+      if (d.status !== 'ok') return placeholder(el, d, 'Datele pe ani nu s-au încărcat.');
+      el.classList.remove('dash-skeleton');
+      const rows = d.data.map((r) => ({ ...r, cifra_afaceri: +r.cifra_afaceri, crestere_pct: r.crestere_pct == null ? null : +r.crestere_pct }));
+      el.replaceChildren();
+      const W = el.clientWidth || 600, H = 260, m = { t: 36, r: 8, b: 26, l: 8 };
+      const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+        .attr('role', 'img').attr('aria-label', 'Cifra de afaceri Prime pe ani, 2022–2027 estimat');
+      const x = d3.scaleBand().domain(rows.map((r) => r.an)).range([m.l, W - m.r]).padding(0.28);
+      const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.cifra_afaceri) * 1.05]).range([H - m.b, m.t]);
+      svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
+      const tip = tipFor(el);
+      const g = svg.selectAll('g.b').data(rows).join('g');
+      g.append('rect').attr('x', (r) => x(r.an)).attr('width', x.bandwidth())
+        .attr('y', (r) => y(r.cifra_afaceri)).attr('height', (r) => Math.max(0, y(0) - y(r.cifra_afaceri)))
+        .attr('rx', 3).style('fill', dash.colors[0]).style('opacity', (r) => r.an.endsWith('E') ? 0.45 : 1)
+        .on('pointermove', (ev, r) => tip.show(ev, [r.an + (r.an.endsWith('E') ? ' (estimat)' : ''), 'Cifra de afaceri: ' + F.lei(r.cifra_afaceri), 'Creștere: ' + F.pct(r.crestere_pct), 'Rezultat net: ' + F.signedLei(+r.profit_net)]))
+        .on('pointerleave', () => tip.hide());
+      g.append('text').attr('class', 'val').attr('text-anchor', 'middle').attr('x', (r) => x(r.an) + x.bandwidth() / 2)
+        .attr('y', (r) => y(r.cifra_afaceri) - 18).text((r) => F.short(r.cifra_afaceri));
+      g.append('text').attr('text-anchor', 'middle').attr('x', (r) => x(r.an) + x.bandwidth() / 2)
+        .attr('y', (r) => y(r.cifra_afaceri) - 5).text((r) => r.crestere_pct == null ? '' : F.pct(r.crestere_pct))
+        .style('fill', (r) => r.crestere_pct == null ? null : 'var(--color-ok)');
+      g.append('text').attr('text-anchor', 'middle').attr('x', (r) => x(r.an) + x.bandwidth() / 2).attr('y', H - 8).text((r) => r.an);
+    });
+
+    function hbars(el, rows, value, label, fmt, aria) {
+      el.replaceChildren();
+      const W = el.clientWidth || 400, bh = 24, m = { t: 4, r: 8, b: 4 };
+      const H = m.t + m.b + rows.length * bh;
+      const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', aria);
+      const probe = svg.append('g');
+      const lw = d3.max(rows, (r) => { const t = probe.append('text').text(label(r)); const w = t.node().getComputedTextLength(); return w; }) || 90;
+      const vw = d3.max(rows, (r) => { const t = probe.append('text').attr('class', 'val').text(fmt(value(r))); return t.node().getComputedTextLength(); }) || 50;
+      probe.remove();
+      const left = Math.min(lw + 10, W * 0.42);
+      const min = Math.min(0, d3.min(rows, value)), max = Math.max(0, d3.max(rows, value));
+      const x = d3.scaleLinear().domain([min, max]).range([left + (min < 0 ? vw + 6 : 0), W - m.r - vw - 6]);
+      const tip = tipFor(el);
+      const g = svg.selectAll('g.r').data(rows).join('g').attr('transform', (r, i) => `translate(0,${m.t + i * bh})`);
+      const isMe = (r) => String(r.cui) === '46260823';
+      g.append('text').attr('x', left - 8).attr('y', bh / 2 + 4).attr('text-anchor', 'end').text(label)
+        .style('fill', (r) => isMe(r) ? 'var(--color-fg)' : null).style('font-weight', (r) => isMe(r) ? 600 : null);
+      g.append('rect').attr('x', (r) => x(Math.min(0, value(r)))).attr('width', (r) => Math.max(1, Math.abs(x(value(r)) - x(0))))
+        .attr('y', 4).attr('height', bh - 8).attr('rx', 2)
+        .style('fill', (r) => isMe(r) ? dash.colors[0] : 'var(--cds-chart-muted)')
+        .on('pointermove', (ev, r) => tip.show(ev, [r.marca + ' – ' + r.firma, 'Cifra de afaceri 2025: ' + F.lei(+r.ca2025), 'Creștere 2025: ' + F.pct(r.crestere2025 == null ? null : +r.crestere2025), 'Profit net 2025: ' + F.signedLei(+r.profit2025)]))
+        .on('pointerleave', () => tip.hide());
+      g.append('text').attr('class', 'val').attr('y', bh / 2 + 4)
+        .attr('x', (r) => value(r) >= 0 ? x(value(r)) + 4 : x(value(r)) - 4)
+        .attr('text-anchor', (r) => value(r) >= 0 ? 'start' : 'end').text((r) => fmt(value(r)));
+      svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', H).style('stroke', 'var(--cds-chart-axis)');
+    }
+
+    dash.draw('chart_sport', (el) => {
+      const d = dash.data('firme');
+      if (d.status !== 'ok') return placeholder(el, d, 'Lista firmelor nu s-a încărcat.');
+      el.classList.remove('dash-skeleton');
+      const rows = d.data.filter((r) => r.segment === 'sport').sort((a, b) => +b.ca2025 - +a.ca2025);
+      hbars(el, rows, (r) => +r.ca2025, (r) => r.marca, F.short, 'Cifra de afaceri 2025 a firmelor de nutriție sportivă, Prime evidențiat');
+    });
+
+    dash.draw('chart_crestere', (el) => {
+      const d = dash.data('firme');
+      if (d.status !== 'ok') return placeholder(el, d, 'Lista firmelor nu s-a încărcat.');
+      el.classList.remove('dash-skeleton');
+      const rows = d.data.filter((r) => r.segment === 'sport' && r.crestere2025 != null).sort((a, b) => +b.crestere2025 - +a.crestere2025);
+      hbars(el, rows, (r) => +r.crestere2025, (r) => r.marca, F.pct, 'Creșterea cifrei de afaceri în 2025 la firmele de nutriție sportivă');
+    });
+
+    dash.draw('tabel_scenarii', (tb) => {
+      const d = dash.data('scenarii');
+      tb.replaceChildren();
+      if (d.status !== 'ok') return;
+      for (const r of d.data) {
+        const tr = document.createElement('tr');
+        const cells = [
+          [r.scenariu, ''], [F.int(+r.cifra_afaceri), 'r'], [F.int(+r.marja_bruta), 'r'], [F.int(+r.reclame), 'r'],
+          [F.int(+r.costuri_fixe), 'r'], [F.int(+r.costuri_variabile), 'r'], [F.int(+r.impozit_profit), 'r'],
+          [F.signedLei(+r.rezultat_net), 'r ' + (+r.rezultat_net >= 0 ? 'good' : 'bad')],
+          [F.signedLei(+r.rezultat_net_luna), 'r ' + (+r.rezultat_net_luna >= 0 ? 'good' : 'bad')]
+        ];
+        for (const [t, c] of cells) { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.appendChild(td); }
+        tb.appendChild(tr);
+      }
+    });
+
+    dash.draw('tabel_firme', (tb) => {
+      const d = dash.data('firme');
+      tb.replaceChildren();
+      if (d.status !== 'ok') return;
+      const sel = document.getElementById('filtru-segment');
+      const seg = sel ? sel.value : '';
+      for (const r of d.data) {
+        if (seg && r.segment !== seg) continue;
+        const tr = document.createElement('tr');
+        if (String(r.cui) === '46260823') tr.className = 'me';
+        const cells = [
+          [String(r.loc_total), 'r'], [r.marca, ''], [r.firma, ''], [r.segment === 'sport' ? 'sport' : 'general', ''], [String(r.cui), ''],
+          [r.ca2023 == null ? '—' : F.int(+r.ca2023), 'r'], [r.ca2024 == null ? '—' : F.int(+r.ca2024), 'r'], [F.int(+r.ca2025), 'r'],
+          [r.crestere2025 == null ? '—' : F.pct(+r.crestere2025), 'r'], [F.int(+r.profit2025), 'r ' + (+r.profit2025 >= 0 ? '' : 'bad')], [F.int(+r.angajati2025), 'r']
+        ];
+        for (const [t, c] of cells) { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.appendChild(td); }
+        tb.appendChild(tr);
+      }
+    });
+
+    document.querySelectorAll('#filtru-segment').forEach((s) => s.addEventListener('change', () => dash.draw('tabel_firme')));
+  })();
+</script>

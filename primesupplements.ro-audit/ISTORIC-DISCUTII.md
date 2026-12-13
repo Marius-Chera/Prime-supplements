@@ -1170,3 +1170,11 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ### 13.12.2026 – Christmas Sale: câte mesaje trimitem
 - Marius: „prea multe erau 7”. Pe campanie: **maximum 4 e-mailuri (3 către clienți + 1 către sportivi) și 2 SMS-uri.** Teaserul, al doilea e-mail către sportivi și mulțumirea au rămas ciorne.
 - **13.12 – reel-uri săptămânale cu voice-over:** Marius vrea reel-uri în fiecare săptămână (sală + acasă), montate de Claude. Propunerea: 2 pe săptămână, cu vocea lui înregistrată separat; vocea AI (ElevenLabs) doar ca rezervă. Fluxul e în `social/REELS-SAPTAMANAL-GHID.md`. Mai rămân de hotărât: instalarea Whisper și un reel de probă.
+
+### 13.12.2026 – Piața suplimentelor și estimarea 2027
+- **Marius:** a cerut comparația cifrei de afaceri cu toate firmele de suplimente din România, statistica creșterii pe ani din 2022 și estimarea pe 2027 cu reclamele la maximum 4.000 lei/lună și vânzări +10 %, plus întrebarea dacă trecem pe profit.
+- **Răspuns:**
+  - Da, dar la limită: ~+28.700 lei pe an.
+  - Fără +10 %, rezultatul e ~−39.000 lei.
+  - Ținta de 20.000–25.000 lei/lună cere și restul soluțiilor din `contabilitate/PLAN-PROFIT-2027.md`.
+- **Unde e analiza:** `analiza-piata-2026-12-13/PIATA-SUPLIMENTE-SI-ESTIMARE-2027.md`. Nu s-a decis nimic nou.

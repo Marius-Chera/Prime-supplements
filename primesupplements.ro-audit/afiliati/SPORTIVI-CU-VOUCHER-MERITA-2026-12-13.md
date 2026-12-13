@@ -26,7 +26,7 @@ Numele sunt în varianta locală `D:\Prime Supplements\rapoarte-private\SPORTIVI
 | Categorie | Sportivi | Ce înseamnă |
 |---|---:|---|
 | Se merită clar | 14 | Profitul adus e de 1,5–4 ori costul voucherului. |
-| Vând, dar voucherul e prea mare | 6 | Profitul acoperă un voucher de 500–1.300 lei, nu pe cel de 1.000–1.500. De renegociat. |
+| Vând, dar voucherul e prea mare | 5 | Profitul acoperă un voucher de 500–1.300 lei, nu pe cel de 1.000–1.500. De renegociat. |
 | Nu se merită pe vânzări | 3 (+2 prea noi sau în probă) | 0–200 lei vânzări pe lună sau niciun cod. Rămân doar dacă îi ținem pentru imagine. |
 
 ## Recalculare
@@ -40,3 +40,4 @@ Voucherul „EDUARD400” e al sportivului cu codul `Edu10`. Marius: îl primeș
 - **TVA:** dacă pragul se socotește fără TVA, octombrie are 2.634 lei, deci sub prag.
 - **Concluzie:** se merită. La vânzări peste 3.000 lei aduce ~490 lei profit, iar voucherul de 400 ne costă ~194.
 - **Coduri lămurite de Marius:** trei sportivi cu voucher, trecuți inițial ca „fără cod”, au de fapt cod de afiliat (`Rammy10`, `Icce10`, `Bty`). Unul a trecut la „se merită”, unul la „voucher prea mare” și unul la „prea nou”. Numele sunt doar în varianta locală.
+- **Fără voucher lunar:** potrivit lui Marius (13.12), unul dintre cei trecuți la „voucher prea mare” nu are voucher lunar. Cele două coduri de câte 1.000 lei din septembrie 2025 și septembrie 2026 au fost ocazionale, așa că a fost scos din categorii.

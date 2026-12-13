@@ -1,0 +1,24 @@
+# Mutații folosite (Shopify Admin GraphQL, prin graphql_mutation)
+
+## 1. Body (doar body)
+mutation($id: ID!, $body: HTML!) { articleUpdate(id: $id, article: { body: $body }) { article { id handle isPublished publishedAt } userErrors { field message } } }
+variables: {"id":"gid://shopify/Article/...","body":"<html-ul final complet>"}
+
+## 2. Citire înapoi (după upload) – include neapărat handle și body, ca extrage.mjs --check să-l găsească
+{ article(id:"gid://shopify/Article/..."){ id handle body isPublished publishedAt } }
+apoi: node <D>/_tools/extrage.mjs <transcriptul-tău.jsonl> <handle> x --check <D>/<handle>.html
+  -> trebuie „IDENTIC”, „chirilice: 0”, isPublished false, publishedAt neschimbat.
+  Dacă iese DIFERIT: Shopify poate normaliza HTML-ul. Scrii citirea înapoi cu
+  node <D>/_tools/extrage.mjs <transcript> <handle> <D>/_tools/readback  și compari cu diff; NU retrimiți mutația orbește.
+
+## 3. Metafield-uri scor
+mutation($m: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $m) { metafields { key value } userErrors { field message } } }
+variables: {"m":[
+ {"ownerId":"gid://shopify/Article/...","namespace":"custom","key":"scor_seo","type":"number_integer","value":"100"},
+ {"ownerId":"gid://shopify/Article/...","namespace":"custom","key":"scor_ai","type":"number_integer","value":"100"},
+ {"ownerId":"gid://shopify/Article/...","namespace":"custom","key":"scor_geo","type":"number_integer","value":"100"},
+ {"ownerId":"gid://shopify/Article/...","namespace":"custom","key":"scor_lipsuri","type":"multi_line_text_field","value":"—"}]}
+
+## Notă (19dec-F, 13.12.2026)
+- Variabila body trebuie declarată `$body: HTML!` (nu `String!`): cu String! mutația e respinsă înainte de trimitere.
+- Poți cere `body` direct în răspunsul articleUpdate și verifici cu `node <D>/_tools/check-upd.mjs <transcript> <handle> <D>/<handle>.html` (evită o citire separată).

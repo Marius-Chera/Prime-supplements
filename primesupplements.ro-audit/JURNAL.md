@@ -4099,3 +4099,23 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - **Baton caramel sărat:** am scos rândul cu fibrele, care se contrazicea: 100 mg la 100 g, dar 400 mg la 55 g. L-am scos din descriere și din `custom.ingrediente`. Declararea fibrelor e opțională (Reg. 1169/2011). Rămâne de pus valoarea corectă după poza cu spatele ambalajului.
 - **Pachete** (Marius: „da” + „încă 20 de pachete, peste −10 %”): cele 5 pachete vechi se arhivează și primesc redirect, iar cele 20 de pachete noi sunt în lucru (`produse/pachete-2026-12-13/PACHETE-20-NOI-2026-12-13.md`).
 - **Comanda minimă de 100 lei**, cu excepție la codurile afiliaților: verificat cum se poate. Magazinul e pe planul Grow, iar validările de checkout din aplicații proprii (Shopify Functions) merg doar pe Plus. Variantele sunt la Marius.
+
+## 2026-12-13 (noaptea) – Toate articolele programate la SEO/AI/GEO 100 + 20 de pachete noi live
+- **Blog:** am verificat toate cele **138 de articole programate** între 14.12.2026 și 11.01.2027. Cele 21 „cel mai bun X”, inclusiv creatina, erau deja la 100. Celelalte 117 au fost verificate și reparate în 4 perioade (`blog-automation/geo-100-programate-2026-12-13/<perioadă>/RAPORT.md`):
+  - SEO și AI erau deja la 100 la aproape toate; GEO era între 65 și 95;
+  - **reparațiile:** data la vedere („Articol verificat pe 13 decembrie 2026.”), paragraful „Limitele dovezilor” în Surse, H2 reformulate ca întrebări (cu aceleași ancore), linkuri EUR-Lex/EFSA, un tabel nou (creatina-la-16-ani);
+  - la creatina-cafeaua și tricouri-maiouri, SEO și AI au urcat de la 90/90, respectiv 100/80;
+  - **fără** PMID neverificat, fără mențiuni noi; lungimea a rămas între 1.200 și 1.900 de cuvinte.
+- **Verificare în Shopify:** toate 138 au `custom.scor_geo` = 100 (plus `scor_seo`/`scor_ai` = 100), sunt nepublicate și au data neschimbată. Fișierele locale din lot5–lot8 au fost actualizate cu body-ul nou.
+- **De verificat pe etichetă:** la Cluster Bomb, ce înseamnă cele 2.400 mg (creatină, EAA sau citrulină); articolele le descriu diferit.
+- **Pachete:**
+  - cele 5 vechi, fără stoc, sunt ARCHIVED, cu redirect 301 spre cele noi;
+  - **20 de pachete noi** sunt ACTIVE pe Online Store, Shop, Facebook și Google, în colecția Reduceri și în afara colecției „Eligibile coduri reducere”;
+  - reducerea e între 12,8 % și 20 %, cu marja de minimum 15 % după TVA, taxa de plată, ambalaj și transport, fără comision;
+  - detalii: `produse/pachete-2026-12-13/PACHETE-20-NOI-2026-12-13.md`.
+- **Incident pachete:** după corectura numelor de aromă (Whey Go, EAA), aplicația Bundles a trecut singură pe DRAFT pachetele Începător, Antrenament Seara și Recuperare.
+  - Le-am readus pe ACTIVE, la starea aprobată de Marius azi.
+  - La Începător, salvarea din aplicație a pus 10 variante la prețul întreg și a inversat opțiunile; le-am refăcut prin API.
+  - Recuperare (din 18.10) nu e gestionat de aplicația Bundles: nu se salvează de acolo, altfel își pierde componentele.
+  - **Regula de reținut:** orice redenumire de aromă la un produs din pachete scoate pachetele de pe site → după redenumire, verifici pachetele.
+- **De decis de Marius:** 3 pachete ies cu 1 leu peste suma prețurilor de Crăciun (Duo creatină, Anduranță, Imunitate); duo-urile Whey sunt la ~13 % (marjă calculată și la cel mai scump lot).

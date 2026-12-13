@@ -3882,3 +3882,11 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Cele 19 pachete Black Friday sunt DRAFT.
   - `CHRISTMAS-SALE-2026-12-20.md` e rescris ca o copie a Black Friday, cu temă de Crăciun: `CHRISTMAS10` setat ca `BF10`, aceleași prețuri, pachetele de Crăciun, tema, kitul pentru sportivi, 9 e-mailuri, 2 SMS-uri și postările din 18.12 până pe 4.01.
   - Nimic creat încă.
+
+## 2026-12-13 – Prime Store: „Comanda Depozit Prime” verificată după transferul de vineri (doar citit)
+- Semnalare: comanda pentru depozit din Prime Store pare neactualizată după ce vineri a plecat marfă la magazin.
+- Stocul magazinului din aplicație a fost sincronizat din Oblio azi, 13.12, la 19:02. Pe toate cele 712 produse e identic cu gestiunea SHOP (229951).
+- Transferul de vineri e GES0193 din 11.12 (online 228124 → SHOP, 4.822 lei). A cuprins Frutilu (câte 30 de bucăți din 6 arome), Prime Creamy Rice 1 kg (câte 8 din 6 arome), Prime Whey 1 kg și 2 kg (câte 1 pe aromă), 8 tricouri Oversized, Citrus Bergamot, KSM-66 și Magneziu Bisglicinat (câte 3). Toate apar în stocul SHOP.
+- Produsele care rămân în comandă (Pure Isolate Strawberry Cheesecake, Bourbon Vanilla și Chocolate, EAA Tropical, Energy Pump Shot, Creatine Ready to Go Blue Moon la cutie, Classic Pants M etc.) NU au fost în transferul de vineri. În SHOP au în continuare 0, așa că aplicația le recomandă corect.
+- Butonul „Am trimis-o” pentru depozit nu a fost apăsat niciodată (jurnalul aplicației e gol). Transferul s-a făcut direct în Oblio, nu din lista generată.
+- Nimic modificat.

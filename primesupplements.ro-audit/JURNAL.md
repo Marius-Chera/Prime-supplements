@@ -3959,3 +3959,10 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - **Toată aplicația:** mai mult spațiu în carduri; tabelele fără linii verticale și fără rânduri alternante; butoanele secundare mai discrete. Textele lungi de ajutor de sub titluri stau pe un rând, cu „i”, iar click arată tot textul. Cele 3 insigne verzi „Shopify / Oblio / Cargus: conectat” sunt acum 3 puncte mici, roșii sau portocalii doar când ceva nu e conectat.
 - 337 de teste trecute, tsc OK. Verificat vizual local, cu date de probă, pe calculator și pe telefon (Retururi, tabelul 5, editorul ✎).
 - **Deploy:** în același folder lucra în paralel sesiunea „Asociere plăți Prime Store la furnizori SPV”, care modificase și ea `page.ts`. Commit-ul și deploy-ul se fac împreună cu ea, ca să nu urce lucrul ei neterminat.
+- 13.12 (noapte): **Christmas Sale: imaginile, colecția și pagina-kit** (Marius: „Da, aprob tot”).
+  - **16 imagini** (feed 1080 × 1080 și story 1080 × 1920; mesajele „Începe luni”, „A început”, „Ultimele zile”, „Azi e ultima zi”; varianta neagră și varianta albă cu „Codul meu”).
+    - Făcute cu `social/2026-12-21-christmas-sale/make.ps1`, pornind de la imaginile Black Friday.
+    - Păstrează produsele și logo-ul. Textul nou: „CHRISTMAS SALE · Reduceri de până la 28%”, cu 3 fulgi discreți.
+    - Urcate în Shopify Files ca `craciun-*.jpg`, toate READY.
+  - **Colecția `/collections/christmas-sale`** (`gid://shopify/Collection/700539699575`): 40 de produse, cele cu preț de Crăciun, alese manual. Ordonate după vânzări, cu SEO, publicată doar pe magazinul online și neadăugată în meniu.
+  - **Pagina `/pages/kit-sportivi-craciun`** (`gid://shopify/Page/705167262071`): textul din `christmas-sale-2026/TEXTE.md` §15 și cele 16 imagini. Se publică automat pe 19.12 la 09:00. Sursa: `christmas-sale-2026/kit/kit-sportivi-craciun.html`.

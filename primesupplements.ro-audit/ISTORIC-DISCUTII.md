@@ -1084,3 +1084,12 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Facebook rămâne bifat în Prime Vizibilitate → Social (Marius, 11.12: „Lasă cum e”).
 - **11.12 (seara), decis de Marius: numele aplicației publice e „Dispecto”** (din cele 3 propuse după verificarea de marcă: Dispecto, Trimio, Gestiq; raport `livrare/TOTAL-ADMIN-PUBLIC-NUME-MARCA-2026-12-11.md`). „Total Admin” rămâne doar numele aplicației interne Prime. Înainte de înregistrarea mărcii trebuie o căutare făcută de un consilier.
 - Tot 11.12, regulă tehnică pentru Dispecto: nimic din ce vede clientul unui magazin nu poartă numele Prime. Mesajele de urmărire și de retur și packing slip-ul folosesc numele și site-ul magazinului respectiv.
+
+## 13.12.2026 – Inovațiile concurenților
+- Marius a cerut un studiu al noutăților la concurenți și al punctelor unde sunt înaintea noastră. Raport: `analiza-concurenta-2026-12-13/INOVATII-CONCURENTI.md`. Top gap-uri:
+  1. asistent de cumpărături pe site;
+  2. „recomandă un prieten” și niveluri în Prime Puncte;
+  3. card cadou și cadou la prag;
+  4. răspuns la marca proprie Nutriland (Omega-3, Magneziu, D3 + K2);
+  5. formate noi (Clear Whey, creatină jeleuri).
+- Nicio decizie încă.

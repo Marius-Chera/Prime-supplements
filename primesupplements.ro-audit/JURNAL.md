@@ -3720,3 +3720,19 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - 13.12: **Meta a aprobat App Review-ul pentru „Prime Total Admin” (28828799866802107).** Citit în Meta for Developers (Chrome, contul lui Marius, doar citire, nimic schimbat): în Previous submissions apare **„Submission approved – Our review is complete and your requests and app settings were approved”**. Toate trei sunt **Approved**: whatsapp_business_messaging, whatsapp_business_management și public_profile. Meta afișează data „Submitted on December 12, 2026 at 04:40”, deși trimiterea e din 23.11. Alert Inbox (3 necitite): „Your App Review results are ready” și „Data access renewal is complete”, ambele de ieri (12.12), plus cea din 23.11. Required actions: 0. Aplicația e încă **Unpublished**, adică în modul de dezvoltare.
 - Urmează la Marius, din `livrare/WHATSAPP-CONFIRMARE-RAMBURS-PASI-2026-11-17.md`: F.3 aplicația trecută pe Live (comutatorul Publish), apoi pașii G–M (datele în Total Admin → Setări → WhatsApp, „Conectează numărul”, plata în EUR, șablonul, tokenul, testul, Umbră, apoi Live cu TRIMITE).
 - 13.12: **Aplicația „Prime Total Admin” trecută pe Live (pasul F.3)** (Marius: „Da, trece pe Live”). Meta for Developers → Publish: „All required app settings are complete” → **Publish** → „Your app was successfully published”. Dashboard: **Published**. Alert Inbox: „App Mode Change – Prime Total Admin switched to live mode” (13.12). Required actions: 0. Altceva nu s-a schimbat în Meta. Urmează pașii G–M.
+
+## 2026-12-13 – Concurența: ce au lansat nou și unde sunt înaintea noastră
+- 13.12 (Marius: „studiază activitatea adversarilor noștri și zi cu ce inovații au mai venit și cu ce sunt în fața noastră”): **raportul `analiza-concurenta-2026-12-13/INOVATII-CONCURENTI.md`**, doar citire, pagini publice, 17 concurenți (4 agenți în paralel), comparat cu analizele din 25.11 și 9.12.
+- Ce e nou la ei:
+  - asistent AI de cumpărături pe site: Balkan „Mia” cu „Adaugă în coș”, MyProtein Fuel Coach, Nutriland „consultant AI” pe produs, BioTechUSA;
+  - calendar de Advent legat de fidelitate (Balkan, min. 400 lei) și cadouri la prag;
+  - Balkan Rewards cu niveluri și recomandări 25 + 25 lei;
+  - creatină jeleuri peste tot; Clear Whey la Pro Nutrition;
+  - **Nutriland și-a lansat marca proprie pe 25.11**: Omega 3, Magneziu bisglicinat, D3 + K2 la 55–79 lei, cu „testat pentru metale grele” și articole de blog în aceeași zi;
+  - GymBeam: livrare gratuită de la 109 lei în FANbox; Sameday deține Cargus din 3.08.
+- Verificat la noi:
+  - nu avem card cadou;
+  - Prime Puncte nu are recomandări sau niveluri;
+  - nu avem niciun articol „cel mai bun X”;
+  - D3 + K2 75 lei, Magneziu 70 lei, Omega-3 69 lei.
+- Nimic schimbat în magazin; propunerile (§6) așteaptă „da”-ul lui Marius.

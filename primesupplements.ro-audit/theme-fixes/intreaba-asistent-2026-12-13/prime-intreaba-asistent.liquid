@@ -24,7 +24,7 @@
     if (!box || !box.hasAttribute('data-prime-intreaba')) return;
     function chat() {
       var c = document.querySelector('shopify-chat');
-      return c && typeof c.open === 'function' ? c : null;
+      return c && typeof c.show === 'function' ? c : null;
     }
     function arata() { if (chat()) { box.hidden = false; return true; } return false; }
     if (!arata()) {
@@ -33,7 +33,7 @@
     }
     box.querySelector('[data-prime-intreaba-btn]').addEventListener('click', function () {
       var c = chat();
-      if (c) c.open();
+      if (c) c.show();
     });
   })();
 </script>

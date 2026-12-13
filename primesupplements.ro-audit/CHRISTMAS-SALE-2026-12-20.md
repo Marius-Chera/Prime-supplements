@@ -1,6 +1,12 @@
 # Christmas Sale – 20–31 decembrie 2026 (cerut de proprietar pe 13.12.2026)
 
-**Stare la 13.12:** doar plan, deocamdată nimic creat sau programat. Așteaptă deciziile din §3.
+**Stare la 13.12 (seara):** plan cu deciziile lui Marius; nimic creat sau programat încă.
+
+**Deciziile lui Marius (13.12):** „vreau Christmas10 ca BF10 si produsele deja sa fie reduse sa incurajeze si atletii sa posteze codurile lor exact ca la black friday”.
+- **Codul `CHRISTMAS10`**, ca `BF10`: 10 %, fără limită per client, colecția „Eligibile coduri reducere (intern)”, se combină cu reducerile de produs și cu transportul gratuit. Valabil 20.12, 00:00 – 31.12, 23:59.
+- **Prețurile scad pe site** în 20–31.12, ca la Black Friday. Ce s-a văzut în comenzile din 5–7.11, față de acum: Prime Whey 2 kg 369 (acum 390), Prime Whey 1 kg 200 (215), Creamy Rice 63 (65), Combat Pro 115 (140), Vitamina C 46 (59), Ashwagandha 50 (59), Fiber 109 (130), NAC 52 (59), Spirulină 52 (60), Silimarină 70 (85), Testo Revive 49 (55), unt de migdale 85 (92). Lista completă se reface din comenzile Black Friday.
+- **Atleții (afiliații) sunt încurajați să-și posteze codurile.** Codurile lor se aplică peste prețurile reduse, ca la Black Friday. Primesc comision, iar e-mailul conține și provocarea video.
+- **Rămâne de decis:** dacă `CHRISTMAS10` se poate pune în aceeași comandă cu codul unui atlet. La `BF10` se putea, pentru că ambele aveau „se combină cu reduceri de produs”.
 
 Cererea lui Marius (13.12): „vreau să organizăm un Christmas sale din 20 decembrie, asemănător cu Black Friday, până în 31 decembrie”.
 
@@ -56,7 +62,7 @@ Concluzie: 20 % în 4 zile a adus mai mult decât 10 % în 17 zile.
 
 Regulile de text de la Late Black Friday rămân: fără preț tăiat inventat, fără „ofertă”, fără superlative, fără mențiuni de sănătate, termenul real, „Echipa Prime Supplements”, designul din `email-marketing/design/DESIGN-EMAIL-PRIME.md`, test la Marius și Adelina înainte de programare.
 
-## 3. Decizii de luat (Marius)
+## 3. Decizii de luat (Marius) – variantele inițiale, înlocuite de deciziile de sus
 
 1. **Procentul și numele codului.** Recomandare: 15 % (12 zile, peste 2 zile de sărbătoare, marjă mai bună decât la 20 %). Alternativ 20 %, ca `LATEBF20`, sau 10 %, ca `BF10`.
 2. **Tema și site-ul:** fără schimbări (ca la Late Black Friday) sau banner și temă de Crăciun (ca la Black Friday)?

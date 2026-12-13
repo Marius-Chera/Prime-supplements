@@ -3855,3 +3855,6 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Mesajul propus e „provizii pentru ianuarie”, nu cadouri, pentru că termenul de livrare înainte de Crăciun e 17.12.
   - E-mailul cu provocarea video pentru afiliați (pct. 11 din DE-FACUT) e pus pe 18.12.
   - Așteaptă decizia lui Marius pentru procent și cod, temă, D3/Magneziu/Omega și magazinul fizic. Nimic creat.
+  - Decizia lui Marius (13.12): „vreau Christmas10 ca BF10 si produsele deja sa fie reduse sa incurajeze si atletii sa posteze codurile lor exact ca la black friday”.
+  - Am aflat din comenzile 5–7.11 că la Black Friday prețurile au fost scăzute direct pe produse (de exemplu Prime Whey 2 kg 369 în loc de 390, Combat Pro 115 în loc de 140), iar codurile afiliaților s-au aplicat peste ele.
+  - Tema de Black Friday nu mai există în Shopify. Planul e actualizat.

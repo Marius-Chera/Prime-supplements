@@ -23,21 +23,22 @@ Rezultatul: Dispecto deschis în adminul unui **magazin de test** Shopify (gol, 
 2. Nume: `total-admin-test`, tip **development store**, cu **date de test generate** (produse și comenzi de probă).
 3. Îmi scrii adresa lui `….myshopify.com`.
 
-### Pasul 3 – Resursele Cloudflare (eu, după „da”-ul tău)
-Pe contul Cloudflare al Prime (Workers Paid), dar **separate** de Prime: Worker `dispecto`, baza D1 `dispecto`, bucket R2 `dispecto-docs`, cozile `dispecto-tick` și `dispecto-tick-dlq`. Costul suplimentar e practic zero la un magazin de test. Prime nu e afectat: alt nume, altă bază de date.
+### Pasul 3 – Resursele Cloudflare – **GATA (13.12.2026)**
+Create de Claude pe contul Cloudflare al Prime, separate de Prime:
+- Worker `dispecto`, online la https://dispecto.prime-expediere.workers.dev, în mod umbră și fără magazine;
+- baza D1 `dispecto`, cu schema aplicată;
+- bucket-ul R2 `dispecto-docs`;
+- cozile `dispecto-tick` și `dispecto-tick-dlq`.
 
-### Pasul 4 – Secretele (tu, două comenzi în terminal)
-Din folderul `total-admin-public`, cu terminalul deschis:
+Cheia-mamă de criptare `ENC_KEY` e pusă direct ca secret. Nu e salvată nicăieri altundeva și nu poate fi citită înapoi. Dacă s-ar pierde, magazinele ar trebui să-și introducă din nou cheile.
+
+### Pasul 4 – Secretul aplicației (tu, o comandă)
+După pasul 1, din folderul `D:\Proiecte Claude\Prime Supplements\total-admin-public`:
 
 ```powershell
-npx wrangler secret put SHOPIFY_API_SECRET
+node scripts/wr.mjs secret put SHOPIFY_API_SECRET
 ```
-(lipești Client secret din Dev Dashboard când ți-l cere)
-
-```powershell
-node -e "console.log(require('crypto').randomBytes(32).toString('hex'))" | npx wrangler secret put ENC_KEY
-```
-(cheia-mamă de criptare se generează și se salvează direct; din ea se derivă cheia fiecărui magazin)
+Când ți-l cere, lipești **Client secret** din Dev Dashboard → Dispecto. Mie îmi scrii doar **Client ID**-ul (e public); îl trec eu în configurare și refac deploy-ul.
 
 ### Pasul 5 – Configurarea aplicației în Shopify (tu, o comandă)
 ```powershell

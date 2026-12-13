@@ -3700,3 +3700,18 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Reparat tot atunci: mesajele către clienții magazinului (urmărirea coletului, retururi) și packing slip-ul nu mai spun „Prime Supplements” și nu mai au logo-ul sau site-ul Prime. Folosesc numele magazinului, luat din Shopify la prima deschidere și modificabil din Setări → Numele magazinului.
   - Exporturile Excel nu mai au „Prime” în titlu și în numele fișierelor.
   - 237 de teste trec.
+
+## 2026-12-13 – Dispecto: resursele Cloudflare create, Worker online
+- Marius: „Da, creează-le”. Pe contul Cloudflare al Prime, separat de aplicațiile Prime, au fost create:
+  - baza D1 `dispecto` (Europa de Est), cu schema aplicată (migrările 0001 și 0002);
+  - bucket-ul R2 `dispecto-docs`;
+  - cozile `dispecto-tick` și `dispecto-tick-dlq`;
+  - Worker-ul `dispecto` (deploy de pe branch-ul `total-admin-public`, commit `4c12593`, versiunea `2577ffb1`).
+- Adresa e **https://dispecto.prime-expediere.workers.dev**. Pentru lansare se poate pune ulterior un domeniu propriu (de exemplu dispecto.ro).
+- Cheia-mamă `ENC_KEY` a fost generată și pusă direct ca secret, fără să fie afișată sau salvată în altă parte.
+- Verificat:
+  - /health răspunde (mod umbră);
+  - /api fără token răspunde 401;
+  - webhook-ul fără semnătură răspunde 401;
+  - aplicația Prime (prime-expediere) răspunde la fel ca înainte și n-a fost atinsă.
+- Urmează la Marius: aplicația „Dispecto” în Dev Dashboard (îmi dă Client ID-ul), secretul `SHOPIFY_API_SECRET` cu o comandă, magazinul de test, apoi `shopify app deploy` și instalarea. Pașii: `livrare/TOTAL-ADMIN-PUBLIC-PASI-MARIUS.md`.

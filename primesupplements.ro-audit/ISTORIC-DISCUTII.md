@@ -1190,3 +1190,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - **Detalii:** în `afiliati/COST-REAL-VOUCHERE-CONTRACT-2026-12-13.md`. Defalcarea pe sportivi e doar în chat, din cauza regulii despre datele personale.
 - **Deschis:** contabilul trebuie să spună cum se tratează TVA-ul la marfa dată ca plată în natură.
 - 13.12.2026: Marius: e-mailurile către sportivi merg la **toți afiliații activi din Prime Afiliați** (84), nu la segmentele manuale din theMarketer (64). Se trimit din aplicație (`email_afiliati`).
+- 13.12.2026: Marius: Medicinas/CyGuru primește **pilotul cerut** (3–5 produse, comenzi la bucată, fără minimul de 500 lei, plată după comanda clientului), dar **prețurile rămân cele din lista B2B standard** (fără discount suplimentar).

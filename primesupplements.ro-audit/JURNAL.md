@@ -4014,3 +4014,24 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
     - Testele au plecat la Marius și Adelina. Programarea se face după „da” pe teste.
   - **Zernio:** 13 postări programate (4 FB, 4 IG, 5 story-uri IG) pe 19–27.12.
     - Lansarea a fost mutată la 08:00 și ultima zi la 12:00, ca să nu se suprapună cu articolele FB zilnice de la 10:00.
+
+## 2026-12-13 – Comparator „lei pe porție”, pasul 1 (tema-copie, nepublicată)
+- Marius: „da” pentru pasul 1 din `analiza-concurenta-2026-12-13/PROPUNERI-PACHETE-WINTER-ARC-COMPARATOR-2026-12-13.md` §D. Detalii complete: `analiza-concurenta-2026-12-13/COMPARATOR-LEI-PE-PORTIE-PAS1.md`.
+- **Metafield-uri noi** `custom.portii` (number_integer) pe variantă și pe produs (implicit). Completate din ce scrie pe paginile produselor: **57 de produse** (69 de valori: 47 pe produs, 22 pe variante – Creapure 300/500 g, cutiile de batoane, Whey Go, Creatine Ready To Go, fiolele, glutamina Simplu/aromată). Nimic altceva schimbat pe produse.
+- **Tema-copie „Prime – lei pe porție (13.12)” (194655060343)**: snippet nou `prime-lei-pe-portie.liquid` + o linie în `snippets/product-info.liquid` (blocul de preț). Sub preț apare „33 de porții · 6,52 lei pe porție”, din prețul curent (nu cel tăiat), actualizat la schimbarea variantei. MD5 verificat. Copii locale: `theme-fixes/lei-pe-portie-2026-12-13/`.
+- Verificat în previzualizare pe desktop și mobil (Prime Whey 1 kg/2 kg, Creapure 300→500 g, baton cutie↔bucată, produse fără porții). Capturi în `analiza-concurenta-2026-12-13/`. Ieșit din previzualizare.
+- Necompletat: Cardio Calm (pagina nu spune câte lingurițe), unturile, scorțișoara, bucățile individuale (baton, plic, fiolă, Frutilu), pachetele.
+- **Rămâne la Marius:** să verifice previzualizarea și să publice tema (design).
+
+- 13.12 (seara): **Provocarea Prime Supplements – 30 de zile (5.01–3.02.2027), materialele pregătite** în `marketing/provocarea-30-zile-2027/` (README cu planul complet și termenele de aprobare):
+  - planul gratuit PDF de 9 pagini (`PLAN-PROVOCAREA-30-ZILE-2027.pdf`, din `build-plan.mjs`): sală 3 zile A/B + varianta pe 4 zile, acasă, progresia pe săptămâni, 6 reguli de mâncare, pași și somn, suplimentele doar opțional (cu cele două mențiuni UE), tabelul de bifat pe 30 de zile; semnat „Marius Chera, antrenor de culturism din 2009”; poze doar cu Mihai Diaconu, Ana Savici și Paula Adelina Chera;
+  - **pagina Shopify nepublicată** `provocarea-prime-30-de-zile` (`gid://shopify/Page/705167393143`), cu regulamentul în 10 puncte și formularul „customer” al temei scris în conținut (etichete `newsletter, provocare-2027`), fără modificări de temă; SEO title + description puse împreună;
+  - e-mailurile theMarketer ca texte (anunț 2.01, bun venit cu PDF-ul, 4 săptămânale, final cu punctele în 2 variante), calendarul social 2.01–10.02 cu filmările de făcut, reclamele (Meta 150 lei în 2–11.01, în plafonul de 1.400; Google doar sitelink);
+  - hashtag **#ProvocareaPrimeSupplements** (nu „#ProvocareaPrime30”, din regula „Prime Supplements”, nu „Prime” singur); recompensă 500 de Prime Puncte acordate manual din panoul Prime Puncte (codul aplicației neatins).
+  - Nimic trimis, postat sau pornit; niciun cod nou. **Rămâne la Marius:** aprobările până pe 20.12 și publicarea paginii până pe 1–2.01.2027.
+- 13.12 (noapte): **20 de articole „cel mai bun X” programate** în Shopify, câte unul pe zi la 10:30 UTC între 14 și 31.12, plus L-carnitina pe 20.12 și NAC pe 27.12 la 14:30 UTC. Fiecare are 100/100 SEO și AI; verificate în Shopify (nepublicate, cu dată). Lista și id-urile: `blog-automation/cel-mai-bun-x-2026-12-13/*/*.meta.json`.
+  - Poza articolului despre BCAA a fost schimbată (cea veche avea flaconul NAC cu „DETOX” vizibil).
+- 13.12 (noapte): **Prime Puncte: „Recomandă un prieten” LIVE** (1.000 + 1.000 de puncte, minimum 100 lei la prima comandă, maximum 20 de prieteni pe an, fără comenzi cu cod de afiliat).
+  - **„Client Prime” (3.000 lei/12 luni → transport gratuit) e gata, dar OPRIT.** Shopify are deja 25 de reduceri automate, maximul permis. Detalii: `puncte/RECOMANDARE-SI-CLIENT-PRIME-2026-12-13.md`.
+- 13.12 (noapte): **Comparator lei/porție pe copia temei** `194655060343`, nepublicată (publicarea o face Marius). Metafield nou `custom.portii`, completat la 57 de produse. Detalii: `analiza-concurenta-2026-12-13/COMPARATOR-LEI-PE-PORTIE-PAS1.md`.
+- 13.12 (noapte): **Provocarea de 30 de zile pregătită:** PDF-ul, pagina nepublicată `provocarea-prime-30-de-zile`, e-mailurile, calendarul social, reclamele. Totul în `marketing/provocarea-30-zile-2027/`.

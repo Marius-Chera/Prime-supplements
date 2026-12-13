@@ -1161,3 +1161,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - 3 pachete noi pe obiectiv, cu aromă la alegere;
   - „Provocarea Prime Supplements – 30 de zile” (5.01–3.02.2027, recompensă 500 de Prime Puncte, fără cod și fără giveaway);
   - comparatorul lei/porție, pasul 1, pe o copie a temei (publică Marius).
+- 13.12 (seara), comparatorul lei/porție, pasul 1 – făcut pe tema-copie 194655060343 (nepublicată), detalii în `analiza-concurenta-2026-12-13/COMPARATOR-LEI-PE-PORTIE-PAS1.md`. Reguli stabilite la implementare:
+  - porțiile stau în metafield-ul `custom.portii` (pe variantă, cu valoare implicită pe produs) și se completează doar din ce scrie pe produs;
+  - calculul folosește mereu prețul curent, nu prețul tăiat; codurile din coș nu intră;
+  - la bucățile individuale (baton, plic, fiolă) rândul nu apare, ca să nu repete prețul; pachetele sunt excluse;
+  - publicarea o face Marius; pasul 2 (media pieței) rămâne neaprobat.

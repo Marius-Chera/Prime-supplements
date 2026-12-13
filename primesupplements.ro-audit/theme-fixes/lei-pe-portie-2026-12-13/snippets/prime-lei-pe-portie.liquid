@@ -1,0 +1,90 @@
+{%- comment -%}
+  Prime Supplements – rândul „X porții · Y lei pe porție” de sub preț (pasul 1 al comparatorului, 13.12.2026).
+  Porțiile: metafield custom.portii pe variantă; dacă lipsește, custom.portii pe produs. Gol sau 1 = rândul nu apare.
+  Prețul: prețul curent al variantei (variant.price), niciodată prețul tăiat.
+  Se actualizează la evenimentul Impact „variant:change”, filtrat după id-urile de variantă ale acestui produs.
+  Folosire: {%- render 'prime-lei-pe-portie', product: product -%}
+{%- endcomment -%}
+{%- liquid
+  assign pp_default = product.metafields.custom.portii.value | default: 0
+  assign pp_variant = product.selected_or_first_available_variant
+  assign pp_has_any = false
+  if pp_default > 1
+    assign pp_has_any = true
+  endif
+  for v in product.variants
+    assign pp_v = v.metafields.custom.portii.value | default: 0
+    if pp_v > 1
+      assign pp_has_any = true
+    endif
+  endfor
+-%}
+{%- if pp_has_any -%}
+  {%- liquid
+    assign pp_n = pp_variant.metafields.custom.portii.value | default: pp_default
+    assign pp_text = ''
+    if pp_n > 1
+      assign pp_cents = pp_variant.price | times: 1.0 | divided_by: pp_n | round
+      assign pp_lei = pp_cents | divided_by: 100
+      assign pp_bani = pp_cents | modulo: 100
+      if pp_bani < 10
+        assign pp_bani = '0' | append: pp_bani
+      endif
+      assign pp_mod = pp_n | modulo: 100
+      assign pp_de = ' de'
+      if pp_mod >= 1 and pp_mod <= 19
+        assign pp_de = ''
+      endif
+      assign pp_text = pp_n | append: pp_de | append: ' porții · ' | append: pp_lei | append: ',' | append: pp_bani | append: ' lei pe porție'
+    endif
+  -%}
+  <prime-lei-portie class="prime-lei-portie text-sm text-subdued" data-product-id="{{ product.id }}" {% if pp_text == blank %}hidden{% endif %}>
+    {{- pp_text -}}
+    <script type="application/json">
+      {%- capture pp_json -%}{"default":{{ pp_default }},"v":{ {%- for v in product.variants -%}"{{ v.id }}":{{ v.metafields.custom.portii.value | default: 0 }}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%} }}{%- endcapture -%}
+      {{- pp_json -}}
+    </script>
+  </prime-lei-portie>
+  <style>
+    .prime-lei-portie { display: block; margin-block-start: .25rem; }
+    .prime-lei-portie[hidden] { display: none; }
+  </style>
+  <script>
+    (function () {
+      if (window.customElements.get('prime-lei-portie')) return;
+      function fmt(n, cents) {
+        var c = Math.round(cents / n);
+        var lei = Math.floor(c / 100), bani = c % 100;
+        var m = n % 100;
+        var de = (m >= 1 && m <= 19) ? '' : ' de';
+        return n + de + ' porții · ' + lei + ',' + (bani < 10 ? '0' : '') + bani + ' lei pe porție';
+      }
+      class PrimeLeiPortie extends HTMLElement {
+        connectedCallback() {
+          var data = {};
+          try { data = JSON.parse(this.querySelector('script[type="application/json"]').textContent); } catch (e) { return; }
+          this._data = data;
+          this._onChange = this._onChange.bind(this);
+          document.addEventListener('variant:change', this._onChange);
+        }
+        disconnectedCallback() {
+          document.removeEventListener('variant:change', this._onChange);
+        }
+        _onChange(event) {
+          var variant = event.detail && event.detail.variant;
+          if (!variant || !this._data.v || !(String(variant.id) in this._data.v)) return;
+          var n = this._data.v[String(variant.id)] || this._data.default || 0;
+          var json = this.querySelector('script[type="application/json"]');
+          if (n > 1 && typeof variant.price === 'number') {
+            this.textContent = fmt(n, variant.price);
+            this.appendChild(json);
+            this.hidden = false;
+          } else {
+            this.hidden = true;
+          }
+        }
+      }
+      window.customElements.define('prime-lei-portie', PrimeLeiPortie);
+    })();
+  </script>
+{%- endif -%}

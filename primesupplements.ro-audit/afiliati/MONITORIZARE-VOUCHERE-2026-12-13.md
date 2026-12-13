@@ -32,5 +32,5 @@ Rulează în aplicația **Prime Afiliați** (repo `prime-afiliati`, modulul `src
 Prin tabelul D1 `voucher_reguli`, coloanele `nume`, `tipare`, `affiliate_id`, `suma_lunara`, `prag_vanzari`, `activ`, `nota`. Destinatarii e-mailului sunt în setarea `voucher_alert_dest` (implicit doar Marius).
 
 ## Ce e încă de lămurit
-- **MIHAI500DECEMBRIE2026:** nu știm al cui e. Regula „Mihai” e pusă provizoriu, fără afiliat.
+- **MIHAI500DECEMBRIE2026:** e Mihai Diaconu, care ajută la promovări. Voucherul de 500 lei pe lună e aprobat de Marius pe 13.12.2026.
 - **Panou în aplicație:** deocamdată verificarea merge doar pe e-mail și în D1. Se poate adăuga un tab „Vouchere” în Prime Afiliați.

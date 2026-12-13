@@ -1169,3 +1169,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 ### 13.12.2026 – Christmas Sale: câte mesaje trimitem
 - Marius: „prea multe erau 7”. Pe campanie: **maximum 4 e-mailuri (3 către clienți + 1 către sportivi) și 2 SMS-uri.** Teaserul, al doilea e-mail către sportivi și mulțumirea au rămas ciorne.
+- **13.12 – reel-uri săptămânale cu voice-over:** Marius vrea reel-uri în fiecare săptămână (sală + acasă), montate de Claude. Propunerea: 2 pe săptămână, cu vocea lui înregistrată separat; vocea AI (ElevenLabs) doar ca rezervă. Fluxul e în `social/REELS-SAPTAMANAL-GHID.md`. Mai rămân de hotărât: instalarea Whisper și un reel de probă.

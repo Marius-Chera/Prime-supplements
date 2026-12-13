@@ -4039,3 +4039,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Programate: e-mail sportivi 19.12 10:00, Lansare 21.12 09:00, SMS 21.12 10:00, Mai ai 5 zile 23.12 10:00, Mai ai 48 de ore 26.12 10:00, SMS 27.12 10:00.
   - Rămân ciorne și nu pleacă: Teaser 20.12, al doilea e-mail către sportivi 21.12, Mulțumire 30.12.
   - Detalii în `christmas-sale-2026/PROGRAMARE.md`.
+- 13.12 (noapte): **Reel-uri săptămânale cu voice-over: ghidul de lucru.** Marius vrea reel-uri în fiecare săptămână, de la sală și de acasă, cu voice-over, montate de Claude. Am verificat: fișa de filmare din 24.11 există, dar cele 12 foldere din `D:\Prime Supplements\REELS\decembrie-2026` sunt goale. Pe PC există ffmpeg 9, dar Whisper (transcrierea pentru subtitrări) nu e instalat. Ghidul cu fluxul, variantele de voce și regulile de filmare e în `social/REELS-SAPTAMANAL-GHID.md`.

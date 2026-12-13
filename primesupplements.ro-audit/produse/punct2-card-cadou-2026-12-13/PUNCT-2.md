@@ -81,3 +81,12 @@ Marius: „da -3 cutii + 45 plicuri ca să avem stoc suficient, apoi fă oferta 
    - Cadoul: 1 plic Prime Whey Go, la orice aromă (cele 7 variante „Plic 30g”), redus 100 %, o dată pe comandă.
    - Se combină cu reducerile pe produs (codurile sportivilor), pe comandă și pe transport.
    - Nu s-a pus nimic în bara de sus, cum a cerut Marius. Clientul pune singur plicul în coș.
+
+## 13.12 – verificare după sincronizare
+- Shopify (după sincronizarea Oblio):
+  - Plic 30g: Strawberry, White Chocolate Raspberry, Toffee, Salted Caramel și Blueberry au câte 45; Chocolate Coconut și Bourbon Vanilla au 0.
+  - Cutii: 2 / 8 / 56 / 0 / 76.
+- Test în coș (cart.js, fără checkout, coșul golit după test):
+  - Whey 2 kg + cutie Whey Go + plic = 550 lei: plicul costă **0** („Cadou: un plic Prime Whey Go la comenzile peste 400 lei”).
+  - Cutie + plic = 160 lei: plicul se plătește. Se aplică oferta −3 % pe 2 bucăți Whey Go, deci plicul iese 9,70 lei.
+- Atenție: linkul de coș `/cart/<variantă>:<buc>` duce direct în checkout. Pentru teste se folosește `/cart/add.js` / `cart.js`.

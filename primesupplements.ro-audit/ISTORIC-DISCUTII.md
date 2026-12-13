@@ -1097,3 +1097,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ## 13.12.2026 – Pre-workout-urile în răspunsurile AI
 - Marius: Gemini greșește când spune că avem puține pre-workout-uri; avem Nitrox 3D, Nitrox No-Stim, Combat Pro, Combat Pro 2.0, cu formule mai complexe și mai multe ingrediente pe produs decât Genius Nutrition.
 - Făcut: pagina pentru asistenți AI completată live cu cele 5 formule și dozele de pe etichetă; `llms.txt` completat pe o temă copie (de publicat de Marius). Comparația cu Genius nu apare pe site (regula din 29.11), doar faptele noastre.
+- 13.12, completare: Marius a observat că asistentul de cumpărături există deja (chatul Shopify de pe site). Corect, raportul a fost corectat. Am cerut să începem cu el, deci s-a făcut butonul „Întreabă despre acest produs” pe pagina de produs (tema copie 194654470519, de publicat).

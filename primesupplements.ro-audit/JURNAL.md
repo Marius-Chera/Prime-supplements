@@ -3776,3 +3776,18 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - Greșit: gama „de bază” fără formule complexe (pre-workout reparat azi); ChatGPT descrie Prime Whey după produsul **Z-Konzept „Prime Whey Protein”** (blend, lecitină de soia, stevia; surse fitnessshop.cz și recosport.ro); confuzia cu QNT; livrarea 700 lei / Netopia dintr-o copie veche a Termenilor.
 - Adevărat sau parțial: mai puține arome decât MyProtein (7 + 7), fără buletine de analiză publice, puține recenzii externe, prețuri mediu–premium, Creapure 500 g fără stoc azi.
 - De verificat intern: glicina și L-lizina din Prime Whey față de cele 24,4 g de proteine din tabel. Nimic schimbat; propunerile așteaptă „da”.
+
+## 2026-12-13 – Asistentul de cumpărături: îl aveam deja + buton la vedere pe pagina de produs (tema copie)
+- 13.12 (Marius: „începe cu asistentul de cumpărături, eu credeam că îl avem cu răspunsurile AI de la chatbot-ul din Shopify de pe prima pagină”): **corect, îl avem.** Butonul „Chat” din stânga-jos (din 23.10) e asistentul de cumpărături Shopify (`<shopify-chat>`). Am greșit în raportul de concurență, unde scria că nu avem nimic; raportul e corectat.
+- Testat live, cu 3 întrebări (apar ca discuții de test în Shopify Inbox):
+  - „începător, masă musculară, buget 300 lei” → Prime Whey 1 kg + creatină = 284 lei, cu carduri „Adaugă în coș”;
+  - „slăbesc 10 kg până de Crăciun” → refuză corect promisiunea, dar nu propune nimic mai departe;
+  - pe Prime Whey 2 kg, „câtă proteină are o porție” → 24,4 g, 66 de porții, preparare, card de produs.
+- Mai are: „Compară sugestiile”, plată din chat, predare la un om din echipă. E la nivelul Mia (Balkan) și Fuel Coach (MyProtein).
+- Ce lipsea față de concurenți: **intrarea la vedere**. Pe **tema copie „Prime – buton Întreabă asistentul (13.12)” (194654470519)**, făcută din MAIN 194654437751, am pus butonul „Întreabă despre acest produs” sub „Adaugă în coș” (contur roșu, sub el textul „Răspuns pe loc: porții, arome, cum se folosește și ce se potrivește cu el”). Butonul deschide chatul, care știe pe ce produs e clientul.
+  - Fișiere: `snippets/prime-intreaba-asistent.liquid` (nou) + 2 rânduri în `snippets/prime-livrare.liquid` (ramura de pagină de produs; coșul nu e atins); MD5 verificate.
+  - Butonul se ascunde singur dacă chatul nu se încarcă.
+  - Notă tehnică: chatul se deschide cu `show()`, pentru că `open` e o proprietate, nu o funcție.
+  - Copii în `theme-fixes/intreaba-asistent-2026-12-13/`.
+- Verificat în previzualizare: pe desktop și pe telefon (375 px, fără depășire), iar butonul deschide chatul.
+- **De publicat de Marius:** tema 194654470519.

@@ -21,7 +21,7 @@ Aici apare doar ce e **nou** față de ele.
 ## 1. Pe scurt
 
 În cele 18 zile de la analiza din 25.11, concurenții au venit cu 6 lucruri noi:
-1. **asistent AI de cumpărături** pe site;
+1. **asistent AI de cumpărături** pe site (îl avem și noi, din 23.10 – corectat 13.12);
 2. **mecanici de Crăciun fără reducere de preț**: calendar de Advent, cadou la prag, ofertă pe zi;
 3. **fidelizare cu niveluri și recomandări**;
 4. **formate noi de produs**: creatină jeleuri sau de mestecat, clear whey, cafea proteică, produse pentru somn;
@@ -50,7 +50,7 @@ Ce rămâne în urmă e mai ales **experiența de cumpărare**: asistent, cadour
 | **BioTechUSA** | chat „Molin AI” + rezumat AI al recenziilor | shop.biotechusa.ro (13.12) |
 | **GymBeam** | chatboți la relații cu clienții (timp de răspuns la jumătate), căutare cu AI | nutraingredients.com (25.08.2026) |
 
-**Prime:** nimic pe site. Avem însă deja tehnologia de chat (Chera Hub: Worker + App Proxy, ciorne în 10–20 s).
+**Prime – CORECTAT 13.12 (observația lui Marius):** avem asistentul! Butonul „Chat” din stânga-jos (din 23.10) este asistentul de cumpărături Shopify (`<shopify-chat>`). Testat live pe 13.12 cu 3 întrebări: (1) „începător, masă musculară, 300 lei” → Prime Whey 1 kg + creatină = 284 lei, carduri cu „Adaugă în coș”; (2) „slăbesc 10 kg până de Crăciun” → refuză corect promisiunea, dar nu duce mai departe; (3) pe pagina Prime Whey, „câtă proteină are o porție” → 24,4 g, 66 de porții, preparare, card produs. Are și „Compară sugestiile”, plată din chat și predare la un om. **Ce lipsea față de concurenți era doar intrarea la vedere** (Nutriland și MyProtein au buton pe pagină) → butonul „Întreabă despre acest produs” sub „Adaugă în coș”, pe tema copie `194654470519`, de publicat de Marius.
 
 ### 2.2 Crăciun: valoare fără să tai prețul
 | Cine | Mecanica |
@@ -118,7 +118,7 @@ Ce rămâne în urmă e mai ales **experiența de cumpărare**: asistent, cadour
 
 | # | Gap | Cine e înainte | Ce avem noi | Efort | Cere „da” |
 |---|---|---|---|---|---|
-| 1 | **Asistent de cumpărături pe site** (recomandă, adaugă în coș, răspunde despre doză și combinații) | Balkan, MyProtein, Nutriland, BioTechUSA | tehnologia Chera Hub; 209 produse cu FAQ și schemă bună | mediu (2–3 zile) | da: element nou pe site + cost API |
+| 1 | ~~Asistent de cumpărături pe site~~ **îl avem (chatul Shopify, corectat 13.12)**; lipsea doar butonul la vedere pe pagina de produs | Balkan, MyProtein, Nutriland, BioTechUSA | buton „Întreabă despre acest produs” pe tema copie 194654470519 | gata | da: publicarea temei |
 | 2 | **Recomandă un prieten + niveluri** în Prime Puncte | Balkan, Vilgain, MyProtein | Prime Puncte live, fără recomandări sau niveluri | mic (extensie a aplicației) | da: e o reducere |
 | 3 | **Card cadou + cadou la prag** (nu procent) | GymBeam, Genius, Vilgain, Balkan | nimic | mic (cardul e nativ Shopify) | da |
 | 4 | **Răspuns la Nutriland pe Omega 3 / Magneziu / D3 + K2**: fișă de încredere pe produs (doză, UE, certificare, analize) + articole „câte capsule” | Nutriland (din 25.11) | produse mai vechi și bine stocate (899 / 715 / 70 buc.), dar fără bloc de dovezi | mic | nu pentru texte; da pentru preț |
@@ -146,6 +146,6 @@ Ce rămâne în urmă e mai ales **experiența de cumpărare**: asistent, cadour
 1. **Acum, fără cost:** fișa de încredere pe Omega-3, Magneziu, D3 + K2 + 3 articole „câte capsule / ce doză” (răspunsul la Nutriland). Primul articol „cel mai bun X” (creatina), doar cu produsele noastre, cu lei pe porție.
 2. **Până la Crăciun, cu „da”:** card cadou Shopify (nu e reducere, se vinde ca produs) și un plic Whey Go cadou la comenzile peste 300 lei.
 3. **Ianuarie, cu „da”:** Prime Puncte cu „recomandă un prieten” (de ex. 1.000 de puncte = 30 lei pentru fiecare) și un nivel „Client Prime” cu transport gratuit tot anul de la un prag anual.
-4. **Ianuarie–februarie, cu „da”:** asistentul de cumpărături pe primesupplements.ro (pe tehnologia Chera Hub, cu mențiuni UE, fără sfaturi medicale).
+4. ~~Asistentul de cumpărături~~ există (chatul Shopify); FĂCUT 13.12: butonul „Întreabă despre acest produs” pe tema copie 194654470519, de publicat.
 5. **Decizie de catalog (Marius):** cerem la Pro Nutrition oferta pentru Clear Whey Prime și creatina jeleuri.
 6. **De urmărit:** integrarea Cargus în Sameday (API-ul din Total Admin), locker pe site (D22), marcarea reclamei în contractele afiliaților (DFA), regula AI Act pentru scenele generate.

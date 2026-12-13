@@ -3,7 +3,7 @@
 Cerut de Marius: „raspunde petronelei ca la zinc mergem pe bisglicinat dupa ce se termina etcihetele cu zinc citrat , si ca am insistat la Craiova la dr. Manea cu produsele potasiu si chrom si asteptam raspuns”.
 
 **Unde:** Yahoo, răspuns în firul „Re: Fw: Stadiu NOTIFICARI - PRIME SPORT” (mesajul ei din 2.12, 10:17), CC Marta Nagy, ca la mesajul ei.
-**Stare:** NETRIMIS – așteaptă „da”.
+**Stare:** TRIMIS 13.12.2026, seara (Marius: „Da, trimite”), răspuns la mesajul ei din 2.12, 13:22, Către Petronela, CC Marta Nagy. Verificat în Trimise.
 
 Context folosit:
 - Stocul de etichete din 2.12: **ETICHETA PRIME ZINC CITRATE 80 CAPSULES – 188 buc.**

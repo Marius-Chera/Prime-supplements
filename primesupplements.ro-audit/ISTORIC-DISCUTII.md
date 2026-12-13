@@ -1107,3 +1107,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - Pe viitor, recepția poate fi împărțită: o parte din cutii intră direct ca plicuri, pe același NIR.
   - −3 cutii și +45 de plicuri pe aromă.
   - Cadoul: un plic Whey Go la alegere, la comenzile peste 400 de lei (nu 300). Nu apare în bara de sus.
+- **13.12 – Christmas Sale (Marius):** campanie de Crăciun după modelul Black Friday 2026, cu temă de Crăciun (e-mailuri, SMS-uri, postări, sportivi), plan în `CHRISTMAS-SALE-2026-12-20.md`.
+  - **Perioada:** 21–27.12.
+  - **Codul:** `CHRISTMAS10` în locul lui `BF10`, 10 %. Clientul folosește fie `CHRISTMAS10`, fie codul unui sportiv, iar sportivii își primesc comisionul.
+  - **Prețurile:** reduse pe site cu 10–20 % pe fiecare produs, calculate de Claude pe marjă (minimum 10 %).
+  - Excepția de la regula „fără coduri noi” se trece în `CLAUDE.md` când se creează codul.

@@ -4089,3 +4089,13 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Cost real:** îl calculează la folosire.
   - **E-mail:** către Marius la fiecare voucher nou și un rezumat pe 1 ale lunii.
   - **Verificare înainte de deploy:** cele 22 de coduri din decembrie au fost clasificate corect, fără alerte.
+
+## 2026-12-13 (seara) – Corecturi produse, Cardio Calm, plic cadou verificat
+- **Plicul cadou Whey Go** (reducerea automată 2427519369591) testat în coș: la 390 + 55 lei, plicul ajunge la 0 lei. La exact 400 lei inclusiv plicul nu se aplică, fiindcă plicul intră și el în sumă și pragul îl numără doar pe restul. Oferta merge până pe 6.01.
+- **Cardio Calm:** `custom.portii` = 100, cerut de Marius. Pe pagină apare acum „lei pe porție”, ca la Testo Revive.
+- **Numele aromelor** (Marius: „confirm”):
+  - EAA: „Strawberry &amp; Kiwi” → „Strawberry & Kiwi”;
+  - Prime Whey Go: „Toffe Chocolate” → „Toffee Chocolate” și „Salted caramel” → „Salted Caramel”. Aici am corectat eticheta metaobiectelor `shopify--flavor`, folosite doar de Whey Go; variantele și ID-urile au rămas aceleași.
+- **Baton caramel sărat:** am scos rândul cu fibrele, care se contrazicea: 100 mg la 100 g, dar 400 mg la 55 g. L-am scos din descriere și din `custom.ingrediente`. Declararea fibrelor e opțională (Reg. 1169/2011). Rămâne de pus valoarea corectă după poza cu spatele ambalajului.
+- **Pachete** (Marius: „da” + „încă 20 de pachete, peste −10 %”): cele 5 pachete vechi se arhivează și primesc redirect, iar cele 20 de pachete noi sunt în lucru (`produse/pachete-2026-12-13/PACHETE-20-NOI-2026-12-13.md`).
+- **Comanda minimă de 100 lei**, cu excepție la codurile afiliaților: verificat cum se poate. Magazinul e pe planul Grow, iar validările de checkout din aplicații proprii (Shopify Functions) merg doar pe Plus. Variantele sunt la Marius.

@@ -1200,3 +1200,12 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - Voucherele lui Drăgoi din septembrie au fost probabil premii. Drăgoi nu are voucher lunar.
   - Eduard Paul primește 400 lei doar dacă vinde peste 3.000 lei cu codul.
   - Bercioiu = Rammy10, Romila = Icce10, Olteanu = Bty.
+
+## 13.12.2026 (seara) – Decizii Marius
+- „Da” la arhivarea celor 5 pachete vechi, cu redirect. În plus, **20 de pachete noi, cu reducere mai mare de 10 %**: „ca și cum ar lua cu codul de afiliat”, marja iese fiindcă nu plătim comision.
+- „Fă planul PDF” la provocarea din ianuarie.
+- Cardio Calm are 100 de porții.
+- **Confirmă „Recomandă un prieten”:** prietenul are comandă minimă de 100 lei și nu se dau puncte la comenzile cu cod de afiliat.
+- Vrea **comandă minimă de 100 lei pe tot site-ul**, cu excepție doar la comenzile cu voucherele afiliaților. Am verificat dacă se poate (vezi JURNAL).
+- Avertizările EFSA (zinc, B6, citrat de magneziu): „deocamdată nu”.
+- Corecturile de pe produse (fibrele batonului, numele aromelor): confirmate.

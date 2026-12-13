@@ -58,3 +58,26 @@ Nomenclatorul Oblio (citit 13.12) are deja:
 - Cutiile, cu stocul ONLINE: White Choc Raspberry 11, Chocolate Coconut 0, Strawberry 5 (+1 SHOP), Blueberry Vanilla 79, Salted Caramel 3, Toffee 59, Bourbon Vanilla 0 (+1 SHOP).
 
 Nu am creat nimic: a crea încă 7 produse ar dubla nomenclatorul. Propunerea este să completez cele 7 existente: codul 40020266000x, TVA 21 %, preț 10 lei. Aștept decizia lui Marius.
+
+## 13.12 (seara) – FĂCUT, cu „da”-ul lui Marius
+Marius: „da -3 cutii + 45 plicuri ca să avem stoc suficient, apoi fă oferta la comenzi peste 400 lei, primesc un plic gratis pe care și-l aleg ei din ce aromă vor, dar nu mai punem și în bara de sus”.
+1. **Oblio, cele 7 produse „Prime Whey Go - plic - <aromă>” existente au fost completate** (nu s-au creat altele noi):
+   - Cod produs 4002026600017…600079.
+   - Gestiunea ONLINE: 10 lei cu TVA inclus, TVA 21 % (era 0 lei, „Scutită”). Prețurile de la SHOP au rămas cum erau.
+   - De verificat de Marius: plicul Chocolate Coconut are la SHOP prețul de 140 de lei. Probabil e o greșeală; n-am atins SHOP.
+2. **Inventarul INVPRS 8301 a fost emis** (13.12.2026, gestiunea ONLINE, mențiune „Desfacere cutii Prime Whey Go în plicuri…”), cu diferența valorică 0,00 lei:
+
+   | Aromă | Cutii (scriptic → faptic) | Plicuri | Cost plic fără TVA |
+   |---|---|---|---|
+   | Blueberry Vanilla | 79 → 76 | 0 → 45 | 3,362 (50,43 / 15) |
+   | Toffee Chocolate | 59 → 56 | 0 → 45 | 3,362 |
+   | White Chocolate Raspberry | 11 → 8 | 0 → 45 | 3,33 (49,95 / 15) |
+   | Strawberry Cheesecake | 5 → 2 | 0 → 45 | 3,33 |
+   | Salted Caramel | 3 → 0 | 0 → 45 | 3,33 |
+
+   Chocolate Coconut și Bourbon Vanilla nu au cutii în ONLINE, așa că au rămas fără plicuri.
+3. **Shopify, reducerea automată** „Cadou: un plic Prime Whey Go la comenzile peste 400 lei” (`gid://shopify/DiscountAutomaticNode/2427519369591`), ACTIVĂ de pe 13.12, fără dată de sfârșit:
+   - Condiția: produse din „Toate produsele” de minimum 400 de lei.
+   - Cadoul: 1 plic Prime Whey Go, la orice aromă (cele 7 variante „Plic 30g”), redus 100 %, o dată pe comandă.
+   - Se combină cu reducerile pe produs (codurile sportivilor), pe comandă și pe transport.
+   - Nu s-a pus nimic în bara de sus, cum a cerut Marius. Clientul pune singur plicul în coș.

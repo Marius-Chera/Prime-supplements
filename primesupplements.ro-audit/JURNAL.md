@@ -3891,3 +3891,8 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - Butonul „Am trimis-o” pentru depozit nu a fost apăsat niciodată (jurnalul aplicației e gol). Transferul s-a făcut direct în Oblio, nu din lista generată.
 - Nimic modificat.
 - 13.12, seara: **corecție TVA**: oferta Zinc/NAC calculată greșit cu 11 %; suplimentele au 21 % (Marius a observat). **Pachet NAC + Zinc** în loc de prețuri individuale (Marius: în Reduceri nu se combină codurile sportivilor): 69 lei în loc de 114 (−39 %), profit ~14,50 lei/pachet. Produs creat în Shopify (`pachet-nac-zinc`, DRAFT; componentele se leagă din aplicația Shopify Bundles, conectorul nu mai are voie), imagine în stilul pachetelor (`social/2026-12-13-pachet-nac-zinc/make.py`), mail în designul Prime (`email-marketing/campanii/2026-12-pachet-nac-zinc.html`). Detalii: `furnizori/OFERTA-ZINC-NAC-2026-12-13.md`.
+- 13.12 (seara): **plicul Prime Whey Go la bucată + cadou la comenzile peste 400 de lei**, cu „da”-ul lui Marius. Detalii: `produse/punct2-card-cadou-2026-12-13/PUNCT-2.md`.
+  - Oblio: completate cele 7 plicuri existente (cod 40020266000x, ONLINE 10 lei, TVA 21 %).
+  - Oblio: **inventarul INVPRS 8301** (ONLINE): −3 cutii și +45 de plicuri la Blueberry Vanilla, Toffee Chocolate, White Chocolate Raspberry, Strawberry Cheesecake și Salted Caramel. Diferența valorică e 0.
+  - Shopify: **reducerea automată „Cadou: un plic Prime Whey Go la comenzile peste 400 lei”**, activă, fără bara de sus.
+  - De verificat: plicul Chocolate Coconut are la SHOP prețul de 140 de lei.

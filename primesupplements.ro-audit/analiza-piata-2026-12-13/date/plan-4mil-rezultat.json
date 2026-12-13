@@ -1,0 +1,30 @@
+{
+ "rows": [
+  {
+   "cifra_afaceri": 3998780,
+   "crestere_pct": 62.6,
+   "marja_bruta": 1264292,
+   "marja_bruta_pct": 31.6,
+   "costuri_variabile": 214101,
+   "costuri_fixe": 790343,
+   "reclame": 48000,
+   "alte_venituri": 34367,
+   "rezultat_brut": 246215,
+   "impozit_profit": 11818,
+   "rezultat_net": 234397,
+   "rezultat_net_luna": 19533
+  }
+ ],
+ "meta": [
+  {
+   "label": "plan-4mil.mjs",
+   "value": "// Planul „4 milioane în 2027”. Rulare: node plan-4mil.mjs (după model-2027.mjs, citește scenarii-2027.json)\nimport fs from 'fs';\nconst sc = JSON.parse(fs.readFileSync('scenarii-2027.json', 'utf8')).rows[0]; // 2026 estimat\nconst BAZA = sc.cifra_afaceri, MARJA_BAZA = sc.marja_bruta / sc.cifra_afaceri;\nconst VAR = sc.costuri_variabile / sc.cifra_afaceri, FIXE = sc.costuri_fixe, ALTE = sc.alte_venituri;\nconst RECLAME = 4000 * 12, OM_DEPOZIT = 72000; // un angajat în plus la depozit/ambalare (cost total ~6.000 lei/lună)\n// Pârghii: cifra de afaceri în plus în 2027 față de 2026 și marja brută pe canal (după comisioane)\nconst parghii = [\n  { cod: 'P1', parghie: 'Site: ritmul de acum (SEO, e-mail, recenzii)', canal: 'online', plus: 150000, marja: MARJA_BAZA, de_la: 'ianuarie' },\n  { cod: 'P2', parghie: 'Site: coș mediu înapoi la ~320 lei și recumpărare (pachete, formate mari, Prime Puncte, abonamente)', canal: 'online', plus: 250000, marja: MARJA_BAZA, de_la: 'februarie' },\n  { cod: 'P3', parghie: 'B2B cu agentul: 10 săli noi pe lună, +40.000 lei/lună', canal: 'B2B', plus: 480000, marja: 0.29, de_la: 'ianuarie' },\n  { cod: 'P4', parghie: 'Revânzători: 25 de magazine de suplimente care ne revând', canal: 'revânzători', plus: 300000, marja: 0.25, de_la: 'martie' },\n  { cod: 'P5', parghie: 'eMAG: tot catalogul + Fulfilled by eMAG pe produsele de bază', canal: 'eMAG', plus: 150000, marja: 0.20, de_la: 'februarie' },\n  { cod: 'P6', parghie: 'Farmacii: 2 rețele (crema de orez, Prime Whey, Creapure, apoi Prime Health)', canal: 'farmacii', plus: 150000, marja: 0.25, de_la: 'iulie' },\n  { cod: 'P7', parghie: 'PrimeStore Sibiu + standuri la concursuri', canal: 'magazin', plus: 60000, marja: 0.40, de_la: 'aprilie' },\n];\nparghii.forEach(p => { p.marja_pct = Math.round(p.marja * 1000) / 10; p.marja_lei = Math.round(p.plus * p.marja); delete p.marja; });\nconst plus = parghii.reduce((a, p) => a + p.plus, 0);\nconst ca = BAZA + plus;\nconst marja = BAZA * MARJA_BAZA + parghii.reduce((a, p) => a + p.marja_lei, 0);\nconst v = ca * VAR, fixe = FIXE + OM_DEPOZIT;\nconst rez = marja + ALTE - RECLAME - v - fixe;\nconst imp = rez > 0 ? rez * 0.3 * 0.16 : 0;\nconst r = Math.round;\nconst rezultat = [{ cifra_afaceri: r(ca), crestere_pct: r((ca / BAZA - 1) * 1000) / 10, marja_bruta: r(marja), marja_bruta_pct: r(marja / ca * 1000) / 10, costuri_variabile: r(v), costuri_fixe: r(fixe), reclame: RECLAME, alte_venituri: r(ALTE), rezultat_brut: r(rez), impozit_profit: r(imp), rezultat_net: r(rez - imp), rezultat_net_luna: r((rez - imp) / 12) }];\n// Ținte pe trimestru (rampă): media lunară crește de la ~250.000 la ~433.000\nconst trim = [{ trimestru: 'T1 2027', tinta_luna: 250000 }, { trimestru: 'T2 2027', tinta_luna: 300000 }, { trimestru: 'T3 2027', tinta_luna: 350000 }, { trimestru: 'T4 2027', tinta_luna: 433000 }];\ntrim.forEach(t => t.tinta_trimestru = t.tinta_luna * 3);\nconst self = fs.readFileSync(new URL(import.meta.url), 'utf8');\nconst meta = [{ label: 'plan-4mil.mjs', value: self, type: 'code', lang: 'javascript' }, { label: 'Baza', value: 'scenarii-2027.json, rândul „2026 estimat” (din SAGA)' }];\nfs.writeFileSync('plan-4mil.json', JSON.stringify({ rows: parghii, meta }, null, 1));\nfs.writeFileSync('plan-4mil-rezultat.json', JSON.stringify({ rows: rezultat, meta }, null, 1));\nfs.writeFileSync('plan-4mil-trimestre.json', JSON.stringify({ rows: trim, meta }, null, 1));\nconsole.log(plus, JSON.stringify(rezultat[0]), trim.reduce((a, t) => a + t.tinta_trimestru, 0));\n",
+   "type": "code",
+   "lang": "javascript"
+  },
+  {
+   "label": "Baza",
+   "value": "scenarii-2027.json, rândul „2026 estimat” (din SAGA)"
+  }
+ ]
+}

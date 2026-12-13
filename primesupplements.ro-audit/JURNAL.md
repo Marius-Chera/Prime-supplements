@@ -4047,3 +4047,10 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Creștere Prime:** 2024 +234,9 %, 2025 +44,2 %, 2026 estimat ~+11 %. Nișa a crescut cu +10 % în 2025.
   - **2027 cu reclame de 4.000 lei/lună și vânzări +10 %:** ~+28.700 lei profit net pe an (~2.400/lună). Pragul de rentabilitate e ~2,6 mil. lei.
   - Unde găsești tot: `analiza-piata-2026-12-13/PIATA-SUPLIMENTE-SI-ESTIMARE-2027.md`, datele și scripturile în `date/`, raportul cu grafice în https://claude.ai/artifact/Eix4ghAbFPr6kHib364d44 (privat).
+- 13.12 (seara): **Planul „4 milioane lei în 2027”** (cerut de Marius), doar calcul, nimic schimbat în magazin. În `analiza-piata-2026-12-13/PLAN-4-MILIOANE-2027.md`:
+  - **Cât lipsește:** ~1,54 mil. lei (+63 % față de 2026), adică media pe lună trebuie să crească de la ~205.000 la ~333.000 lei.
+  - **Pârghiile P1–P7, cu sumele, marjele și luna de pornire:** site +400.000 (trend + coș mediu), B2B cu agentul +480.000, revânzători +300.000, eMAG +150.000, farmacii +150.000, PrimeStore/standuri +60.000.
+  - **Ținte pe trimestru:** 250k, 300k, 350k, 433k pe lună.
+  - **Profit la 4 mil.:** ~+234.000 lei (~19.500/lună), cu reclame tot la 4.000/lună și un om în plus la depozit.
+  - **Risc:** încă ~300.000–400.000 lei blocați în stoc.
+  - **Unde e restul:** modelul e în `date/plan-4mil.mjs`. Secțiunea „Planul 4 milioane” e adăugată în raportul cu grafice. PDF-urile pentru Ovidiu, cu și fără plan, se fac cu `date/build-raport-pdf.mjs` și sunt în `raport-piata-2027*.pdf`.

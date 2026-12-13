@@ -1178,3 +1178,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - Fără +10 %, rezultatul e ~−39.000 lei.
   - Ținta de 20.000–25.000 lei/lună cere și restul soluțiilor din `contabilitate/PLAN-PROFIT-2027.md`.
 - **Unde e analiza:** `analiza-piata-2026-12-13/PIATA-SUPLIMENTE-SI-ESTIMARE-2027.md`. Nu s-a decis nimic nou.
+- **Marius (seara):** „fă un plan să ajungem la 4 milioane pe 2027, și trimite raportul actual la Ovidiu pe mail”.
+- **Răspuns:** planul e în `analiza-piata-2026-12-13/PLAN-4-MILIOANE-2027.md`.
+  - Diferența vine din canale noi (B2B cu agentul, revânzători, eMAG, farmacii), nu din reclame.
+  - La 4 mil., profitul net e ~19.500 lei/lună.
+- **Deschise pentru Marius:** confirmarea țintei, farmaciile extinse, marjele formatelor mari, pagina „Devino revânzător” și sursa celor ~300.000–400.000 lei pentru stoc.

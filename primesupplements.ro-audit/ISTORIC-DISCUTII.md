@@ -1122,3 +1122,12 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Marius: aplicația are „prea multe detalii, fură din concentrarea ochiului”; trebuie să fie mai ușor de citit și elementele mai ușor de găsit.
 - Decizie: textele lungi de ajutor stau pe un singur rând, iar click arată tot textul. Tabelele nu mai au linii verticale și rânduri alternante. Butoanele sunt grupate pe rol, iar ce se folosește rar stă sub „Mai multe”. Asta înlocuiește cerința din 13.11 („linii și coloane mai evidente”).
 - Facturile primite fără plată în extras stau jos de tot (tabelul 5), strânse implicit.
+- 13.12 (seara), decizii Marius pe lista „ce mai e de făcut legat de adversari”:
+  1. **NU facem card cadou** („avem deja destule oferte”).
+  2. **NU facem încă Clear Whey sau creatină gummies.**
+  3. Comparatorul lei/porție: a întrebat cum se face → propunere în `analiza-concurenta-2026-12-13/PROPUNERI-PACHETE-WINTER-ARC-COMPARATOR-2026-12-13.md` §D.
+  4. **NU facem locker** („nu avem easybox”).
+  5. **Prime Puncte: „recomandă un prieten” + nivelul „Client Prime”, de acum** (1.000 de puncte fiecare; prag 1.500 lei/12 luni pentru transport gratuit, ales de Claude după modelul Balkan).
+  6. „Winter Arc”: a întrebat ce e → explicat în același document, §C.
+  7. Pachete: „vino cu propuneri” → §A–B. Problemă găsită: Duo Magneziu e mai scump decât 2 bucăți separat, după prețul de 55 de lei.
+  8. **20 de articole „cel mai bun X”, publicate toate până pe 1 ianuarie** → `blog-automation/cel-mai-bun-x-2026-12-13/BRIEF.md`.

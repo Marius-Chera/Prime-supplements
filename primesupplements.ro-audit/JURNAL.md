@@ -3966,3 +3966,6 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
     - Urcate în Shopify Files ca `craciun-*.jpg`, toate READY.
   - **Colecția `/collections/christmas-sale`** (`gid://shopify/Collection/700539699575`): 40 de produse, cele cu preț de Crăciun, alese manual. Ordonate după vânzări, cu SEO, publicată doar pe magazinul online și neadăugată în meniu.
   - **Pagina `/pages/kit-sportivi-craciun`** (`gid://shopify/Page/705167262071`): textul din `christmas-sale-2026/TEXTE.md` §15 și cele 16 imagini. Se publică automat pe 19.12 la 09:00. Sursa: `christmas-sale-2026/kit/kit-sportivi-craciun.html`.
+- 13.12 (seara): pornite **20 de articole „cel mai bun X”**, programate zilnic 14–31.12 la 12:30, plus două la 16:30 pe 20 și 27.12 (`blog-automation/cel-mai-bun-x-2026-12-13/`). Pornită și extinderea **Prime Puncte** („recomandă un prieten” + „Client Prime”).
+  - Scrise propunerile pentru pachete, Winter Arc și comparator (`analiza-concurenta-2026-12-13/PROPUNERI-PACHETE-WINTER-ARC-COMPARATOR-2026-12-13.md`).
+  - Găsit: pachetul Duo Magneziu (115 lei) e mai scump decât 2 bucăți (110 lei). Prețurile tăiate ale pachetelor cu D3 + K2, Magneziu și Omega-3 sunt încă cele vechi.

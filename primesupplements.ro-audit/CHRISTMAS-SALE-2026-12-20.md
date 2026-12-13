@@ -142,6 +142,8 @@ Rezultate Black Friday, atribuite de theMarketer pe e-mail și SMS: ~78 de tranz
 
 ## 8. Texte (adaptate după Black Friday, de aprobat înainte de construire)
 
+> **13.12 (noapte): înlocuit de `christmas-sale-2026/TEXTE.md`** – textele complete pentru 21–27.12, cu „până la 28 %” și „un singur cod pe comandă”. Ciornele de mai jos au datele vechi (20–31.12) și nu se mai folosesc.
+
 Regulile:
 - fără mențiuni de sănătate neautorizate și fără superlative;
 - termenul și prețurile tăiate sunt cele reale;

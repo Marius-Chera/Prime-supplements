@@ -3940,3 +3940,12 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
     - `prime-christmas-sale-preturi-final-28-12` (28.12, 00:00) pune înapoi valorile din backup.
     - Ambele verifică prețul live înainte de orice schimbare și nu ating variantele modificate între timp.
   - Nimic schimbat încă în magazin.
+- 13.12 (noapte): **Christmas Sale: textele complete scrise, de aprobat** (Marius: „Da, scrie textele”). Fișierul e `christmas-sale-2026/TEXTE.md`.
+  - **Ce conține:** e-mailurile (2 către sportivi, teaser, lansare, reamintire, 48 h, mulțumire), cele 2 SMS-uri (144 și 142 de caractere), 5 postări IG/FB/story și textul paginii-kit `kit-sportivi-craciun`.
+  - **Față de Black Friday:**
+    - „până la 28 %” în loc de 30 % (20 % pe site + 10 % cod);
+    - „un singur cod pe comandă”;
+    - fără pachete;
+    - termenul de livrare dinainte de Crăciun (joi, 24.12, ora 14:00);
+    - regulile de marcare ca reclamă pentru sportivi (#reclamă, „Parteneriat plătit”, tag), ca în „Provocarea lunii”.
+  - Ciornele din §8 al planului au fost marcate ca înlocuite. Nimic nu e construit sau programat.

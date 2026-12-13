@@ -3931,3 +3931,4 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Prime Afiliați: `CHRISTMAS10` e pe lista „fără comision” (deploy ec28a8eb, commit 4c7c8df în repo-ul prime-afiliati). Testele trec: 46/46.
   - Excepția e trecută în `CLAUDE.md`.
   - Prețurile nu sunt încă schimbate.
+- 13.12, seara: **campania „Pachet NAC + Zinc 69 lei” PROGRAMATĂ pe 14.12.2026 la 18:00** (16:00 UTC), la cererea lui Marius („Mâine la 18:00”), id 6b1ed70717ad54e00e09dff0; toți abonații fără Reactivare v2 și Abonați noi 10 zile, smart sending 24 h.

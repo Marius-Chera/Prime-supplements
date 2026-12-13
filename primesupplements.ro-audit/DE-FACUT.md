@@ -268,9 +268,9 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - **Facebook – ~14 articole de blog pe săptămână (11.12, `social/facebook-articole-saptamanal/README.md`): PORNITĂ 11.12.** Rutina `trig_01H5pJKdwtqco6LDpoxoc69f` rulează duminică la 17:00; săptămâna 14–20.12 e deja programată. **De verificat:** e-mailul rutinei de pe 20.12 (prima săptămână programată de ea, 21–27.12). Facebook rămâne bifat în Prime Vizibilitate (Marius, 11.12: „Lasă cum e”).
 
 ## Deschise din 13.12 (analiza concurenței, runda 2)
-- [ ] **Client Prime:** Marius alege ce reducere automată eliberează un loc (limita e 25): o dată de sfârșit la „plic Whey Go cadou peste 400 lei” SAU oprirea unei perechi de oferte pe cantitate. Apoi se creează reducerea și se pornește `tierEnabled` (`puncte/RECOMANDARE-SI-CLIENT-PRIME-2026-12-13.md`).
+- [x] **Client Prime:** plicul cadou se termină pe 6.01, reducerea e programată din 7.01, iar sarcina locală pornește tierEnabled pe 7.01 la 00:10.
 - [ ] **Pachetele vechi** (5, stoc 0): „da” pentru arhivare + redirect spre cele noi (`produse/pachete-2026-12-13/PACHETE-REFACUTE-SI-NOI.md`).
-- [ ] **Comparator lei/porție:** Marius verifică și publică tema `194655060343`. Confirmă porțiile la Cardio Calm.
+- [x] **Comparator lei/porție:** publicat de Marius pe 13.12. Confirmă porțiile la Cardio Calm.
 - [ ] **Provocarea 30 de zile:** aprobări până pe 20.12 (PDF, regulament, hashtag, înscrieri), e-mailuri până pe 28.12, pagina publicată pe 1–2.01 (`marketing/provocarea-30-zile-2027/README.md` §5).
 - [ ] **Doze peste limitele EFSA** (semnalate de articole): zinc 40 mg/zi (limita 25), Daily Vitamin Formula B6 19,6 mg (limita 12), citrat de magneziu 450 mg/zi (limita 250 din suplimente). De decis dacă se adaugă avertizări pe pagini.
 - [ ] Baton caramel sărat: fibrele au valori contradictorii pe pagină (100 mg/100 g față de 400 mg/55 g).

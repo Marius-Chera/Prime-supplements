@@ -4072,3 +4072,10 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **5 vând, dar au voucherul prea mare** (1.000–1.500 lei), deci sunt de renegociat.
   - **7 nu aduc vânzări**, la care se adaugă 1 de lămurit.
   - Varianta cu nume e doar locală, în `D:\Prime Supplements\rapoarte-private\`. Nu s-a schimbat nimic la vouchere.
+- 13.12 (noapte): **Tema „lei pe porție” publicată de Marius** (194655060343), verificată pe site: Prime Whey 2 kg arată „66 de porții · 5,91 lei pe porție”.
+- 13.12 (noapte): **Plicul Whey Go cadou se termină pe 6.01.2027, la 23:59** (Marius). **Reducerea „Client Prime: transport gratuit”** (`gid://shopify/DiscountAutomaticNode/2427548631415`) e programată din 7.01.2027, 00:00. Sarcina locală `client-prime-pornire-2027-01-07` (7.01, 00:10) pornește `tierEnabled` în Prime Puncte.
+- 13.12 (noapte): **Scor GEO adăugat** în `scor-articol.mjs` (Marius: „articolele să fie 100/100 în scorurile SEO, GEO și AI”):
+  - Criteriile GEO: dată la vedere, entitatea „Prime Supplements”, tabel comparativ, secțiuni care se citesc singure, cifre cu sursă, „Cine scrie”, limitele dovezilor, EUR-Lex/EFSA, titluri-întrebare.
+  - Ghidul e actualizat; în Shopify Files sunt `blog-automatizare-scor-articol-2026-12-13.txt` și `blog-automatizare-ghid-redactional-2026-12-13.txt`, deci rutinele cer de acum și GEO 100.
+  - Toate cele 21 de articole „cel mai bun X” (inclusiv creatina) au 100/100/100. 4 au fost completate și urcate din nou: gainer, magneziu, pre-workout (paragraful „Limitele dovezilor”) și creatina (paragraful de deschidere la criterii).
+  - Pe toate 21 sunt setate metafield-urile `custom.scor_seo`, `custom.scor_ai` și `custom.scor_geo` = 100.

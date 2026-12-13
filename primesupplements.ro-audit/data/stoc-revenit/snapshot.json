@@ -1,7 +1,7 @@
 {
- "data": "2026-12-12",
+ "data": "2026-12-13",
  "produse_active": 209,
- "nota": "Produsele MNX/haine cu stoc mic (<=11) nu sunt listate individual; sunt excluse oricum din campanii. Produsele absente din snapshot sunt tratate ca stoc 0. Variantele pe arome nu mai sunt salvate (se compară doar totalInventory). Pachetele neindividualizate din snapshotul vechi (pachet-trio..., pachet-rutina-zilnica..., etc.) nu mai sunt active azi. Actualizat 03.12: suplimentele/alimentele reîmprospătate din Shopify; hainele nu au fost reîmprospătate individual (excluse oricum). Actualizat 07.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 08.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 09.12: comparație completă, valori principale reîmprospătate. Actualizat 10.12: suplimente/alimente reîmprospătate din Shopify; nicio revenire. Actualizat 11.12: suplimente/alimente reîmprospătate din Shopify; nicio revenire. Actualizat 12.12: suplimente/alimente reîmprospătate din Shopify; reveniri Frutilu fructe de pădure, căpșuni, ciocolată (ciorne), Sport 0→420 nepregătit (limita de 3/zi).",
+ "nota": "Produsele MNX/haine cu stoc mic (<=11) nu sunt listate individual; sunt excluse oricum din campanii. Produsele absente din snapshot sunt tratate ca stoc 0. Variantele pe arome nu mai sunt salvate (se compară doar totalInventory). Pachetele neindividualizate din snapshotul vechi (pachet-trio..., pachet-rutina-zilnica..., etc.) nu mai sunt active azi. Actualizat 03.12: suplimentele/alimentele reîmprospătate din Shopify; hainele nu au fost reîmprospătate individual (excluse oricum). Actualizat 07.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 08.12: suplimente/alimente reîmprospătate din Shopify. Actualizat 09.12: comparație completă, valori principale reîmprospătate. Actualizat 10.12: suplimente/alimente reîmprospătate din Shopify; nicio revenire. Actualizat 11.12: suplimente/alimente reîmprospătate din Shopify; nicio revenire. Actualizat 12.12: suplimente/alimente reîmprospătate din Shopify; reveniri Frutilu fructe de pădure, căpșuni, ciocolată (ciorne), Sport 0→420 nepregătit (limita de 3/zi). Actualizat 13.12: suplimente/alimente reîmprospătate din Shopify; nicio revenire.",
  "produse": {
   "baton-proteic-capsuni": {
    "totalInventory": 0,
@@ -12,7 +12,7 @@
    "publishedAt": "2026-03-09"
   },
   "citrus-bergamot": {
-   "totalInventory": 160,
+   "totalInventory": 159,
    "publishedAt": "2025-05-05"
   },
   "ashwagandha-ksm-66": {
@@ -88,7 +88,7 @@
    "publishedAt": "2025-05-05"
   },
   "daily-vitamin-formula": {
-   "totalInventory": 83,
+   "totalInventory": 82,
    "publishedAt": "2025-10-30"
   },
   "creatina-creapure": {
@@ -96,7 +96,7 @@
    "publishedAt": "2025-05-05"
   },
   "eaa-aminoacizi-esentiali": {
-   "totalInventory": 309,
+   "totalInventory": 308,
    "publishedAt": "2025-05-05"
   },
   "emperor-mass_3000g": {
@@ -104,7 +104,7 @@
    "publishedAt": "2025-05-05"
   },
   "nitrox": {
-   "totalInventory": 156,
+   "totalInventory": 155,
    "publishedAt": "2025-05-05"
   },
   "omega-3": {
@@ -136,11 +136,11 @@
    "publishedAt": "2025-05-05"
   },
   "centura-hardcore": {
-   "totalInventory": 10,
+   "totalInventory": 9,
    "publishedAt": "2025-05-05"
   },
   "energy-pump": {
-   "totalInventory": 348,
+   "totalInventory": 347,
    "publishedAt": "2025-05-05"
   },
   "fat-burning-booster": {
@@ -152,7 +152,7 @@
    "publishedAt": "2025-05-05"
   },
   "hanorac-prime-squad": {
-   "totalInventory": 17,
+   "totalInventory": 16,
    "publishedAt": "2025-05-05"
   },
   "t-shirt-drop-shoulder-muscle-white": {
@@ -184,7 +184,7 @@
    "publishedAt": "2025-05-05"
   },
   "prime-whey-2000g": {
-   "totalInventory": 615,
+   "totalInventory": 613,
    "publishedAt": "2025-05-05"
   },
   "cluster-bomb-1000g": {
@@ -256,7 +256,7 @@
    "publishedAt": "2026-03-29"
   },
   "mnx-shaker-600-ml": {
-   "totalInventory": 42,
+   "totalInventory": 37,
    "publishedAt": "2026-03-29"
   },
   "crema-de-orez-blueberry-muffin": {
@@ -264,15 +264,15 @@
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-biscuiti-cu-crema": {
-   "totalInventory": 182,
+   "totalInventory": 179,
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-plactina-cu-cocos": {
-   "totalInventory": 157,
+   "totalInventory": 155,
    "publishedAt": "2026-07-02"
   },
   "crema-de-orez-tort-de-ciocolata": {
-   "totalInventory": 136,
+   "totalInventory": 131,
    "publishedAt": "2026-07-02"
   },
   "instant-drink-frutilu-almond-10g": {
@@ -352,7 +352,7 @@
    "publishedAt": "2026-09-13"
   },
   "maieu-fitness-barbati-edge-prime-negru": {
-   "totalInventory": 92,
+   "totalInventory": 91,
    "publishedAt": "2026-09-13"
   },
   "mnx-pants-motion-black": {
@@ -360,19 +360,19 @@
    "publishedAt": "2026-09-22"
   },
   "tricou-sala-oversized-barbați-prime-turcoaz-intense": {
-   "totalInventory": 95,
-   "publishedAt": "2026-10-14"
-  },
-  "tricou-sala-oversized-barbați-prime-galben-pastel": {
    "totalInventory": 93,
    "publishedAt": "2026-10-14"
   },
+  "tricou-sala-oversized-barbați-prime-galben-pastel": {
+   "totalInventory": 91,
+   "publishedAt": "2026-10-14"
+  },
   "tricou-gym-supradimensionat-lejer-burgundy-prime": {
-   "totalInventory": 89,
+   "totalInventory": 85,
    "publishedAt": "2026-10-14"
   },
   "tricou-gym-supradimensionat-lejer-roz-pastel-prime": {
-   "totalInventory": 97,
+   "totalInventory": 95,
    "publishedAt": "2026-10-14"
   },
   "mnx-hoodie-original-black": {

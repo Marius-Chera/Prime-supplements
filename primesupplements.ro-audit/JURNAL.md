@@ -4007,3 +4007,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
     - lansări lunare, 200+ ambasadori, 41K pe Instagram.
   - **Plan 2027, P0–P10** (profit, farmacii, formate mari, revânzători, eMAG complet, o lansare pe lună, concursuri și Sibiu, pachete cu cadou, social, export). Depășirea la cifra totală în 2027 nu e realistă; ținta propusă: 4 mil. lei și profit. Nimic aplicat; 4 decizii așteaptă răspunsul lui Marius.
   - Fișier: `analiza-concurenta-2026-12-13/VITABOLIC-DE-CE-VAND-MAI-MULT.md`.
+- 13.12 (seara): pornite cele 4 lucruri aprobate: pachetele refăcute și noi (`produse/pachete-2026-12-13/`), provocarea de 30 de zile (`marketing/provocarea-30-zile-2027/`), comparatorul lei/porție pe copia temei (`analiza-concurenta-2026-12-13/COMPARATOR-LEI-PE-PORTIE-PAS1.md`).

@@ -1156,3 +1156,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   3. Pagina „Devino revânzător”, doar pentru magazine (en-gros-ul pentru săli rămâne închis).
   4. Calendarul cu 12 lansări în 2027 și pachetele cu cadou.
 - Pragul de transport de 300 lei rămâne decis (nu redeschis).
+- 13.12 (seara), Marius „da” pentru toate cele 4 propuneri rămase:
+  - pachetele fără stoc refăcute cu creatina micronizată 300 g; „Starter Începător” devine „Începător” (Whey 1 kg + creatină + plicuri Whey Go), iar Mix batoane se reface din aromele cu stoc;
+  - 3 pachete noi pe obiectiv, cu aromă la alegere;
+  - „Provocarea Prime Supplements – 30 de zile” (5.01–3.02.2027, recompensă 500 de Prime Puncte, fără cod și fără giveaway);
+  - comparatorul lei/porție, pasul 1, pe o copie a temei (publică Marius).

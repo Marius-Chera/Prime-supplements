@@ -3744,3 +3744,19 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - **`/llms.txt` – pe tema copie „Prime – llms.txt pre-workout (13.12)” (194654437751), DE PUBLICAT de Marius:** intro cu „five pre-workout formulas” + secțiunea „Pre-workout (5 formule)”. Bază: tema MAIN 194622652791 (llms MD5 7f1b414d, identic cu repo-ul); fișier nou MD5 983bdfd6 verificat pe temă și în previzualizare. Fișierul: `theme-fixes/llms-pre-workout-2026-12-13/templates/llms.txt.liquid`. Singurul fișier schimbat în copie.
 - Fără nume de concurenți pe site (decizia din 29.11): comparația cu Genius rămâne internă; pe site stau doar faptele noastre de pe etichete. Zincul Nitrox 3D trecut fără doză (doza de 40 mg e încă deschisă în DE-FACUT).
 - Efectul se vede la Radarul de luni (14.12 / 21.12) la întrebările de marcă „față de Genius”.
+
+## 2026-12-13 – Prime Vizibilitate: alertele reparate
+- **Cererea lui Marius:** „fixeaza alertele din prime vizibilitate”. Erau **15 active**, citite live din aplicație (`/api/stare`, cu CLAUDE_TOKEN).
+- **Închise ca rezolvate (13), fiecare cu motivul scris în tab:**
+  - **Indexare Google (5 alerte, 6–10.12):** toate paginile noi urmărite sunt acum „Trimisă și indexată” în Google.
+  - **Indexare (HTTP 429, 10.12):** indexarea Bing a rulat complet pe 13.12 (460 de pagini, 224 trimise, Bing 200).
+  - **Linkuri 404 (28.11):** verificarea completă din 13.12 nu mai găsește niciun link 404.
+  - **Panel AI (23.11, 28.11):** panelul rulat pe 13.12 are 0 confuzii cu PRIME/QNT.
+  - **Radar AI, 30.11:** înlocuită de runda din 7.12. **Radar AI, 7.12:** exemplul „Str. Rahova nr. 45A” era **alarmă falsă** (forma fără „-ei” a adresei noastre). Celelalte afirmații (Netopia, livrare gratuită peste 700 RON) sunt texte vechi pe care AI-ul încă le citează. Site-ul e corect: verificat din nou pe 13.12, ca și pe 4.12. Runda nouă dă alertă nouă dacă AI-ul le mai repetă.
+  - **Poziții 28.11** („creatina” 21 → 24,3, „aminoacizi eaa” 28,3 → 31,7): înlocuite de alertele mai noi.
+- **Reparat în aplicație** (prime-indexare, commit `8f7fbe9`, versiunea 11279923, 72 de teste):
+  - Alertele care descriu aceeași situație se închid singure când vine una nouă: aceeași căutare la Poziții, Indexare Google, linkuri 404, panel AI, fișa de adevăr din Radar AI și limitarea 429 pe același modul.
+  - Alertele se închid singure și când problema dispare: 0 linkuri 404, toate paginile indexate, panel fără confuzii, rundă Radar fără afirmații greșite, modul rulat complet după un 429. Motivul închiderii apare în tab-ul Alerte.
+  - Fișa de adevăr acceptă „Rahova” ca adresa noastră; și rundele vechi sunt refiltrate.
+- **Rămân active 2 alerte, ambele reale:** „creatina” 24,3 → 32,6 (49 de afișări în 28 de zile) și „aminoacizi eaa” 33,8 → 38,1 (83 de afișări). Remediul e cel hotărât pe 23.11: textele de produs și de colecție (DE-FACUT #38 e). Pentru „eaa”, articolul `aminoacizi-esentiali-ce-sunt` și produsul `eaa-aminoacizi-esentiali` concurează pe aceleași căutări (canibalizare).
+- **Radar AI:** runda 4 (pornită manual azi la 14:42) e la coadă. Planificatorul rulează câte 2 module pe pas, iar verificarea completă a site-ului și Concurența, pornite tot la 14:42, sunt înaintea ei. Runda pornește după ele, probabil în seara asta.

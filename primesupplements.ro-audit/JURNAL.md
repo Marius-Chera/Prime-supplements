@@ -3818,3 +3818,10 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Scor 100/100 SEO și 100/100 AI; 4 surse PubMed verificate.
   - Poza e din ședința foto (`sedinta-foto-exterior-creatina-combat-pro-shaker-1.jpg`), nu packshot.
   - Build: `blog-automation/cea-mai-buna-creatina-2026-12-13/`. La o schimbare de preț la creatine se actualizează `PRETURI` din script și articolul.
+
+## 2026-12-13 – Yahoo: răspunsurile CRSP Craiova și Petronela (doar citit)
+
+- Marius: „vezi ce s-a raspuns pe yahoo despre notificarile de la craiova si petronela de la pronutriton ce a raspuns ?”
+- **CRSP Craiova a răspuns pe 11.12** la mailul de status din 28.11: dr. Dinulescu – devizul pentru dosarul 1086/12.06.2026 (Magneziu shot) e încă valabil și se poate achita (deci neplătit); dr. Manea – retrimite observațiile din 16.07 la 1116/1117 (VNR magneziu 64 %, specificațiile tehnice complete și asumate de producător), „la care nu s-a răspuns”.
+- Cauza la 1116/1117: mailul Petronelei din 17.07 cu modificările a mers doar la Marius și Adelina (CC Timea Ghenea), nu la CRSP; nimeni nu l-a redirecționat. Ciornă de redirecționare către dr. Manea: `furnizori/YAHOO-CRAIOVA-PETRONELA-2026-12-13.md` (netrimisă).
+- Petronela: nimic nou după 4.12 (4.12 – contractul de private label semnat de Pro Nutrition, PDF). Răspunsul ei din 2.12, 10:17 la mailul de notificări (Daily Vitamin și Silymarin depuse și achitate, urmează AC; Cluster redenumit; formulele noi în lucru; Zinc – alegem noi 15 mg sau bisglicinat; Pure Isolate WCR doar etichetă nouă) e rezumat în același fișier.

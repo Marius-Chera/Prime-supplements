@@ -56,3 +56,6 @@ Prețurile s-au modificat în Shopify și s-au verificat pe site (`/products/<ha
 Toate rămân profitabile: pachetele nu primesc coduri și nu dau comision. Duo Magneziu aduce ~35 de lei net, cu costul din Oblio de 21,44 lei bucata fără TVA.
 
 Pachetele fără stoc (Creapure 500 g) și pachetele noi așteaptă încă „da”.
+
+## 13.12 (noapte) – pachetele fără stoc și pachetele noi: FĂCUTE (Marius: „da”)
+8 pachete LIVE (5 în locul celor fără stoc și 3 noi pe obiectiv). Cele 5 vechi au rămas neatinse până la „da” pentru arhivare și redirecturi. Detalii, prețuri și marje: `produse/pachete-2026-12-13/PACHETE-REFACUTE-SI-NOI.md`.

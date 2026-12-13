@@ -4054,6 +4054,7 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Profit la 4 mil.:** ~+234.000 lei (~19.500/lună), cu reclame tot la 4.000/lună și un om în plus la depozit.
   - **Risc:** încă ~300.000–400.000 lei blocați în stoc.
   - **Unde e restul:** modelul e în `date/plan-4mil.mjs`. Secțiunea „Planul 4 milioane” e adăugată în raportul cu grafice. PDF-urile pentru Ovidiu, cu și fără plan, se fac cu `date/build-raport-pdf.mjs` și sunt în `raport-piata-2027*.pdf`.
+  - **Trimis pe e-mail (13.12, seara):** din contact@, cu `raport-piata-2027.pdf` atașat (raportul actual, fără planul de 4 mil.), către Marius, Ovidiu și Adelina, la cererea lui Marius („da trimite emailul”). Apare în Trimise, fără erori de livrare.
 - 13.12: **Costul real al voucherelor de contract pentru sportivi** (`afiliati/COST-REAL-VOUCHERE-CONTRACT-2026-12-13.md`, calcul în `afiliati/calcul-vouchere-contract/`). Intră doar voucherele lunare emise de noi conform contractelor, fără cele generate din comision în UpPromote sau Prime Afiliați. Date: Shopify pe cod × variantă și costurile Oblio din Prime Afiliați.
   - **Volum:** 213 coduri și 231 de comenzi din iunie 2025; valoare nominală 200.456 lei.
   - **Minus real: 97.195 lei.** Se compune din marfa la preț de achiziție (113.949), plus transport și ambalaj (4.147), minus ce au plătit sportivii peste voucher (20.803). Pe ani: 40.792 lei în 2025 și 56.404 lei în 2026.

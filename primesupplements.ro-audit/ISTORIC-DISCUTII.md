@@ -1195,3 +1195,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - 13.12.2026: Marius: Medicinas/CyGuru primește **pilotul cerut** (3–5 produse, comenzi la bucată, fără minimul de 500 lei, plată după comanda clientului), dar **prețurile rămân cele din lista B2B standard** (fără discount suplimentar).
 - 13.12.2026 – **Analiza „ce sportivi cu voucher se merită”** e făcută (`afiliati/SPORTIVI-CU-VOUCHER-MERITA-2026-12-13.md`). Decizia pe fiecare sportiv rămâne a lui Marius. Nu s-a schimbat nimic.
 - 13.12 (noapte), decizii Marius: plicul Whey Go cadou până pe 6.01.2027, apoi Client Prime din 7.01; articolele trebuie să aibă 100/100 la SEO, GEO și AI (scorul GEO e adăugat în scor-articol.mjs și în ghid).
+- 13.12.2026 – **Marius vrea monitorizat fiecare voucher generat** („am impresia ca si aici sunt pierderi mari de bani pentru companie”). Monitorizarea e pornită în Prime Afiliați: doar citire, plus e-mail către Marius.
+  - Voucherele lui Drăgoi din septembrie au fost probabil premii. Drăgoi nu are voucher lunar.
+  - Eduard Paul primește 400 lei doar dacă vinde peste 3.000 lei cu codul.
+  - Bercioiu = Rammy10, Romila = Icce10, Olteanu = Bty.

@@ -4082,3 +4082,9 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Toate cele 21 de articole „cel mai bun X” (inclusiv creatina) au 100/100/100. 4 au fost completate și urcate din nou: gainer, magneziu, pre-workout (paragraful „Limitele dovezilor”) și creatina (paragraful de deschidere la criterii).
   - Pe toate 21 sunt setate metafield-urile `custom.scor_seo`, `custom.scor_ai` și `custom.scor_geo` = 100.
 - 13.12 (noapte, „Da, fă proba”): **primul reel montat de Claude pe PC**, ca probă: Creatină Ready To Go, 25 s, din filmarea 4K cu Mihai Diaconu de la Evo Gym. Are text de cârlig, subtitrări Poppins cu cuvintele cheie în roșu, mențiunea UE pentru creatină, cadru de final cu logo și adresa site-ului, iar vocea e la -14 LUFS. Whisper (faster-whisper) e instalat local, gratuit. Vocea din probă e sintetică, doar pentru test. Am găsit o greșeală în filmarea originală: adresa e scrisă „PRIMESUPPLEMENETS.RO”. Fișierele sunt în `D:\Prime Supplements\REELS\proba-2026-12-13\`, iar scriptul în `social/reels-montaj/`. Nu s-a postat nimic.
+- 13.12: **Monitorizarea voucherelor e pornită în Prime Afiliați** (`afiliati/MONITORIZARE-VOUCHERE-2026-12-13.md`; în repo-ul `prime-afiliati`: modulul `src/vouchere/`, migrarea 0009, 9 teste; deploy bc286303). Marius: „te rog sa monitorizezi de acuma fiecare voucher generat”.
+  - **Când rulează:** în fiecare oră.
+  - **Ce verifică:** fiecare cod nou din Shopify, față de cele 30 de reguli din contracte (D1 `voucher_reguli`): sumă, al doilea voucher în lună, sportiv fără voucher, pragul de vânzări, limită de folosiri, voucher fără stăpân, comision fără plată, cod procentual nou, folosit de alt client.
+  - **Cost real:** îl calculează la folosire.
+  - **E-mail:** către Marius la fiecare voucher nou și un rezumat pe 1 ale lunii.
+  - **Verificare înainte de deploy:** cele 22 de coduri din decembrie au fost clasificate corect, fără alerte.

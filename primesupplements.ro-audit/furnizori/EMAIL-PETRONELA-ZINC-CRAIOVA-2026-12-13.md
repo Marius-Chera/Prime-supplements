@@ -1,0 +1,38 @@
+# Răspuns către Petronela Roșca – Zinc, Craiova, certificate, contract (13.12.2026)
+
+Cerut de Marius: „raspunde petronelei ca la zinc mergem pe bisglicinat dupa ce se termina etcihetele cu zinc citrat , si ca am insistat la Craiova la dr. Manea cu produsele potasiu si chrom si asteptam raspuns”.
+
+**Unde:** Yahoo, răspuns în firul „Re: Fw: Stadiu NOTIFICARI - PRIME SPORT” (mesajul ei din 2.12, 10:17), CC Marta Nagy, ca la mesajul ei.
+**Stare:** NETRIMIS – așteaptă „da”.
+
+Context folosit:
+- Stocul de etichete din 2.12: **ETICHETA PRIME ZINC CITRATE 80 CAPSULES – 188 buc.**
+- Zinc Citrate are 40 mg/porție, iar MS acceptă la notificare maximum 15 mg/porție (`NOTIFICARI-PRODUSE-PRONUTRITION-2026-11-29.md`); Petronela: „doza de 15 mg/porție trebuie respectată la ambele variante”.
+- Craiova: dr. Manea a retrimis pe 11.12 observațiile din 16.07; modificările Pro Nutrition din 17.07 fuseseră trimise doar nouă; le-am trimis noi pe 13.12 (`YAHOO-CRAIOVA-PETRONELA-2026-12-13.md`).
+- Certificatele din 3.12: un PDF, „20.3 Declaratie conformitate PRIME-02.12.2026.pdf”, 17 pagini (o declarație pe produs și lot).
+- Contractul de private label semnat de Pro Nutrition: primit pe 4.12.
+
+## Textul
+
+Bună ziua, Petronela,
+
+Vă mulțumim pentru răspunsuri. Revin pe puncte:
+
+1. **Zinc:** mergem pe **zinc bisglicinat, 15 mg pe porție**, după ce se termină etichetele actuale de Zinc Citrate (în stocul trimis pe 2.12 apar 188 de bucăți). Vă rog să ne trimiteți formula și prețul pentru varianta cu bisglicinat, ca să pregătim eticheta nouă și dosarul de notificare.
+
+2. **Potassium Complex și Chromium Picolinate (Craiova, dosarele 1116 și 1117/16.06.2026):** am insistat la CRSP Craiova. Doamna doctor Manea ne-a spus că nu primise răspunsul la observațiile din 16.07 (modificările trimise de voi pe 17.07 ajunseseră doar la noi), așa că i le-am trimis noi pe 13.12. Așteptăm răspunsul și revenim imediat ce îl avem.
+
+3. **Certificatele de conformitate** pentru Creamy Rice, Instant Oats și Delicious Bar: le-am primit, vă mulțumim.
+
+4. **Contractul de private label** semnat de voi: l-am primit, mulțumim.
+
+Pentru Magneziu bisglicinat și Vitamina C lipozomală așteptăm rețetele și prețurile, cum ați spus.
+
+Cu stimă,
+Marius Chera
+Administrator, PRIME SPORT SUPPLEMENTS SRL
+Tel: +40 747866049
+
+## Rămase deschise (nu sunt în text, decide Marius)
+- **Nitrox 3D – teanina** (mesajul ei din 2.12, 13:22): notificările AC 4354–4356 sunt pentru rețeta fără teanină; stocul actual are teanină. De decis: scoatem teanina (rețetă + etichete noi la toate aromele)?
+- **Zinc Citrate 40 mg până la epuizarea etichetelor:** produsul nu se poate notifica la 40 mg; dacă se mai produce pe cele 188 de etichete, se vinde în continuare fără notificare.

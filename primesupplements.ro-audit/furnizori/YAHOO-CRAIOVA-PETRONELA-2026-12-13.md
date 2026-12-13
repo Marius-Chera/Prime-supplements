@@ -51,3 +51,17 @@ Cu stimă,
 Marius Chera
 Administrator, PRIME SPORT SUPPLEMENTS SRL
 Tel: +40 747866049
+
+## Actualizare 13.12, seara
+
+- **Redirecționarea către dr. Manea a fost TRIMISĂ** (13.12, 17:36, Marius: „Da, trimite”): mailul Petronelei din 17.07 cu cele 3 atașamente (SF Potassium complex (semnat).pdf, SF Chromium picolinate (semnat).pdf, 3.Potassium Complex [90caps][80x205].pdf – eticheta are „Magneziu 240 mg (64 %)”), Către iuliana.manea@insp.gov.ro, CC secretariat.craiova@insp.gov.ro, cu textul din ciorna de mai sus. Verificat în Trimise.
+
+## Devizul pentru dosarul 1086/12.06.2026 (Magneziu shot) – de plătit de Marius
+
+Devizul nr. 1448 din 23.07.2026 (CRSP Craiova, întocmit de dr. Ramona Dinulescu), „Bisglicinat de magneziu (200 mg Mg), soluție orală”:
+- **Suma: 200 lei** (analiză dosar notificare suplimente alimentare, Ord. MS 2459/2022)
+- **Beneficiar:** INSTITUTUL NAȚIONAL DE SĂNĂTATE PUBLICĂ, **CIF 26347241**
+- **Cont (plăți din România):** **RO49TREZ70520E365000XXXX**, Trezoreria Sector 5 București. „XXXX” e scris așa în deviz și e corect: plata pentru D3+K2 (devizul 1420, 27.07.2026, 200 lei, „Plată bugetară” din BT) s-a făcut în exact acest cont și notificarea a fost emisă.
+- **Explicații:** „Deviz nr. 1448/23.07.2026, Craiova” (la D3+K2 s-a scris „Deviz 1420”).
+- Factura o emit după ce văd plata în extras.
+- După plată: dovada (PDF de la BT) se trimite ca răspuns în firul „Re: Status dosare de notificare nr. 1086/12.06.2026” către ramona.dinulescu@insp.gov.ro.

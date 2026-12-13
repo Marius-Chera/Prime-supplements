@@ -1209,3 +1209,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Vrea **comandă minimă de 100 lei pe tot site-ul**, cu excepție doar la comenzile cu voucherele afiliaților. Am verificat dacă se poate (vezi JURNAL).
 - Avertizările EFSA (zinc, B6, citrat de magneziu): „deocamdată nu”.
 - Corecturile de pe produse (fibrele batonului, numele aromelor): confirmate.
+- **Comanda minimă de 100 lei**, lămurită de Marius: la comenzile cu voucher nu se aplică (ex.: voucher de 500 lei, produse de 500 lei, plătește doar transportul). Am făcut-o pe tema-copie 194655584631: prag pe valoarea produselor înainte de reduceri, excepție la voucherele cu sumă fixă.

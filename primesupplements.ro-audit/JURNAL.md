@@ -4119,3 +4119,12 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Recuperare (din 18.10) nu e gestionat de aplicația Bundles: nu se salvează de acolo, altfel își pierde componentele.
   - **Regula de reținut:** orice redenumire de aromă la un produs din pachete scoate pachetele de pe site → după redenumire, verifici pachetele.
 - **De decis de Marius:** 3 pachete ies cu 1 leu peste suma prețurilor de Crăciun (Duo creatină, Anduranță, Imunitate); duo-urile Whey sunt la ~13 % (marjă calculată și la cel mai scump lot).
+
+## 2026-12-13 (noaptea) – Comanda minimă de 100 lei, fără minim la vouchere (tema-copie)
+- Cerută de Marius. Pe tema-copie **194655584631** „Prime – comanda minimă 100 lei (13.12)”, nepublicată:
+  - sub 100 lei de produse (valoarea înainte de reduceri), coșul și sertarul arată mesajul și blochează butonul de finalizare;
+  - **excepție:** coșurile cu voucher cu sumă fixă (voucherele sportivilor, AF-/comision);
+  - codurile procentuale, PP- și RECENZIE- nu scot minimul.
+- **Testat în preview:** 55 lei blocat, 110 lei merge, 55 lei + WELCOME5 blocat, 55 lei + voucher merge. Coșul a fost golit.
+- **Limita:** e regulă din temă, nu din checkout (planul Grow nu permite Functions în aplicații proprii).
+- Detalii: `theme-fixes/comanda-minima-2026-12-13/README.md`. **Marius publică tema.**

@@ -36,3 +36,12 @@ Ipoteze: curs 5,10 lei/EUR; TVA 11 %; cost de încasare ~2,5 % din cât plăteș
 2. Verificare pe site (pagina de produs, colecții) și în feedul Merchant Center (Simprosys preia prețul).
 3. Opțional: anunț pe Facebook/Instagram „cât ține stocul” și un rând în newsletter.
 4. Când se termină Zinc Citrate: produsul trece pe zinc bisglicinat 15 mg (formula, eticheta și notificarea sunt cerute de la Pro Nutrition pe 13.12).
+
+---
+
+## CORECȚIE 13.12, seara (Marius: „de unde tva 11%? … la oferte din secțiunea reduceri nu se pot combina codurile sportivilor, fă o ofertă super super avantajoasă pentru clienți de Zinc + NAC și trimite-le și pe mail”)
+- **TVA-ul corect e 21 %** (suplimentele alimentare, din august 2025). Calculul de mai sus cu 11 % e greșit și nu se folosește. Prețurile individuale rămân neschimbate (NAC 59, Zinc 55).
+- **Varianta aleasă: pachet în Reduceri**, fără coduri de sportivi, deci fără comision.
+- **Pachet NAC + Zinc: 69 lei în loc de 114 (−39 %).** Cost 40,80 lei fără TVA (4,75 + 3,25 EUR × 5,10) → profit ~14,50 lei/pachet (25 % din prețul fără TVA, după 2,5 % cost de încasare). Variante: 65 lei → 11,30; 75 lei → 19,30; 59 lei → 6,50.
+- Produs creat în Shopify: `pachet-nac-zinc` (id 15632728228215), tip Pachet, tag-uri pachet + reduceri, descriere + SEO + imagine proprie (`social/2026-12-13-pachet-nac-zinc/`), preț 69 / tăiat 114. **Stă în DRAFT**: conectorul Shopify nu mai are voie să lege componentele (bundle nativ); trebuie aplicația gratuită Shopify Bundles.
+- Campania theMarketer: HTML în `email-marketing/campanii/2026-12-pachet-nac-zinc.html`; ciorna se creează după confirmarea audienței (toți abonații ~2.413, fără Reactivare v2 și Abonați noi 10 zile, smart sending), apoi test la Marius + Adelina.

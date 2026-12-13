@@ -3841,3 +3841,11 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
 - 13.12 (urmare): Marius: „Da, trimite”. **Revenire trimisă** de pe contact@ în același fir (Reply all: urbanbodystudios@outlook.com, CC marius.chera@yahoo.com). Am reluat pe scurt întrebările: data și cantitatea ultimei achiziții de Bergamonte® de la HP, loturile de materie primă și valabilitatea lor, dacă s-a folosit alt furnizor, plus factura HP și CoA, dacă le au la îndemână. Verificat în Sent (firul are acum 2 mesaje). Așteptăm răspunsul Beatricei, apoi îi răspundem lui Blake.
 - 13.12, 17:36: **redirecționarea către dr. Manea (dosarele 1116/1117) TRIMISĂ** din Yahoo (Marius: „Da, trimite”): mailul Petronelei din 17.07 cu specificațiile semnate pentru Potassium Complex și Chromium Picolinate + eticheta Potassium (Magneziu 64 %), CC secretariatul CRSP Craiova. Verificat în Trimise (3 atașamente).
 - 13.12: **devizul pentru Magneziu shot (dosarul 1086) citit:** deviz nr. 1448/23.07.2026, 200 lei, INSP, CIF 26347241, cont RO49TREZ70520E365000XXXX (Trezoreria Sector 5; „XXXX” e corect – aceeași plată pentru D3+K2 pe 27.07 a mers). Plata o face Marius, apoi trimitem dovada dr. Dinulescu. Detalii: `furnizori/YAHOO-CRAIOVA-PETRONELA-2026-12-13.md`.
+- 13.12 (seara): Marius: „modifică-le azi”. **D3 + K2, Magneziu, Omega-3 sunt LIVE la 55 lei**, cu prețul vechi tăiat 75 / 70 / 69. Pe site apare „Economisești 20,00 lei”.
+  - Rândurile „Cost:” au fost actualizate: D3 + K2 0,34 lei pe zi, Omega-3 0,69 lei pe porție. Verificat live.
+  - Task-ul din 17.12 a fost oprit.
+  - Riscul spus lui Marius: până pe 16.12 prețul tăiat nu respectă regula celor 30 de zile, pentru că până pe 15.11 prețurile au fost 60 / 55 / 55.
+- 13.12 (seara): **punctul 2** (card cadou + cadou peste 300 de lei), început. Detalii: `produse/punct2-card-cadou-2026-12-13/PUNCT-2.md`.
+  - Cardul cadou nu se poate crea până nu activează Marius cardurile cadou în admin.
+  - Plicurile Whey Go la bucată au stoc 0 în Shopify.
+  - Nimic creat încă.

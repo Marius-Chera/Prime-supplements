@@ -1,0 +1,18 @@
+{
+ "metafields": [
+  {
+   "ownerId": "gid://shopify/Product/14971464745335",
+   "namespace": "custom",
+   "key": "detalii_produs",
+   "type": "list.single_line_text_field",
+   "value": "[\"Denumire: supliment alimentar cu vitamina D3 și vitamina K2, capsule vegetale\",\"Cantitate: 80 de capsule vegetale (45,44 g)\",\"Porții: 80 (o porție = 1 capsulă); la o capsulă o dată la 2 zile, un flacon ajunge pentru 160 de zile\",\"Per capsulă: vitamina D3 100 µg (4000 UI) + vitamina K2 100 µg (133% VNR)\",\"Forme: colecalciferol (D3) și menachinonă MK-7 (K2) din natto\",\"Capsulă: vegetală, din celuloză\",\"Mod de administrare: o capsulă o dată la 2 zile, sau cum îți recomandă specialistul, de preferat la o masă care conține grăsimi; a nu se depăși doza recomandată\",\"Alergeni: soia (natto); a nu se consuma de către persoanele cu alergie la soia sau cu sensibilitate la oricare dintre ingrediente\",\"Atenționări: a nu se consuma de către copii, femeile însărcinate sau care alăptează, fără avizul medicului; consultă specialistul înainte de utilizare; dacă urmezi un tratament anticoagulant, discută cu medicul\",\"Păstrare: în ambalajul original, bine închis, la temperatura camerei, ferit de umezeală și de lumina directă a soarelui; a nu se lăsa la îndemâna și la vederea copiilor mici\",\"Calitate: toate produsele Prime Supplements sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP)\",\"Cost: aproximativ 0,34 lei pe zi (o capsulă o dată la 2 zile, un flacon pentru 160 de zile)\",\"Notificare: notificat la Ministerul Sănătății ca supliment alimentar, nr. AC 4637 din 12.06.2024\",\"Produs pentru: Prime Sport Supplements SRL, Str. Ioan Virgil Ispas nr. 17A, 555300 Cisnădie, jud. Sibiu, România; fabricat în UE\",\"Gama: Prime Health\",\"Brand: Prime Supplements\"]"
+  },
+  {
+   "ownerId": "gid://shopify/Product/14971467465079",
+   "namespace": "custom",
+   "key": "detalii_produs",
+   "type": "list.single_line_text_field",
+   "value": "[\"Denumire: supliment alimentar pentru adulți, capsule gelatinoase moi cu acizi grași omega-3 din ulei de pește concentrat, în combinație cu vitamina E\",\"Cantitate netă: 112 g (80 de capsule)\",\"Porții: 80 (o porție = 1 capsulă, conform datelor produsului)\",\"Per capsulă: 180 mg EPA, 120 mg DHA, 3 mg vitamina E\",\"Mod de administrare: doza zilnică de pe etichetă; cu sau fără alimente, de preferință în timpul mesei\",\"Capsulă: gelatinoasă moale\",\"Alergeni: conține pește (ulei de pește)\",\"Calitate: toate produsele Prime Supplements sunt fabricate în UE, într-o unitate certificată ISO 22000 (include HACCP)\",\"Cost: aproximativ 0,69 lei pe porție (o porție = 1 capsulă, 80 de porții)\",\"Notificare: notificat la Ministerul Sănătății ca supliment alimentar, nr. AC 4548 din 13.05.2024\",\"Brand: Prime Supplements\"]"
+  }
+ ]
+}

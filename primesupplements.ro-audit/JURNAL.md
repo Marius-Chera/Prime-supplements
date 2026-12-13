@@ -3949,3 +3949,4 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
     - termenul de livrare dinainte de Crăciun (joi, 24.12, ora 14:00);
     - regulile de marcare ca reclamă pentru sportivi (#reclamă, „Parteneriat plătit”, tag), ca în „Provocarea lunii”.
   - Ciornele din §8 al planului au fost marcate ca înlocuite. Nimic nu e construit sau programat.
+- 13.12, seara: **postare Pachet NAC + Zinc programată pe Facebook și Instagram** (Zernio, 14.12.2026, 12:30), la cererea lui Marius; FB cu link, IG cu „Link în bio”; doar mențiunea autorizată pentru zinc. `social/2026-12-13-pachet-nac-zinc/texte.md`.

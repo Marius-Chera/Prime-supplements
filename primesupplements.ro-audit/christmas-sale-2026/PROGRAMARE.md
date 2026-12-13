@@ -18,7 +18,7 @@ Teste trimise pe 13.12 la marius.chera@yahoo.com și adelina.chera@gmail.com (to
 HTML: `emailuri/*.html`, generat cu `emailuri/build.mjs`.
 
 ## E-mailul către sportivi: din Prime Afiliați, nu din theMarketer (13.12)
-Segmentele „Sportivi BF 2026” prindeau doar 64 din cei 84 de sportivi activi (12 intrați după Black Friday nu erau în reguli, ~9 nu sunt abonați în theMarketer). La cererea lui Marius („Da, la toți 84”), campania theMarketer a fost ștearsă, iar e-mailul pleacă din aplicația Prime Afiliați: tabelul  (id 2, 19.12 08:00 UTC = 10:00 RO), cron , e-mail tranzacțional theMarketer pe adresa fiecărui afiliat activ, citit la momentul trimiterii, câte o dată fiecare. Testul (id 1) pleacă la Marius și Adelina la prima oră fixă. Linkul de dezabonare a fost înlocuit cu „răspunde la acest mesaj”.
+Segmentele „Sportivi BF 2026” prindeau doar 64 din cei 84 de sportivi activi (12 intrați după Black Friday nu erau în reguli, ~9 nu sunt abonați în theMarketer). La cererea lui Marius („Da, la toți 84”), campania theMarketer a fost ștearsă, iar e-mailul pleacă din aplicația Prime Afiliați: tabelul `email_afiliati` (id 2, 19.12 08:00 UTC = 10:00 RO), cron `0 * * * *`, e-mail tranzacțional theMarketer pe adresa fiecărui afiliat activ, citit la momentul trimiterii, câte o dată fiecare. Testul (id 1) pleacă la Marius și Adelina la prima oră fixă. Linkul de dezabonare a fost înlocuit cu „răspunde la acest mesaj”.
 
 ## Zernio – 13 postări PROGRAMATE
 | Când (ora RO) | Ce | ID |

@@ -3849,3 +3849,9 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Cardul cadou nu se poate crea până nu activează Marius cardurile cadou în admin.
   - Plicurile Whey Go la bucată au stoc 0 în Shopify.
   - Nimic creat încă.
+- 13.12 (seara): **Christmas Sale 20–31.12, doar plan** (Marius: „vreau sa organizam un christmass sale din 20 decembrie asemanator cu black friday pana in 31 decembrie”). Planul e în `CHRISTMAS-SALE-2026-12-20.md`.
+  - Citite din Shopify: `BF10` (10 %, 30.10–15.11) a avut 14 folosiri; `LATEBF20` (20 %, 25–28.11) a avut 22 de folosiri și 6.581 lei.
+  - theMarketer nu are nimic programat. În Zernio sunt 31 de postări între 18.12 și 2.01, niciuna despre reducere.
+  - Mesajul propus e „provizii pentru ianuarie”, nu cadouri, pentru că termenul de livrare înainte de Crăciun e 17.12.
+  - E-mailul cu provocarea video pentru afiliați (pct. 11 din DE-FACUT) e pus pe 18.12.
+  - Așteaptă decizia lui Marius pentru procent și cod, temă, D3/Magneziu/Omega și magazinul fizic. Nimic creat.

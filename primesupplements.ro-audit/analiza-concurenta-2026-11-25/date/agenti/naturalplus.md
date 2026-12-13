@@ -1,5 +1,7 @@
 # Natural Plus (naturalplus.ro) – fișă concurent
 
+> **Actualizat pe 13.12.2026:** pagina de produs refăcută, prețuri noi și comparația cifrelor de afaceri cu Prime în `../../NATURAL-PLUS-VS-PRIME-2026-12-13.md`.
+
 Date culese pe 25.11.2026 din pagini publice (fără cont, coș sau checkout). Prețurile vin din `products.json` (Shopify) și din pagina produsului. Notă tehnică: Shopify a limitat cererile automate (HTTP 429) din curl, așa că o parte din pagini au fost citite din browserul integrat.
 
 ## 1. Cine sunt

@@ -3988,3 +3988,10 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
     - Slaviani 200,03 ↔ 200 „Oasis Floral” (rotunjire);
     - noi: Carrefour 29,97 ↔ 30 și Wolt 4,99 (erau „de plată”).
   - Marcajul „numerar” pus de Marius rămâne la facturi; acum au și plata cu poza. Oblio nu e atins.
+- 13.12: **Audit Natural Plus vs Prime, cu cifrele de afaceri** (Marius: „fa un audit pentru site-ul celor de la natural plus … si fa o comparatie si la ciferele de afaceri cu noi”). Doar citire: naturalplus.ro, din browserul aplicației, și bilanțurile de pe risco.ro. Actualizează fișa din 25.11.
+  - **Bilanțuri 2025:** Natural Plus 4,56 mil. lei (+27 %), profit 133.258, capital propriu +2,45 mil., 11 angajați. Prime 2,22 mil. (+44 %), pierdere 153.597, capital propriu −187.325, 1 angajat. Ritmul Prime pe 2026 e de ~2,45 mil.
+  - **Ce au refăcut din 25.11 pe pagina de produs:** întrebări gata de apăsat pentru asistent, lângă preț; −2 %/−5 % pe cantitate, care se cumulează cu codurile; pachet din 4 produse cu total; ghid WPC/WPI/WPH; schema Product + FAQ (pe 25.11 nu aveau). Au adăugat și prima marcă străină (MORE!).
+  - **Unde sunt mai buni:** preț (whey 16,4 față de 19,5 lei/100 g la noi, izolat 20,9 față de 25,5), livrare gratuită de la 150 lei, recenzii de 3 ori mai multe pe produsul vedetă, marketplace-uri, producție proprie.
+  - **Unde suntem mai buni:** viteză, blog (al lor e oprit din 10.2024), Prime Puncte, Apple/Google Pay, magazinul fizic, sportivii, Instagram.
+  - **Propuneri (P1–P3, toate 0 lei, nimic făcut):** întrebări pentru chat pe pagina produsului, bloc „Ce proteină ți se potrivește?”, totalul în „Merge perfect cu”.
+  - Fișier: `analiza-concurenta-2026-11-25/NATURAL-PLUS-VS-PRIME-2026-12-13.md`.

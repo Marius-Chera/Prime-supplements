@@ -50,6 +50,7 @@
   </style>
   <script>
     (function () {
+      function blocheaza() {
       var sel = {% if mod == 'sertar' %}'#cart-drawer button[name="checkout"]'{% else %}'.shopify-section--main-cart button[name="checkout"]'{% endif %};
       document.querySelectorAll(sel).forEach(function (b) { b.disabled = true; b.setAttribute('aria-disabled', 'true'); });
       document.querySelectorAll('form[action$="/cart"]').forEach(function (f) {
@@ -60,6 +61,9 @@
           if (s && s.name === 'checkout' && document.querySelector('[data-prime-min-blocat]')) { e.preventDefault(); }
         });
       });
+      }
+      blocheaza();
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', blocheaza);
     })();
   </script>
 {%- endif -%}

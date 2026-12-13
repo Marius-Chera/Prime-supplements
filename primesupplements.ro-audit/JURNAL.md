@@ -4067,3 +4067,8 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Detalii în `christmas-sale-2026/PROGRAMARE.md`.
 - 13.12 (seara): **Medicinas / CyGuru – pilotul acceptat, răspuns TRIMIS** din contact@, în același fir, CC Marius (Marius: „accepta testul dar preturile raman cele din tabelul B2B”). Comenzi la bucată, fără minimul de 500 lei, prețuri din lista B2B; propuse 5 produse cu 30 % și stoc mare (D3+K2, Magneziu bisglicinat, Ashwagandha KSM-66, EAA 500 g, Creapure 300 g); stocul confirmat de noi la fiecare comandă; livrare Cargus direct la clientul lor, 20 lei cu TVA/colet pe factură; plata înainte de expediere; urmează contractul de pilot. Text: `distribuitori/RASPUNS-MEDICINAS-PILOT-2026-12-13.md`. Verificat în Trimise.
 - 13.12 (seara): **Pandectes după tema nouă („Prime – lei pe porție (13.12)”, 194655060343):** app embed-ul bannerului e deja pornit în tema publicată (`settings_data.json`), scriptul se încarcă pe site, iar fără cookie-ul de acord bannerul apare (testat). Mailul „Action required” e automat, la orice temă publicată – nu e nimic de făcut.
+- 13.12: **Analiza „ce sportivi cu voucher se merită”** (`afiliati/SPORTIVI-CU-VOUCHER-MERITA-2026-12-13.md`, calcul în `afiliati/calcul-vouchere-contract/merita-sportivi.mjs`). Am comparat profitul adus prin cod și link (iun.–nov. 2026, din Prime Afiliați, marjă din costurile Oblio) cu costul real al voucherului.
+  - **12 se merită clar.**
+  - **5 vând, dar au voucherul prea mare** (1.000–1.500 lei), deci sunt de renegociat.
+  - **7 nu aduc vânzări**, la care se adaugă 1 de lămurit.
+  - Varianta cu nume e doar locală, în `D:\Prime Supplements\rapoarte-private\`. Nu s-a schimbat nimic la vouchere.

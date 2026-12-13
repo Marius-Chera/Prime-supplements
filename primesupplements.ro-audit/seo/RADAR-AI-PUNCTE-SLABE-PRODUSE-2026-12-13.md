@@ -42,3 +42,9 @@ Creatina are și plicuri efervescente (Creatină Ready To Go). Suntem pe eMAG (c
 2. Buletine de analiză pe 3 produse (B2), dacă fabrica le dă.
 3. Invitații la recenzie (B3).
 4. Întrebarea către fabrică despre glicină și lizină (C).
+
+## Rezolvare 13.12 (Marius: „fixează toate cele 4 puncte”)
+
+- A1–A4 scrise pe `/pages/pentru-asistenti-ai` (LIVE, verificat): secțiunea „L-carnitină, ceai verde și sinefrină; Water Out” (Thermo Core cu sinefrină 45 mg, Fat Burning Booster, Water Out capsule cu dozele, tinctura cu avizul IBA 17093 și mențiunile din machetă), compoziția Prime Whey + „nu este Prime Whey Protein de la Z-Konzept”, plata (ramburs/Shopify Payments, fără Netopia din 15.11) și pragul de 300 RON („700 RON nu mai e valabil”), plus paragraful în engleză.
+- Același conținut în `/llms.txt` pe tema copie „Prime – llms.txt arzătoare + Prime Whey (13.12)” (194654536055), de publicat de Marius. Fișier: `theme-fixes/llms-arzatoare-wheyz-2026-12-13/templates/llms.txt.liquid` (MD5 68f59609).
+- Neintrate pe site, deși Marius le-a spus: „mai puternice decât Genius”, „Genius nu are așa ceva”, „Water Out – cele mai bine dozate de pe piață”, „folosit de sportivi înainte de concurs și pentru retenția de apă”. Motive: fără nume de concurenți (decizia din 29.11); superlativul nu se poate dovedi; „retenție de apă” e permis doar la tinctură, prin mențiunile din machetă, nu la capsule. Pe site stau dozele, din care se vede singură diferența.

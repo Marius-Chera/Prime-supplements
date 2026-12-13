@@ -3866,3 +3866,4 @@ Cerere Marius: „fă volum mare” și „acoperă absolut toate golurile reale
   - Cadoul costă ~3,36 lei pe plic și se combină cu codurile sportivilor.
   - Nimic modificat încă.
 - 13.12, seara: **ciornă de răspuns către Petronela** (Marius: zinc pe bisglicinat după epuizarea etichetelor de Zinc Citrate; am insistat la Craiova pentru Potassium și Chromium): `furnizori/EMAIL-PETRONELA-ZINC-CRAIOVA-2026-12-13.md`, cu confirmarea certificatelor de conformitate (declarația din 3.12, 17 pagini) și a contractului semnat (4.12). Stocul de etichete din 2.12: Zinc Citrate 188 buc. Netrimis, așteaptă „da”. Rămân la Marius: teanina din Nitrox 3D.
+- 13.12: corectat în PUNCT-2.md: observația despre deschiderea cutiilor prin inventar e a lui Claude (verificarea Oblio din 9.11), nu a contabilei, cum scrisesem greșit în chat.

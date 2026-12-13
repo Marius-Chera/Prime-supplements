@@ -3995,3 +3995,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Unde suntem mai buni:** viteză, blog (al lor e oprit din 10.2024), Prime Puncte, Apple/Google Pay, magazinul fizic, sportivii, Instagram.
   - **Propuneri (P1–P3, toate 0 lei, nimic făcut):** întrebări pentru chat pe pagina produsului, bloc „Ce proteină ți se potrivește?”, totalul în „Merge perfect cu”.
   - Fișier: `analiza-concurenta-2026-11-25/NATURAL-PLUS-VS-PRIME-2026-12-13.md`.
+- 13.12 (seara): **prețurile a 4 pachete corectate** după ieftinirea la 55 de lei (Marius: „Da, corectează”): Duo Magneziu 99/110, Cura de Iarnă 149/165, Rutina Zilnică 152/169, Iarnă Complet 152/169 (preț/tăiat). Verificat pe site.

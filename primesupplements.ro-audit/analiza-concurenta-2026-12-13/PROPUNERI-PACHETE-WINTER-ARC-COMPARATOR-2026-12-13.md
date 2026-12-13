@@ -45,3 +45,14 @@ Varianta sigură, în doi pași:
    - Mediile vin din prețurile publice adunate și salvate în repo, cu data.
    - Publicitatea comparativă trebuie să fie obiectivă și verificabilă (Legea 158/2008), deci păstrăm sursele și le actualizăm lunar.
    - Recomandare: pasul 1 acum, pasul 2 după o lună, dacă vrei.
+
+## 13.12 – §A FĂCUT (Marius: „Da, corectează”)
+Prețurile s-au modificat în Shopify și s-au verificat pe site (`/products/<handle>.js`):
+- Duo Magneziu: 99 lei (tăiat 110; era 115 / 140).
+- Cura de Iarnă: 149 lei (tăiat 165; era 149 / 225).
+- Rutina Zilnică: 152 lei (tăiat 169; era 156 / 198).
+- Iarnă Complet: 152 lei (tăiat 169; era 163 / 204).
+
+Toate rămân profitabile: pachetele nu primesc coduri și nu dau comision. Duo Magneziu aduce ~35 de lei net, cu costul din Oblio de 21,44 lei bucata fără TVA.
+
+Pachetele fără stoc (Creapure 500 g) și pachetele noi așteaptă încă „da”.

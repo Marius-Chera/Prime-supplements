@@ -34,3 +34,12 @@ Cerut de Marius pe 13.12: reel-uri săptămânale de la sală și de acasă, cu 
 - Cadre de umplutură pentru voice-over: măsura de pudră, shakerul, eticheta de aproape, un set greu, pregătirea mesei.
 - Alți oameni din sală apar în cadru doar cu acordul lor.
 - Fișierul original se trimite pe cablu sau pe Drive. Pe WhatsApp se trimite ca „Document”, nu comprimat.
+
+## Proba din 13.12.2026 (Creatină Ready To Go)
+- Fișierele: `D:\Prime Supplements\REELS\proba-2026-12-13\`. Sunt două variante: `reel-proba-creatina-ready-to-go.mp4`, cu muzica din filmare sub voce, și `…-doar-voce.mp4`, la care muzica se pune din Instagram. Plus coperta.
+- 25,4 s, 1080×1920, 30 fps, voce la -14 LUFS. Cadrele vin din `video mihai diaconu evo gym/4K Video 1`, filmare orizontală 4K tăiată vertical pe fiecare cadru.
+- Vocea e **temporară**: o voce sintetică gratuită (edge-tts, ro-RO-EmilNeural), doar ca să se vadă fluxul. În reel-urile reale se folosește vocea lui Marius.
+- Mențiunea despre creatină e cea autorizată în UE, cuvânt cu cuvânt, cu aportul de 3 g.
+- **Greșeală în filmarea originală:** cadrul de final al ambelor clipuri 4K scrie „WWW.PRIMESUPPLEMENETS.RO”. Nu se folosește; proba are cadrul ei de final.
+- Scriptul este `social/reels-montaj/monteaza-proba-creatina-ready-to-go.py`. Pentru un reel nou se schimbă doar `SEGS` (textul și cadrele), `HOOK` și `SRC`.
+- Uneltele de pe PC: `C:\Users\mariu\.ig-studio\venv` (faster-whisper, modelul `small`, plus edge-tts) și fonturile `C:\Users\mariu\.ig-studio\fonts\PoppinsPrime-*.ttf` (Poppins cu diacritice, făcut din fonturile din prime-expediere).

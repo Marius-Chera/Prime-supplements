@@ -45,3 +45,8 @@ Pași:
 - **Recepția (întrebarea lui Marius: „dacă primim 100 de cutii dintr-o aromă?”):** marfa se recepționează o singură dată, ori la cutie, ori la plic, niciodată pe ambele.
   - **A (recomandat): la cutie, ca acum.** NIR: 100 de cutii × prețul de pe factură, la fel ca factura. Plicurile se fac doar când e nevoie: se desface câte o cutie dintr-o aromă (proces-verbal: 1 cutie → 15 plicuri, aceeași valoare), iar documentul din Oblio îl alege contabila. Nu schimbă nimic la cutiile de pe site sau la sincronizare.
   - **B: totul la plic.** NIR: 100 de cutii = 1.500 de plicuri, la prețul cutiei împărțit la 15 (de ex. 50,43 / 15 = 3,362 lei; 1.500 × 3,362 = 5.043 lei, la fel ca 100 × 50,43). Pe NIR apare mențiunea „100 de cutii × 15 plicuri”. Dar cutia de pe site ar trebui să devină un pachet Shopify de 15 plicuri (ca pachetele din Reduceri), iar sincronizarea stocului din Total Admin ar trebui adaptată. E mai multă muncă, așa că B are sens doar dacă plicurile se vând mult.
+  - **C (propusă de Marius, 13.12, bună): împărțit chiar la recepție.** Din 100 de cutii pe factură, NIR-ul are două linii: 80 de cutii × 50,43 = 4.034,40 lei și 300 de plicuri × 3,362 = 1.008,60 lei. Total 5.043,00 lei, cât pe factură. Mențiunea pe NIR: „20 de cutii recepționate ca 300 de plicuri”.
+    - Nu mai trebuie desfăcute cutii ulterior.
+    - Totalul liniilor trebuie să fie exact cât pe factură. Dacă împărțirea la 15 nu iese exact, rotunjirea de câțiva bani se pune pe linia de plicuri.
+    - Contabila confirmă formatul NIR-ului.
+    - Pentru cadourile de acum (fără o livrare nouă) tot trebuie desfăcută câte o cutie din stocul existent.

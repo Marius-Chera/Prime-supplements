@@ -4157,3 +4157,12 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - **Christmas Sale 21–27.12:** la Duo creatină (110), Anduranță (230, 3 variante) și Imunitate de iarnă (135) am pus un preț cu 1 leu sub suma prețurilor de Crăciun ale componentelor.
   - Cele 5 variante sunt adăugate în `christmas-sale-2026/modificari-preturi-21-12.json`, care are acum 69 de variante. Programările `prime-christmas-sale-preturi-start-21-12` și `…-final-28-12` sunt actualizate pentru 69 de variante.
   - La pachete, prețul tăiat rămâne valoarea produselor separate (138 / 287 / 169).
+
+## 2026-12-14 – WhatsApp, pasul G: conectarea cu Claudia, oprită la portofoliu
+- 14.12: Marius (la calculator) și Claudia (cu telefonul Prime) au început conectarea. Total Admin era pregătit (App ID, Configuration ID și App secret salvate; modul „oprit”). Fereastra Meta a recunoscut contul din aplicația WhatsApp Business: „Verify your account details” – Prime Supplements, +40775286584, deci calea coexistence funcționează. La „Select the business assets”, portofoliul **primesupplements_ro** apare gri, cu nota „This Meta Business Account owns the app”: Meta nu lasă firma care deține aplicația să-și conecteze propriul număr prin Embedded Signup. Fereastra a fost închisă fără nicio alegere. Nu s-a conectat nimic și nu s-a creat nimic.
+- Verificat (doar citire, Business Settings din Chrome):
+  - **613214939146509 „Chera Marius”**: creat de Marius pe 6.05.2019, neverificat, fără date de firmă, fără conturi WhatsApp; are doar pagina dezactivată „Suplimente Nutritive Sibiu”.
+  - **310293679508243 „Chera Marius”**: creat de Roman Lazariuc pe 16.06.2018, neverificat; conține pagina personală „Chera Marius” (4 persoane cu acces). **Nu se folosește pentru Prime.**
+  - **primesupplements_ro**: are doar „Test Messaging Account” 1941021136617822, verificat, fără metodă de plată.
+- Documentația Meta (citită pe 14.12): coexistence se face doar prin Solution Partner sau Tech Provider. Numărul și contul WhatsApp rămân în portofoliul ales în fereastră. Un portofoliu neverificat are limita de 250 de clienți în 24 de ore, care crește după verificarea firmei sau după 2.000 de mesaje livrate în 30 de zile. Cazul „firma deține aplicația” nu e descris. v2/v3 ale Embedded Signup au fost retrase pe 15.10.2026 și cererile noastre sunt servite ca v4 (calea coexistence a funcționat).
+- Propunere: `livrare/WHATSAPP-PORTOFOLIU-PROPUNERE-2026-12-14.md`.

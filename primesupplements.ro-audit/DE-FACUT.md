@@ -278,5 +278,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 ## Deschise din 14.12 (audit subiecte lipsă Google + AI, `seo/AUDIT-SUBIECTE-LIPSA-GOOGLE-AI-2026-12-14.md`)
 - [x] Radar AI: modelul ChatGPT schimbat în `gpt-6.1-terra` (14.12, probă OK).
 - [ ] **Credite Gemini** în AI Studio (ai.studio/projects → Billing) – Marius; până atunci, Radarul și panelul merg doar pe ChatGPT.
-- [ ] Lotul 9 (~20 de articole): ingredientele din produsele noastre + vitaminele și mineralele din Daily Vitamin Formula (§2 A–B).
+- [ ] **Texte colecții (punctul 4, aprobat condiționat):** propunerea `seo/PROPUNERE-TEXTE-COLECTII-2026-12-14.md` așteaptă „da”-ul lui Marius.
+- [x] Punctul 5 (canibalizare + linkuri interne): făcut 14.12 (`seo/CANIBALIZARE-SI-LINKURI-INTERNE-2026-12-14.md`).
+- [ ] Lotul 9 (~23 de articole): în scriere din 14.12 (`blog-automation/lot9-ingrediente-vitamine-2026-12-14/`); apoi poze + programare după 15.01.2027.
 - [ ] Calculator de calorii/proteine (pagină) + lotul 10 (~25 de articole): antrenament, nutriție și mituri (§2 C–D) + 5 comparații (§2 E).

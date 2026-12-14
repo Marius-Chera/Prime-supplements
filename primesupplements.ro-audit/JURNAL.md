@@ -4220,3 +4220,8 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - titlul SEO al produsului EAA (din 13.12);
   - un lot nou de GEO 100, inclusiv cele 8 articole de peste 1.900 de cuvinte;
   - actualizarea lunară a celor 11 ghiduri.
+- 14.12 (seara, Marius: „1. fă partea 1 cu paginile de produs; 2. deocamdată nu; 3. rezolv zilele astea; 4. aprob, zi înainte ce vrei să schimbi; 5. bun, aprob, fă tu; 6. aprob”):
+  - **Punctul 5 făcut** într-o sesiune separată: 25 de articole cu 43 de linkuri interne noi și 5 ghiduri completate, fără redirecturi (commit 9cd586a5, `seo/CANIBALIZARE-SI-LINKURI-INTERNE-2026-12-14.md`). Verificat aici: ghidul de creatină are 24 de linkuri spre articole.
+  - **Punctul 1 verificat, nu s-a modificat nimic:** paginile de produs au deja ce propusesem (Prime Whey 1 kg: titlul „Proteină whey 1 kg”, FAQ, curiozități, cuvinte de căutare). În runda 6, ChatGPT face o singură căutare și recomandă primul magazin mare găsit (GymBeam la „whey 1 kg” și „cluster dextrin”, Pro Nutrition la „Creapure 500 g”). La „tort de ciocolată” și „shot energizant” dă rețete, fără produs. Rescrierea paginilor nu schimbă asta.
+  - **Punctul 4:** propunerea `seo/PROPUNERE-TEXTE-COLECTII-2026-12-14.md`: afișarea celor 19 texte-ghid deja scrise (`custom.seo_text`) sub grila de produse, pe o copie a temei. Așteaptă „da”.
+  - **Punctul 6:** lotul 9 (23 de articole: ingrediente din produsele noastre, vitamine și minerale, efectul creatinei, 5 comparații) în scriere, în `blog-automation/lot9-ingrediente-vitamine-2026-12-14/`.

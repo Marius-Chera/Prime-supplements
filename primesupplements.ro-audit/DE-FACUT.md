@@ -280,5 +280,5 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - [ ] **Credite Gemini** în AI Studio (ai.studio/projects → Billing) – Marius; până atunci, Radarul și panelul merg doar pe ChatGPT.
 - [ ] **Texte colecții (punctul 4, aprobat condiționat):** propunerea `seo/PROPUNERE-TEXTE-COLECTII-2026-12-14.md` așteaptă „da”-ul lui Marius.
 - [x] Punctul 5 (canibalizare + linkuri interne): făcut 14.12 (`seo/CANIBALIZARE-SI-LINKURI-INTERNE-2026-12-14.md`).
-- [ ] Lotul 9 (~23 de articole): în scriere din 14.12 (`blog-automation/lot9-ingrediente-vitamine-2026-12-14/`); apoi poze + programare după 15.01.2027.
+- [ ] Lotul 9: 21 de articole scrise (14.12). Marius decide la articolul despre sinefrină (fraza BfR 6,7 mg/zi vs 45 mg/porție); apoi poze + programare după 15.01.2027. Corecturile pe paginile de produs găsite de lot: `RAPORT-LOT9.md`.
 - [ ] Calculator de calorii/proteine (pagină) + lotul 10 (~25 de articole): antrenament, nutriție și mituri (§2 C–D) + 5 comparații (§2 E).

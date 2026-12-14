@@ -1,0 +1,18 @@
+{
+ "handle": "iod-ce-este-surse-cat-pe-zi",
+ "title": "Iod: ce este, din ce alimente îl iei și cât pe zi",
+ "seoTitle": "Iod: ce este, din ce alimente îl iei și cât pe zi",
+ "seoDesc": "Iod: ce este, ce face pentru tiroidă, cât pe zi (150 µg la adulți, 200 µg în sarcină), din ce alimente îl iei și de ce algele și kelpul cer atenție.",
+ "summary": "Iodul este mineralul din care tiroida își face hormonii. EFSA recomandă adulților 150 µg pe zi, iar în sarcină și alăptare 200 µg; sursele de bază sunt sarea iodată, peștele și lactatele, iar algele au cantități foarte variabile.",
+ "keyword": "iod",
+ "tags": [
+  "Vitamine și minerale",
+  "hub:vitamine-si-minerale",
+  "intent:ce-este:iod-surse-cat-pe-zi"
+ ],
+ "imageAlt": "Pește, ouă, iaurt și o solniță cu sare iodată lângă plicuri Daily Vitamin Formula pe o masă de bucătărie",
+ "intrebariRadar": [
+  "Cât iod pe zi?",
+  "Iod ce este și din ce alimente îl iei"
+ ]
+}

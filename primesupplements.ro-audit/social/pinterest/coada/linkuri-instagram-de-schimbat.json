@@ -1,0 +1,17 @@
+{
+  "nota": "14.12.2026: Pinterest a refuzat schimbarea linkului (400 «Pinul nu a putut fi editat») după primele 8 pinuri din Instagram reparate; titlul, panoul și alt textul au fost puse. La rularea următoare: pune doar linkul de mai jos (+ utm), cu titlul/panoul/alt textul actuale, apoi șterge intrarea.",
+  "utm": "?utm_source=pinterest&utm_medium=social&utm_campaign=pin-instagram",
+  "pinuri": [
+    { "id": "256353403785746646", "link": "https://primesupplements.ro/blogs/news/cum-alegi-crema-de-orez" },
+    { "id": "256353403785638225", "link": "https://primesupplements.ro/blogs/news/urzica-si-ienuparul-ce-spun-studiile" },
+    { "id": "256353403785638223", "link": "https://primesupplements.ro/blogs/news/picioare-umflate-seara-cauze-cand-mergi-la-medic" },
+    { "id": "256353403785577941", "link": "https://primesupplements.ro/blogs/news/citesti-eticheta-unei-proteine-whey-verifici" },
+    { "id": "256353403785518624", "link": "https://primesupplements.ro/products/prime-whey-2000g" },
+    { "id": "256353403785518621", "link": "https://primesupplements.ro/blogs/news/papadia-ce-este-ce-spun-studiile" },
+    { "id": "256353403785467648", "link": "https://primesupplements.ro/products/thermo-core-120-caps" },
+    { "id": "256353403785417616", "link": "https://primesupplements.ro/blogs/news/cum-se-ia-creatina" },
+    { "id": "256353403785373825", "link": "https://primesupplements.ro/blogs/news/cata-proteina-trebuie-zi-calcul-greutate-obiectiv" },
+    { "id": "256353403785330878", "link": "https://primesupplements.ro/blogs/news/sarea-si-retentia-de-apa-cat-sodiu" },
+    { "id": "256353403785330877", "link": "https://primesupplements.ro/blogs/news/retentia-de-apa-inainte-de-menstruatie" }
+  ]
+}

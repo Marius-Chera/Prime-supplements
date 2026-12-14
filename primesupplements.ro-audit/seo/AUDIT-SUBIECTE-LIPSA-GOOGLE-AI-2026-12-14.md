@@ -103,3 +103,30 @@ Acestea nu sunt goluri de subiect. Sunt goluri de surse din afara site-ului: AI 
 4. Din punctul E, doar cele 5 comparații legate de produsele noastre.
 
 Programarea poate începe după 15.01.2027, când se termină coada actuală, sau în paralel la 1–2 pe zi, dacă Marius vrea mai repede.
+
+---
+
+## 4. Rezultatul rundei 6 a Radarului AI (14.12, 14:10–17:27, doar ChatGPT `gpt-6.1-terra`)
+
+Pornită la cererea lui Marius („Da, pornește-o”), cu Gemini oprit doar pe durata rundei (repornit la final). 149 de răspunsuri la 99 de întrebări; 3 erori temporare OpenAI (500). Cost: 5,74 USD. Fără Gemini nu s-a făcut verificarea afirmațiilor (fapte), care folosește Gemini.
+
+| | Runda 6 (14.12, doar ChatGPT, model nou) | Runda 3 (7.12, ChatGPT + Gemini) |
+|---|---|---|
+| Scor | 18,9 | 19,9 |
+| Fără întrebările de marcă | 14,8 | 13,3 |
+| Cota de mențiuni | **15,6 %, la egalitate pe locul 1 cu GymBeam**; urmează Decathlon 13,8, Pro Nutrition 11,5, Nutriland 6,9 | 8,3 %, locul 4 |
+| Confuzii | 0 | 0 |
+
+**Atenție:** cifrele nu se compară direct cu runda 3. Diferă motorul (fără Gemini), modelul (`gpt-6.1-terra`) și întrebările, care se rotesc. Cota mare de mențiuni vine probabil și din model. Comparația corectă va fi luni, 21.12, cu ambele motoare, dacă Gemini are credite.
+
+Pe categorii (întrebări la care apărem / total): marcă 8/8, produse 6/35, unde cumpăr 3/12, comparații 1/6, generale 1/14, informaționale 1/24.
+
+**Unde apărem (în afara mărcii):** crema de orez (cea mai bună, cu arome, de unde cumpăr, cum se prepară: locurile 1–3), crema de ovăz, Glutamina Kyowa, izolatul 2 kg, Creatine Ready to Go, pachetul proteină + creatină, magazinul din Sibiu.
+
+**Concluzia cea mai importantă: la întrebările informaționale lipsim deși avem deja articolele.** Din cele 23 de întrebări informaționale la care lipsim, ~20 au articol publicat pe aceeași temă: doza și momentul creatinei, proteine pe zi, glicerol, fibre de acacia, ceai diuretic, crom, colagen lichid, ashwagandha KSM-66, NAC, zinc, turmeric, silimarină, scorțișoară Ceylon, centura, gainer. ChatGPT citează aici NIH (ods.od.nih.gov: 77 de citări), PubMed, MedlinePlus și ausport.gov.au, nu magazine. Nu ne lipsesc subiectele, ci autoritatea de sursă. Teme încă fără articol publicat: „cât durează până se vede efectul creatinei” (niciun articol), keto, „omega-3 ce este” și „suplimente autorizate în UE” (ultimele trei sunt programate).
+
+La „generale”, „unde cumpăr” și „produse” sunt citate magazinele: gymbeam, decathlon.ro (46 de citări, nou în top), pronutrition, nutriland, **redis.ro** (12 citări, sursă nouă, de verificat ce e) și suplimax. primesupplements.ro are 60 de citări, pe locul 2 după NIH.
+
+**Ce schimbă asta în propunerile de mai sus:**
+- Pentru AI, articolele informaționale noi aduc puțin în plus. Lotul 9 rămâne util mai ales pentru Google (ingredientele din produsele noastre).
+- Pentru AI, pârghiile sunt: (1) citări externe pe paginile de magazin și de comparații (`LINKURI-TINTE-2026-12-09.md`, Decathlon/Pro Nutrition ca exemple de ce citează ChatGPT); (2) paginile de produs și colecție, care sunt citate la „produse” (de exemplu „Proteină whey 1 kg”, „whey fără zahăr adăugat”, „whey cu gust de ciocolată”, la care lipsim deși avem produsele); (3) un articol nou: „cât durează până se vede efectul creatinei”.

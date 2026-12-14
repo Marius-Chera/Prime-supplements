@@ -4194,3 +4194,29 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - 14.12 (Marius: „Da, schimbă-l”): **modelul ChatGPT schimbat din `gpt-5-mini` (retras de OpenAI pe 11.12) în `gpt-6.1-terra`**, înlocuitorul recomandat de OpenAI. Schimbat în Radarul AI (Setări AI, cu prețurile noi 1 / 5 USD pe 1M tokeni; căutarea costă tot 0,01 USD) și în panelul AI (opțiunea `openaiModel`). Celelalte setări au rămas neschimbate. Proba „De unde cumpăr cremă de orez în România?”: răspuns în 13 s, Prime Supplements pe locul 3 cu link spre colecție, cost 0,025 USD. Corectură la nota din 13.12: panelul AI din 13.12 n-avea „0 confuzii”, ci 40/40 de erori (același model retras + Gemini fără credite). Gemini rămâne oprit până când Marius reîncarcă creditele în AI Studio. Următoarea rundă programată a Radarului: luni 21.12.
 - 14.12 (Marius: „Da, pornește-o”): **Radar AI runda 6**, doar ChatGPT `gpt-6.1-terra` (Gemini oprit pe durata rundei, repornit la 17:30), 14:10–17:27, 149 de răspunsuri, 3 erori OpenAI 500, cost 5,74 USD. Scor 18,9, fără marcă 14,8, **cota de mențiuni 15,6 %, la egalitate pe locul 1 cu GymBeam** (Decathlon 13,8, Pro Nutrition 11,5), 0 confuzii. Nu e comparabilă direct cu runda 3 (alt model, fără Gemini). Concluzie: la întrebările informaționale lipsim deși ~20 din 23 au deja articol publicat; ChatGPT citează NIH/PubMed, nu magazine. Detalii și ce schimbă în propuneri: `seo/AUDIT-SUBIECTE-LIPSA-GOOGLE-AI-2026-12-14.md` §4.
 - 14.12 (precizare la runda 6): cota de 15,6 % (egal cu GymBeam) include întrebările care ne numesc direct. Fără ele suntem pe locul 4 cu 9,0 % (GymBeam 16,9, Decathlon 14,9, Pro Nutrition 12,4). Trecut în raport, §4.
+
+## 2026-12-14 – Canibalizare și linkuri interne spre paginile-pilon (Marius: „bun, aprob, fă tu”)
+- **Raport:** `seo/CANIBALIZARE-SI-LINKURI-INTERNE-2026-12-14.md`. Fișierele de lucru (original, nou, scripturi, verificare) sunt în `blog-automation/canibalizare-linkuri-2026-12-14/`.
+- **Cele 25 de perechi de canibalizare** din Prime Vizibilitate (Search Console, 14.11–11.12) au fost analizate. Nu e nevoie de niciun redirect, ștergere sau ascundere nouă.
+  - 10 sunt interogări de brand sau perechi sănătoase, cu ambele pagini în top 5.
+  - 4 erau deja rezolvate prin 301-urile din 25–29.11: pre workout, preworkout, havok, l-carnitina.
+  - Restul sunt perechi informare / cumpărare. Ținta lor a fost întărită cu linkuri interne.
+- **25 de articole publicate modificate** (doar corpul articolului), cu **43 de linkuri interne noi**.
+  - Linkurile duc spre ghid-creatina/proteine/aminoacizi/pre-workout/gainer, ce-este-creatina, aminoacizi-esentiali-ce-sunt, gainer-ce-este, izolat-proteic-beneficii, bcaa-ce-sunt, /collections/suplimente-sala, colecția pre-workout, diuretice-naturale și unt de arahide.
+  - Ghidurile nu primeau înainte aproape niciun link din articole.
+  - Fiecare articol a primit și nota „Cine scrie”, data verificării și limitele dovezilor. Două H2 au devenit întrebări.
+  - **Scor:** toate au 100 SEO / 100 AI / 100 GEO (înainte, GEO era între 40 și 85 la 23 dintre ele). Metafield-urile `custom.scor_*` au fost setate.
+  - Pe tot blogul, articolele publicate cu GEO 100 au crescut de la 6 la 29.
+- **5 ghiduri completate cu 14 articole** publicate după 28.11 care lipseau din liste: ghid-creatina 3, ghid-proteine 5, ghid-aminoacizi 1, ghid-pre-workout 2, ghid-gainer 1.
+- **Verificare live:** 30/30 identice cu fișierele de pe disc (`verifica.mjs`). Starea de publicare și datele de publicare au rămas neschimbate.
+  - La urcare, două articole au avut câte o literă greșită („torți” și un „е” chirilic). Au fost corectate în ~5 minute.
+  - ghid-proteine a fost trunchiat ~25 de secunde, până la retrimitere.
+- **Ce n-am atins:**
+  - articolele programate;
+  - handle-urile, imaginile, datele și titlurile SEO;
+  - descrierile produselor;
+  - tema.
+- **De decis de Marius** (raport §6):
+  - titlul SEO al produsului EAA (din 13.12);
+  - un lot nou de GEO 100, inclusiv cele 8 articole de peste 1.900 de cuvinte;
+  - actualizarea lunară a celor 11 ghiduri.

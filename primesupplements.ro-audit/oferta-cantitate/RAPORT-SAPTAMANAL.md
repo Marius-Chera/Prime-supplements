@@ -6,6 +6,38 @@ Metodă: comenzi necanceltate create în săptămână (ora României); „făr�
 
 ---
 
+## Săptămâna 07.12–13.12.2026 (a doua săptămână completă cu oferta; generat 14.12.2026)
+
+**Verdict:** tot prea puține date pentru o concluzie sigură – 14 comenzi de pe site fără cod cu produse din grupe (sub pragul de ~15; referința: 27 pe săptămână). Semnul e bun: fără pachete, 35,7 % din aceste comenzi au 2+ bucăți identice (referința 25,9 %), toate cremă de orez, și toate cele 5 au primit oferta. Estimat: (35,7 % − 25,9 %) × 14 ≈ 1,4 comenzi în plus cu 2+ bucăți, adică ~2–3 bucăți de cremă de orez în plus (bucăți pe comandă fără pachete 1,79 vs 1,62 → +0,17 × 14 ≈ 2,3), față de 51,45 lei reducere dată.
+
+| Indicator | Săptămâna | Referința (pe săptămână) |
+|---|---|---|
+| Comenzi necanceltate – total | 97 (83 pe site + 14 B2B) | 138 |
+| **A.** Comenzi de pe site, fără cod, cu produse din grupe | 14 | 27 |
+| A. cu ≥2 bucăți din aceeași grupă | 6 (42,9 %) – 1 e pachet; fără pachete 5 (35,7 %) | 7 (25,9 %) |
+| A. cu ≥3 bucăți din aceeași grupă | 4 (28,6 %) – fără pachete 3 (21,4 %) | 2,25 (8,3 %) |
+| A. bucăți din grupe pe comandă | 2,21 (fără pachete 1,79) | 1,62 |
+| **B.** Comenzi cu oferta aplicată | 5 | – |
+| B. reducere totală dată | 51,45 lei | – |
+| **C.** Comenzi cu cod, cu produse din grupe | 52 | 87,5 |
+| C. cu ≥2 bucăți din aceeași grupă (n-au primit oferta) | 21 (40,4 %) | 32,75 (37,4 %) |
+| **D.** Valoarea medie a comenzii fără cod, cu produse din grupe | 270,32 lei | 248,60 lei |
+| D. valoarea medie a tuturor comenzilor fără cod | 234,97 lei (18 comenzi) | 228,14 lei |
+
+**B pe grupe:** doar cremă de orez – 5 comenzi: −5 % la Nr.10703 (4 buc., 13,25 lei), Nr.10740 (6 buc., 20,25 lei), Nr.10761 (3 buc., 10,00 lei); −3 % la Nr.10744 (3,90 lei) și Nr.10759 (4,05 lei). Toate comenzile fără cod cu 2+ bucăți identice în afara pachetelor au primit oferta (5 din 5). Pachet: Nr.10773 (Pachet Trio, fără ofertă, corect).
+
+**C pe grupe (comenzi cu 2+):** cremă de orez 17, Prime Whey 2 kg 2, Glutamin 1, Creatină Creapure 1, Pure Isolate 1.
+
+**Cumulat 30.11–13.12 (2 săptămâni):** 29 de comenzi fără cod cu produse din grupe; fără pachete 8 cu 2+ bucăți = 27,6 % (referința 25,9 %); oferta aplicată la 8 comenzi, 88,50 lei în total. La celelalte 11 grupe, fără cod, oferta s-a aplicat o singură dată în 2 săptămâni (Prime Whey 2 kg, 30.11–06.12).
+
+**Metodă:** aceeași ca în săptămâna anterioară – B2B (`prime-b2b`, 14 comenzi) scoase din calcul; pachetele recunoscute după `lineItemGroup` și raportate separat.
+
+**Recomandare:** păstrăm oferta neschimbată încă 2–3 săptămâni (cost sub 100 lei în 2 săptămâni) și judecăm pe cumulat la ~50–60 de comenzi fără cod. Deocamdată o folosește practic doar crema de orez; dacă și după 4–5 săptămâni celelalte grupe rămân la zero, merită discutat dacă o restrângem la cremă de orez sau o anunțăm mai vizibil pe paginile celorlalte produse. Nu s-a schimbat nimic în Shopify.
+
+**E-mail:** trimis de pe contact@primesupplements.ro către Marius, 14.12.2026 (din Chrome, contul /u/1/; browserul aplicației nu e logat la Gmail).
+
+---
+
 ## Săptămâna 30.11–06.12.2026 (prima săptămână completă cu oferta; generat 07.12.2026)
 
 **Verdict:** prea puține date pentru o concluzie – doar 15 comenzi de pe site fără cod cu produse din grupe (pragul orientativ e ~15; referința: 27 pe săptămână). Oferta funcționează corect tehnic: aplicată la 3 comenzi, cost 37,05 lei. Deocamdată nu se vede că oamenii cumpără mai multe bucăți datorită ei: creșterea procentului de „2+ bucăți” vine din pachete, nu din ofertă.

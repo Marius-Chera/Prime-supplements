@@ -274,3 +274,8 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - [ ] **Provocarea 30 de zile:** aprobări până pe 20.12 (PDF, regulament, hashtag, înscrieri), e-mailuri până pe 28.12, pagina publicată pe 1–2.01 (`marketing/provocarea-30-zile-2027/README.md` §5).
 - [ ] **Doze peste limitele EFSA** (semnalate de articole): zinc 40 mg/zi (limita 25), Daily Vitamin Formula B6 19,6 mg (limita 12), citrat de magneziu 450 mg/zi (limita 250 din suplimente). De decis dacă se adaugă avertizări pe pagini.
 - [ ] Baton caramel sărat: fibrele au valori contradictorii pe pagină (100 mg/100 g față de 400 mg/55 g).
+
+## Deschise din 14.12 (audit subiecte lipsă Google + AI, `seo/AUDIT-SUBIECTE-LIPSA-GOOGLE-AI-2026-12-14.md`)
+- [ ] **Radar AI oprit:** de schimbat modelul ChatGPT în Setări (`gpt-5-mini` retras) – cu „da”; creditele Gemini din AI Studio le reîncarcă Marius.
+- [ ] Lotul 9 (~20 de articole): ingredientele din produsele noastre + vitaminele și mineralele din Daily Vitamin Formula (§2 A–B).
+- [ ] Calculator de calorii/proteine (pagină) + lotul 10 (~25 de articole): antrenament, nutriție și mituri (§2 C–D) + 5 comparații (§2 E).

@@ -4129,3 +4129,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - **Limita:** e regulă din temă, nu din checkout (planul Grow nu permite Functions în aplicații proprii).
 - Detalii: `theme-fixes/comanda-minima-2026-12-13/README.md`. **Marius publică tema.**
 - 14.12.2026: raport trafic blog săptămâna 07.12–13.12.2026: 241 vizite pe blog, 0 din asistenți AI, 128 din Google organic; detalii în blog-automation/rapoarte-trafic-blog/2026-12-07.md
+- 14.12.2026: recenzii Judge.me – 4 noi după 06.12 (3 × 5★, 1 × 4★; 3 verificate; media 4,75★), 1 răspuns propus (EAA 4★, mixarea fără shaker). Totaluri: 398 de produs + 123 de magazin. Semnalat: recenzia neverificată la untul de caju (13.12) are același tipar ca loturile din 28.11 și 4–5.12 (cont nou, 0 comenzi). Cele 8 răspunsuri din 28.11 și 07.12 tot nepublicate, incluse din nou în blocul pentru extensie (9 în total). Detalii: recenzii/SAPTAMANAL-2026-12-14.md

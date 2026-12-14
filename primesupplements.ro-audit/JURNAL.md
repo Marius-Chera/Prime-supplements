@@ -4176,3 +4176,5 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Găsit în SAGA (copia din 01.12, fișa furnizorului 401.00212): **RO62TREZ5765069XXX016534**, Trezoreria Operativă Municipiul Sibiu. Adresa e str. Regele Ferdinand nr. 4, Sibiu.
   - În SAGA e o singură factură (628 servicii: 5.545,00 + TVA 1.164,45), neachitată. În extrase nu există nicio plată către ei din 01.09.
   - De confirmat cu IBAN-ul de pe factura din SPV (Oblio → Documente din SPV), după ce Marius se loghează în Oblio în Chrome.
+  - Confirmat din SPV (Oblio → Documente din SPV, index încărcare 6811023482, index descărcare 8346394852, PDF citit). Factura 1824 are **două IBAN-uri ale furnizorului**: **RO62TREZ5765069XXX016534** (Trezorerie, același ca în SAGA) și **RO91BTRLRONCRT0249278901** (Banca Transilvania); oricare e bun.
+  - Factura are trei linii: sistem TVCI magazin 1.620, sistem antiefracție magazin 1.865, sistem TVCI depozit 2.060. Furnizorul aplică TVA la încasare.

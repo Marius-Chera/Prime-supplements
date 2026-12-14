@@ -4128,3 +4128,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - **Testat în preview:** 55 lei blocat, 110 lei merge, 55 lei + WELCOME5 blocat, 55 lei + voucher merge. Coșul a fost golit.
 - **Limita:** e regulă din temă, nu din checkout (planul Grow nu permite Functions în aplicații proprii).
 - Detalii: `theme-fixes/comanda-minima-2026-12-13/README.md`. **Marius publică tema.**
+- 14.12.2026: raport trafic blog săptămâna 07.12–13.12.2026: 241 vizite pe blog, 0 din asistenți AI, 128 din Google organic; detalii în blog-automation/rapoarte-trafic-blog/2026-12-07.md

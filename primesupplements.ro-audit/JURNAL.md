@@ -4136,3 +4136,11 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 
 ## 2026-12-14 – Raport ofertă pe cantitate (07.12–13.12)
 - 14.12: Raport ofertă pe cantitate (săptămâna 07.12–13.12; rutină programată, doar citire): 14 comenzi de pe site fără cod cu produse din grupe (referință 27/săpt.), 6 cu 2+ bucăți din aceeași grupă = 42,9 %, fără pachete 5 = 35,7 % (referință 25,9 %); oferta aplicată la 5 comenzi, toate cremă de orez, reducere 51,45 lei; cu cod 21 din 52 cu 2+ (40,4 %); valoare medie fără cod 270,32 lei (referință 248,60). Cumulat 2 săptămâni: 27,6 % vs 25,9 %, 88,50 lei reducere. Verdict: date încă puține, semn bun la crema de orez, se păstrează neschimbat. Detalii: `oferta-cantitate/RAPORT-SAPTAMANAL.md`; e-mail trimis lui Marius de pe contact@ (din Chrome).
+
+## 2026-12-14 – Comanda minimă de 100 lei e LIVE
+- Marius a publicat tema **194655584631** „Prime – comanda minimă 100 lei (13.12)” (MAIN de pe 14.12).
+- Am verificat pe site-ul live, fără preview:
+  - 55 lei → blocat în coș și în sertar;
+  - 110 lei → merge;
+  - 55 lei + voucher cu sumă fixă (total 0 lei) → merge.
+  - Coșul a fost golit și codul scos; nu s-a intrat în checkout.

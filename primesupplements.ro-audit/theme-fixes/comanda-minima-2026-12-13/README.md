@@ -21,7 +21,7 @@ Cererea lui Marius (13.12.2026): „aș vrea comanda minimă de 100 lei pe site 
 - `main-cart.liquid` → `sections/main-cart.liquid` (+1 render, înainte de formularul de finalizare)
 - `*.original.liquid` = varianta de dinainte
 
-**Tema:** `194655584631` „Prime – comanda minimă 100 lei (13.12)”, copie a temei live 194655060343. E **nepublicată**; o publică Marius. Fișierele urcate sunt verificate cu checksum MD5, identice cu cele de aici.
+**Tema:** `194655584631` „Prime – comanda minimă 100 lei (13.12)”, copie a temei live 194655060343. Publicată de Marius pe 14.12.2026 (tema MAIN); verificată live. Fișierele urcate sunt verificate cu checksum MD5, identice cu cele de aici.
 
 ## Test (13.12.2026, preview cu `?preview_theme_id=194655584631`)
 | Coș | Rezultat |

@@ -130,3 +130,5 @@ La „generale”, „unde cumpăr” și „produse” sunt citate magazinele: 
 **Ce schimbă asta în propunerile de mai sus:**
 - Pentru AI, articolele informaționale noi aduc puțin în plus. Lotul 9 rămâne util mai ales pentru Google (ingredientele din produsele noastre).
 - Pentru AI, pârghiile sunt: (1) citări externe pe paginile de magazin și de comparații (`LINKURI-TINTE-2026-12-09.md`, Decathlon/Pro Nutrition ca exemple de ce citează ChatGPT); (2) paginile de produs și colecție, care sunt citate la „produse” (de exemplu „Proteină whey 1 kg”, „whey fără zahăr adăugat”, „whey cu gust de ciocolată”, la care lipsim deși avem produsele); (3) un articol nou: „cât durează până se vede efectul creatinei”.
+
+**Precizare la cota de mențiuni (14.12, la întrebarea lui Marius):** cei 15,6 % includ cele 16 răspunsuri la întrebări care ne numesc direct („Prime Supplements e de încredere?”, „Prime sau Genius?”), unde apărem mereu. Fără ele: GymBeam 16,9 %, Decathlon 14,9 %, Pro Nutrition 12,4 %, **Prime Supplements 9,0 % (locul 4)**, Nutriland 7,5 %. La runda 3, 8,3 % era tot cu întrebările de marcă incluse.

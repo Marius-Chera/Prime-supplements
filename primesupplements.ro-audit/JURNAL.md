@@ -4147,3 +4147,13 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 
 ## 2026-12-14 – Pinterest: sarcina săptămânală (coadă + întreținere)
 - 14.12: Pinterest – sarcina săptămânală a urcat 98 pinuri din coadă (15.12 → 23.12; 33 produse, 33 haine, 32 articole), „Încărcare reușită”, confirmate în lista.json; programate acum: 0 la recitire (Pinterest procesează CSV-ul până la 2 ore; la start erau 0, toate cele vechi s-au publicat); rămân în coadă: 92; alt text pus pe 98 pinuri; 8 pinuri din Instagram legate de site (box, fotbaliști, cadou → Creapure, Emperor Mass, Pure Isolate, izolat 5 verificări, NAC → „NAC și glutationul”, Nitrox 3D), cu titlu, panou potrivit, alt text și `utm_campaign=pin-instagram`. Alte 11 pinuri din Instagram au primit titlu, panou și alt text, dar Pinterest a refuzat schimbarea linkului („Pinul nu a putut fi editat”, limită temporară) → linkurile de pus la rularea următoare în `social/pinterest/coada/linkuri-instagram-de-schimbat.json`. Neatinse, de decis de Marius: oferta „Pachet Duo Magneziu”, „CSU Sibiu”, urările „Sfântul Nicolae” și „Ziua Națională” (fără pagină potrivită). De verificat de Marius: pinul programat 15.12 „Pachet Pre-Workout Power: Nitrox 3D + Creatină Creapure®” duce acum (301) la pachetul cu creatină micronizată – titlul/descrierea din coadă sunt vechi (la fel pachetele Starter din coadă). Profil: 178 pinuri, 0 urmăritori.
+
+## 2026-12-14 – Prețuri pachete (Marius: „Da, pune-le”)
+- **Duo Prime Whey la −20 %, de acum:**
+  - 2 × 2 kg: 679 → **624 lei** (tăiat 780), 7 variante;
+  - 2 × 1 kg: 375 → **344 lei** (tăiat 430), 5 variante.
+  - Marja e de 15,5–17 % la costul obișnuit din Oblio (calculul e în `produse/pachete-2026-12-13/PACHETE-20-NOI-2026-12-13.md`).
+  - Verificat pe site.
+- **Christmas Sale 21–27.12:** la Duo creatină (110), Anduranță (230, 3 variante) și Imunitate de iarnă (135) am pus un preț cu 1 leu sub suma prețurilor de Crăciun ale componentelor.
+  - Cele 5 variante sunt adăugate în `christmas-sale-2026/modificari-preturi-21-12.json`, care are acum 69 de variante. Programările `prime-christmas-sale-preturi-start-21-12` și `…-final-28-12` sunt actualizate pentru 69 de variante.
+  - La pachete, prețul tăiat rămâne valoarea produselor separate (138 / 287 / 169).

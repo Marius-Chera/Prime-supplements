@@ -770,7 +770,73 @@
    "compareAtCraciun": "73.00",
    "reducere": "19.2",
    "productId": "gid://shopify/Product/14971469005175"
+  },
+  {
+   "produs": "Pachet Duo Creatină micronizată: 2 × 300 g",
+   "varianta": "Default Title",
+   "sku": null,
+   "variantId": "gid://shopify/ProductVariant/57841676681591",
+   "pretAcum": "111.00",
+   "compareAtAcum": "138.00",
+   "pretCraciun": "110.00",
+   "compareAtCraciun": "138.00",
+   "reducere": "20.3",
+   "productId": "gid://shopify/Product/15632783180151",
+   "nota": "Pachet adăugat pe 14.12.2026 (Marius: „Da, pune-le”): cu 1 leu sub suma prețurilor de Crăciun ale componentelor. Prețul tăiat rămâne valoarea produselor separate, ca înainte de ofertă."
+  },
+  {
+   "produs": "Pachet Anduranță: Cluster Bomb + Potassium Complex",
+   "varianta": "Pineapple",
+   "sku": null,
+   "variantId": "gid://shopify/ProductVariant/57841677631863",
+   "pretAcum": "231.00",
+   "compareAtAcum": "287.00",
+   "pretCraciun": "230.00",
+   "compareAtCraciun": "287.00",
+   "reducere": "19.9",
+   "productId": "gid://shopify/Product/15632783540599",
+   "nota": "Pachet adăugat pe 14.12.2026 (Marius: „Da, pune-le”): cu 1 leu sub suma prețurilor de Crăciun ale componentelor. Prețul tăiat rămâne valoarea produselor separate, ca înainte de ofertă."
+  },
+  {
+   "produs": "Pachet Anduranță: Cluster Bomb + Potassium Complex",
+   "varianta": "Raspberry",
+   "sku": null,
+   "variantId": "gid://shopify/ProductVariant/57841677664631",
+   "pretAcum": "231.00",
+   "compareAtAcum": "287.00",
+   "pretCraciun": "230.00",
+   "compareAtCraciun": "287.00",
+   "reducere": "19.9",
+   "productId": "gid://shopify/Product/15632783540599",
+   "nota": "Pachet adăugat pe 14.12.2026 (Marius: „Da, pune-le”): cu 1 leu sub suma prețurilor de Crăciun ale componentelor. Prețul tăiat rămâne valoarea produselor separate, ca înainte de ofertă."
+  },
+  {
+   "produs": "Pachet Anduranță: Cluster Bomb + Potassium Complex",
+   "varianta": "Strawberry & Kiwi",
+   "sku": null,
+   "variantId": "gid://shopify/ProductVariant/57841677697399",
+   "pretAcum": "231.00",
+   "compareAtAcum": "287.00",
+   "pretCraciun": "230.00",
+   "compareAtCraciun": "287.00",
+   "reducere": "19.9",
+   "productId": "gid://shopify/Product/15632783540599",
+   "nota": "Pachet adăugat pe 14.12.2026 (Marius: „Da, pune-le”): cu 1 leu sub suma prețurilor de Crăciun ale componentelor. Prețul tăiat rămâne valoarea produselor separate, ca înainte de ofertă."
+  },
+  {
+   "produs": "Pachet Imunitate de iarnă: Vitamina C + Zinc + Vitamina D3 + K2",
+   "varianta": "Default Title",
+   "sku": null,
+   "variantId": "gid://shopify/ProductVariant/57841678713207",
+   "pretAcum": "136.00",
+   "compareAtAcum": "169.00",
+   "pretCraciun": "135.00",
+   "compareAtCraciun": "169.00",
+   "reducere": "20.1",
+   "productId": "gid://shopify/Product/15632783901047",
+   "nota": "Pachet adăugat pe 14.12.2026 (Marius: „Da, pune-le”): cu 1 leu sub suma prețurilor de Crăciun ale componentelor. Prețul tăiat rămâne valoarea produselor separate, ca înainte de ofertă."
   }
  ],
- "verificatLive": "2026-12-13 seara: toate cele 64 de prețuri și compareAt citite live din Shopify coincid cu pretAcum/compareAtAcum"
+ "verificatLive": "2026-12-13 seara: toate cele 64 de prețuri și compareAt citite live din Shopify coincid cu pretAcum/compareAtAcum",
+ "nota2": "14.12.2026: +5 variante (3 pachete noi), total 69. La pachete compareAtCraciun = compareAtAcum (valoarea produselor separate), nu pretAcum."
 }

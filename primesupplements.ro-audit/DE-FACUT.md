@@ -276,6 +276,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - [ ] Baton caramel sărat: fibrele au valori contradictorii pe pagină (100 mg/100 g față de 400 mg/55 g).
 
 ## Deschise din 14.12 (audit subiecte lipsă Google + AI, `seo/AUDIT-SUBIECTE-LIPSA-GOOGLE-AI-2026-12-14.md`)
-- [ ] **Radar AI oprit:** de schimbat modelul ChatGPT în Setări (`gpt-5-mini` retras) – cu „da”; creditele Gemini din AI Studio le reîncarcă Marius.
+- [x] Radar AI: modelul ChatGPT schimbat în `gpt-6.1-terra` (14.12, probă OK).
+- [ ] **Credite Gemini** în AI Studio (ai.studio/projects → Billing) – Marius; până atunci, Radarul și panelul merg doar pe ChatGPT.
 - [ ] Lotul 9 (~20 de articole): ingredientele din produsele noastre + vitaminele și mineralele din Daily Vitamin Formula (§2 A–B).
 - [ ] Calculator de calorii/proteine (pagină) + lotul 10 (~25 de articole): antrenament, nutriție și mituri (§2 C–D) + 5 comparații (§2 E).

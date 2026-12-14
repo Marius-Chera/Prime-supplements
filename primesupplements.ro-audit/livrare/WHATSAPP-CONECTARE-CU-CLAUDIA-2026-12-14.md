@@ -1,4 +1,4 @@
-# Conectarea numărului WhatsApp Prime la Total Admin, cu Claudia la telefon (pentru 14.12.2026)
+# Conectarea numărului WhatsApp Prime la Total Admin, cu Claudia la telefon (actualizat 14.12.2026, după prima încercare)
 
 Marius lucrează la calculator, iar Claudia ține telefonul Prime (WhatsApp Business) la magazin. Ei doi vorbesc la telefon pe alt număr.
 
@@ -12,8 +12,8 @@ Marius lucrează la calculator, iar Claudia ține telefonul Prime (WhatsApp Busi
 5. **Marius:** Total Admin → Setări → WhatsApp → **„Conectează numărul (Meta)”**. Se deschide o filă nouă, iar linkul e valabil 20 de minute.
 6. **Marius:** în fila nouă apasă **„CONECTEAZĂ WHATSAPP-UL PRIME”**. Se deschide fereastra Meta.
 7. **Marius:** se loghează cu contul lui de Facebook (dacă i se cere), apoi **Continue**.
-8. **Marius:** alege portofoliul **PRIME SPORT SUPPLEMENTS** și opțiunea de a conecta **contul WhatsApp Business existent** (aplicația de pe telefon), nu un număr nou.
-9. **Marius:** scrie numărul Prime **+40 775 286 584** și merge mai departe.
+8. **Marius:** pe „Seamlessly connect your account…” apasă **Continue**. Pe „Add your WhatsApp phone number” alege țara **Romania (+40)**, scrie **775286584**, lasă „Text message” și apasă **Next**.
+9. **Marius:** pe „Verify your account details” trebuie să apară **Prime Supplements, +40775286584**. Apasă **Next**. Apoi, la **Business portfolio**, alege **Chera Marius – ID 613214939146509** (decizia din 14.12, varianta A). **NU** alege 310293679508243, **NU** „Create a Business portfolio”, iar primesupplements_ro e gri. Dacă apar câmpuri noi, trimite o captură lui Claude înainte de Next.
 10. **Claudia:** pe telefonul Prime, în WhatsApp Business, deschide mesajul sau notificarea de la **Facebook Business** și apasă **Connect**, apoi **Confirm**.
     - Dacă pe ecranul lui Marius apare un **cod QR**, el îi trimite o poză a ecranului pe telefonul personal al Claudiei. Claudia scanează poza cu telefonul Prime, din fereastra deschisă de WhatsApp Business.
     - Dacă apare un **cod din cifre**, unul dintre ei îl citește celuilalt și se scrie unde cere Meta.

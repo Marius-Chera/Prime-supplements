@@ -1210,3 +1210,6 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Avertizările EFSA (zinc, B6, citrat de magneziu): „deocamdată nu”.
 - Corecturile de pe produse (fibrele batonului, numele aromelor): confirmate.
 - **Comanda minimă de 100 lei**, lămurită de Marius: la comenzile cu voucher nu se aplică (ex.: voucher de 500 lei, produse de 500 lei, plătește doar transportul). Am făcut-o pe tema-copie 194655584631: prag pe valoarea produselor înainte de reduceri, excepție la voucherele cu sumă fixă.
+
+## 14.12.2026 – WhatsApp Prime: portofoliul pentru număr
+- Marius a ales **varianta A** („Da, varianta A”): numărul WhatsApp Prime se conectează (coexistence) în portofoliul Meta vechi **„Chera Marius” 613214939146509**, cel din 2019 cu pagina dezactivată „Suplimente Nutritive Sibiu”. Motivul: primesupplements_ro deține aplicația Prime Total Admin și Meta nu îl lasă la conectare. Portofoliul **310293679508243** (pagina personală „Chera Marius”) nu se folosește. Redenumirea portofoliului nu a fost cerută. Detalii: `livrare/WHATSAPP-PORTOFOLIU-PROPUNERE-2026-12-14.md`.

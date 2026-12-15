@@ -146,7 +146,7 @@ Produse care au acum poze de ședință și nu aveau: cremă de orez (Creamy Ric
 | `sedinta-foto-sala-sportiva-sac-box-nitrox-no-stim-1.jpg` | `HILA_13_13_41_58_0862.jpg` |
 | `sedinta-foto-sala-sportiva-sac-box-nitrox-no-stim-2.jpg` | `HILA_13_13_42_53_0875.jpg` |
 ## Pozele cu afiliații – `D:\Prime Supplements\Poze afiliati 2027` (regula proprietarului, 15.12.2026)
-De acum, pozele cu afiliații se salvează în folderul `Poze afiliati 2027`, care e o sursă permanentă, la fel ca pozele din ședințe. Se folosesc la postările de pe Instagram și în articolele de blog, **doar după editare**, ca să arate profesionist și la calitate maximă.
+De acum, **toate** pozele cu afiliații se salvează în folderul `Poze afiliati 2027` (Marius, 15.12), care e o sursă permanentă, la fel ca pozele din ședințe. Se folosesc la postările de pe Instagram și în articolele de blog, **doar după editare**, ca să arate profesionist și la calitate maximă.
 
 **Cum se lucrează când apar poze noi:**
 1. Fișierele care nu apar în `social/poze-afiliati-2027/poze.json` sunt cele noi. Se uită la ele și le adaugă în listă: `fisier`, `nume` (fără numele persoanei, pentru că în repo nu se pun date personale ale afiliaților), încadrarea `cx`/`cy`/`zoom`, iar la nevoie reglaje (`expunere`, `umbre`, `contrast`, `cald`, `vibranta`). `"blog": false` marchează cadrele care merg doar pe Instagram.
@@ -157,10 +157,20 @@ De acum, pozele cu afiliații se salvează în folderul `Poze afiliati 2027`, ca
 
 **Editarea înseamnă doar corecturi pe toată poza:** nivele, umbre, contrast, lumini, balans de alb, vibranță, încadrare și claritate după redimensionare. Pe fețe, corpuri, piele sau etichete nu se schimbă nimic (regula 4c din `GHID-REDACTIONAL.md`). Persoanele din fundal se semnalează proprietarului și nu se șterg fără acordul lui.
 
-### Lotul 1 (15.12.2026) – 4 poze, aceeași sportivă, Evo Gym; editate local, încă neurcate
+### Lotul 1 (15.12.2026) – 4 poze, aceeași sportivă, Evo Gym
 | Fișier editat | Sursă | Produs | Unde |
 |---|---|---|---|
 | `afiliat-2027-sala-creatina-creapure-1` | `IMG_4528.JPG.jpeg` | Creatine Creapure + ganteră | IG + blog |
 | `afiliat-2027-sala-creatina-creapure-2` | `IMG_4531.JPG.jpeg` | Creatine Creapure + ganteră | IG + blog |
 | `afiliat-2027-sala-creamy-rice-1` | `IMG_4536.JPG.jpeg` | 2 × Creamy Rice | doar IG (poza e luată din spate și are un bărbat în fundal, în stânga) |
 | `afiliat-2027-sala-cluster-shaker-1` | `IMG_4349.HEIC` | Cluster + shaker MNX | IG + blog |
+
+**Urcate în Shopify Files pe 15.12.2026** (1600×2000, READY), după „Da, urcă-le”:
+
+| Fișier în Shopify Files | Sursă editată |
+|---|---|
+| `sedinta-foto-sala-afiliat-creatina-creapure-1.jpg` | `afiliat-2027-sala-creatina-creapure-1-blog.jpg` |
+| `sedinta-foto-sala-afiliat-creatina-creapure-2.jpg` | `afiliat-2027-sala-creatina-creapure-2-blog.jpg` |
+| `sedinta-foto-sala-afiliat-cluster-shaker-1.jpg` | `afiliat-2027-sala-cluster-shaker-1-blog.jpg` |
+
+Creamy Rice nu se urcă, pentru că rămâne doar pentru Instagram.

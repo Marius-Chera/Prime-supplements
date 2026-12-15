@@ -4230,3 +4230,12 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 ## 2026-12-15 – Verificare Pinterest la 3 săptămâni (rulare automată, doar citire)
 - `social/pinterest/RAPORT-PINTEREST-2026-12-15.md`: 24.11–15.12 **0 sesiuni și 0 comenzi din Pinterest** în Shopify (Google 1.555 sesiuni / 90 comenzi, Instagram 291 / 4, Facebook 257 / 8). Profil: 183 de pinuri publicate, 95 programate, 0 urmăritori, practic 0 salvări de la alții; Pinterest Analytics tot „Nu există suficiente date”. 31 de pinuri duc încă spre instagram.com. Recomandare: coada automată merge mai departe, fără muncă manuală în plus, prioritate la rețete și mic dejun, ultima verificare la mijlocul lui februarie 2027. Nimic schimbat.
 - 15.12 (11:23): Șablonul WhatsApp `confirmare_comanda_ramburs` e tot „In review” la Meta, după ~22 de ore (verificat în WhatsApp Manager: nicio alertă, contul activ, limita 250/zi fără verificarea firmei). Modul a rămas „oprit”. Marius a hotărât să așteptăm până pe 16.12 dimineață (48 h). Dacă nici atunci nu e aprobat, scriem la suportul Meta sau trecem pe un șablon din Template library (aprobat pe loc, dar Total Admin trebuie adaptat).
+
+### 2026-12-15 – Raport pentru contabilitate: facturi neîncasate 2024–2025
+- Pe Desktop e fișierul `RAPORT CONTABILITATE - FACTURI NEINCASATE 2024-2025.xlsx`: 133 de facturi împărțite în 11 categorii. Fiecare factură are OP-ul (pentru Frisbo), data decontului, data intrării în bancă în SAGA, factura pereche, explicația, propunerea de rezolvare și nota contabilă propusă.
+- Constatări noi:
+  - PRS2420 e dublură, cu clientul creat de două ori (MIHAI GEORGE / GEORGE MIHAI);
+  - decontul Cargus din 20.11.2024 (2.442,99 lei) lipsește din banca SAGA; în rest Cargus virează la 2 zile lucrătoare după decont;
+  - PRS8769 intră probabil în virarea Stripe din 1.08.2025.
+- Marius va discuta raportul cu contabila, iar rezolvările vor fi probabil un task ulterior.
+- **Incident WhatsApp:** încercând să descarc extrasele BT din conversația „Iubita Mea”, cel mai probabil am retrimis în aceeași conversație 5 extrase (2024-01, 02, 03, 05, 06), azi la 11:39–11:40. Am oprit automatizarea. Marius salvează extrasele singur într-un folder. Pe viitor nu mai descarc automat din meniurile mesajelor WhatsApp Web.

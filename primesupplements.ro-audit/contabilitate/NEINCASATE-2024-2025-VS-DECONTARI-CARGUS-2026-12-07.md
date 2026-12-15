@@ -121,3 +121,29 @@ Ce s-a schimbat față de tabelul anterior:
 - Persoane fizice rămase negăsite: 35 de facturi, 11.875,03 lei.
 
 Fișierul cu nume e pe Desktop: `FACTURI NEINCASATE 2024-2025 - VERIFICARE COMPLETA v2 (Cargus+Frisbo+Shopify).xlsx`. Înlocuiește versiunea anterioară.
+
+## Raport pentru contabilitate (15.12.2026)
+Cerut de Marius: un Excel cu toate facturile, pentru fiecare cu OP-ul și data încasării acolo unde au fost găsite, plus dublurile de stornat, fiecare cu explicație. Va discuta raportul cu contabila factură cu factură. Rezolvarea va fi probabil un task pentru Claude, după decizia lor.
+Fișierul e pe Desktop: `RAPORT CONTABILITATE - FACTURI NEINCASATE 2024-2025.xlsx`. Foaia „Rezumat” are categoriile; foaia „Facturi - rezolvare” are câte un rând pe factură, cu sursa încasării, OP-ul, data decontului, data intrării în bancă în SAGA, factura pereche, explicația, propunerea de rezolvare, nota contabilă propusă și coloane goale pentru decizie.
+
+| Categorie | Facturi | Sold |
+|---|---|---|
+| 1. Dublură, de stornat | 11 | 2.848,23 |
+| 2. Încasată, lipsește înregistrarea în SAGA | 10 | 2.730,12 |
+| 3. Încasată parțial (Frisbo), diferență de clarificat | 12 | 2.155,94 |
+| 4. Lipsă încasare, de cerut la Frisbo | 2 | 938,00 |
+| 5. Comandă anulată / neîncasată, de stornat | 2 | 654,00 |
+| 6. Posibilă dublură, de verificat | 9 | 2.374,91 |
+| 7. Storno / sumă negativă, de compensat | 10 | −4.116,68 |
+| 8. Încasare posibilă, de confirmat | 30 | 8.708,26 |
+| 9. Firmă, așteaptă extras BT | 11 | 39.004,60 |
+| 10. Factură pe numele proprietarului | 1 | 1.484,00 |
+| 11. Persoană fizică, așteaptă extras BT | 35 | 11.875,03 |
+
+Constatări noi:
+- **PRS2420 e dublură, nu încasare lipsă.** Clientul e creat de două ori în SAGA: „MIHAI GEORGE” (PRS2420) și „GEORGE MIHAI” (PRS2421). Ambele facturi sunt de 75 lei, din aceeași zi, iar rambursul a fost pus pe PRS2421. A fost singurul caz de acest fel între cele 133 de facturi.
+- **Cargus virează rambursurile la 2 zile lucrătoare după decont**, iar contul 5125.2 are sold 0. Decontul din 20.11.2024 (2.442,99 lei, 10 colete) nu apare deloc în banca din SAGA. Trebuie căutat OP-ul în extrasul BT din 11/2024.
+- PRS8769 (card, 25.07.2025) intră probabil în virarea STRIPE TECHNOLOGY din 1.08.2025 (14.700,28 lei, cont 5125.8).
+- Comenzile Nr.3575 și Nr.3613 au fost marcate plătite manual în Shopify, în același minut (10.07.2025, 11:42). Marcajul nu dovedește încasarea.
+
+Ce mai e de completat: numerele OP-urilor Cargus, după extrasele BT 2024–2025. Deocamdată e pe PC doar extrasul din 01/2024.

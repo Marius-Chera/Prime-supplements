@@ -179,3 +179,5 @@ Constatări:
 | 9. Firme neplătite | 11 | 39.004,60 |
 | 10. Factură pe numele proprietarului | 1 | 1.484,00 |
 | 11. Persoane fizice neîncasate | 35 | 11.875,03 |
+
+**Completare 15.12.2026:** Marius a trimis și extrasul din aprilie 2024. Toate încasările din aprilie sunt înregistrate în SAGA, iar deconturile Cargus din aprilie au intrat toate în bancă. PRS1819 și PRS1836 au acum OP-ul completat. Concluziile și categoriile din raportul final nu se schimbă.

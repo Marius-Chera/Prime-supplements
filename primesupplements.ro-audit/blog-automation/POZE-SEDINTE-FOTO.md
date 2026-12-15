@@ -145,3 +145,22 @@ Produse care au acum poze de ședință și nu aveau: cremă de orez (Creamy Ric
 | `sedinta-foto-sala-sportiva-nitrox-no-stim-prime-whey-1.jpg` | `HILA_13_12_28_58_0323.jpg` |
 | `sedinta-foto-sala-sportiva-sac-box-nitrox-no-stim-1.jpg` | `HILA_13_13_41_58_0862.jpg` |
 | `sedinta-foto-sala-sportiva-sac-box-nitrox-no-stim-2.jpg` | `HILA_13_13_42_53_0875.jpg` |
+## Pozele cu afiliații – `D:\Prime Supplements\Poze afiliati 2027` (regula proprietarului, 15.12.2026)
+De acum, pozele cu afiliații se salvează în folderul `Poze afiliati 2027`, care e o sursă permanentă, la fel ca pozele din ședințe. Se folosesc la postările de pe Instagram și în articolele de blog, **doar după editare**, ca să arate profesionist și la calitate maximă.
+
+**Cum se lucrează când apar poze noi:**
+1. Fișierele care nu apar în `social/poze-afiliati-2027/poze.json` sunt cele noi. Se uită la ele și le adaugă în listă: `fisier`, `nume` (fără numele persoanei, pentru că în repo nu se pun date personale ale afiliaților), încadrarea `cx`/`cy`/`zoom`, iar la nevoie reglaje (`expunere`, `umbre`, `contrast`, `cald`, `vibranta`). `"blog": false` marchează cadrele care merg doar pe Instagram.
+2. Rulează (din `primesupplements.ro-audit`): `uv run --no-project --with pillow --with pillow-heif --with numpy python -I -X utf8 scripts/editeaza-poze-afiliati.py social/poze-afiliati-2027/poze.json`. Citește și HEIC de pe iPhone.
+3. Ieșirile ajung în `Poze afiliati 2027\editate\`: `instagram\` (1080×1350, 4:5, JPEG q92), `story\` (1080×1920, 9:16), `blog\` (1600×2000, q88) și `PLANSA-INAINTE-DUPA.jpg`. Profilul de culoare se convertește în sRGB, iar EXIF-ul (inclusiv GPS) se scoate.
+4. Se uită la planșă și la eticheta produsului mărită, apoi corectează încadrarea în JSON și rulează din nou.
+5. Pentru blog: pozele din `editate\blog\` se urcă în Shopify Files ca `sedinta-foto-sala-afiliat-<produs>-<nr>.jpg` (pașii 5–6 de mai sus) și se trec în tabelul de mai jos. Pentru Instagram: se folosesc fișierele din `editate\instagram\` sau `editate\story\`, cu urcarea prin Shopify Files și `?format=pjpg` (vezi fluxul Zernio).
+
+**Editarea înseamnă doar corecturi pe toată poza:** nivele, umbre, contrast, lumini, balans de alb, vibranță, încadrare și claritate după redimensionare. Pe fețe, corpuri, piele sau etichete nu se schimbă nimic (regula 4c din `GHID-REDACTIONAL.md`). Persoanele din fundal se semnalează proprietarului și nu se șterg fără acordul lui.
+
+### Lotul 1 (15.12.2026) – 4 poze, aceeași sportivă, Evo Gym; editate local, încă neurcate
+| Fișier editat | Sursă | Produs | Unde |
+|---|---|---|---|
+| `afiliat-2027-sala-creatina-creapure-1` | `IMG_4528.JPG.jpeg` | Creatine Creapure + ganteră | IG + blog |
+| `afiliat-2027-sala-creatina-creapure-2` | `IMG_4531.JPG.jpeg` | Creatine Creapure + ganteră | IG + blog |
+| `afiliat-2027-sala-creamy-rice-1` | `IMG_4536.JPG.jpeg` | 2 × Creamy Rice | doar IG (poza e luată din spate și are un bărbat în fundal, în stânga) |
+| `afiliat-2027-sala-cluster-shaker-1` | `IMG_4349.HEIC` | Cluster + shaker MNX | IG + blog |

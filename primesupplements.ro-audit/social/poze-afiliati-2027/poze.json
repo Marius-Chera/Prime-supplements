@@ -1,0 +1,11 @@
+{
+  "sursa": "D:/Prime Supplements/Poze afiliati 2027",
+  "destinatie": "D:/Prime Supplements/Poze afiliati 2027/editate",
+  "implicit": { "umbre": 0.18, "contrast": 0.12, "lumini": 0.1, "vibranta": 0.12, "cald": 0.0, "expunere": 0.0 },
+  "poze": [
+    { "fisier": "IMG_4528.JPG.jpeg", "nume": "afiliat-2027-sala-creatina-creapure-1", "cx": 0.5, "cy": 0.6 },
+    { "fisier": "IMG_4531.JPG.jpeg", "nume": "afiliat-2027-sala-creatina-creapure-2", "cx": 0.5, "cy": 0.58, "expunere": 0.15, "umbre": 0.24 },
+    { "fisier": "IMG_4536.JPG.jpeg", "nume": "afiliat-2027-sala-creamy-rice-1", "cx": 0.5, "cy": 0.57, "blog": false },
+    { "fisier": "IMG_4349.HEIC", "nume": "afiliat-2027-sala-cluster-shaker-1", "cx": 0.5, "cy": 0.65 }
+  ]
+}

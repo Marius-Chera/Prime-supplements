@@ -4248,3 +4248,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Firmele și persoanele fizice rămase nu au nicio plată.
 - 15.12: **lotul 2 de poze cu afiliați: 6 poze cu Mihai Diaconu** (Glycerol Max Pump ×2, Baton proteic cocos și caramel ×4), editate în `Poze afiliati 2027\editate\`. Scriptul are acum încadrare separată pentru story (`scx`) și nu mai mărește artificial pozele mici. Pentru blog sunt bune 3 poze: glycerol-2, baton-2 și baton-3. Așteaptă OK-ul lui Marius ca să fie urcate.
 - 15.12: am adăugat extrasul BT din 04/2024 în raportul final. Acum sunt verificate toate cele 24 de luni; nicio concluzie nu se schimbă.
+- 15.12: **lotul 2 urcat în Shopify Files** („Da, urcă-le”): `sedinta-foto-sala-afiliat-glycerol-max-pump-2.jpg`, `sedinta-foto-sala-afiliat-baton-cocos-caramel-2.jpg` și `-3.jpg` (1600×2000, READY, cu text alternativ în română). Sunt primele poze reale cu batoanele proteice pe care le pot folosi rutinele de blog.

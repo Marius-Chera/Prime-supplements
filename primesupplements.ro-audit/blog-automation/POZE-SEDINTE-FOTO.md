@@ -187,4 +187,12 @@ Pozele erau deja luminoase, așa că am corectat mai blând (`umbre` 0.08, `vibr
 | `afiliat-2027-sala-baton-cocos-caramel-3` | `WhatsApp Image 2026-12-14 at 12.20.173.jpeg` | Baton proteic cocos și caramel (mușcat) | IG + blog |
 | `afiliat-2027-sala-baton-cocos-caramel-4` | `WhatsApp Image 2026-12-14 at 12.20.175.jpeg` | Baton proteic cocos și caramel | doar IG (aproape la fel ca nr. 2) |
 
-Pozele pentru blog se urcă în Shopify Files doar după OK-ul lui Marius pe planșă.
+**Urcate în Shopify Files pe 15.12.2026** (1600×2000, READY), după „Da, urcă-le”:
+
+| Fișier în Shopify Files | Sursă editată |
+|---|---|
+| `sedinta-foto-sala-afiliat-glycerol-max-pump-2.jpg` | `afiliat-2027-sala-glycerol-max-pump-2-blog.jpg` |
+| `sedinta-foto-sala-afiliat-baton-cocos-caramel-2.jpg` | `afiliat-2027-sala-baton-cocos-caramel-2-blog.jpg` |
+| `sedinta-foto-sala-afiliat-baton-cocos-caramel-3.jpg` | `afiliat-2027-sala-baton-cocos-caramel-3-blog.jpg` |
+
+Produse care nu aveau până acum poze de ședință: Glycerol Max Pump cu sportiv (avea doar cu shaker), batoanele proteice.

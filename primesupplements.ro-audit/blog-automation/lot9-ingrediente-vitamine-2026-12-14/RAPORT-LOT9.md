@@ -32,7 +32,7 @@ Fiecare articol are trei fișiere: `build-<handle>.mjs`, `<handle>.html` și `<h
 | paducel-si-hibiscus-ce-sunt | Păducel și hibiscus: ce sunt și ce scrie în avizul Cardio Calm | 100/100/100 | 1544 | cardio-calm-500-ml | 37788786, 29597091, 16106391, 16752934 |
 | psyllium-sau-inulina-fibre | Psyllium sau inulină: diferența dintre cele două fibre | 100/100/100 | 1636 | fiber-blood-orange | 27680987, 12749348, 22845031, 20497775 |
 | seleniu-ce-este-cat-pe-zi | Seleniu: ce este, din ce alimente îl iei și cât pe zi | 100/100/100 | 1502 | daily-vitamin-formula | 42087966, 36698500, 18258628, 22381456, 2484510 |
-| sinefrina-ce-este-doza-cine-nu-o-ia | Sinefrina: ce este, ce doză scrie pe etichetă și cine nu o ia | 100/100/100 | 1789 | thermo-core-120-caps, combat-pro, combat-pro-2-0-660g-30-serv | 28058460, 28271601, 16164886, 22991491, 26948284 |
+| ~~sinefrina-ce-este-doza-cine-nu-o-ia~~ | **SCOS din lot (Marius, 15.12.2026); fișierele sunt în `_scoase/`, nu se publică** | – | – | – | – |
 | tirozina-ce-este-la-ce-foloseste-in-suplimente | Tirozina: ce este și la ce folosește în suplimente | 100/100/100 | 1554 | nitrox, combat-pro, combat-pro-2-0-660g-30-serv | 38290812, 17513421, 21437603, 24389518, 26424423 |
 | vitamina-a-ce-face-cat-pe-zi | Vitamina A: ce face și câtă iei pe zi | 100/100/100 | 1608 | daily-vitamin-formula | 23053560, 7477116, 8127329, 38846679 |
 | vitamina-e-ce-face-cat-pe-zi | Vitamina E: ce face și câtă iei pe zi | 100/100/100 | 1585 | daily-vitamin-formula | 24492839, 25384788, 42109809, 39099617 |
@@ -53,7 +53,7 @@ Colecțiile legate sunt suplimente-pre-workout, shot-pre-workout, creatina, pudr
 
 ## De decis de Marius
 
-1. **Sinefrina.** Institutul german BfR (PMID 28271601 și 28058460) consideră sigur din suplimente un aport de **până la 6,7 mg pe zi**. Etichetele noastre au: Thermo Core 45 mg pe porție, Combat Pro 2.0 45 mg, Combat Pro 30 mg (cu 300 mg de cafeină) și Water Out capsule 6 mg. Articolul `sinefrina-ce-este-doza-cine-nu-o-ia` spune deschis că 30–45 mg sunt „mult peste acest reper prudent”. Dacă Marius nu vrea fraza asta pe site, articolul trebuie reformulat sau nu se publică.
+1. **Sinefrina. DECIS 15.12.2026: Marius a scos articolul din lot („Scoate-l din lot”). Fișierele sunt păstrate în `_scoase/` și nu se publică.** Institutul german BfR (PMID 28271601 și 28058460) consideră sigur din suplimente un aport de **până la 6,7 mg pe zi**. Etichetele noastre au: Thermo Core 45 mg pe porție, Combat Pro 2.0 45 mg, Combat Pro 30 mg (cu 300 mg de cafeină) și Water Out capsule 6 mg. Articolul `sinefrina-ce-este-doza-cine-nu-o-ia` spune deschis că 30–45 mg sunt „mult peste acest reper prudent”. Dacă Marius nu vrea fraza asta pe site, articolul trebuie reformulat sau nu se publică.
 2. **Vitamina B6 din Daily Vitamin Formula.** Un plic are 19,6 mg, peste limita superioară EFSA din 2023, care e de 12 mg pe zi. `vitaminele-b-complex-ce-face-fiecare` spune asta deschis: un plic pe zi, fără alt supliment cu B6. Decizia din ISTORIC pentru avertizări pe pagini a fost „deocamdată nu”.
 3. **Beta-carotenul din Daily Vitamin Formula.** Pagina produsului nu are atenționarea pentru fumători. Avizul EFSA din 2024 (PMID 38846679) spune că fumătorii să evite suplimentele cu beta-caroten. `vitamina-a-ce-face-cat-pe-zi` spune asta deschis. Propun ca atenționarea să apară și pe pagina produsului.
 4. **Zincul din Nitrox 3D.** O porție are 40 mg, peste limita EFSA de 25 mg. Problema e deja în DE-FACUT. Articolele din lotul 9 nu fac afirmații despre zinc.

@@ -1214,3 +1214,13 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ## 14.12.2026 – WhatsApp Prime: portofoliul pentru număr
 - Marius a ales **varianta A** („Da, varianta A”): numărul WhatsApp Prime se conectează (coexistence) în portofoliul Meta vechi **„Chera Marius” 613214939146509**, cel din 2019 cu pagina dezactivată „Suplimente Nutritive Sibiu”. Motivul: primesupplements_ro deține aplicația Prime Total Admin și Meta nu îl lasă la conectare. Portofoliul **310293679508243** (pagina personală „Chera Marius”) nu se folosește. Redenumirea portofoliului nu a fost cerută. Detalii: `livrare/WHATSAPP-PORTOFOLIU-PROPUNERE-2026-12-14.md`.
 - 14.12.2026: Confirmarea pe WhatsApp rămâne doar în Total Admin (Marius: „da e ok”). La „Anulez comanda”, comanda apare „refuzat” în Total Admin, iar Claudia o anulează de mână în Shopify. Nu se face anulare automată în Shopify. Tot pe 14.12, Marius vrea pornirea **direct pe Live** („hai să începem direct LIVE”), fără cele 1–2 zile pe Umbră, imediat ce Meta aprobă șablonul.
+
+## 14–15.12.2026 – Audit subiecte lipsă Google + AI: decizii Marius
+- **Puncte 1–6:**
+  1. Paginile de produs pentru AI: da. Verificat: paginile sunt deja complete, deci rescrierea n-ar schimba nimic.
+  2. Mesajele de outreach pentru linkuri: „deocamdată nu”.
+  3. Creditele Gemini le pune Marius.
+  4. Textele colecțiilor: aprobat, dar Marius vrea să știe înainte ce se schimbă. Propunerea e în `seo/PROPUNERE-TEXTE-COLECTII-2026-12-14.md` și așteaptă „da”.
+  5. Canibalizare + linkuri interne: făcut.
+  6. Conținut: aprobat (lotul 9, calculator, lotul 10).
+- **15.12, sinefrina:** articolul `sinefrina-ce-este-doza-cine-nu-o-ia` se scoate din lotul 9 și nu se publică. Motivul: spunea deschis că 45 mg/porție (Thermo Core, Combat Pro 2.0) e mult peste reperul BfR de 6,7 mg/zi. Nu se reia fără cererea lui Marius.

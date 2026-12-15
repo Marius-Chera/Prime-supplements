@@ -4239,3 +4239,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - PRS8769 intră probabil în virarea Stripe din 1.08.2025.
 - Marius va discuta raportul cu contabila, iar rezolvările vor fi probabil un task ulterior.
 - **Incident WhatsApp:** încercând să descarc extrasele BT din conversația „Iubita Mea”, cel mai probabil am retrimis în aceeași conversație 5 extrase (2024-01, 02, 03, 05, 06), azi la 11:39–11:40. Am oprit automatizarea. Marius salvează extrasele singur într-un folder. Pe viitor nu mai descarc automat din meniurile mesajelor WhatsApp Web.
+- 15.12: **articolul despre sinefrină scos din lotul 9** (Marius: „Scoate-l din lot”). Fișierele sunt mutate în `blog-automation/lot9-ingrediente-vitamine-2026-12-14/_scoase/`, nu se publică. Nici un alt articol din lot nu are link spre el și nici fraza BfR. Lotul are acum 20 de articole.

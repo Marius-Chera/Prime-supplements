@@ -4246,3 +4246,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Banca din SAGA e completă față de BT.
   - Cargus nu a virat niciodată decontul din 20.11.2024 (2.442,99 lei); trebuie cerut de la Cargus.
   - Firmele și persoanele fizice rămase nu au nicio plată.
+- 15.12: **lotul 2 de poze cu afiliați: 6 poze cu Mihai Diaconu** (Glycerol Max Pump ×2, Baton proteic cocos și caramel ×4), editate în `Poze afiliati 2027\editate\`. Scriptul are acum încadrare separată pentru story (`scx`) și nu mai mărește artificial pozele mici. Pentru blog sunt bune 3 poze: glycerol-2, baton-2 și baton-3. Așteaptă OK-ul lui Marius ca să fie urcate.

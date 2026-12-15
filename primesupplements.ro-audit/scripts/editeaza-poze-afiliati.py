@@ -131,10 +131,13 @@ def main():
         box = (p.get("cx", 0.5), p.get("cy", 0.55), p.get("zoom", 1.0))
         ig = decupeaza(ed, 4 / 5, *box)
         salveaza(finiseaza(ig, (1080, 1350), clar), dst / "instagram" / f"{nume}-ig-4x5.jpg", 92)
-        st = decupeaza(ed, 9 / 16, 0.5, 0.5, 1.0)
+        st = decupeaza(ed, 9 / 16, p.get("scx", 0.5), 0.5, 1.0)
         salveaza(finiseaza(st, (1080, 1920), clar), dst / "story" / f"{nume}-story-9x16.jpg", 92)
         if p.get("blog", True):
-            salveaza(finiseaza(ig, (1600, 2000), clar * 0.8), dst / "blog" / f"{nume}-blog.jpg", 88)
+            if ig.width < 1600:  # nu marim artificial pozele mici (ex. trimise pe WhatsApp)
+                print("  atentie: decupaj", ig.size, "sub 1600 px -> fara varianta de blog")
+            else:
+                salveaza(finiseaza(ig, (1600, 2000), clar * 0.8), dst / "blog" / f"{nume}-blog.jpg", 88)
         perechi.append((decupeaza(orig, 4 / 5, *box), ig))
         print("ok", p["fisier"], "->", nume)
     plansa(perechi, dst / "PLANSA-INAINTE-DUPA.jpg")

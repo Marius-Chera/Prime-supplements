@@ -174,3 +174,17 @@ De acum, **toate** pozele cu afiliații se salvează în folderul `Poze afiliati
 | `sedinta-foto-sala-afiliat-cluster-shaker-1.jpg` | `afiliat-2027-sala-cluster-shaker-1-blog.jpg` |
 
 Creamy Rice nu se urcă, pentru că rămâne doar pentru Instagram.
+
+### Lotul 2 (15.12.2026) – 6 poze cu Mihai Diaconu, primite pe WhatsApp (3:4)
+Pozele erau deja luminoase, așa că am corectat mai blând (`umbre` 0.08, `vibranta` 0.05). Story-ul 9:16 se decupează cu `scx`. Scriptul nu mai mărește artificial pozele: un decupaj mai mic de 1600 px nu primește variantă de blog.
+
+| Fișier editat | Sursă | Produs | Unde |
+|---|---|---|---|
+| `afiliat-2027-sala-glycerol-max-pump-1` | `WhatsApp Image 2026-12-11 at 18.02.11.jpeg` | Glycerol Max Pump | doar IG (sursa are doar 1200×1600) |
+| `afiliat-2027-sala-glycerol-max-pump-2` | `WhatsApp Image 2026-12-12 at 06.24.27.jpeg` | Glycerol Max Pump | IG + blog |
+| `afiliat-2027-sala-baton-cocos-caramel-1` | `WhatsApp Image 2026-12-14 at 12.20.17.jpeg` | Baton proteic cocos și caramel (mușcat) | doar IG (aproape la fel ca nr. 3) |
+| `afiliat-2027-sala-baton-cocos-caramel-2` | `WhatsApp Image 2026-12-14 at 12.20.172.jpeg` | Baton proteic cocos și caramel (eticheta la vedere) | IG + blog |
+| `afiliat-2027-sala-baton-cocos-caramel-3` | `WhatsApp Image 2026-12-14 at 12.20.173.jpeg` | Baton proteic cocos și caramel (mușcat) | IG + blog |
+| `afiliat-2027-sala-baton-cocos-caramel-4` | `WhatsApp Image 2026-12-14 at 12.20.175.jpeg` | Baton proteic cocos și caramel | doar IG (aproape la fel ca nr. 2) |
+
+Pozele pentru blog se urcă în Shopify Files doar după OK-ul lui Marius pe planșă.

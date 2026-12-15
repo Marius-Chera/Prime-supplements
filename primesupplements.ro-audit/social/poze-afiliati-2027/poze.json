@@ -6,6 +6,13 @@
     { "fisier": "IMG_4528.JPG.jpeg", "nume": "afiliat-2027-sala-creatina-creapure-1", "cx": 0.5, "cy": 0.6 },
     { "fisier": "IMG_4531.JPG.jpeg", "nume": "afiliat-2027-sala-creatina-creapure-2", "cx": 0.5, "cy": 0.58, "expunere": 0.15, "umbre": 0.24 },
     { "fisier": "IMG_4536.JPG.jpeg", "nume": "afiliat-2027-sala-creamy-rice-1", "cx": 0.5, "cy": 0.57, "blog": false },
-    { "fisier": "IMG_4349.HEIC", "nume": "afiliat-2027-sala-cluster-shaker-1", "cx": 0.5, "cy": 0.65 }
+    { "fisier": "IMG_4349.HEIC", "nume": "afiliat-2027-sala-cluster-shaker-1", "cx": 0.5, "cy": 0.65 },
+
+    { "fisier": "WhatsApp Image 2026-12-11 at 18.02.11.jpeg", "nume": "afiliat-2027-sala-glycerol-max-pump-1", "cy": 0.5, "scx": 0.38, "umbre": 0.08, "contrast": 0.1, "vibranta": 0.05 },
+    { "fisier": "WhatsApp Image 2026-12-12 at 06.24.27.jpeg", "nume": "afiliat-2027-sala-glycerol-max-pump-2", "cy": 0.5, "scx": 0.42, "umbre": 0.08, "contrast": 0.1, "vibranta": 0.05 },
+    { "fisier": "WhatsApp Image 2026-12-14 at 12.20.17.jpeg", "nume": "afiliat-2027-sala-baton-cocos-caramel-1", "cy": 0.5, "scx": 0.45, "umbre": 0.08, "contrast": 0.1, "vibranta": 0.05, "blog": false },
+    { "fisier": "WhatsApp Image 2026-12-14 at 12.20.172.jpeg", "nume": "afiliat-2027-sala-baton-cocos-caramel-2", "cy": 0.5, "umbre": 0.08, "contrast": 0.1, "vibranta": 0.05 },
+    { "fisier": "WhatsApp Image 2026-12-14 at 12.20.173.jpeg", "nume": "afiliat-2027-sala-baton-cocos-caramel-3", "cy": 0.5, "scx": 0.48, "umbre": 0.08, "contrast": 0.1, "vibranta": 0.05 },
+    { "fisier": "WhatsApp Image 2026-12-14 at 12.20.175.jpeg", "nume": "afiliat-2027-sala-baton-cocos-caramel-4", "cy": 0.5, "umbre": 0.08, "contrast": 0.1, "vibranta": 0.05, "blog": false }
   ]
 }

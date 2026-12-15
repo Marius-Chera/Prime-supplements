@@ -78,3 +78,6 @@ Profil: https://ro.pinterest.com/primesupplementsro/
 
 ## Rularea săptămânală 30.11.2026 (prima rulare automată)
 - 79 programate la start → 19 pinuri urcate (02.12 → 05.12), confirmate în lista.json → 98 programate; coada: 190 (63 articole − 6, 71 produse − 7, 75 haine − 6 la start = 209). Alt text pe 19 pinuri publicate; 3 pinuri din Instagram legate de site (magneziu sportivi, gainer cu creatină/glutamină, pofta de dulce/crom). Lăsate neatinse pentru decizia lui Marius: pinul Instagram cu oferta „Pachet Duo Magneziu” (preț redus) și pinul video „CSU Sibiu” (fără pagină potrivită pe site). 59 de pinuri publicate, 0 urmăritori.
+
+## Verificare 15.12.2026
+Vezi `RAPORT-PINTEREST-2026-12-15.md`: 0 sesiuni/comenzi din Pinterest după 3 săptămâni, 183 de pinuri, 0 urmăritori; recomandare: reducem efortul (doar coada automată), prioritate rețete și mic dejun, reverificare mijlocul lui februarie 2027.

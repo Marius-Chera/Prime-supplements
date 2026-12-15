@@ -147,3 +147,35 @@ Constatări noi:
 - Comenzile Nr.3575 și Nr.3613 au fost marcate plătite manual în Shopify, în același minut (10.07.2025, 11:42). Marcajul nu dovedește încasarea.
 
 Ce mai e de completat: numerele OP-urilor Cargus, după extrasele BT 2024–2025. Deocamdată e pe PC doar extrasul din 01/2024.
+
+## Raport FINAL cu extrasele BT (15.12.2026)
+Adelina a trimis pe Yahoo extrasele BT RON (RO74…4101) din ianuarie 2024 până în decembrie 2025. Lipsește aprilie 2024. Extrasele sunt salvate local în `Desktop\extrase BT 2024-2025`, nu în repo. Fișierul final e pe Desktop: `RAPORT CONTABILITATE - FACTURI NEINCASATE 2024-2025 - FINAL.xlsx`. Coloana „Intrare în bancă BT” are data și referința OP-ului.
+
+Constatări:
+- **Banca din SAGA e completă față de BT.** Au fost comparate 1.387 de încasări. Cele 44 fără pereche exactă sunt doar înregistrate în SAGA pe mai multe rânduri. Nicio factură rămasă nu a fost plătită prin transfer fără să fie trecută în SAGA.
+- **Cargus nu a virat niciodată decontul din 20.11.2024** (2.442,99 lei, 10 AWB-uri). Toate celelalte deconturi din noiembrie–decembrie 2024 au intrat în 1–3 zile. Cele 9 facturi din acest decont, plus PRS4660, trec la „lipsă încasare, de cerut la Cargus”.
+- Alte deconturi Cargus au intrat cu sume diferite de decont:
+  - 16.01.2024: +182,00 lei
+  - 20.05.2024: −37,01 lei
+  - 26.06.2024: −65,57 lei
+  - 27.08.2024: −285,60 lei
+  - 18.12.2025: −484,00 lei
+  - decontul din 16.02.2024 (1.452,76 lei) nu apare deloc în bancă.
+  
+  Nu privesc facturile din raport, dar se pot verifica separat.
+- Cele 11 facturi de firme nu au nicio plată nici în BT, nici în SAGA până la 1.12.2026. Excepție: PRS9300, cu 848 lei plătiți pe 19.01.2026 și 409,76 lei rest de plată.
+- Cele 35 de facturi de persoane fizice nu apar nicăieri: Cargus, Frisbo, Shopify Payments, BT.
+
+| Categorie | Facturi | Sold |
+|---|---|---|
+| 1. Dublură, de stornat | 11 | 2.848,23 |
+| 2. Încasată, netrecută în SAGA (Stripe) | 1 | 492,15 |
+| 3. Încasată parțial (Frisbo) | 12 | 2.155,94 |
+| 4. Lipsă încasare, de cerut la Cargus/Frisbo | 12 | 3.787,97 |
+| 5. Comandă anulată, de stornat | 2 | 654,00 |
+| 6. Posibilă dublură | 9 | 2.374,91 |
+| 7. Storno / sume negative | 10 | −4.116,68 |
+| 8. Încasare posibilă, de confirmat | 29 | 8.096,26 |
+| 9. Firme neplătite | 11 | 39.004,60 |
+| 10. Factură pe numele proprietarului | 1 | 1.484,00 |
+| 11. Persoane fizice neîncasate | 35 | 11.875,03 |

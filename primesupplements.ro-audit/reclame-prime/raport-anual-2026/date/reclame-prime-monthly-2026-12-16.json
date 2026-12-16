@@ -1,0 +1,1697 @@
+{
+ "margin": 17,
+ "breakeven": 5.88,
+ "ordersFrom": "2026-09-20",
+ "months": [
+  {
+   "month": "2026-12",
+   "partial": true,
+   "elapsed": 16,
+   "days": 31,
+   "orders": "complete",
+   "spend": 1730.32,
+   "platformValue": 13956.15,
+   "realOrders": 18,
+   "realRevenue": 5224,
+   "roasReal": 3.02,
+   "roasPlatform": 8.07,
+   "profitAds": -842.24,
+   "shopOrders": 206,
+   "shopRevenue": 87492.33,
+   "mer": 50.56,
+   "profitTotal": 13143.38,
+   "delta": {
+    "roasReal": 1.16,
+    "profitAds": 4004.68,
+    "mer": 28.23,
+    "spend": -59.35,
+    "realRevenue": -34.09
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 960.6,
+     "platformValue": 1145.2,
+     "realOrders": 7,
+     "realRevenue": 1885.5,
+     "roasReal": 1.96,
+     "roasPlatform": 1.19,
+     "profit": -640.07
+    },
+    {
+     "platform": "google",
+     "spend": 769.72,
+     "platformValue": 12810.95,
+     "realOrders": 11,
+     "realRevenue": 3338.5,
+     "roasReal": 4.34,
+     "roasPlatform": 16.64,
+     "profit": -202.17
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "meta",
+     "id": "120251693915070615",
+     "name": "[NOU] 1 Crema de orez – public nou",
+     "spend": 603.71,
+     "realRevenue": 1656.88,
+     "estimated": true,
+     "roasReal": 2.74,
+     "roasPlatform": 1.75,
+     "profit": -322.04
+    },
+    {
+     "platform": "google",
+     "id": "24508475421",
+     "name": "Search – Pudră proteică Prime Whey",
+     "spend": 239.11,
+     "realRevenue": 1512.94,
+     "estimated": true,
+     "roasReal": 6.33,
+     "roasPlatform": 4.35,
+     "profit": 18.09
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 234.28,
+     "realRevenue": 831.44,
+     "estimated": true,
+     "roasReal": 3.55,
+     "roasPlatform": 36.43,
+     "profit": -92.94
+    },
+    {
+     "platform": "meta",
+     "id": "120251693916150615",
+     "name": "[NOU] 2 Prime Whey – public nou",
+     "spend": 207,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": 0,
+     "roasPlatform": 0,
+     "profit": -207
+    },
+    {
+     "platform": "meta",
+     "id": "120251693916420615",
+     "name": "[NOU] 3 Creatina Creapure – public nou",
+     "spend": 149.89,
+     "realRevenue": 228.62,
+     "estimated": true,
+     "roasReal": 1.53,
+     "roasPlatform": 0.59,
+     "profit": -111.02
+    },
+    {
+     "platform": "google",
+     "id": "24519592756",
+     "name": "Search – Cremă de orez (variante)",
+     "spend": 120.83,
+     "realRevenue": 681.29,
+     "estimated": true,
+     "roasReal": 5.64,
+     "roasPlatform": 10.69,
+     "profit": -5.01
+    },
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 89.59,
+     "realRevenue": 177.31,
+     "estimated": true,
+     "roasReal": 1.98,
+     "roasPlatform": 20.32,
+     "profit": -59.45
+    },
+    {
+     "platform": "google",
+     "id": "24513487835",
+     "name": "Search – Creatină Creapure",
+     "spend": 85.9,
+     "realRevenue": 135.53,
+     "estimated": true,
+     "roasReal": 1.58,
+     "roasPlatform": 1.44,
+     "profit": -62.86
+    }
+   ],
+   "projected": {
+    "spend": 3352.5,
+    "realRevenue": 10121.5,
+    "shopRevenue": 169516.39,
+    "profitAds": -1631.84,
+    "profitTotal": 25465.29
+   }
+  },
+  {
+   "month": "2026-11",
+   "partial": false,
+   "elapsed": 30,
+   "days": 30,
+   "orders": "complete",
+   "spend": 8247.12,
+   "platformValue": 184616.09,
+   "realOrders": 61,
+   "realRevenue": 15356.5,
+   "roasReal": 1.86,
+   "roasPlatform": 22.39,
+   "profitAds": -5636.52,
+   "shopOrders": 550,
+   "shopRevenue": 184195.51,
+   "mer": 22.33,
+   "profitTotal": 23066.12,
+   "delta": {
+    "roasReal": -0.1,
+    "profitAds": 2893.98,
+    "mer": 7.17,
+    "spend": -35.51,
+    "realRevenue": -38.67
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 2045.82,
+     "platformValue": 84749.54,
+     "realOrders": 24,
+     "realRevenue": 5166.3,
+     "roasReal": 2.53,
+     "roasPlatform": 41.43,
+     "profit": -1167.55
+    },
+    {
+     "platform": "google",
+     "spend": 5516.65,
+     "platformValue": 99475.05,
+     "realOrders": 37,
+     "realRevenue": 10190.2,
+     "roasReal": 1.85,
+     "roasPlatform": 18.03,
+     "profit": -3784.32
+    },
+    {
+     "platform": "openai",
+     "spend": 684.65,
+     "platformValue": 391.5,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": 0,
+     "roasPlatform": 0.57,
+     "profit": -684.65
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 2527.79,
+     "realRevenue": 2108.08,
+     "estimated": true,
+     "roasReal": 0.83,
+     "roasPlatform": 10.64,
+     "profit": -2169.42
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 1485.21,
+     "realRevenue": 4917.12,
+     "estimated": true,
+     "roasReal": 3.31,
+     "roasPlatform": 42.25,
+     "profit": -649.3
+    },
+    {
+     "platform": "google",
+     "id": "24359797390",
+     "name": "PMax Marjă mare",
+     "spend": 966.65,
+     "realRevenue": 485.25,
+     "estimated": true,
+     "roasReal": 0.5,
+     "roasPlatform": 6.41,
+     "profit": -884.16
+    },
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 909.77,
+     "realRevenue": 4131.97,
+     "estimated": true,
+     "roasReal": 4.54,
+     "roasPlatform": 90.52,
+     "profit": -207.34
+    },
+    {
+     "platform": "openai",
+     "id": "cmpn_4b5ddc60d3bc81a0840576d5e231afc6",
+     "name": "Prime – Cremă de orez ChatGPT",
+     "spend": 684.65,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": 0,
+     "roasPlatform": 0.57,
+     "profit": -684.65
+    },
+    {
+     "platform": "meta",
+     "id": "120251693915070615",
+     "name": "[NOU] 1 Crema de orez – public nou",
+     "spend": 481.11,
+     "realRevenue": 225.73,
+     "estimated": true,
+     "roasReal": 0.47,
+     "roasPlatform": 1.48,
+     "profit": -442.74
+    },
+    {
+     "platform": "meta",
+     "id": "120251693916150615",
+     "name": "[NOU] 2 Prime Whey – public nou",
+     "spend": 371.56,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": 0,
+     "roasPlatform": 0,
+     "profit": -371.56
+    },
+    {
+     "platform": "meta",
+     "id": "120251693916420615",
+     "name": "[NOU] 3 Creatina Creapure – public nou",
+     "spend": 283.38,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": 0,
+     "roasPlatform": 0,
+     "profit": -283.38
+    },
+    {
+     "platform": "google",
+     "id": "24508475421",
+     "name": "Search – Pudră proteică Prime Whey",
+     "spend": 240.43,
+     "realRevenue": 1922.47,
+     "estimated": true,
+     "roasReal": 8,
+     "roasPlatform": 12.98,
+     "profit": 86.39
+    },
+    {
+     "platform": "google",
+     "id": "24513487835",
+     "name": "Search – Creatină Creapure",
+     "spend": 175.61,
+     "realRevenue": 29.55,
+     "estimated": true,
+     "roasReal": 0.17,
+     "roasPlatform": 2.15,
+     "profit": -170.59
+    },
+    {
+     "platform": "google",
+     "id": "24519592756",
+     "name": "Search – Cremă de orez (variante)",
+     "spend": 120.96,
+     "realRevenue": 727.74,
+     "estimated": true,
+     "roasReal": 6.02,
+     "roasPlatform": 1.13,
+     "profit": 2.76
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "partial": false,
+   "elapsed": 31,
+   "days": 31,
+   "orders": "complete",
+   "spend": 12787.23,
+   "platformValue": 212666.26,
+   "realOrders": 125,
+   "realRevenue": 25039.6,
+   "roasReal": 1.96,
+   "roasPlatform": 16.63,
+   "profitAds": -8530.5,
+   "shopOrders": 610,
+   "shopRevenue": 193878.41,
+   "mer": 15.16,
+   "profitTotal": 20172.1,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": 9.59,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 6267.69,
+     "platformValue": 86802.84,
+     "realOrders": 62,
+     "realRevenue": 10181.4,
+     "roasReal": 1.62,
+     "roasPlatform": 13.85,
+     "profit": -4536.85
+    },
+    {
+     "platform": "google",
+     "spend": 6519.54,
+     "platformValue": 125863.42,
+     "realOrders": 63,
+     "realRevenue": 14858.2,
+     "roasReal": 2.28,
+     "roasPlatform": 19.31,
+     "profit": -3993.65
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 4113.05,
+     "realRevenue": 5943.25,
+     "estimated": true,
+     "roasReal": 1.44,
+     "roasPlatform": 12.24,
+     "profit": -3102.7
+    },
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 3529.43,
+     "realRevenue": 4640.7,
+     "estimated": true,
+     "roasReal": 1.31,
+     "roasPlatform": 14.15,
+     "profit": -2740.51
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 1788.72,
+     "realRevenue": 8363.4,
+     "estimated": true,
+     "roasReal": 4.68,
+     "roasPlatform": 39.61,
+     "profit": -366.94
+    },
+    {
+     "platform": "meta",
+     "id": "120248813906950615",
+     "name": "Campanie crema de orez",
+     "spend": 1340.45,
+     "realRevenue": 1903.22,
+     "estimated": true,
+     "roasReal": 1.42,
+     "roasPlatform": 8.97,
+     "profit": -1016.9
+    },
+    {
+     "platform": "meta",
+     "id": "120249348344200615",
+     "name": "Campanie NAC",
+     "spend": 631.72,
+     "realRevenue": 2654.5,
+     "estimated": true,
+     "roasReal": 4.2,
+     "roasPlatform": 27.33,
+     "profit": -180.45
+    },
+    {
+     "platform": "meta",
+     "id": "120251062477120615",
+     "name": "Pachete – Vânzări",
+     "spend": 345.88,
+     "realRevenue": 982.98,
+     "estimated": true,
+     "roasReal": 2.84,
+     "roasPlatform": 21.93,
+     "profit": -178.77
+    },
+    {
+     "platform": "google",
+     "id": "24359797390",
+     "name": "PMax Marjă mare",
+     "spend": 310.65,
+     "realRevenue": 198.83,
+     "estimated": true,
+     "roasReal": 0.64,
+     "roasPlatform": 5.42,
+     "profit": -276.85
+    },
+    {
+     "platform": "google",
+     "id": "24359785852",
+     "name": "pMAX - Best Selling",
+     "spend": 307.13,
+     "realRevenue": 352.73,
+     "estimated": true,
+     "roasReal": 1.15,
+     "roasPlatform": 9.73,
+     "profit": -247.17
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 245.19,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": 0,
+     "roasPlatform": 0,
+     "profit": -245.19
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 175.02,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": 0,
+     "roasPlatform": 0,
+     "profit": -175.02
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "partial": false,
+   "elapsed": 30,
+   "days": 30,
+   "orders": "partiale",
+   "spend": 11668.49,
+   "platformValue": 152201.26,
+   "realOrders": 20,
+   "realRevenue": 4953.6,
+   "roasReal": 0.42,
+   "roasPlatform": 13.04,
+   "profitAds": -10826.38,
+   "shopOrders": 164,
+   "shopRevenue": 50588.51,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": -10.59,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 5249.11,
+     "platformValue": 41062.7,
+     "realOrders": 1,
+     "realRevenue": 74,
+     "roasReal": 0.01,
+     "roasPlatform": 7.82,
+     "profit": -5236.53
+    },
+    {
+     "platform": "google",
+     "spend": 6419.38,
+     "platformValue": 111138.56,
+     "realOrders": 19,
+     "realRevenue": 4879.6,
+     "roasReal": 0.76,
+     "roasPlatform": 17.31,
+     "profit": -5589.85
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 4007.26,
+     "realRevenue": 1481.52,
+     "estimated": true,
+     "roasReal": 0.37,
+     "roasPlatform": 8.42,
+     "profit": -3755.4
+    },
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 3925.68,
+     "realRevenue": 59.66,
+     "estimated": true,
+     "roasReal": 0.02,
+     "roasPlatform": 8.43,
+     "profit": -3915.54
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 2412.12,
+     "realRevenue": 3398.08,
+     "estimated": true,
+     "roasReal": 1.41,
+     "roasPlatform": 32.09,
+     "profit": -1834.45
+    },
+    {
+     "platform": "meta",
+     "id": "120249348344200615",
+     "name": "Campanie NAC",
+     "spend": 604.28,
+     "realRevenue": 14.34,
+     "estimated": true,
+     "roasReal": 0.02,
+     "roasPlatform": 13.17,
+     "profit": -601.84
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 417.1,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": 0,
+     "roasPlatform": 0,
+     "profit": -417.1
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 302.05,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": 0,
+     "roasPlatform": 0,
+     "profit": -302.05
+    }
+   ]
+  },
+  {
+   "month": "2026-08",
+   "partial": false,
+   "elapsed": 31,
+   "days": 31,
+   "orders": "lipsa",
+   "spend": 13050.87,
+   "platformValue": 154709.16,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 11.85,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": 10.39,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 6359.15,
+     "platformValue": 41674.69,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 6.55,
+     "profit": -6359.15
+    },
+    {
+     "platform": "google",
+     "spend": 6691.72,
+     "platformValue": 113034.47,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 16.89,
+     "profit": -6691.72
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 4725.69,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 11.93,
+     "profit": -4725.69
+    },
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 4045.5,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 6.67,
+     "profit": -4045.5
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 1966.03,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 28.81,
+     "profit": -1966.03
+    },
+    {
+     "platform": "meta",
+     "id": "120249348344200615",
+     "name": "Campanie NAC",
+     "spend": 1418.1,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 10.22,
+     "profit": -1418.1
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 431.03,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -431.03
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 310.85,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -310.85
+    },
+    {
+     "platform": "meta",
+     "id": "120250114532830615",
+     "name": "Remarketing || Catalog",
+     "spend": 153.67,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 1.35,
+     "profit": -153.67
+    }
+   ]
+  },
+  {
+   "month": "2026-07",
+   "partial": false,
+   "elapsed": 31,
+   "days": 31,
+   "orders": "lipsa",
+   "spend": 11822.56,
+   "platformValue": 137817.68,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 11.66,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": 11.24,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 5934.82,
+     "platformValue": 34377.88,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 5.79,
+     "profit": -5934.82
+    },
+    {
+     "platform": "google",
+     "spend": 5887.74,
+     "platformValue": 103439.8,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 17.57,
+     "profit": -5887.74
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 3994.58,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 5.9,
+     "profit": -3994.58
+    },
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 3531.04,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 11.78,
+     "profit": -3531.04
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 2356.7,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 26.24,
+     "profit": -2356.7
+    },
+    {
+     "platform": "meta",
+     "id": "120247044674940615",
+     "name": "[CL] Nitrox reducere",
+     "spend": 760.77,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 8.05,
+     "profit": -760.77
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 432.33,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0.28,
+     "profit": -432.33
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 308.22,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -308.22
+    },
+    {
+     "platform": "meta",
+     "id": "120248813906950615",
+     "name": "Campanie crema de orez",
+     "spend": 296.56,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 14.93,
+     "profit": -296.56
+    },
+    {
+     "platform": "meta",
+     "id": "120249348344200615",
+     "name": "Campanie NAC",
+     "spend": 142.36,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0.93,
+     "profit": -142.36
+    }
+   ]
+  },
+  {
+   "month": "2026-06",
+   "partial": false,
+   "elapsed": 30,
+   "days": 30,
+   "orders": "lipsa",
+   "spend": 10628.14,
+   "platformValue": 109357,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 10.29,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": 39.59,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 4545.85,
+     "platformValue": 29523.99,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 6.49,
+     "profit": -4545.85
+    },
+    {
+     "platform": "google",
+     "spend": 6082.29,
+     "platformValue": 79833.01,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 13.13,
+     "profit": -6082.29
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 3970.26,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 10.44,
+     "profit": -3970.26
+    },
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 2854.8,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 8.27,
+     "profit": -2854.8
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 2112.03,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 18.17,
+     "profit": -2112.03
+    },
+    {
+     "platform": "meta",
+     "id": "120247044674940615",
+     "name": "[CL] Nitrox reducere",
+     "spend": 599.24,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 3,
+     "profit": -599.24
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 419.8,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -419.8
+    },
+    {
+     "platform": "meta",
+     "id": "120247296526450615",
+     "name": "[CL] Summer sale",
+     "spend": 372.3,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 11.03,
+     "profit": -372.3
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 299.71,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -299.71
+    }
+   ]
+  },
+  {
+   "month": "2026-05",
+   "partial": false,
+   "elapsed": 31,
+   "days": 31,
+   "orders": "lipsa",
+   "spend": 7613.84,
+   "platformValue": 84167.76,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 11.05,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": -10.7,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 3207.35,
+     "platformValue": 24779.8,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 7.73,
+     "profit": -3207.35
+    },
+    {
+     "platform": "google",
+     "spend": 4406.49,
+     "platformValue": 59387.96,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 13.48,
+     "profit": -4406.49
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 3373.11,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 8.69,
+     "profit": -3373.11
+    },
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 2465.55,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 10.05,
+     "profit": -2465.55
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 1033.39,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 29.11,
+     "profit": -1033.39
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 430.95,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -430.95
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 310.85,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -310.85
+    }
+   ]
+  },
+  {
+   "month": "2026-04",
+   "partial": false,
+   "elapsed": 30,
+   "days": 30,
+   "orders": "lipsa",
+   "spend": 8526.07,
+   "platformValue": 78923.1,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 9.26,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": 0.3,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 4076.46,
+     "platformValue": 16985.8,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 4.17,
+     "profit": -4076.46
+    },
+    {
+     "platform": "google",
+     "spend": 4449.61,
+     "platformValue": 61937.3,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 13.92,
+     "profit": -4449.61
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 3370.11,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 8.51,
+     "profit": -3370.11
+    },
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 3120.92,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 4.4,
+     "profit": -3120.92
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 1079.5,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 30.81,
+     "profit": -1079.5
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 421.77,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -421.77
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 300.25,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -300.25
+    },
+    {
+     "platform": "meta",
+     "id": "120241695633240615",
+     "name": "Campanie spring sale",
+     "spend": 233.52,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 13.94,
+     "profit": -233.52
+    }
+   ]
+  },
+  {
+   "month": "2026-03",
+   "partial": false,
+   "elapsed": 31,
+   "days": 31,
+   "orders": "lipsa",
+   "spend": 8500.48,
+   "platformValue": 110596.47,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 13.01,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": 45.78,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 4746.92,
+     "platformValue": 33192.23,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 6.99,
+     "profit": -4746.92
+    },
+    {
+     "platform": "google",
+     "spend": 3753.56,
+     "platformValue": 77404.24,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 20.62,
+     "profit": -3753.56
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 3355.17,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 8.36,
+     "profit": -3355.17
+    },
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 2594.31,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 16.67,
+     "profit": -2594.31
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 1159.24,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 29.47,
+     "profit": -1159.24
+    },
+    {
+     "platform": "meta",
+     "id": "120241695633240615",
+     "name": "Campanie spring sale",
+     "spend": 648.39,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 7.96,
+     "profit": -648.39
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 433.29,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -433.29
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 310.07,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -310.07
+    }
+   ]
+  },
+  {
+   "month": "2026-02",
+   "partial": false,
+   "elapsed": 28,
+   "days": 28,
+   "orders": "lipsa",
+   "spend": 5831.04,
+   "platformValue": 59040.73,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 10.13,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": -3.37,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 3226.97,
+     "platformValue": 14104.98,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 4.37,
+     "profit": -3226.97
+    },
+    {
+     "platform": "google",
+     "spend": 2604.07,
+     "platformValue": 44935.75,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 17.26,
+     "profit": -2604.07
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 2518.18,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 5.16,
+     "profit": -2518.18
+    },
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 1356.91,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 17.98,
+     "profit": -1356.91
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 1247.16,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 16.47,
+     "profit": -1247.16
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 390.57,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -390.57
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 279.88,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -279.88
+    },
+    {
+     "platform": "meta",
+     "id": "120240247886370615",
+     "name": "Campanie Valentines Day",
+     "spend": 38.34,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 28.95,
+     "profit": -38.34
+    }
+   ]
+  },
+  {
+   "month": "2026-01",
+   "partial": false,
+   "elapsed": 31,
+   "days": 31,
+   "orders": "lipsa",
+   "spend": 6034.64,
+   "platformValue": 71959.57,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 11.92,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": {
+    "roasReal": null,
+    "profitAds": null,
+    "mer": null,
+    "spend": 23.16,
+    "realRevenue": null
+   },
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 3138.3,
+     "platformValue": 15504.81,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 4.94,
+     "profit": -3138.3
+    },
+    {
+     "platform": "google",
+     "spend": 2896.34,
+     "platformValue": 56454.76,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 19.49,
+     "profit": -2896.34
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 2398.84,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 6.46,
+     "profit": -2398.84
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 1670.41,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 17.67,
+     "profit": -1670.41
+    },
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 1225.93,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 21.97,
+     "profit": -1225.93
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 431.71,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -431.71
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 307.75,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -307.75
+    }
+   ]
+  },
+  {
+   "month": "2025-12",
+   "partial": false,
+   "elapsed": 31,
+   "days": 31,
+   "orders": "lipsa",
+   "spend": 4899.92,
+   "platformValue": 41072.39,
+   "realOrders": 0,
+   "realRevenue": 0,
+   "roasReal": null,
+   "roasPlatform": 8.38,
+   "profitAds": null,
+   "shopOrders": 0,
+   "shopRevenue": 0,
+   "mer": null,
+   "profitTotal": null,
+   "delta": null,
+   "platforms": [
+    {
+     "platform": "meta",
+     "spend": 2961.89,
+     "platformValue": 11353.19,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 3.83,
+     "profit": -2961.89
+    },
+    {
+     "platform": "google",
+     "spend": 1938.03,
+     "platformValue": 29719.2,
+     "realOrders": 0,
+     "realRevenue": 0,
+     "roasReal": null,
+     "roasPlatform": 15.33,
+     "profit": -1938.03
+    }
+   ],
+   "campaigns": [
+    {
+     "platform": "meta",
+     "id": "120218583931560615",
+     "name": "[CL] Supplements General",
+     "spend": 1263.01,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 3.78,
+     "profit": -1263.01
+    },
+    {
+     "platform": "google",
+     "id": "22295348616",
+     "name": "PMax Volum",
+     "spend": 1162.02,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 10.98,
+     "profit": -1162.02
+    },
+    {
+     "platform": "meta",
+     "id": "120237171498900615",
+     "name": "Campanie nouă pentru Vânzări",
+     "spend": 955.63,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 6.89,
+     "profit": -955.63
+    },
+    {
+     "platform": "google",
+     "id": "22307423990",
+     "name": "Brand Protect",
+     "spend": 581.97,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 25.05,
+     "profit": -581.97
+    },
+    {
+     "platform": "meta",
+     "id": "120218584784070615",
+     "name": "[CL] Trafic, Clicks, Img",
+     "spend": 432.65,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -432.65
+    },
+    {
+     "platform": "meta",
+     "id": "120230761936400615",
+     "name": "New Awareness campaign – video",
+     "spend": 310.6,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 0,
+     "profit": -310.6
+    },
+    {
+     "platform": "google",
+     "id": "23172351769",
+     "name": "Sales-Performance Max-Black Friday 2025",
+     "spend": 194.04,
+     "realRevenue": 0,
+     "estimated": false,
+     "roasReal": null,
+     "roasPlatform": 12.28,
+     "profit": -194.04
+    }
+   ]
+  }
+ ],
+ "verdict": [
+  {
+   "level": "bad",
+   "text": "Luna asta (până azi): ROAS real 3,02 față de pragul de rentabilitate 5,88 → reclamele NU se plătesc din vânzările directe (-1.632 lei profit din reclame, proiectat la final de lună)."
+  },
+  {
+   "level": "ok",
+   "text": "Pe tot magazinul: MER 50,56 (toate vânzările / toată cheltuiala pe reclame), profit după reclame 25.465 lei proiectat. Include și cumpărătorii care au văzut reclama, dar au comandat altfel."
+  },
+  {
+   "level": "ok",
+   "text": "Față de 2026-11: ROAS real crește cu 1,16 (1,86 → 3,02)."
+  },
+  {
+   "level": "ok",
+   "text": "Profitul din reclame crește cu 4.005 lei față de 2026-11 (luna curentă proiectată)."
+  },
+  {
+   "level": "ok",
+   "text": "MER crește: 22,33 → 50,56."
+  },
+  {
+   "level": "info",
+   "text": "Cheltuiala scade cu 59,35 % (proiectat), vânzările din reclame scad cu 34,09 %."
+  },
+  {
+   "level": "info",
+   "text": "Lunile mai vechi au doar cheltuiala și ce raportează platformele: comenzile Shopify sunt citite doar de când are aplicația acces (fără „read_all_orders”, Shopify dă ultimele 60 de zile)."
+  }
+ ]
+}

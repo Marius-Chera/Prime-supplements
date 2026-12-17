@@ -1229,3 +1229,6 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 ## 16.12.2026 – Prime B2B: termen de plată OP
 - Marius: facturile din comenzile Prime B2B cu plata OP au termen de plată (scadență) de **21 de zile** de la data facturii. Aplicat în Total Admin (`dueDate` în Oblio) la comenzile cu plata OP, adică cele puse de agenți (comenzile firmelor din platforma lor sunt pe ramburs). Ramburs și chitanță rămân fără scadență.
 - Contul agentului se numește „Alex”. PIN-urile ușoare (1234, 1111, 4321) rămân interzise. Marius alege alt PIN din Conturi → „PIN nou”.
+
+## 17.12.2026 – Factura pe e-mail la clienți
+- Marius credea că clienții primesc factura pe e-mail. Verificat: din 17.11, de când facturează Total Admin, nu au mai primit-o. Shopify și theMarketer nu au trimis-o niciodată; aplicația veche, probabil prin Oblio. Decizie (Marius: „Da, fă 1 și 3”): Total Admin cere la fiecare factură reală ca Oblio să o trimită pe e-mail clientului (`sendEmail: 1`); clientului de la comanda 10791 i se trimite factura PRS 17459 de pe contact@. Retrimiterea facturilor din 17.11–17.12: nedecisă.

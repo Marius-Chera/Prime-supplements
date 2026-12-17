@@ -4,7 +4,7 @@ Cerut de Marius: „raspunde-i dar arata-mi inainte de”.
 
 **Mailul lor:** Trevor Fyfe (twfyfe@gmail.com), 17.12.2026, 12:50, în firul „HOSSTILE | Prime Sport Supplements Partnership Inquiry” (contact@): prețuri en-gros internaționale în USD (PDF „International_Hosstile_SuppsWholesale.pdf”, trepte 1–2 / 3–5 / 6–11 / 12+ bucăți pe aromă), ridicare din Michigan cu transport organizat de noi; posibil distribuitor în Olanda în 2027 (prețuri UE, minime, termene, produse eligibile pentru România – încă nestabilite); propune un apel; întreabă: „Are you currently importing directly from the US or working with European distributors?”
 **Cum se trimite:** răspuns în același fir, din contact@ (Chrome, Gmail /u/1/), CC marius.chera@yahoo.com.
-**Stare:** PROPUS – așteaptă „da” de la Marius.
+**Stare:** TRIMIS 17.12.2026, ~14:30 (Marius: „Da, trimite”), Reply all din contact@ în același fir, către twfyfe@gmail.com, CC marius.chera@yahoo.com; „Message sent” confirmat în Gmail.
 
 ## Text (engleză)
 

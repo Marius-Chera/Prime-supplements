@@ -1258,3 +1258,9 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   Termenii sunt publicați. Produsul pornește după ce Marius activează cardurile cadou în admin.
 
 - **17.12.2026 – prag afiliați 400 lei, TEMPORAR (doar decembrie):** Marius: „Da, 400 pentru toți”, apoi „din ianuarie revenim la 500 lei”. Minimul pentru voucher (PF) și pentru cererea de plată (PFA/SRL) e 400 lei până la 31.12.2026. Din 1.01.2027 revine la 500 (regula din 14.11), cu memento programat. Contractele rămân la 500.
+
+
+## 17.12.2026 – Shot-uri Perfect Care, Kyowa/Ajinomoto, etichetele de la Craiova
+- **Raluca (Headmade) în CC la Perfect Care:** Marius vrea ca Raluca să fie în CC în discuția cu fabrica, ca toți să vadă aceleași informații. L-am întrebat întâi pe Alexandru Sălăjan dacă e de acord (17.12); o adăugăm doar după ce acceptă.
+- **Ajinomoto:** cerem doar o ofertă orientativă pentru L-glutamină și decidem după ce vedem costul la borcanul de 500 g. Când se termină glutamina Kyowa, „Kyowa®” se scoate din numele produsului.
+- **Etichetele pentru Craiova (1116/1117):** Pro Nutrition le trimite întâi la noi, apoi le trimitem noi dr. Manea, ca să nu se mai piardă documentele cum s-a întâmplat în iulie.

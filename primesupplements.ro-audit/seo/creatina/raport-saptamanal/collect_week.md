@@ -4,6 +4,8 @@ Runbook for the weekly report on the creatine SEO project. If you follow it exac
 
 **Update 12.11.2026:** the old scratchpad scripts are gone. `scripts/week_compare.py` in this folder replaces `save_answer.py` + `week_compare.py`: save the query rows in `saptamani/<MON>/raw/rezultate_shopifyql.json` (same keys as `saptamani/2026-11-02/raw/rezultate_shopifyql.json`) and run `python3 -I scripts/week_compare.py saptamani/<MON>/raw/rezultate_shopifyql.json`. It prints the sanity checks and the comparison table; `comparatie.md` is written by hand from it.
 
+**Update 17.12.2026:** when `run-analytics-query` is missing, run the queries through Admin GraphQL (`shopifyqlQuery`, one alias per query ID). `scripts/parse_sessions.py <saved_answer.json> <MON> <last week's rezultate_shopifyql.json>` turns the saved answer into the `noi` rows and `totaluri_vechi` for `randuri_noi.json`; then `scripts/add_week.py` builds the new `rezultate_shopifyql.json`.
+
 Paths used below (historical):
 - `W` = `/tmp/claude-0/-home-user-Prime-supplements/a8ac683f-a811-5bab-8ad5-3c2925806713/scratchpad/creatina/weekly`
 - `S` = `$W/scripts`

@@ -1289,3 +1289,11 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - **breadcrumb-ul** fără colecții sezoniere: publicat;
   - **pozele** lipsă: întâi cele pe care le avem, apoi generate cu AI (Gemini/OpenArt), fără altă aprobare pe fiecare poză. Nu vrea să mai audă de problema pozelor.
   Restul ordinii din raport (§ „Ordinea propusă”) se face doar cu „da”: indexarea pachetelor, codurile Whey Go, FAQ în metafield la 4 produse, prețul pe unitate, ProductGroup, descrierile scurte, Water Out recategorisit, golirea compare_at după 27.12, contul Merchant în plus 5079310416.
+- 17.12.2026: **Poze la cele 68 de produse care aveau 1–3 poze – făcut** (aprobarea lui Marius: „unde lipsesc poze, pune poze pe care le avem, dacă nu avem generează-le în AI, Gemini sau OpenArt, orice”). Fiecare produs are acum ≥4 poze.
+  - Ordinea folosită: întâi biblioteca, apoi cadrele din ședințe, apoi etichetele din randări. AI s-a folosit doar pentru ce lipsea.
+  - Prima poză a rămas ambalajul.
+  - Reguli de lucru deduse (nu sunt decizii noi ale lui Marius):
+    - Plicurile (Frutilu) se generează în picioare, cu fața spre cameră. Un plic culcat iese cu textul stricat.
+    - Fiecare poză AI se verifică pe zoom față de eticheta reală înainte de urcare.
+    - OpenArt Plus rulează maximum 8 generări în paralel; un lot mai mare e refuzat parțial, fără cost.
+  - Raport: `seo/audit-produse-2026-12-17/poze/RAPORT-POZE-ADAUGATE-2026-12-17.md`.

@@ -17,7 +17,7 @@ Variante: (a) B2B nou 31,82 fără TVA = 38,50 cu TVA (30 % sub 55) → profit/b
 
 **Decizia lui Marius (17.12):** „cu d3+k2 si magneziu si omega 3 , totul luam in considerare la pretul initial NU la preturile reduse” → prețurile B2B rămân neschimbate, iar în catalog prețul recomandat al celor 3 este prețul întreg inițial din lista din 9.12: D3+K2 80 lei, Magneziu bisglicinat 90 lei, Omega-3 69 lei (discount 30 %). CSV/HTML/PDF corectate.
 
-**Stare:** NETRIMIS – așteaptă „da”.
+**Stare:** TRIMIS 17.12.2026, 12:29 (Marius: „Da, trimite”), din contact@ în același fir, către office@medicinas.ro, CC marius.chera@yahoo.com, cu CATALOG-PRETURI-MEDICINAS-2026-12-17.pdf + .csv; „Message sent” confirmat. **Urmează:** propunerea de contract-cadru de revânzare (de scris, arătată lui Marius înainte de trimitere), după ce ne trimit datele firmei.
 
 ## Text propus
 

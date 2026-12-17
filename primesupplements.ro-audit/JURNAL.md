@@ -4384,3 +4384,11 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - Se aplică imediat tuturor: PF își generează voucherul de la 400 lei credit; PFA/SRL pot cere plata de la 400 lei aprobați. Portalul, panoul de admin și e-mailul de bun venit iau suma din setare.
 - Cod: mesajul pentru PF din `portal.ts` avea „500 lei” scris direct, acum folosește setarea. Comentariile din cod au fost actualizate. 60/60 teste, deploy versiunea 2d6022a5. Commit local în prime-afiliati.
 - Rămas: contractele afiliaților (`afiliati/contracte-sportivi/`) scriu încă 500 lei. Un prag mai mic e în favoarea lor, dar textul trebuie actualizat pentru contractele noi.
+
+## 2026-12-17 – Pasul 6, lotul 1: tabelul celor 4 proteine mutat pe tema actuală (Marius: „Da, pornește-l”)
+- Articolele lotului 1 (D3+K2, Scorțișoară Ceylon) erau deja live din 7.12. Rămăsese doar tabelul de pe colecția Pudră proteică, pus atunci pe tema-copie 194588082551. Copia aceea e din 7.12 și NU mai trebuie publicată: i-ar lipsi tot ce s-a schimbat pe temă de atunci (comanda minimă 100 lei, lei pe porție, butonul asistentului etc.).
+- Copie nouă a temei live (194655584631 „comanda minimă 100 lei”): **194693300599 „Prime – tabel proteine pe tema actuală (17.12)”**. Singura diferență e `templates/collection.pudre-proteice.json` cu secțiunea Custom Liquid „Comparație proteine” sub produse (aceeași ca pe 7.12; citește `custom.comparatie_html`).
+- Prețurile din tabel verificate azi: 390/66 = 5,91; 215/33 = 6,52; 510/74 = 6,89; plicul 10 lei, deci la zi. În Christmas Sale (21–27.12) prețurile reale vor fi temporar mai mici decât în tabel.
+- Previzualizare verificată: 4 rânduri, 2 poze încărcate, titlul în stilul temei. Pe telefon (375 px) tabelul se derulează în chenar, iar pagina nu iese din ecran.
+- Core update-ul din decembrie: Google a confirmat pe 16.12 că a pornit pe 2.12, cu o durată de până la 3 săptămâni (până pe ~23.12). Pe 16.12 a pre-anunțat și core update-ul din ianuarie 2027. Lotul doar adaugă conținut (fără titluri, adrese sau structură schimbate), deci nu are rost să așteptăm.
+- **Rămâne:** publicarea temei 194693300599, după „da”-ul lui Marius. Tema veche 194588082551 se poate șterge din admin (ștergerea temelor nu se face prin API). Rezultatul (CTR din AI pe cele 3 pagini) se compară la ~4 săptămâni după publicare.

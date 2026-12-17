@@ -4268,3 +4268,22 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Fișiere: `reclame-prime/RAPORT-ANUAL-RECLAME-2026-CLEVERLY-VS-DUPA-2026-12-16.md` și `reclame-prime/raport-anual-2026/` (PDF, HTML, script, date).
   - **Trimis pe e-mail 17.12.2026, 9:04:** de pe contact@primesupplements.ro pe adresa de Yahoo a lui Marius, cu PDF-ul atașat (496 KB). Verificat în Trimise; nicio respingere (mailer-daemon).
 - 17.12: GBP – rutina săptămânală (`prime-gbp-postare-saptamanala`) a pregătit postarea cu **programul de Crăciun** (24.12 10–16; 25–26.12 închis), buton „Sună”, poza generată `prime-whey-2kg-toffee-chocolate-bucatarie-1.jpg`. **Nepublicată:** așteaptă „da” de la Marius (rularea a fost automată, fără Marius de față). Text și detalii: `google/GBP-POSTARI.md`.
+
+## 2026-12-17 – Analiza „ROAS rentabil pe 24 de luni”
+- 17.12: **analiza cerută de Marius** („care sunt soluțiile să urcăm ROAS-ul la 5,88 sau care valoare este rentabilă, pe 24 de luni”): `reclame-prime/roas-24-luni/ANALIZA-ROAS-RENTABIL-24-LUNI-2026-12-17.md`, calculul în `calcul-praguri.mjs`. Doar citire, nimic modificat în conturi.
+  - **Date noi din Shopify:**
+    - un client nou din iulie 2025 a cheltuit în 17 luni ~729 lei (2,15 × prima comandă de ~339 lei; plafonat la 3.000 lei/client), iar 33 % au cumpărat de cel puțin 2 ori;
+    - cei din ianuarie 2026 au cheltuit 557 lei în 11 luni (1,71 ×), 29 % de cel puțin 2 ori;
+    - clienții care revin aduc 65 % din vânzările online;
+    - din vânzările din reclame, ~55 % vin de la clienți noi: Meta cremă de orez ~90 %, Search Whey și Shopping ~59 %.
+  - **Concluzia:** 5,88 e pragul strict, pe prima comandă. Socotit cu clienții care revin (cei din reclame revin cu 40 % mai rar, iar jumătate din comenzile clienților vechi ar fi venit oricum):
+    - campaniile pe clienți noi sunt rentabile de la ~3,6 în 24 de luni și se plătesc în 12 luni de la ~4,6;
+    - tot contul, la 70 % clienți noi, e rentabil de la ~4,1;
+    - Brand Protect și publicul cald abia de la ~6,5–7,5.
+  - **Propunerea:**
+    - ținta pe tot contul: ROAS real 4,5 la finalul lui 2027 și 5,88 la finalul lui 2028;
+    - două praguri pe campanie: 4,5 pentru clienți noi și 7,5 pentru brand și publicul cald;
+    - 9 pârghii, toate în plafonul de 4.000 lei: mixul, conversia unică „Purchase” + Enhanced conversions în Google Ads, pachete de început pentru crema de orez pe Meta, pagini, marja (Cargus, refuzuri), recumpărarea, lunile bune, Meta/ChatGPT, un test de pauză în august.
+  - Simularea pe decembrie: doar din mutarea banilor, ROAS-ul ar urca de la 3,02 la ~4,1. Diferența pe 24 de luni față de „rămânem la 3”: ~33 mii lei socotit strict și ~48 mii cu clienții care revin.
+  - **Așteaptă decizia lui Marius** pe cele 4 puncte din §7.
+- 17.12: folderul rătăcit `~/.wrangler` (a apărut din nou pe 17.12) a fost redenumit în `~/.wrangler.bak-2026-12-17`. Tokenul OAuth din `~/.wrangler-prime` a expirat (08:17), deci comenzile wrangler cer o nouă autentificare. Analiza s-a făcut fără D1.

@@ -1273,3 +1273,5 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Marius vrea fișele eMAG la 100/100 SEO + AI și „primii în toate căutările” din nișă. I-am explicat că fișa perfectă e condiția, dar locul 1 depinde și de vânzări, recenzii (avem 0, primii au 15–225), preț și eMAG Ads. Planul e în `emag/ANALIZA-SEO-AI-EMAG-2026-12-17.md` §4–5.
 - Marius: tot catalogul pe eMAG, „inclusiv haine si shakere”, urcat prin Prime eMAG. Au fost urcate cele 6 variante de suplimente care lipseau. Hainele, shakerele și accesoriile așteaptă EAN-uri reale: GS1 sau excepție de EAN la eMAG pentru brandul propriu, plus EAN-urile furnizorului pentru MNX.
 - Așteaptă decizia lui Marius: lotul-pilot de 5 fișe rescrise (titlu cu tipul produsului primul, 6 poze, filtre, tabel nutrițional, întrebări frecvente), EAN-urile pentru haine și accesorii, un eventual test eMAG Ads în plafonul de 4.000 lei/lună și prețul pe 5–10 produse-țintă.
+
+- 17.12.2026: Marius a decis ca „Card cadou” să rămână doar în meniul de telefon. Meniul de calculator rămâne neschimbat, fără să se scoată „Contact” („Nu, lasă așa”).

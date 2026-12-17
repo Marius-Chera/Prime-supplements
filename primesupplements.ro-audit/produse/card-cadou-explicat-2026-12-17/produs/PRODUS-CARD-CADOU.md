@@ -15,6 +15,8 @@
 | Produsul „Card cadou Prime Supplements” (id 15635117244791, `/products/card-cadou`), 7 valori, opțiunea „Valoare”, descriere, SEO, scos din „Eligibile coduri reducere (intern)” | Shopify, **Ciornă** | 17.12 |
 | Expirarea cardurilor: 1 an | Setări → Plăți → Expirarea cardului cadou | 17.12 |
 | Total Admin `v6-carduri-cadou` (read_gift_cards) | Dev Dashboard (Activă) + aprobată în admin | 17.12 |
+| Șablonul `product.card-cadou` (fișierul `../tema/product.card-cadou.json`) | copia temei „Prime – pagina card cadou (17.12)”, id 194693628279; **Marius publică** | 17.12 |
+| E-mailurile „New gift card” și „Gift card receipt” în designul Prime (`../email/transforma-new-gift-card.js`) | Setări → Notificări → Clienți | 17.12, test trimis la Marius și Adelina |
 
 ## Ce face doar Marius (2 clicuri, apoi continui eu)
 1. **Activează cardurile cadou:** admin Shopify → Produse → **Carduri cadou** → „Adaugă produs card cadou” (admin.shopify.com/store/primesupplements1/products/gift_cards). Shopify nu lasă API-ul să facă primul card-produs.

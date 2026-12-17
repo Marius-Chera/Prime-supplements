@@ -4344,6 +4344,21 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
     - Shopify a cerut verificarea contului cu passkey (amprentă/PIN), pe care doar Marius o poate face. Versiunea nu apare încă în listă.
     - După verificare: Release, apoi Install/Update din admin.
   - 17.12, 10:58: Marius a confirmat cu passkey, iar **v6-carduri-cadou e Activă**. Am aprobat „View gift cards” în admin (Update), iar Total Admin → Contabilitate → Carduri cadou se încarcă **fără** avertismentul de permisiune lipsă (decembrie 2026: 0 vândute, 0 folosite).
+- 17.12 (Marius: „Da, continuă”): **pagina cardului și e-mailurile**.
+  - **Tema:** copie a temei live de azi („Prime – tabel proteine pe tema actuală (17.12)”) → **„Prime – pagina card cadou (17.12)”** (id 194693628279, nepublicată).
+    - Pe copie am adăugat `templates/product.card-cadou.json`. Rămân titlul, prețul, valorile, cantitatea, butonul cu formularul „trimite drept cadou” și descrierea afișată direct.
+    - Am scos eticheta UE, livrarea Cargus, „Merge cu”, stocul, filele, recenziile și ghidul. Am adăugat secțiunea „Cum funcționează” (3 pași) și „Ce aleg cel mai des clienții noștri”.
+    - Fișierul e identic cu `produse/card-cadou-explicat-2026-12-17/tema/product.card-cadou.json` (MD5 d88e65b9…).
+    - Produsul are șablonul `card-cadou`; pe tema live, până la publicare, se vede pagina obișnuită.
+    - Verificat în Chrome pe copie: fără eticheta UE, fără Cargus și „În stoc”, cu „Cum funcționează”, iar formularul de destinatar se deschide. Coșul lui Marius (un Prime Whey) a rămas neatins.
+    - **Marius publică tema.** Atenție: sunt acum 20 de teme, deci la maximum; la următoarea copie trebuie șterse câteva vechi (doar cu „da”).
+  - **E-mailurile Shopify** (Setări → Notificări → Clienți), schimbate în designul Prime: antet negru cu logo alb și linie roșie de 4 px, poza cardului Prime în locul cadoului portocaliu, „100,00 lei” în loc de „100,00 lei RON”, „Valabil până pe 17.12.2027” (data era în engleză), butoane cu majuscule „ALEGE PRODUSELE” și „Vezi cât a rămas pe card”, texte la „tu” și subsol negru.
+    - **New gift card** (cel cu codul). Subiect: „Card cadou Prime Supplements de 100 lei (de la …)”.
+    - **Gift card receipt** (confirmarea pentru cumpărător). Subiect: „… pentru …”. Am reparat și fraza greșită din traducerea Shopify („Iată cardul cadou către care a fost trimis către”) în „Cardul tău cadou a fost trimis către …”.
+    - Schimbările sunt în `produse/card-cadou-explicat-2026-12-17/email/transforma-new-gift-card.js`. Revenire: butonul „Revert to default” din fiecare notificare.
+  - **Test:** 2 carduri de 1 leu emise din admin, cu nota „TEST … se dezactivează după verificare”, trimise pe e-mail la Marius (Yahoo) și la Adelina (Gmail), ora 11:1x.
+    - Apar în raportul Total Admin pe decembrie ca „emise de noi” (2 lei).
+    - Se dezactivează după ce Marius confirmă e-mailul.
 - 17.12: **Pinterest – verificare rapidă** (Marius: „se postează zilnic?”): da. Pe profil: 15.12 – 11 pinuri, 16.12 – 12, 17.12 până la 10:30 – 5 (programarea din 14.12 are 12/zi, ore 06:00–20:00, până pe 23.12). Golul a fost 10–14.12 (1–2 pe zi: coada programată se terminase, iar rularea din 7.12 nu a mers din cauza contului greșit din Chrome). Profil: 209 pinuri, 0 urmăritori, 287 de vizualizări. Sarcina `pinterest-coada-saptamanala` e pornită, următoarea rulare luni 21.12; în coadă au rămas 92 de pinuri, deci ajunge cam până în primele zile din ianuarie. Rezultate neschimbate față de raportul din 15.12 (0 vizite din Pinterest). Nimic schimbat.
 - 17.12: **Pașii de reclame 2027 programați pe PC** (Marius: „Da, programează”). Sunt 3 sarcini locale, la 9:30, care citesc `PASI-RECLAME-2027.md` și fac pașii din intervalul lor:
   - `reclame-2027-raport-ziua-2` (pe 2: raportul lunii trecute față de ținte și pașii cu data 1–14);

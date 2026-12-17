@@ -10,6 +10,9 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 ## Deschis
 
+- **[ianuarie 2027] Comanda MNX** (`produse/mnx-comanda-ianuarie-2027/`): propunere 130 buc. / 3.882 € (76 buc. / 2.280 € disponibile pe B2B pe 17.12). Marius alege: trimite PDF-ul în engleză patronului MNX sau o pun eu în coșul B2B (el plasează). Înainte: rulez din nou `citeste-b2b-variante.mjs` + `calculeaza-comanda.mjs` + `build-pdf.mjs` cu stocul și vânzările zilei.
+- **MNX – coduri de hotărât (17.12, nu s-au schimbat pe site):** Hanorac Original roșu L are SKU 50014606 (pe B2B = Hanorac Motion negru 3XL; corect 50011903; în tabel 50018003); pantaloni scurți Hammer negri (site S/M 60012601, L/XL 60012602; B2B S/M 60012602, L/XL 60012603) și albi (site L/XL 60012901; B2B 60012901 = S/M, L/XL 60012902); maiou baschet negru cu același SKU 40111001 pe ambele mărimi (L/XL = 40111002); 10023204 (tricou Edge alb crem 4XL/5XL) stă la maioul Edge alb crem – mutarea cere ștergerea variantei, doar cu „da”. Întâi se verifică codurile în Oblio.
+
 - **[1.01.2027 – memento programat] Prime Afiliați: pragul revine la 500 lei.** Pe 17.12.2026 pragul pentru voucher (PF) și pentru cererea de plată (PFA/SRL) a fost coborât temporar la 400 lei. Marius: „din ianuarie revenim la 500 lei, notează și adu-mi aminte”. Sarcina locală `prime-afiliati-prag-500-ianuarie` (1.01.2027, 9:00) îi amintește și face schimbarea doar cu „da”: `minPayout` = 500 în `app_settings.program` (D1 prime-afiliati), fără deploy. Contractele rămân la 500 (nu se modifică).
 
 - **[MÂINE DIMINEAȚĂ, 14.12 – spune-i lui Marius primul lucru la „ce avem de făcut azi?”] eMAG / HeyBlu – se ocupă Marius:** reprezentantul legal trebuie (1) să semneze documentele în „Documente legale” și (2) să termine verificarea identității pentru plățile eMAG (mailurile marketplace@emag.ro din 6, 8 și 9.12 + mywallet 4.12). Marius (13.12): „de eMAG mă ocup eu mâine, să-mi aduci aminte dimineață”.

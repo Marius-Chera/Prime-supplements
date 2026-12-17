@@ -1275,3 +1275,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Așteaptă decizia lui Marius: lotul-pilot de 5 fișe rescrise (titlu cu tipul produsului primul, 6 poze, filtre, tabel nutrițional, întrebări frecvente), EAN-urile pentru haine și accesorii, un eventual test eMAG Ads în plafonul de 4.000 lei/lună și prețul pe 5–10 produse-țintă.
 
 - 17.12.2026: Marius a decis ca „Card cadou” să rămână doar în meniul de telefon. Meniul de calculator rămâne neschimbat, fără să se scoată „Contact” („Nu, lasă așa”).
+
+## 17.12.2026 – Haine MNX recepționate + comanda MNX pentru ianuarie
+- Hainele MNX din recepție care lipseau de pe site au fost puse (12 produse noi + 2 mărimi), cu SEO/GEO complet. Prețurile noi au fost luate după culorile surori; la pantalonii Classic gri (225/250 lei) nu exista reper – Marius poate cere alt preț.
+- Codurile SKU se verifică după B2B-ul MNX (sursa codurilor MNX). Corecturile simetrice sau fără efect asupra legăturii cu Oblio s-au făcut direct; cele care depind de codurile din Oblio (Hanorac Original roșu L = 50014606, pantaloni scurți Hammer negri/albi, maiou baschet negru cu SKU dublat, 10023204 la maioul Edge) așteaptă decizia lui Marius.
+- Comanda de refacere MNX pentru ianuarie: regula = ținta pe mărime (vânzări pe 4 luni × sezon × 1,25; minimum 2 la M/L/XL/L-XL, 1 în rest; hanorace și pantaloni lungi minimum 1, sezon 0,7) − stocul. Se poate trimite patronului MNX (PDF în engleză) sau pune în coșul B2B din Chrome; „Place order” îl apasă doar Marius. Se recalculează în ianuarie înainte de plasare.

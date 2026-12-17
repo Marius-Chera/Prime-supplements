@@ -1,0 +1,2507 @@
+{
+ "zi": "2026-12-17",
+ "gasite": 249,
+ "lipsa": [
+  "60012601",
+  "10028701",
+  "10028602",
+  "10028501",
+  "10028502",
+  "10017001",
+  "10017002",
+  "10019101",
+  "10019102"
+ ],
+ "variante": {
+  "10017101": {
+   "id": 359945,
+   "parinte": 359941,
+   "nume": "MNX Extra T-shirt basic, white",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-white/?attribute_pa_double-sizes=s-m"
+  },
+  "10017102": {
+   "id": 359946,
+   "parinte": 359941,
+   "nume": "MNX Extra T-shirt basic, white",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-white/?attribute_pa_double-sizes=l-xl"
+  },
+  "10017202": {
+   "id": 359949,
+   "parinte": 359936,
+   "nume": "MNX Extra T-shirt basic, burgundy",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-burgundy/?attribute_pa_double-sizes=l-xl"
+  },
+  "10017203": {
+   "id": 359950,
+   "parinte": 359936,
+   "nume": "MNX Extra T-shirt basic, burgundy",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-burgundy/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10017204": {
+   "id": 361508,
+   "parinte": 359936,
+   "nume": "MNX Extra T-shirt basic, burgundy",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-burgundy/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10019201": {
+   "id": 360338,
+   "parinte": 360334,
+   "nume": "MNX Extra T-shirt HC 2.0 *Limited*, white",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-hc-2-0-limited-white/?attribute_pa_double-sizes=s-m"
+  },
+  "10019202": {
+   "id": 360339,
+   "parinte": 360334,
+   "nume": "MNX Extra T-shirt HC 2.0 *Limited*, white",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-hc-2-0-limited-white/?attribute_pa_double-sizes=l-xl"
+  },
+  "10019301": {
+   "id": 360344,
+   "parinte": 360332,
+   "nume": "MNX Extra T-shirt HC 2.0 *Limited*, burgundy",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-hc-2-0-limited-burgundy/?attribute_pa_double-sizes=s-m"
+  },
+  "10019302": {
+   "id": 360345,
+   "parinte": 360332,
+   "nume": "MNX Extra T-shirt HC 2.0 *Limited*, burgundy",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-hc-2-0-limited-burgundy/?attribute_pa_double-sizes=l-xl"
+  },
+  "10019401": {
+   "id": 360341,
+   "parinte": 360333,
+   "nume": "MNX Extra T-shirt HC 2.0 *Limited*, dark grey",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-hc-2-0-limited-dark-grey/?attribute_pa_double-sizes=s-m"
+  },
+  "10019402": {
+   "id": 360342,
+   "parinte": 360333,
+   "nume": "MNX Extra T-shirt HC 2.0 *Limited*, dark grey",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-hc-2-0-limited-dark-grey/?attribute_pa_double-sizes=l-xl"
+  },
+  "10019601": {
+   "id": 360347,
+   "parinte": 359938,
+   "nume": "MNX Extra T-shirt basic, light pink",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-light-pink/?attribute_pa_double-sizes=s-m"
+  },
+  "10019701": {
+   "id": 360358,
+   "parinte": 359940,
+   "nume": "MNX Extra T-shirt basic, vivid red",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-vivid-red/?attribute_pa_double-sizes=s-m"
+  },
+  "10019702": {
+   "id": 360359,
+   "parinte": 359940,
+   "nume": "MNX Extra T-shirt basic, vivid red",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-vivid-red/?attribute_pa_double-sizes=l-xl"
+  },
+  "10019704": {
+   "id": 361517,
+   "parinte": 359940,
+   "nume": "MNX Extra T-shirt basic, vivid red",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-vivid-red/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10019901": {
+   "id": 360365,
+   "parinte": 359937,
+   "nume": "MNX Extra T-shirt basic, grey",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-grey/?attribute_pa_double-sizes=s-m"
+  },
+  "10019902": {
+   "id": 360366,
+   "parinte": 359937,
+   "nume": "MNX Extra T-shirt basic, grey",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.05,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-basic-grey/?attribute_pa_double-sizes=l-xl"
+  },
+  "10021502": {
+   "id": 360546,
+   "parinte": 360492,
+   "nume": "MNX Extra T-shirt embossed, mosaic blue",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-embossed-mosaic-blue/?attribute_pa_double-sizes=l-xl"
+  },
+  "10021503": {
+   "id": 360547,
+   "parinte": 360492,
+   "nume": "MNX Extra T-shirt embossed, mosaic blue",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-embossed-mosaic-blue/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10021701": {
+   "id": 360792,
+   "parinte": 360788,
+   "nume": "MNX Extra T-shirt Industrial, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-industrial-black/?attribute_pa_double-sizes=s-m"
+  },
+  "10021801": {
+   "id": 361159,
+   "parinte": 360790,
+   "nume": "MNX Extra T-shirt Industrial, dusty rose",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-industrial-dusty-rose/?attribute_pa_double-sizes=s-m"
+  },
+  "10021802": {
+   "id": 361160,
+   "parinte": 360790,
+   "nume": "MNX Extra T-shirt Industrial, dusty rose",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-industrial-dusty-rose/?attribute_pa_double-sizes=l-xl"
+  },
+  "10021803": {
+   "id": 361161,
+   "parinte": 360790,
+   "nume": "MNX Extra T-shirt Industrial, dusty rose",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-industrial-dusty-rose/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10021902": {
+   "id": 361144,
+   "parinte": 360791,
+   "nume": "MNX Extra T-shirt Industrial, navy blue",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-industrial-navy-blue/?attribute_pa_double-sizes=l-xl"
+  },
+  "10022101": {
+   "id": 361146,
+   "parinte": 360789,
+   "nume": "MNX Extra T-shirt Industrial, bronze",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-industrial-bronze/?attribute_pa_double-sizes=s-m"
+  },
+  "10022102": {
+   "id": 361147,
+   "parinte": 360789,
+   "nume": "MNX Extra T-shirt Industrial, bronze",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-t-shirt-industrial-bronze/?attribute_pa_double-sizes=l-xl"
+  },
+  "10023001": {
+   "id": 363491,
+   "parinte": 363478,
+   "nume": "MNX T-shirt Edge, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-black/?attribute_pa_double-sizes=s-m"
+  },
+  "10023002": {
+   "id": 363492,
+   "parinte": 363478,
+   "nume": "MNX T-shirt Edge, black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "10023003": {
+   "id": 363493,
+   "parinte": 363478,
+   "nume": "MNX T-shirt Edge, black",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-black/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10023101": {
+   "id": 363589,
+   "parinte": 363480,
+   "nume": "MNX T-shirt Edge, dusty coral",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-dusty-coral/?attribute_pa_double-sizes=s-m"
+  },
+  "10023102": {
+   "id": 363590,
+   "parinte": 363480,
+   "nume": "MNX T-shirt Edge, dusty coral",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-dusty-coral/?attribute_pa_double-sizes=l-xl"
+  },
+  "10023103": {
+   "id": 363591,
+   "parinte": 363480,
+   "nume": "MNX T-shirt Edge, dusty coral",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-dusty-coral/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10023104": {
+   "id": 363592,
+   "parinte": 363480,
+   "nume": "MNX T-shirt Edge, dusty coral",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-dusty-coral/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10023201": {
+   "id": 363593,
+   "parinte": 363479,
+   "nume": "MNX T-shirt Edge, creamy white",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-creamy-white/?attribute_pa_double-sizes=s-m"
+  },
+  "10023202": {
+   "id": 363594,
+   "parinte": 363479,
+   "nume": "MNX T-shirt Edge, creamy white",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-creamy-white/?attribute_pa_double-sizes=l-xl"
+  },
+  "10023203": {
+   "id": 363595,
+   "parinte": 363479,
+   "nume": "MNX T-shirt Edge, creamy white",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-creamy-white/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10023204": {
+   "id": 363596,
+   "parinte": 363479,
+   "nume": "MNX T-shirt Edge, creamy white",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 23.77,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-t-shirt-edge-creamy-white/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10025402": {
+   "id": 360906,
+   "parinte": 360671,
+   "nume": "MNX Workout Top Golden Era, yellow",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-yellow/?attribute_pa_double-sizes=l-xl"
+  },
+  "10025403": {
+   "id": 360907,
+   "parinte": 360671,
+   "nume": "MNX Workout Top Golden Era, yellow",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-yellow/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10025404": {
+   "id": 360904,
+   "parinte": 360671,
+   "nume": "MNX Workout Top Golden Era, yellow",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-yellow/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10026901": {
+   "id": 362335,
+   "parinte": 362033,
+   "nume": "MNX classic T-shirt Golden Era 2.0, white&#38;black",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-whiteblack/?attribute_pa_size=s"
+  },
+  "10026902": {
+   "id": 362336,
+   "parinte": 362033,
+   "nume": "MNX classic T-shirt Golden Era 2.0, white&#38;black",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-whiteblack/?attribute_pa_size=m"
+  },
+  "10026903": {
+   "id": 362337,
+   "parinte": 362033,
+   "nume": "MNX classic T-shirt Golden Era 2.0, white&#38;black",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-whiteblack/?attribute_pa_size=l"
+  },
+  "10026904": {
+   "id": 362338,
+   "parinte": 362033,
+   "nume": "MNX classic T-shirt Golden Era 2.0, white&#38;black",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-whiteblack/?attribute_pa_size=xl"
+  },
+  "10027001": {
+   "id": 362314,
+   "parinte": 362030,
+   "nume": "MNX classic T-shirt Golden Era 2.0, white&#38;red",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-whitered/?attribute_pa_size=s"
+  },
+  "10027002": {
+   "id": 362315,
+   "parinte": 362030,
+   "nume": "MNX classic T-shirt Golden Era 2.0, white&#38;red",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-whitered/?attribute_pa_size=m"
+  },
+  "10027003": {
+   "id": 362316,
+   "parinte": 362030,
+   "nume": "MNX classic T-shirt Golden Era 2.0, white&#38;red",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-whitered/?attribute_pa_size=l"
+  },
+  "10027004": {
+   "id": 362317,
+   "parinte": 362030,
+   "nume": "MNX classic T-shirt Golden Era 2.0, white&#38;red",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-whitered/?attribute_pa_size=xl"
+  },
+  "10027601": {
+   "id": 362592,
+   "parinte": 362585,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, purple",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-purple/?attribute_pa_double-sizes=s-m"
+  },
+  "10027602": {
+   "id": 362593,
+   "parinte": 362585,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, purple",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-purple/?attribute_pa_double-sizes=l-xl"
+  },
+  "10027603": {
+   "id": 362594,
+   "parinte": 362585,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, purple",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-purple/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10027701": {
+   "id": 362596,
+   "parinte": 362582,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, blue",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-blue/?attribute_pa_double-sizes=s-m"
+  },
+  "10027702": {
+   "id": 362597,
+   "parinte": 362582,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, blue",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-blue/?attribute_pa_double-sizes=l-xl"
+  },
+  "10027703": {
+   "id": 362598,
+   "parinte": 362582,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, blue",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-blue/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10027801": {
+   "id": 362604,
+   "parinte": 362586,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, white",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-white/?attribute_pa_double-sizes=s-m"
+  },
+  "10027802": {
+   "id": 362605,
+   "parinte": 362586,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, white",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-white/?attribute_pa_double-sizes=l-xl"
+  },
+  "10027901": {
+   "id": 362587,
+   "parinte": 362581,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-black/?attribute_pa_double-sizes=s-m"
+  },
+  "10027903": {
+   "id": 362589,
+   "parinte": 362581,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, black",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-black/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10028002": {
+   "id": 362615,
+   "parinte": 362583,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, bronze",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-bronze/?attribute_pa_double-sizes=l-xl"
+  },
+  "10028003": {
+   "id": 362616,
+   "parinte": 362583,
+   "nume": "MNX Extra HC T-shirt 4.0 washed look, bronze",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-bronze/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10028202": {
+   "id": 362345,
+   "parinte": 360667,
+   "nume": "MNX Workout Top Golden Era, deep purple",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-deep-purple/?attribute_pa_double-sizes=l-xl"
+  },
+  "10028203": {
+   "id": 362347,
+   "parinte": 360667,
+   "nume": "MNX Workout Top Golden Era, deep purple",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-deep-purple/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10028204": {
+   "id": 362344,
+   "parinte": 360667,
+   "nume": "MNX Workout Top Golden Era, deep purple",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-deep-purple/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10028401": {
+   "id": 362368,
+   "parinte": 360670,
+   "nume": "MNX Workout Top Golden Era, sky blue",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-sky-blue/?attribute_pa_double-sizes=s-m"
+  },
+  "10028402": {
+   "id": 362367,
+   "parinte": 360670,
+   "nume": "MNX Workout Top Golden Era, sky blue",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-sky-blue/?attribute_pa_double-sizes=l-xl"
+  },
+  "10028403": {
+   "id": 362369,
+   "parinte": 360670,
+   "nume": "MNX Workout Top Golden Era, sky blue",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.97,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-sky-blue/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10028802": {
+   "id": 362330,
+   "parinte": 362032,
+   "nume": "MNX classic T-shirt Golden Era 2.0, blue",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-blue/?attribute_pa_size=m"
+  },
+  "10028803": {
+   "id": 362331,
+   "parinte": 362032,
+   "nume": "MNX classic T-shirt Golden Era 2.0, blue",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-blue/?attribute_pa_size=l"
+  },
+  "10028804": {
+   "id": 362332,
+   "parinte": 362032,
+   "nume": "MNX classic T-shirt Golden Era 2.0, blue",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-classic-t-shirt-golden-era-2-0-blue/?attribute_pa_size=xl"
+  },
+  "10029201": {
+   "id": 362624,
+   "parinte": 362617,
+   "nume": "MNX cotton T-shirt Basix, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-black/?attribute_pa_double-sizes=s-m"
+  },
+  "10029202": {
+   "id": 362625,
+   "parinte": 362617,
+   "nume": "MNX cotton T-shirt Basix, black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "10029301": {
+   "id": 362636,
+   "parinte": 362623,
+   "nume": "MNX cotton T-shirt Basix, white",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-white/?attribute_pa_double-sizes=s-m"
+  },
+  "10029303": {
+   "id": 362638,
+   "parinte": 362623,
+   "nume": "MNX cotton T-shirt Basix, white",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-white/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10029501": {
+   "id": 362632,
+   "parinte": 362618,
+   "nume": "MNX cotton T-shirt Basix, cherry red",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-cherry-red/?attribute_pa_double-sizes=s-m"
+  },
+  "10029502": {
+   "id": 362633,
+   "parinte": 362618,
+   "nume": "MNX cotton T-shirt Basix, cherry red",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-cherry-red/?attribute_pa_double-sizes=l-xl"
+  },
+  "10029503": {
+   "id": 362634,
+   "parinte": 362618,
+   "nume": "MNX cotton T-shirt Basix, cherry red",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-cherry-red/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10029504": {
+   "id": 362635,
+   "parinte": 362618,
+   "nume": "MNX cotton T-shirt Basix, cherry red",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-cherry-red/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10029601": {
+   "id": 362640,
+   "parinte": 362620,
+   "nume": "MNX cotton T-shirt Basix, pastel green",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-pastel-green/?attribute_pa_double-sizes=s-m"
+  },
+  "10029602": {
+   "id": 362641,
+   "parinte": 362620,
+   "nume": "MNX cotton T-shirt Basix, pastel green",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-pastel-green/?attribute_pa_double-sizes=l-xl"
+  },
+  "10029603": {
+   "id": 362642,
+   "parinte": 362620,
+   "nume": "MNX cotton T-shirt Basix, pastel green",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-pastel-green/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10029604": {
+   "id": 362643,
+   "parinte": 362620,
+   "nume": "MNX cotton T-shirt Basix, pastel green",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-pastel-green/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10029701": {
+   "id": 362691,
+   "parinte": 362621,
+   "nume": "MNX cotton T-shirt Basix, pastel rose",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-pastel-rose/?attribute_pa_double-sizes=s-m"
+  },
+  "10029702": {
+   "id": 362692,
+   "parinte": 362621,
+   "nume": "MNX cotton T-shirt Basix, pastel rose",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-pastel-rose/?attribute_pa_double-sizes=l-xl"
+  },
+  "10029703": {
+   "id": 362693,
+   "parinte": 362621,
+   "nume": "MNX cotton T-shirt Basix, pastel rose",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-pastel-rose/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10029704": {
+   "id": 362694,
+   "parinte": 362621,
+   "nume": "MNX cotton T-shirt Basix, pastel rose",
+   "atribute": "Double sizes: 4XL/5XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-pastel-rose/?attribute_pa_double-sizes=4xl-5xl"
+  },
+  "10029801": {
+   "id": 362628,
+   "parinte": 362622,
+   "nume": "MNX cotton T-shirt Basix, purple",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-purple/?attribute_pa_double-sizes=s-m"
+  },
+  "10029802": {
+   "id": 362629,
+   "parinte": 362622,
+   "nume": "MNX cotton T-shirt Basix, purple",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-purple/?attribute_pa_double-sizes=l-xl"
+  },
+  "10029803": {
+   "id": 362630,
+   "parinte": 362622,
+   "nume": "MNX cotton T-shirt Basix, purple",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.13,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-t-shirt-basix-purple/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10029901": {
+   "id": 362659,
+   "parinte": 362654,
+   "nume": "MNX Stringer Golden Era 2.0, black &#38; white",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-black-white/?attribute_pa_double-sizes=s-m"
+  },
+  "10029902": {
+   "id": 362660,
+   "parinte": 362654,
+   "nume": "MNX Stringer Golden Era 2.0, black &#38; white",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-black-white/?attribute_pa_double-sizes=l-xl"
+  },
+  "10029903": {
+   "id": 362661,
+   "parinte": 362654,
+   "nume": "MNX Stringer Golden Era 2.0, black &#38; white",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-black-white/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10030001": {
+   "id": 362672,
+   "parinte": 362655,
+   "nume": "MNX Stringer Golden Era 2.0, fire red &#38; white",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-fire-red-white/?attribute_pa_double-sizes=s-m"
+  },
+  "10030002": {
+   "id": 362673,
+   "parinte": 362655,
+   "nume": "MNX Stringer Golden Era 2.0, fire red &#38; white",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-fire-red-white/?attribute_pa_double-sizes=l-xl"
+  },
+  "10030003": {
+   "id": 362674,
+   "parinte": 362655,
+   "nume": "MNX Stringer Golden Era 2.0, fire red &#38; white",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-fire-red-white/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10030101": {
+   "id": 362664,
+   "parinte": 362662,
+   "nume": "MNX Stringer Golden Era 2.0, white &#38; black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-white-black/?attribute_pa_double-sizes=s-m"
+  },
+  "10030102": {
+   "id": 362665,
+   "parinte": 362662,
+   "nume": "MNX Stringer Golden Era 2.0, white &#38; black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-white-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "10030103": {
+   "id": 362666,
+   "parinte": 362662,
+   "nume": "MNX Stringer Golden Era 2.0, white &#38; black",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-white-black/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "10030301": {
+   "id": 362676,
+   "parinte": 362656,
+   "nume": "MNX Stringer Golden Era 2.0, grey &#38; black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-grey-black/?attribute_pa_double-sizes=s-m"
+  },
+  "10030302": {
+   "id": 362677,
+   "parinte": 362656,
+   "nume": "MNX Stringer Golden Era 2.0, grey &#38; black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-golden-era-2-0-grey-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "20047001": {
+   "id": 360482,
+   "parinte": 360481,
+   "nume": "MNX Stringer tank top ManiaX *LIMITED*",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-maniax-limited/?attribute_pa_double-sizes=s-m"
+  },
+  "20047002": {
+   "id": 360483,
+   "parinte": 360481,
+   "nume": "MNX Stringer tank top ManiaX *LIMITED*",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-maniax-limited/?attribute_pa_double-sizes=l-xl"
+  },
+  "20047003": {
+   "id": 360484,
+   "parinte": 360481,
+   "nume": "MNX Stringer tank top ManiaX *LIMITED*",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-maniax-limited/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "20066001": {
+   "id": 361105,
+   "parinte": 360769,
+   "nume": "MNX Stringer tank top Skull souls, purple",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-skull-souls-purple/?attribute_pa_double-sizes=s-m"
+  },
+  "20066002": {
+   "id": 361106,
+   "parinte": 360769,
+   "nume": "MNX Stringer tank top Skull souls, purple",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-skull-souls-purple/?attribute_pa_double-sizes=l-xl"
+  },
+  "20067001": {
+   "id": 361109,
+   "parinte": 360770,
+   "nume": "MNX Stringer tank top Skull souls, yellow",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-skull-souls-yellow/?attribute_pa_double-sizes=s-m"
+  },
+  "20067002": {
+   "id": 361110,
+   "parinte": 360770,
+   "nume": "MNX Stringer tank top Skull souls, yellow",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-skull-souls-yellow/?attribute_pa_double-sizes=l-xl"
+  },
+  "20072001": {
+   "id": 363490,
+   "parinte": 363475,
+   "nume": "MNX Stringer tank top Edge, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-edge-black/?attribute_pa_double-sizes=s-m"
+  },
+  "20072002": {
+   "id": 363487,
+   "parinte": 363475,
+   "nume": "MNX Stringer tank top Edge, black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-edge-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "20074002": {
+   "id": 363587,
+   "parinte": 363476,
+   "nume": "MNX Stringer tank top Edge, creamy white",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 22.95,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-stringer-tank-top-edge-creamy-white/?attribute_pa_double-sizes=l-xl"
+  },
+  "40111001": {
+   "id": 360984,
+   "parinte": 360716,
+   "nume": "MNX sleeveless basketball jersey, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 32.79,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sleeveless-basketball-jersey-black/?attribute_pa_double-sizes=s-m"
+  },
+  "40114001": {
+   "id": 360988,
+   "parinte": 360717,
+   "nume": "MNX Sleeveless basketball jersey, cool gray",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 32.79,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sleeveless-basketball-jersey-cool-gray/?attribute_pa_double-sizes=s-m"
+  },
+  "40114002": {
+   "id": 360989,
+   "parinte": 360717,
+   "nume": "MNX Sleeveless basketball jersey, cool gray",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 32.79,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sleeveless-basketball-jersey-cool-gray/?attribute_pa_double-sizes=l-xl"
+  },
+  "50011803": {
+   "id": 359696,
+   "parinte": 359690,
+   "nume": "MNX Hoodie Original, black",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 36.89,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-original-black/?attribute_pa_size=l"
+  },
+  "50011804": {
+   "id": 359697,
+   "parinte": 359690,
+   "nume": "MNX Hoodie Original, black",
+   "atribute": "Size: XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 36.89,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-original-black/?attribute_pa_size=xl"
+  },
+  "50011902": {
+   "id": 359701,
+   "parinte": 359692,
+   "nume": "MNX Hoodie Original, red",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 36.89,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-original-red/?attribute_pa_size=m"
+  },
+  "50011904": {
+   "id": 359703,
+   "parinte": 359692,
+   "nume": "MNX Hoodie Original, red",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 36.89,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-original-red/?attribute_pa_size=xl"
+  },
+  "50012003": {
+   "id": 359708,
+   "parinte": 359691,
+   "nume": "MNX Hoodie Original, grey",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 36.89,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-original-grey/?attribute_pa_size=l"
+  },
+  "50012905": {
+   "id": 360405,
+   "parinte": 360398,
+   "nume": "MNX Hoodie Xforce 2.0, black",
+   "atribute": "Size: 2XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-xforce-2-0-black/?attribute_pa_size=2xl"
+  },
+  "50013102": {
+   "id": 360472,
+   "parinte": 360468,
+   "nume": "MNX Men&#8217;s hoodie Oxygen, black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-hoodie-oxygen-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "50013103": {
+   "id": 360473,
+   "parinte": 360468,
+   "nume": "MNX Men&#8217;s hoodie Oxygen, black",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-hoodie-oxygen-black/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50013201": {
+   "id": 360539,
+   "parinte": 360469,
+   "nume": "MNX Men&#8217;s hoodie Oxygen, beige",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-hoodie-oxygen-beige/?attribute_pa_double-sizes=s-m"
+  },
+  "50013202": {
+   "id": 360540,
+   "parinte": 360469,
+   "nume": "MNX Men&#8217;s hoodie Oxygen, beige",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-hoodie-oxygen-beige/?attribute_pa_double-sizes=l-xl"
+  },
+  "50013203": {
+   "id": 360541,
+   "parinte": 360469,
+   "nume": "MNX Men&#8217;s hoodie Oxygen, beige",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-hoodie-oxygen-beige/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50013502": {
+   "id": 361314,
+   "parinte": 361283,
+   "nume": "MNX Hoodie Industrial, dusty rose",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-industrial-dusty-rose/?attribute_pa_double-sizes=l-xl"
+  },
+  "50013503": {
+   "id": 361316,
+   "parinte": 361283,
+   "nume": "MNX Hoodie Industrial, dusty rose",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-industrial-dusty-rose/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50013702": {
+   "id": 361332,
+   "parinte": 361282,
+   "nume": "MNX Hoodie Industrial, bronze",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-industrial-bronze/?attribute_pa_double-sizes=l-xl"
+  },
+  "50013703": {
+   "id": 361334,
+   "parinte": 361282,
+   "nume": "MNX Hoodie Industrial, bronze",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-industrial-bronze/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50013804": {
+   "id": 360478,
+   "parinte": 360474,
+   "nume": "MNX Hoodie ManiaX *LIMITED*",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 57.38,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-maniax-limited/?attribute_pa_size=xl"
+  },
+  "50013805": {
+   "id": 360479,
+   "parinte": 360474,
+   "nume": "MNX Hoodie ManiaX *LIMITED*",
+   "atribute": "Size: 2XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 57.38,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-maniax-limited/?attribute_pa_size=2xl"
+  },
+  "50013902": {
+   "id": 360587,
+   "parinte": 360582,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "50013903": {
+   "id": 360588,
+   "parinte": 360582,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, black",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-black/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50014002": {
+   "id": 360602,
+   "parinte": 360583,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, dove",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-dove/?attribute_pa_double-sizes=l-xl"
+  },
+  "50014003": {
+   "id": 360603,
+   "parinte": 360583,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, dove",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-dove/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50014101": {
+   "id": 360604,
+   "parinte": 360585,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, maroon",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-maroon/?attribute_pa_double-sizes=s-m"
+  },
+  "50014102": {
+   "id": 360605,
+   "parinte": 360585,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, maroon",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-maroon/?attribute_pa_double-sizes=l-xl"
+  },
+  "50014103": {
+   "id": 360606,
+   "parinte": 360585,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, maroon",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-maroon/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50014201": {
+   "id": 360614,
+   "parinte": 360584,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, khaki",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-khaki/?attribute_pa_double-sizes=s-m"
+  },
+  "50014202": {
+   "id": 360615,
+   "parinte": 360584,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, khaki",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-khaki/?attribute_pa_double-sizes=l-xl"
+  },
+  "50014203": {
+   "id": 360616,
+   "parinte": 360584,
+   "nume": "MNX Men&#8217;s lightweight hoodie Aesthetic, khaki",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.98,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-hoodie-aesthetic-khaki/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50014602": {
+   "id": 362064,
+   "parinte": 362007,
+   "nume": "MNX Hoodie Motion, black",
+   "atribute": "Size: M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-motion-black/?attribute_pa_size=m"
+  },
+  "50014606": {
+   "id": 362068,
+   "parinte": 362007,
+   "nume": "MNX Hoodie Motion, black",
+   "atribute": "Size: 3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-motion-black/?attribute_pa_size=3xl"
+  },
+  "50014803": {
+   "id": 362390,
+   "parinte": 362006,
+   "nume": "MNX Hoodie Motion, burgundy",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-motion-burgundy/?attribute_pa_size=l"
+  },
+  "50014804": {
+   "id": 362391,
+   "parinte": 362006,
+   "nume": "MNX Hoodie Motion, burgundy",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-motion-burgundy/?attribute_pa_size=xl"
+  },
+  "50014805": {
+   "id": 362392,
+   "parinte": 362006,
+   "nume": "MNX Hoodie Motion, burgundy",
+   "atribute": "Size: 2XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-motion-burgundy/?attribute_pa_size=2xl"
+  },
+  "50016001": {
+   "id": 363616,
+   "parinte": 363613,
+   "nume": "MNX Hoodie Edge, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-black/?attribute_pa_double-sizes=s-m"
+  },
+  "50016002": {
+   "id": 363615,
+   "parinte": 363613,
+   "nume": "MNX Hoodie Edge, black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "50016003": {
+   "id": 363617,
+   "parinte": 363613,
+   "nume": "MNX Hoodie Edge, black",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-black/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50017001": {
+   "id": 363597,
+   "parinte": 363473,
+   "nume": "MNX Hoodie Edge, melange grey",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-melange-grey/?attribute_pa_double-sizes=s-m"
+  },
+  "50017002": {
+   "id": 363600,
+   "parinte": 363473,
+   "nume": "MNX Hoodie Edge, melange grey",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-melange-grey/?attribute_pa_double-sizes=l-xl"
+  },
+  "50017003": {
+   "id": 363598,
+   "parinte": 363473,
+   "nume": "MNX Hoodie Edge, melange grey",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-melange-grey/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "50018001": {
+   "id": 363579,
+   "parinte": 363474,
+   "nume": "MNX Hoodie Edge, violet",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-violet/?attribute_pa_double-sizes=s-m"
+  },
+  "50018002": {
+   "id": 363578,
+   "parinte": 363474,
+   "nume": "MNX Hoodie Edge, violet",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-violet/?attribute_pa_double-sizes=l-xl"
+  },
+  "50018003": {
+   "id": 363580,
+   "parinte": 363474,
+   "nume": "MNX Hoodie Edge, violet",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 56.56,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hoodie-edge-violet/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "60012602": {
+   "id": 359216,
+   "parinte": 359213,
+   "nume": "MNX Ribbed shorts Hammer, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-black/?attribute_pa_double-sizes=s-m"
+  },
+  "60012603": {
+   "id": 359219,
+   "parinte": 359213,
+   "nume": "MNX Ribbed shorts Hammer, black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "60012901": {
+   "id": 267735,
+   "parinte": 357671,
+   "nume": "MNX Ribbed shorts Hammer, white",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-white/?attribute_pa_double-sizes=s-m"
+  },
+  "60012902": {
+   "id": 359225,
+   "parinte": 357671,
+   "nume": "MNX Ribbed shorts Hammer, white",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-white/?attribute_pa_double-sizes=l-xl"
+  },
+  "60013001": {
+   "id": 361886,
+   "parinte": 357669,
+   "nume": "MNX Ribbed shorts Hammer, grey",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-grey/?attribute_pa_double-sizes=s-m"
+  },
+  "60013002": {
+   "id": 361887,
+   "parinte": 357669,
+   "nume": "MNX Ribbed shorts Hammer, grey",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-grey/?attribute_pa_double-sizes=l-xl"
+  },
+  "60018002": {
+   "id": 359978,
+   "parinte": 359966,
+   "nume": "MNX Basketball mesh shorts, red",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-basketball-mesh-shorts-red/?attribute_pa_double-sizes=l-xl"
+  },
+  "60035001": {
+   "id": 360712,
+   "parinte": 360707,
+   "nume": "MNX Basketball shorts 2.0, light yellow",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-basketball-shorts-2-0-light-yellow/?attribute_pa_double-sizes=s-m"
+  },
+  "60035002": {
+   "id": 360711,
+   "parinte": 360707,
+   "nume": "MNX Basketball shorts 2.0, light yellow",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 30.33,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-basketball-shorts-2-0-light-yellow/?attribute_pa_double-sizes=l-xl"
+  },
+  "60040001": {
+   "id": 361012,
+   "parinte": 360725,
+   "nume": "MNX Double layer shorts, sand",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 34.43,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-double-layer-shorts-sand/?attribute_pa_double-sizes=s-m"
+  },
+  "60040002": {
+   "id": 361011,
+   "parinte": 360725,
+   "nume": "MNX Double layer shorts, sand",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 34.43,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-double-layer-shorts-sand/?attribute_pa_double-sizes=l-xl"
+  },
+  "60040003": {
+   "id": 361013,
+   "parinte": 360725,
+   "nume": "MNX Double layer shorts, sand",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 34.43,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-double-layer-shorts-sand/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "60041003": {
+   "id": 361892,
+   "parinte": 359215,
+   "nume": "MNX Ribbed shorts Hammer, green lint",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-green-lint/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "60042001": {
+   "id": 361894,
+   "parinte": 359214,
+   "nume": "MNX Ribbed shorts Hammer, dusty chedar",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-dusty-chedar/?attribute_pa_double-sizes=s-m"
+  },
+  "60046001": {
+   "id": 362265,
+   "parinte": 362042,
+   "nume": "MNX Golden Era Cotton shorts, melange grey",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-melange-grey/?attribute_pa_size=s"
+  },
+  "60046002": {
+   "id": 362266,
+   "parinte": 362042,
+   "nume": "MNX Golden Era Cotton shorts, melange grey",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-melange-grey/?attribute_pa_size=m"
+  },
+  "60046003": {
+   "id": 362261,
+   "parinte": 362042,
+   "nume": "MNX Golden Era Cotton shorts, melange grey",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-melange-grey/?attribute_pa_size=l"
+  },
+  "60046004": {
+   "id": 362262,
+   "parinte": 362042,
+   "nume": "MNX Golden Era Cotton shorts, melange grey",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-melange-grey/?attribute_pa_size=xl"
+  },
+  "60047002": {
+   "id": 362377,
+   "parinte": 362044,
+   "nume": "MNX Golden Era Cotton shorts, sky blue",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-sky-blue/?attribute_pa_size=m"
+  },
+  "60047003": {
+   "id": 362378,
+   "parinte": 362044,
+   "nume": "MNX Golden Era Cotton shorts, sky blue",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-sky-blue/?attribute_pa_size=l"
+  },
+  "60047004": {
+   "id": 362379,
+   "parinte": 362044,
+   "nume": "MNX Golden Era Cotton shorts, sky blue",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-sky-blue/?attribute_pa_size=xl"
+  },
+  "60048001": {
+   "id": 362269,
+   "parinte": 362043,
+   "nume": "MNX Golden Era Cotton shorts, rosewood",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-rosewood/?attribute_pa_size=s"
+  },
+  "60048002": {
+   "id": 362270,
+   "parinte": 362043,
+   "nume": "MNX Golden Era Cotton shorts, rosewood",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-rosewood/?attribute_pa_size=m"
+  },
+  "60048003": {
+   "id": 362271,
+   "parinte": 362043,
+   "nume": "MNX Golden Era Cotton shorts, rosewood",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-rosewood/?attribute_pa_size=l"
+  },
+  "60048004": {
+   "id": 362272,
+   "parinte": 362043,
+   "nume": "MNX Golden Era Cotton shorts, rosewood",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-golden-era-cotton-shorts-rosewood/?attribute_pa_size=xl"
+  },
+  "60049002": {
+   "id": 362241,
+   "parinte": 362038,
+   "nume": "MNX Ribbed shorts Hammer 3.0, black",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-3-0-black/?attribute_pa_size=m"
+  },
+  "60049003": {
+   "id": 362242,
+   "parinte": 362038,
+   "nume": "MNX Ribbed shorts Hammer 3.0, black",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-3-0-black/?attribute_pa_size=l"
+  },
+  "60049004": {
+   "id": 362464,
+   "parinte": 362038,
+   "nume": "MNX Ribbed shorts Hammer 3.0, black",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-3-0-black/?attribute_pa_size=xl"
+  },
+  "60050001": {
+   "id": 362255,
+   "parinte": 362037,
+   "nume": "MNX Ribbed shorts Hammer 3.0, dark grey",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-3-0-dark-grey/?attribute_pa_size=s"
+  },
+  "60050004": {
+   "id": 362258,
+   "parinte": 362037,
+   "nume": "MNX Ribbed shorts Hammer 3.0, dark grey",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-3-0-dark-grey/?attribute_pa_size=xl"
+  },
+  "60051002": {
+   "id": 362361,
+   "parinte": 362039,
+   "nume": "MNX Ribbed shorts Hammer 3.0, white",
+   "atribute": "Size: M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-3-0-white/?attribute_pa_size=m"
+  },
+  "60051003": {
+   "id": 362362,
+   "parinte": 362039,
+   "nume": "MNX Ribbed shorts Hammer 3.0, white",
+   "atribute": "Size: L",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-3-0-white/?attribute_pa_size=l"
+  },
+  "60051004": {
+   "id": 362363,
+   "parinte": 362039,
+   "nume": "MNX Ribbed shorts Hammer 3.0, white",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 31.15,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-shorts-hammer-3-0-white/?attribute_pa_size=xl"
+  },
+  "60053002": {
+   "id": 362551,
+   "parinte": 362538,
+   "nume": "MNX Hardcore mesh shorts, grey",
+   "atribute": "Size: M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hardcore-mesh-shorts-grey/?attribute_pa_size=m"
+  },
+  "60053003": {
+   "id": 362552,
+   "parinte": 362538,
+   "nume": "MNX Hardcore mesh shorts, grey",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hardcore-mesh-shorts-grey/?attribute_pa_size=l"
+  },
+  "60053004": {
+   "id": 362553,
+   "parinte": 362538,
+   "nume": "MNX Hardcore mesh shorts, grey",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 28.69,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-hardcore-mesh-shorts-grey/?attribute_pa_size=xl"
+  },
+  "60054001": {
+   "id": 362531,
+   "parinte": 362523,
+   "nume": "MNX Shorts Golden Era 2.0, black",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-black/?attribute_pa_double-sizes=s-m"
+  },
+  "60054002": {
+   "id": 362530,
+   "parinte": 362523,
+   "nume": "MNX Shorts Golden Era 2.0, black",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-black/?attribute_pa_double-sizes=l-xl"
+  },
+  "60054003": {
+   "id": 362532,
+   "parinte": 362523,
+   "nume": "MNX Shorts Golden Era 2.0, black",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-black/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "60055001": {
+   "id": 362535,
+   "parinte": 362524,
+   "nume": "MNX Shorts Golden Era 2.0, red",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-red/?attribute_pa_double-sizes=s-m"
+  },
+  "60055002": {
+   "id": 362534,
+   "parinte": 362524,
+   "nume": "MNX Shorts Golden Era 2.0, red",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-red/?attribute_pa_double-sizes=l-xl"
+  },
+  "60055003": {
+   "id": 362536,
+   "parinte": 362524,
+   "nume": "MNX Shorts Golden Era 2.0, red",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-red/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "60056001": {
+   "id": 362526,
+   "parinte": 362522,
+   "nume": "MNX Shorts Golden Era 2.0, grey",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-grey/?attribute_pa_double-sizes=s-m"
+  },
+  "60056002": {
+   "id": 362525,
+   "parinte": 362522,
+   "nume": "MNX Shorts Golden Era 2.0, grey",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-grey/?attribute_pa_double-sizes=l-xl"
+  },
+  "60056003": {
+   "id": 362527,
+   "parinte": 362522,
+   "nume": "MNX Shorts Golden Era 2.0, grey",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 27.87,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-shorts-golden-era-2-0-grey/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "70010104": {
+   "id": 359020,
+   "parinte": 358833,
+   "nume": "MNX Ribbed pants Hammer, black",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-black/?attribute_pa_size=xl"
+  },
+  "70010202": {
+   "id": 359024,
+   "parinte": 358844,
+   "nume": "MNX Ribbed pants Hammer, red",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-red/?attribute_pa_size=m"
+  },
+  "70010504": {
+   "id": 359038,
+   "parinte": 358845,
+   "nume": "MNX Ribbed pants Hammer, grey",
+   "atribute": "Size: XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-grey/?attribute_pa_size=xl"
+  },
+  "70020604": {
+   "id": 359253,
+   "parinte": 358902,
+   "nume": "MNX Bodybuilding Classic Pants, grey",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 36.07,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-bodybuilding-classic-pants-grey/?attribute_pa_size=xl"
+  },
+  "70031101": {
+   "id": 360385,
+   "parinte": 360381,
+   "nume": "MNX Ribbed pants Hammer 2.0, black",
+   "atribute": "Size: S",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-black/?attribute_pa_size=s"
+  },
+  "70031102": {
+   "id": 360386,
+   "parinte": 360381,
+   "nume": "MNX Ribbed pants Hammer 2.0, black",
+   "atribute": "Size: M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-black/?attribute_pa_size=m"
+  },
+  "70031103": {
+   "id": 360387,
+   "parinte": 360381,
+   "nume": "MNX Ribbed pants Hammer 2.0, black",
+   "atribute": "Size: L",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-black/?attribute_pa_size=l"
+  },
+  "70031104": {
+   "id": 360395,
+   "parinte": 360381,
+   "nume": "MNX Ribbed pants Hammer 2.0, black",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-black/?attribute_pa_size=xl"
+  },
+  "70031201": {
+   "id": 360440,
+   "parinte": 360382,
+   "nume": "MNX Ribbed pants Hammer 2.0, grey",
+   "atribute": "Size: S",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-grey/?attribute_pa_size=s"
+  },
+  "70031203": {
+   "id": 360442,
+   "parinte": 360382,
+   "nume": "MNX Ribbed pants Hammer 2.0, grey",
+   "atribute": "Size: L",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-grey/?attribute_pa_size=l"
+  },
+  "70031204": {
+   "id": 360443,
+   "parinte": 360382,
+   "nume": "MNX Ribbed pants Hammer 2.0, grey",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-grey/?attribute_pa_size=xl"
+  },
+  "70031301": {
+   "id": 360434,
+   "parinte": 360384,
+   "nume": "MNX Ribbed pants Hammer 2.0, white",
+   "atribute": "Size: S",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-white/?attribute_pa_size=s"
+  },
+  "70031302": {
+   "id": 360435,
+   "parinte": 360384,
+   "nume": "MNX Ribbed pants Hammer 2.0, white",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-white/?attribute_pa_size=m"
+  },
+  "70031303": {
+   "id": 360436,
+   "parinte": 360384,
+   "nume": "MNX Ribbed pants Hammer 2.0, white",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-white/?attribute_pa_size=l"
+  },
+  "70031304": {
+   "id": 360437,
+   "parinte": 360384,
+   "nume": "MNX Ribbed pants Hammer 2.0, white",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-white/?attribute_pa_size=xl"
+  },
+  "70031601": {
+   "id": 360527,
+   "parinte": 360466,
+   "nume": "MNX Men&#8217;s pants Oxygen, beige",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-pants-oxygen-beige/?attribute_pa_double-sizes=s-m"
+  },
+  "70031602": {
+   "id": 360528,
+   "parinte": 360466,
+   "nume": "MNX Men&#8217;s pants Oxygen, beige",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-pants-oxygen-beige/?attribute_pa_double-sizes=l-xl"
+  },
+  "70031901": {
+   "id": 361273,
+   "parinte": 361229,
+   "nume": "MNX Cotton pants Industrial, dusty rose",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 38.52,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-pants-industrial-dusty-rose/?attribute_pa_double-sizes=s-m"
+  },
+  "70031902": {
+   "id": 361261,
+   "parinte": 361229,
+   "nume": "MNX Cotton pants Industrial, dusty rose",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 38.52,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-cotton-pants-industrial-dusty-rose/?attribute_pa_double-sizes=l-xl"
+  },
+  "70032701": {
+   "id": 360620,
+   "parinte": 360578,
+   "nume": "MNX Men&#8217;s lightweight joggers Aesthetic, maroon",
+   "atribute": "Double sizes: S/M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 39.34,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-joggers-aesthetic-maroon/?attribute_pa_double-sizes=s-m"
+  },
+  "70032702": {
+   "id": 360621,
+   "parinte": 360578,
+   "nume": "MNX Men&#8217;s lightweight joggers Aesthetic, maroon",
+   "atribute": "Double sizes: L/XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 39.34,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-joggers-aesthetic-maroon/?attribute_pa_double-sizes=l-xl"
+  },
+  "70032703": {
+   "id": 360622,
+   "parinte": 360578,
+   "nume": "MNX Men&#8217;s lightweight joggers Aesthetic, maroon",
+   "atribute": "Double sizes: XXL/3XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 39.34,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-lightweight-joggers-aesthetic-maroon/?attribute_pa_double-sizes=xxl-3xl"
+  },
+  "70033801": {
+   "id": 362292,
+   "parinte": 362012,
+   "nume": "MNX Pants Motion, black",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-black/?attribute_pa_size=s"
+  },
+  "70033803": {
+   "id": 362294,
+   "parinte": 362012,
+   "nume": "MNX Pants Motion, black",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-black/?attribute_pa_size=l"
+  },
+  "70033805": {
+   "id": 362296,
+   "parinte": 362012,
+   "nume": "MNX Pants Motion, black",
+   "atribute": "Size: 2XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-black/?attribute_pa_size=2xl"
+  },
+  "70034001": {
+   "id": 362172,
+   "parinte": 362011,
+   "nume": "MNX Pants Motion, burgundy",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-burgundy/?attribute_pa_size=s"
+  },
+  "70034002": {
+   "id": 362131,
+   "parinte": 362011,
+   "nume": "MNX Pants Motion, burgundy",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-burgundy/?attribute_pa_size=m"
+  },
+  "70034003": {
+   "id": 362148,
+   "parinte": 362011,
+   "nume": "MNX Pants Motion, burgundy",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-burgundy/?attribute_pa_size=l"
+  },
+  "70034004": {
+   "id": 362149,
+   "parinte": 362011,
+   "nume": "MNX Pants Motion, burgundy",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-burgundy/?attribute_pa_size=xl"
+  },
+  "70034102": {
+   "id": 362222,
+   "parinte": 362014,
+   "nume": "MNX Pants Motion, melange grey",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-melange-grey/?attribute_pa_size=m"
+  },
+  "70034103": {
+   "id": 362183,
+   "parinte": 362014,
+   "nume": "MNX Pants Motion, melange grey",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-melange-grey/?attribute_pa_size=l"
+  },
+  "70034104": {
+   "id": 362184,
+   "parinte": 362014,
+   "nume": "MNX Pants Motion, melange grey",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-melange-grey/?attribute_pa_size=xl"
+  },
+  "70034401": {
+   "id": 362459,
+   "parinte": 360465,
+   "nume": "MNX Men&#8217;s pants Oxygen, black",
+   "atribute": "Size Oxygen pants: S",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-pants-oxygen-black/?attribute_pa_size-oxygen-pants=s"
+  },
+  "70034404": {
+   "id": 362462,
+   "parinte": 360465,
+   "nume": "MNX Men&#8217;s pants Oxygen, black",
+   "atribute": "Size Oxygen pants: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 37.7,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-mens-pants-oxygen-black/?attribute_pa_size-oxygen-pants=xl"
+  },
+  "70034501": {
+   "id": 362502,
+   "parinte": 362499,
+   "nume": "MNX Ribbed pants Hammer 3.0 light, black",
+   "atribute": "Size: S",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-3-0-light-black/?attribute_pa_size=s"
+  },
+  "70034502": {
+   "id": 362503,
+   "parinte": 362499,
+   "nume": "MNX Ribbed pants Hammer 3.0 light, black",
+   "atribute": "Size: M",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-3-0-light-black/?attribute_pa_size=m"
+  },
+  "70034503": {
+   "id": 362504,
+   "parinte": 362499,
+   "nume": "MNX Ribbed pants Hammer 3.0 light, black",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "Only 1 left in stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-3-0-light-black/?attribute_pa_size=l"
+  },
+  "70034701": {
+   "id": 362510,
+   "parinte": 362501,
+   "nume": "MNX Ribbed pants Hammer 3.0 light, white",
+   "atribute": "Size: S",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-3-0-light-white/?attribute_pa_size=s"
+  },
+  "70034704": {
+   "id": 362513,
+   "parinte": 362501,
+   "nume": "MNX Ribbed pants Hammer 3.0 light, white",
+   "atribute": "Size: XL",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 45.08,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-3-0-light-white/?attribute_pa_size=xl"
+  },
+  "70035001": {
+   "id": 363483,
+   "parinte": 363470,
+   "nume": "MNX Sweat pants Edge, black",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-black/?attribute_pa_size=s"
+  },
+  "70035002": {
+   "id": 363484,
+   "parinte": 363470,
+   "nume": "MNX Sweat pants Edge, black",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-black/?attribute_pa_size=m"
+  },
+  "70035003": {
+   "id": 363485,
+   "parinte": 363470,
+   "nume": "MNX Sweat pants Edge, black",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-black/?attribute_pa_size=l"
+  },
+  "70035004": {
+   "id": 363486,
+   "parinte": 363470,
+   "nume": "MNX Sweat pants Edge, black",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-black/?attribute_pa_size=xl"
+  },
+  "70036001": {
+   "id": 363502,
+   "parinte": 363471,
+   "nume": "MNX Sweat pants Edge, melange grey",
+   "atribute": "Size: S",
+   "in_stoc": false,
+   "text_stoc": "Out of stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-melange-grey/?attribute_pa_size=s"
+  },
+  "70036002": {
+   "id": 363509,
+   "parinte": 363471,
+   "nume": "MNX Sweat pants Edge, melange grey",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-melange-grey/?attribute_pa_size=m"
+  },
+  "70036003": {
+   "id": 363522,
+   "parinte": 363471,
+   "nume": "MNX Sweat pants Edge, melange grey",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-melange-grey/?attribute_pa_size=l"
+  },
+  "70036004": {
+   "id": 363523,
+   "parinte": 363471,
+   "nume": "MNX Sweat pants Edge, melange grey",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-melange-grey/?attribute_pa_size=xl"
+  },
+  "70037001": {
+   "id": 363552,
+   "parinte": 363472,
+   "nume": "MNX Sweat pants Edge, red",
+   "atribute": "Size: S",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-red/?attribute_pa_size=s"
+  },
+  "70037002": {
+   "id": 363553,
+   "parinte": 363472,
+   "nume": "MNX Sweat pants Edge, red",
+   "atribute": "Size: M",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-red/?attribute_pa_size=m"
+  },
+  "70037003": {
+   "id": 363560,
+   "parinte": 363472,
+   "nume": "MNX Sweat pants Edge, red",
+   "atribute": "Size: L",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-red/?attribute_pa_size=l"
+  },
+  "70037004": {
+   "id": 363567,
+   "parinte": 363472,
+   "nume": "MNX Sweat pants Edge, red",
+   "atribute": "Size: XL",
+   "in_stoc": true,
+   "text_stoc": "In stock",
+   "pret_eur": 40.16,
+   "link": "https://b2b.mnxsportswear.com/product/mnx-sweat-pants-edge-red/?attribute_pa_size=xl"
+  }
+ }
+}

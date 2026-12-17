@@ -1,0 +1,2196 @@
+[
+ {
+  "handle": "mnx-hoodie-original-grey",
+  "b2b": "500120000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-hoodie-original-grey/",
+  "skus": [
+   "50012003"
+  ],
+  "sizes": [
+   "L"
+  ],
+  "pret": "235.00",
+  "pretVechi": "250.00",
+  "titlu": "Hanorac MNX Original cu glugă – gri",
+  "imagini": 3,
+  "input": {
+   "title": "Hanorac MNX Original cu glugă – gri",
+   "handle": "mnx-hoodie-original-grey",
+   "vendor": "MNX",
+   "productType": "Hanorace",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-1-7-2",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Hanoracul MNX Original</strong> în varianta gri este un hanorac clasic cu glugă, din bumbac moale, în amestec de 80% bumbac și 20% poliester. Îl porți la încălzirea dinaintea antrenamentului, pe drumul spre sală sau în timpul liber, iar nuanța de gri se asortează ușor cu pantaloni de trening negri, gri sau cu blugi.</p> <p>Gluga are șnur de ajustare, ca să o poți strânge după nevoie, iar buzunarele laterale îți țin mâinile la cald. Pe mâneca stângă are logoul MNX brodat, un detaliu discret care păstrează designul simplu.</p> <p>Materialul se strânge cu aproximativ 5% la spălare, așa că, dacă ești între două mărimi, alege-o pe cea mai mare. Modelul se face în mărimile S–3XL; pe pagină vezi ce mărimi sunt acum în stoc. Același model există și în <a href=\"/products/mnx-hoodie-original-black\">negru</a> și <a href=\"/products/mnx-hoodie-original-red\">roșu</a>, iar restul pieselor sunt în colecția <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Bumbac moale, în amestec de 80% bumbac și 20% poliester.</li>\n<li>Glugă cu șnur de ajustare și buzunare laterale.</li>\n<li>Logo MNX brodat pe mâneca stângă.</li>\n<li>Croială clasică, pentru sală și pentru purtat zilnic.</li>\n<li>Nuanță de gri ușor de asortat.</li>\n</ul> <h2>Material</h2> <p>80% bumbac, 20% poliester (contracție la spălare: 5%).</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)</li>\n<li>Detalii: glugă cu șnur, buzunare laterale, logo MNX brodat pe mâneca stângă</li>\n<li>Croială: clasică</li>\n<li>Culoare: gri</li>\n<li>Mărimi în stoc: L (modelul se face în S–3XL)</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Hanorac MNX Original gri cu glugă | Prime Supplements",
+    "description": "Hanorac MNX Original gri cu glugă reglabilă, buzunare laterale și logo MNX brodat pe mânecă, din 80% bumbac. Distribuitor oficial MNX. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "L"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "L"
+      }
+     ],
+     "sku": "50012003",
+     "price": "235.00",
+     "compareAtPrice": "250.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.7
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/ORIGINAL-HOODIE-GREY-23-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Hanorac MNX Original gri cu glugă – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/ORIGINAL-HOODIE-GREY-23-B.avif",
+     "contentType": "IMAGE",
+     "alt": "Hanorac MNX Original gri cu glugă – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/ORIGINAL-HOODIE-GREY-23-A.avif",
+     "contentType": "IMAGE",
+     "alt": "Hanorac MNX Original gri cu glugă – poza 3"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hanoracul MNX Original\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta gri este un hanorac clasic cu glugă, din bumbac moale, în amestec de 80% bumbac și 20% poliester. Îl porți la încălzirea dinaintea antrenamentului, pe drumul spre sală sau în timpul liber, iar nuanța de gri se asortează ușor cu pantaloni de trening negri, gri sau cu blugi.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Gluga are șnur de ajustare, ca să o poți strânge după nevoie, iar buzunarele laterale îți țin mâinile la cald. Pe mâneca stângă are logoul MNX brodat, un detaliu discret care păstrează designul simplu.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Materialul se strânge cu aproximativ 5% la spălare, așa că, dacă ești între două mărimi, alege-o pe cea mai mare. Modelul se face în mărimile S–3XL; pe pagină vezi ce mărimi sunt acum în stoc. Același model există și în \"},{\"type\":\"link\",\"url\":\"/products/mnx-hoodie-original-black\",\"children\":[{\"type\":\"text\",\"value\":\"negru\"}]},{\"type\":\"text\",\"value\":\" și \"},{\"type\":\"link\",\"url\":\"/products/mnx-hoodie-original-red\",\"children\":[{\"type\":\"text\",\"value\":\"roșu\"}]},{\"type\":\"text\",\"value\":\", iar restul pieselor sunt în colecția \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Bumbac moale, în amestec de 80% bumbac și 20% poliester.\",\"Glugă cu șnur de ajustare și buzunare laterale.\",\"Logo MNX brodat pe mâneca stângă.\",\"Croială clasică, pentru sală și pentru purtat zilnic.\",\"Nuanță de gri ușor de asortat.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)\",\"Detalii: glugă cu șnur, buzunare laterale, logo MNX brodat pe mâneca stângă\",\"Croială: clasică\",\"Culoare: gri\",\"Mărimi în stoc: L (modelul se face în S–3XL)\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester (contracție la spălare: 5%).\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru încălzire, drumul spre sală și zilele răcoroase, când vrei un hanorac clasic cu glugă. Material: 80% bumbac, 20% poliester; mărime în stoc: L."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Hanorac MNX Original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Acum avem în stoc mărimea L. Croiala este clasică, iar materialul se strânge cu aproximativ 5% la spălare; dacă ești între două mărimi, alege-o pe cea mai mare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester, cu contracție la spălare de aproximativ 5%.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542893113719\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-pants-motion-burgundy",
+  "b2b": "700340000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-burgundy/",
+  "skus": [
+   "70034001",
+   "70034002",
+   "70034003",
+   "70034004"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "pret": "235.00",
+  "pretVechi": null,
+  "titlu": "Pantaloni de trening MNX Motion – vișinii",
+  "imagini": 3,
+  "input": {
+   "title": "Pantaloni de trening MNX Motion – vișinii",
+   "handle": "mnx-pants-motion-burgundy",
+   "vendor": "MNX",
+   "productType": "Pantaloni",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-1-1-7",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Pantalonii de trening MNX Motion</strong> în varianta vișinie sunt confecționați din bumbac moale, în amestec de 80% bumbac și 20% poliester, și cântăresc aproximativ 600 de grame. Au o croială lejeră, potrivită pentru antrenament, încălzire sau timpul liber, cu un aer urban.</p> <p>Talia este elastică, cu șnur interior de strângere, iar la glezne au manșete elastice cu șnur reglabil. Au buzunare laterale și la spate, ecusonul original MNX în față și un branding discret pe piciorul drept și pe spate.</p> <p>Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Pentru orientare, modelul din fotografiile de studio are 178 cm și 87 kg și poartă mărimea M. Formează un compleu cu <a href=\"/products/mnx-hoodie-motion-burgundy\">hanoracul MNX Motion vișiniu</a>, iar alte piese găsești în colecția <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Bumbac moale, în amestec de 80% bumbac și 20% poliester, cu o greutate de aproximativ 600 de grame.</li>\n<li>Talie elastică cu șnur interior și manșete elastice cu șnur la glezne.</li>\n<li>Buzunare laterale și buzunar la spate.</li>\n<li>Croială lejeră, ecuson MNX în față și branding discret pe picior.</li>\n<li>Se asortează cu hanoracul MNX Motion vișiniu.</li>\n</ul> <h2>Material</h2> <p>80% bumbac, 20% poliester (contracție la spălare: 5%).</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)</li>\n<li>Croială: lejeră (loose fit)</li>\n<li>Detalii: talie elastică cu șnur interior, buzunare laterale și la spate, manșete elastice cu șnur</li>\n<li>Culoare: vișiniu (burgundy)</li>\n<li>Mărimi în stoc: S, M, L, XL</li>\n<li>Greutate: aprox. 600 g</li>\n<li>Model: 178 cm, 87 kg, poartă mărimea M</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Pantaloni de trening MNX Motion vișinii | Prime Supplements",
+    "description": "Pantaloni de trening MNX Motion vișinii, 80% bumbac, talie elastică cu șnur, buzunare laterale și la spate, croială lejeră. Mărimi S–XL. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "S"
+      }
+     ],
+     "sku": "70034001",
+     "price": "235.00",
+     "compareAtPrice": null,
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.6
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "M"
+      }
+     ],
+     "sku": "70034002",
+     "price": "235.00",
+     "compareAtPrice": null,
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.6
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "L"
+      }
+     ],
+     "sku": "70034003",
+     "price": "235.00",
+     "compareAtPrice": null,
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.6
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XL"
+      }
+     ],
+     "sku": "70034004",
+     "price": "235.00",
+     "compareAtPrice": null,
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.6
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2024/03/MOTION-PANTS-BURGUNDY-jpg.webp",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de trening MNX Motion vișinii – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2024/03/MOTION-PANTS-BURGUNDY-2-jpg.webp",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de trening MNX Motion vișinii – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2024/03/MOTION-PANTS-BURGUNDY-1-jpg.webp",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de trening MNX Motion vișinii – poza 3"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pantalonii de trening MNX Motion\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta vișinie sunt confecționați din bumbac moale, în amestec de 80% bumbac și 20% poliester, și cântăresc aproximativ 600 de grame. Au o croială lejeră, potrivită pentru antrenament, încălzire sau timpul liber, cu un aer urban.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Talia este elastică, cu șnur interior de strângere, iar la glezne au manșete elastice cu șnur reglabil. Au buzunare laterale și la spate, ecusonul original MNX în față și un branding discret pe piciorul drept și pe spate.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Pentru orientare, modelul din fotografiile de studio are 178 cm și 87 kg și poartă mărimea M. Formează un compleu cu \"},{\"type\":\"link\",\"url\":\"/products/mnx-hoodie-motion-burgundy\",\"children\":[{\"type\":\"text\",\"value\":\"hanoracul MNX Motion vișiniu\"}]},{\"type\":\"text\",\"value\":\", iar alte piese găsești în colecția \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Bumbac moale, în amestec de 80% bumbac și 20% poliester, cu o greutate de aproximativ 600 de grame.\",\"Talie elastică cu șnur interior și manșete elastice cu șnur la glezne.\",\"Buzunare laterale și buzunar la spate.\",\"Croială lejeră, ecuson MNX în față și branding discret pe picior.\",\"Se asortează cu hanoracul MNX Motion vișiniu.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)\",\"Croială: lejeră (loose fit)\",\"Detalii: talie elastică cu șnur interior, buzunare laterale și la spate, manșete elastice cu șnur\",\"Culoare: vișiniu (burgundy)\",\"Mărimi în stoc: S, M, L, XL\",\"Greutate: aprox. 600 g\",\"Model: 178 cm, 87 kg, poartă mărimea M\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester (contracție la spălare: 5%).\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru antrenament, încălzire și timpul liber, când vrei pantaloni de trening comozi, care merg și în oraș. Material: 80% bumbac, 20% poliester; mărimi: S, M, L, XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Pantaloni de trening MNX Motion?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Avem în stoc mărimile S, M, L și XL. Croiala este lejeră; modelul din poze are 178 cm și 87 kg și poartă M. Materialul se strânge cu aproximativ 5% la spălare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester, cu o greutate de aproximativ 600 g și contracție la spălare de 5%.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542914675063\",\"gid://shopify/Metaobject/542893080951\",\"gid://shopify/Metaobject/542893113719\",\"gid://shopify/Metaobject/542893146487\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-pants-motion-melange-grey",
+  "b2b": "700341000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-pants-motion-melange-grey/",
+  "skus": [
+   "70034102",
+   "70034103",
+   "70034104"
+  ],
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "pret": "235.00",
+  "pretVechi": null,
+  "titlu": "Pantaloni de trening MNX Motion – gri melanj",
+  "imagini": 4,
+  "input": {
+   "title": "Pantaloni de trening MNX Motion – gri melanj",
+   "handle": "mnx-pants-motion-melange-grey",
+   "vendor": "MNX",
+   "productType": "Pantaloni",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-1-1-7",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Pantalonii de trening MNX Motion</strong> în varianta gri melanj sunt confecționați din bumbac moale, în amestec de 80% bumbac și 20% poliester, și cântăresc aproximativ 600 de grame. Nuanța de gri melanj îi face ușor de purtat la sală, la încălzire sau în timpul liber.</p> <p>Talia este elastică, cu șnur interior de strângere, iar la glezne au manșete elastice cu șnur reglabil. Au buzunare laterale și la spate, ecusonul original MNX în față și un branding discret pe piciorul drept și pe spate.</p> <p>Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Pentru orientare, modelul din fotografiile de studio are 178 cm și 87 kg și poartă mărimea M. Același model există și în <a href=\"/products/mnx-pants-motion-black\">negru</a> și <a href=\"/products/mnx-pants-motion-burgundy\">vișiniu</a>, iar alte piese găsești în colecția <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Bumbac moale, în amestec de 80% bumbac și 20% poliester, cu o greutate de aproximativ 600 de grame.</li>\n<li>Talie elastică cu șnur interior și manșete elastice cu șnur la glezne.</li>\n<li>Buzunare laterale și buzunar la spate.</li>\n<li>Croială lejeră, ecuson MNX în față și branding discret pe picior.</li>\n<li>Nuanță gri melanj, ușor de asortat.</li>\n</ul> <h2>Material</h2> <p>80% bumbac, 20% poliester (contracție la spălare: 5%).</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)</li>\n<li>Croială: lejeră (loose fit)</li>\n<li>Detalii: talie elastică cu șnur interior, buzunare laterale și la spate, manșete elastice cu șnur</li>\n<li>Culoare: gri melanj</li>\n<li>Mărimi în stoc: M, L, XL</li>\n<li>Greutate: aprox. 600 g</li>\n<li>Model: 178 cm, 87 kg, poartă mărimea M</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Pantaloni de trening MNX Motion gri melanj | Prime Supplements",
+    "description": "Pantaloni de trening MNX Motion gri melanj din 80% bumbac, talie elastică cu șnur, buzunare laterale și la spate, croială lejeră. Mărimi M–XL. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "M"
+      }
+     ],
+     "sku": "70034102",
+     "price": "235.00",
+     "compareAtPrice": null,
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.6
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "L"
+      }
+     ],
+     "sku": "70034103",
+     "price": "235.00",
+     "compareAtPrice": null,
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.6
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XL"
+      }
+     ],
+     "sku": "70034104",
+     "price": "235.00",
+     "compareAtPrice": null,
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.6
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2024/03/MOTION-PANTS-GREY-1-jpg.webp",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de trening MNX Motion gri melanj – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/MOTION-PANTS-GREY-23-jpg-16.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de trening MNX Motion gri melanj – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2024/03/MOTION-PANTS-GREY-2-jpg.webp",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de trening MNX Motion gri melanj – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2024/03/MOTION-PANTS-GREY-jpg.webp",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de trening MNX Motion gri melanj – poza 4"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pantalonii de trening MNX Motion\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta gri melanj sunt confecționați din bumbac moale, în amestec de 80% bumbac și 20% poliester, și cântăresc aproximativ 600 de grame. Nuanța de gri melanj îi face ușor de purtat la sală, la încălzire sau în timpul liber.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Talia este elastică, cu șnur interior de strângere, iar la glezne au manșete elastice cu șnur reglabil. Au buzunare laterale și la spate, ecusonul original MNX în față și un branding discret pe piciorul drept și pe spate.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Pentru orientare, modelul din fotografiile de studio are 178 cm și 87 kg și poartă mărimea M. Același model există și în \"},{\"type\":\"link\",\"url\":\"/products/mnx-pants-motion-black\",\"children\":[{\"type\":\"text\",\"value\":\"negru\"}]},{\"type\":\"text\",\"value\":\" și \"},{\"type\":\"link\",\"url\":\"/products/mnx-pants-motion-burgundy\",\"children\":[{\"type\":\"text\",\"value\":\"vișiniu\"}]},{\"type\":\"text\",\"value\":\", iar alte piese găsești în colecția \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Bumbac moale, în amestec de 80% bumbac și 20% poliester, cu o greutate de aproximativ 600 de grame.\",\"Talie elastică cu șnur interior și manșete elastice cu șnur la glezne.\",\"Buzunare laterale și buzunar la spate.\",\"Croială lejeră, ecuson MNX în față și branding discret pe picior.\",\"Nuanță gri melanj, ușor de asortat.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)\",\"Croială: lejeră (loose fit)\",\"Detalii: talie elastică cu șnur interior, buzunare laterale și la spate, manșete elastice cu șnur\",\"Culoare: gri melanj\",\"Mărimi în stoc: M, L, XL\",\"Greutate: aprox. 600 g\",\"Model: 178 cm, 87 kg, poartă mărimea M\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester (contracție la spălare: 5%).\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru antrenament, încălzire și timpul liber, când vrei pantaloni de trening comozi într-o nuanță neutră. Material: 80% bumbac, 20% poliester; mărimi: M, L, XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Pantaloni de trening MNX Motion?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Avem în stoc mărimile M, L și XL. Croiala este lejeră; modelul din poze are 178 cm și 87 kg și poartă M. Materialul se strânge cu aproximativ 5% la spălare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester, cu o greutate de aproximativ 600 g și contracție la spălare de 5%.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542893080951\",\"gid://shopify/Metaobject/542893113719\",\"gid://shopify/Metaobject/542893146487\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-mens-pants-oxygen-black",
+  "b2b": "700315000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-mens-pants-oxygen-black/",
+  "skus": [
+   "70034401",
+   "70034404"
+  ],
+  "sizes": [
+   "S",
+   "XL"
+  ],
+  "pret": "214.00",
+  "pretVechi": "238.00",
+  "titlu": "Pantaloni pentru bărbați MNX Oxygen – negri",
+  "imagini": 4,
+  "input": {
+   "title": "Pantaloni pentru bărbați MNX Oxygen – negri",
+   "handle": "mnx-mens-pants-oxygen-black",
+   "vendor": "MNX",
+   "productType": "Pantaloni",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-1-1-7",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Pantalonii MNX Oxygen</strong> în varianta neagră sunt pantaloni pentru bărbați cu aer de streetwear, confecționați din bumbac moale și călduros, în amestec de 80% bumbac și 20% poliester. Cântăresc aproximativ 500 de grame, așa că sunt potriviți pentru zilele mai răcoroase, la sală sau în oraș.</p> <p>Talia este elastică, cu șnur reglabil, iar pe ambele părți au buzunare clasice. Designul este simplu, cu detalii MNX discrete, ca să îi poți purta zilnic.</p> <p>Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Formează un compleu cu <a href=\"/products/mnx-mens-hoodie-oxygen-black\">hanoracul MNX Oxygen negru</a>; aceeași serie există și în <a href=\"/products/mnx-men-s-pants-oxygen-beige\">bej</a>. Alte piese găsești în colecția <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Bumbac moale și călduros, în amestec de 80% bumbac și 20% poliester.</li>\n<li>Talie elastică cu șnur reglabil.</li>\n<li>Buzunare clasice pe ambele părți.</li>\n<li>Greutate de aproximativ 500 de grame, pentru zilele răcoroase.</li>\n<li>Se asortează cu hanoracul MNX Oxygen negru.</li>\n</ul> <h2>Material</h2> <p>80% bumbac, 20% poliester (contracție la spălare: 5%).</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)</li>\n<li>Talie: elastică, cu șnur reglabil</li>\n<li>Buzunare: clasice, pe ambele părți</li>\n<li>Culoare: negru</li>\n<li>Mărimi în stoc: S, XL</li>\n<li>Greutate: aprox. 500 g</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Pantaloni bărbați MNX Oxygen negri | Prime Supplements",
+    "description": "Pantaloni bărbați MNX Oxygen negri din bumbac moale și călduros, talie elastică cu șnur și buzunare laterale. Asortabili cu hanoracul Oxygen. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "S"
+      }
+     ],
+     "sku": "70034401",
+     "price": "214.00",
+     "compareAtPrice": "238.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.5
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XL"
+      }
+     ],
+     "sku": "70034404",
+     "price": "214.00",
+     "compareAtPrice": "238.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.5
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/OXYGEN-PANTS-BLACK-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni bărbați MNX Oxygen negri – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/OXYGEN-PANTS-BLACK-4.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni bărbați MNX Oxygen negri – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/OXYGEN-PANTS-BLACK-3.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni bărbați MNX Oxygen negri – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/OXYGEN-PANTS-BLACK-2.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni bărbați MNX Oxygen negri – poza 4"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pantalonii MNX Oxygen\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta neagră sunt pantaloni pentru bărbați cu aer de streetwear, confecționați din bumbac moale și călduros, în amestec de 80% bumbac și 20% poliester. Cântăresc aproximativ 500 de grame, așa că sunt potriviți pentru zilele mai răcoroase, la sală sau în oraș.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Talia este elastică, cu șnur reglabil, iar pe ambele părți au buzunare clasice. Designul este simplu, cu detalii MNX discrete, ca să îi poți purta zilnic.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Formează un compleu cu \"},{\"type\":\"link\",\"url\":\"/products/mnx-mens-hoodie-oxygen-black\",\"children\":[{\"type\":\"text\",\"value\":\"hanoracul MNX Oxygen negru\"}]},{\"type\":\"text\",\"value\":\"; aceeași serie există și în \"},{\"type\":\"link\",\"url\":\"/products/mnx-men-s-pants-oxygen-beige\",\"children\":[{\"type\":\"text\",\"value\":\"bej\"}]},{\"type\":\"text\",\"value\":\". Alte piese găsești în colecția \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Bumbac moale și călduros, în amestec de 80% bumbac și 20% poliester.\",\"Talie elastică cu șnur reglabil.\",\"Buzunare clasice pe ambele părți.\",\"Greutate de aproximativ 500 de grame, pentru zilele răcoroase.\",\"Se asortează cu hanoracul MNX Oxygen negru.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)\",\"Talie: elastică, cu șnur reglabil\",\"Buzunare: clasice, pe ambele părți\",\"Culoare: negru\",\"Mărimi în stoc: S, XL\",\"Greutate: aprox. 500 g\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester (contracție la spălare: 5%).\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru drumul spre sală, încălzire și zilele răcoroase, când vrei pantaloni moi, călduroși, care merg și în oraș. Material: 80% bumbac, 20% poliester; mărimi: S, XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Pantaloni MNX Oxygen?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Avem în stoc mărimile S și XL. Materialul se strânge cu aproximativ 5% la spălare; dacă ești între două mărimi, alege-o pe cea mai mare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester, cu o greutate de aproximativ 500 g și contracție la spălare de 5%.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542914675063\",\"gid://shopify/Metaobject/542893146487\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-ribbed-pants-hammer-2-0-grey",
+  "b2b": "700312000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-2-0-grey/",
+  "skus": [
+   "70031201",
+   "70031203",
+   "70031204"
+  ],
+  "sizes": [
+   "S",
+   "L",
+   "XL"
+  ],
+  "pret": "200.00",
+  "pretVechi": "230.00",
+  "titlu": "Pantaloni reiați MNX Hammer 2.0 – gri",
+  "imagini": 5,
+  "input": {
+   "title": "Pantaloni reiați MNX Hammer 2.0 – gri",
+   "handle": "mnx-ribbed-pants-hammer-2-0-grey",
+   "vendor": "MNX",
+   "productType": "Pantaloni",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-12-7",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Pantalonii reiați MNX Hammer 2.0</strong> în varianta gri sunt pantaloni lungi de sală cu croială oversized, din material moale, reiat, în amestec de 65% bumbac și 35% poliester. Cântăresc aproximativ 550 de grame și țin de cald la încălzire și pe drumul spre sală.</p> <p>Au detalii din plasă (mesh), buzunare laterale cu fermoar, în care lucrurile mici rămân la locul lor, un imprimeu din cauciuc în relief și un ecuson textil Hammer 2.0. Croiala largă lasă libertate de mișcare la exercițiile pentru picioare.</p> <p>Fiind croiți oversized, dacă vrei un pantalon mai aproape de corp, alege mărimea ta obișnuită. Același model există și în <a href=\"/products/mnx-ribbed-pants-hammer-2-0-black\">negru</a> și <a href=\"/products/mnx-ribbed-pants-hammer-2-0-white\">alb</a>, iar alte piese din seria Hammer găsești în colecția <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Material moale, reiat, din 65% bumbac și 35% poliester.</li>\n<li>Croială oversized, cu greutate de aproximativ 550 de grame.</li>\n<li>Buzunare laterale cu fermoar și detalii din plasă (mesh).</li>\n<li>Imprimeu din cauciuc în relief și ecuson textil Hammer 2.0.</li>\n<li>Se asortează cu tricourile de antrenament MNX Hammer.</li>\n</ul> <h2>Material</h2> <p>65% bumbac, 35% poliester.</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 65% bumbac, 35% poliester, reiat</li>\n<li>Croială: oversized</li>\n<li>Detalii: detalii mesh, buzunare laterale cu fermoar, imprimeu embossed, ecuson Hammer 2.0</li>\n<li>Culoare: gri</li>\n<li>Mărimi în stoc: S, L, XL</li>\n<li>Greutate: aprox. 550 g</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Pantaloni reiați MNX Hammer 2.0 gri | Prime Supplements",
+    "description": "Pantaloni lungi reiați MNX Hammer 2.0 gri, oversized, din 65% bumbac și 35% poliester, cu buzunare cu fermoar și detalii mesh. Mărimi S, L, XL. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "S"
+      }
+     ],
+     "sku": "70031201",
+     "price": "200.00",
+     "compareAtPrice": "230.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.45
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "L"
+      }
+     ],
+     "sku": "70031203",
+     "price": "200.00",
+     "compareAtPrice": "230.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.45
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XL"
+      }
+     ],
+     "sku": "70031204",
+     "price": "200.00",
+     "compareAtPrice": "230.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.45
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-2.0-GREY-2.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer 2.0 gri – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-2.0-GREY-3.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer 2.0 gri – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-2.0-GREY.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer 2.0 gri – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-2.0-GREY-4.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer 2.0 gri – poza 4"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-2.0-WORKOUT-TOP-GREY.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer 2.0 gri – poza 5"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pantalonii reiați MNX Hammer 2.0\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta gri sunt pantaloni lungi de sală cu croială oversized, din material moale, reiat, în amestec de 65% bumbac și 35% poliester. Cântăresc aproximativ 550 de grame și țin de cald la încălzire și pe drumul spre sală.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Au detalii din plasă (mesh), buzunare laterale cu fermoar, în care lucrurile mici rămân la locul lor, un imprimeu din cauciuc în relief și un ecuson textil Hammer 2.0. Croiala largă lasă libertate de mișcare la exercițiile pentru picioare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Fiind croiți oversized, dacă vrei un pantalon mai aproape de corp, alege mărimea ta obișnuită. Același model există și în \"},{\"type\":\"link\",\"url\":\"/products/mnx-ribbed-pants-hammer-2-0-black\",\"children\":[{\"type\":\"text\",\"value\":\"negru\"}]},{\"type\":\"text\",\"value\":\" și \"},{\"type\":\"link\",\"url\":\"/products/mnx-ribbed-pants-hammer-2-0-white\",\"children\":[{\"type\":\"text\",\"value\":\"alb\"}]},{\"type\":\"text\",\"value\":\", iar alte piese din seria Hammer găsești în colecția \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material moale, reiat, din 65% bumbac și 35% poliester.\",\"Croială oversized, cu greutate de aproximativ 550 de grame.\",\"Buzunare laterale cu fermoar și detalii din plasă (mesh).\",\"Imprimeu din cauciuc în relief și ecuson textil Hammer 2.0.\",\"Se asortează cu tricourile de antrenament MNX Hammer.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 65% bumbac, 35% poliester, reiat\",\"Croială: oversized\",\"Detalii: detalii mesh, buzunare laterale cu fermoar, imprimeu embossed, ecuson Hammer 2.0\",\"Culoare: gri\",\"Mărimi în stoc: S, L, XL\",\"Greutate: aprox. 550 g\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"65% bumbac, 35% poliester.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru încălzire, drumul spre sală și zilele mai răcoroase, când vrei pantaloni lungi comozi, cu croială largă. Material: 65% bumbac, 35% poliester, reiat; mărimi: S, L, XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Pantaloni reiați MNX Hammer 2.0?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Avem în stoc mărimile S, L și XL. Croiala este largă (oversized); pentru un croi mai aproape de corp, alege mărimea ta obișnuită sau una mai mică.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"65% bumbac, 35% poliester, reiat. Greutatea este de aproximativ 550 g.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542914675063\",\"gid://shopify/Metaobject/542893113719\",\"gid://shopify/Metaobject/542893146487\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-bodybuilding-classic-pants-grey",
+  "b2b": "70020600",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-bodybuilding-classic-pants-grey/",
+  "skus": [
+   "70020604"
+  ],
+  "sizes": [
+   "XL"
+  ],
+  "pret": "225.00",
+  "pretVechi": "250.00",
+  "titlu": "Pantaloni de bodybuilding MNX Classic – gri",
+  "imagini": 3,
+  "input": {
+   "title": "Pantaloni de bodybuilding MNX Classic – gri",
+   "handle": "mnx-bodybuilding-classic-pants-grey",
+   "vendor": "MNX",
+   "productType": "Pantaloni",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-1-1-7",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Pantalonii MNX Bodybuilding Classic</strong> în varianta gri sunt pantaloni de antrenament din 100% bumbac ușor și moale, gândiți pentru confort la sală și în timpul liber. Croiala este lejeră, în stilul clasic al pantalonilor de culturism.</p> <p>Pe față și pe spate au un X brodat, iar pe picior un logo MNX mare, din cauciuc. Au buzunare clasice pe ambele părți și talie elastică cu șnur reglabil, cu capete din plastic cu designul MNX.</p> <p>Bumbacul fiind ușor, îi poți purta și la antrenamentele mai intense. Alte modele de pantaloni și hanorace găsești în colecția <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>100% bumbac ușor și moale.</li>\n<li>Logo MNX mare din cauciuc și X brodat pe față și pe spate.</li>\n<li>Buzunare clasice pe ambele părți.</li>\n<li>Talie elastică cu șnur reglabil și capete MNX.</li>\n<li>Croială lejeră, clasică pentru sală.</li>\n</ul> <h2>Material</h2> <p>100% bumbac.</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 100% bumbac, ușor</li>\n<li>Croială: lejeră</li>\n<li>Detalii: logo MNX mare din cauciuc, X brodat pe față și pe spate, buzunare laterale, talie elastică cu șnur</li>\n<li>Culoare: gri</li>\n<li>Mărime în stoc: XL (modelul se face în S–3XL)</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Pantaloni bodybuilding MNX Classic gri | Prime Supplements",
+    "description": "Pantaloni de bodybuilding MNX Classic gri, din 100% bumbac ușor, cu logo MNX mare din cauciuc, X brodat și talie elastică cu șnur. Mărime XL. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XL"
+      }
+     ],
+     "sku": "70020604",
+     "price": "225.00",
+     "compareAtPrice": "250.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.5
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/CLASSIC-BB-PANTS-GREY-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de bodybuilding MNX Classic gri – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/621A9610-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de bodybuilding MNX Classic gri – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/621A9605-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni de bodybuilding MNX Classic gri – poza 3"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pantalonii MNX Bodybuilding Classic\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta gri sunt pantaloni de antrenament din 100% bumbac ușor și moale, gândiți pentru confort la sală și în timpul liber. Croiala este lejeră, în stilul clasic al pantalonilor de culturism.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pe față și pe spate au un X brodat, iar pe picior un logo MNX mare, din cauciuc. Au buzunare clasice pe ambele părți și talie elastică cu șnur reglabil, cu capete din plastic cu designul MNX.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bumbacul fiind ușor, îi poți purta și la antrenamentele mai intense. Alte modele de pantaloni și hanorace găsești în colecția \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"100% bumbac ușor și moale.\",\"Logo MNX mare din cauciuc și X brodat pe față și pe spate.\",\"Buzunare clasice pe ambele părți.\",\"Talie elastică cu șnur reglabil și capete MNX.\",\"Croială lejeră, clasică pentru sală.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 100% bumbac, ușor\",\"Croială: lejeră\",\"Detalii: logo MNX mare din cauciuc, X brodat pe față și pe spate, buzunare laterale, talie elastică cu șnur\",\"Culoare: gri\",\"Mărime în stoc: XL (modelul se face în S–3XL)\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"100% bumbac.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru antrenamentele de sală și timpul liber, când vrei pantaloni lejeri din bumbac ușor, în stilul clasic de culturism. Material: 100% bumbac; mărime în stoc: XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Pantaloni MNX Bodybuilding Classic?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Acum avem în stoc mărimea XL. Croiala este lejeră; dacă ești între două mărimi, alege-o pe cea mai mare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"100% bumbac, un material ușor și moale.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542893146487\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-ribbed-pants-hammer-black",
+  "b2b": "700101000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-black/",
+  "skus": [
+   "70010104"
+  ],
+  "sizes": [
+   "XL"
+  ],
+  "pret": "200.00",
+  "pretVechi": "230.00",
+  "titlu": "Pantaloni reiați MNX Hammer – negri",
+  "imagini": 5,
+  "input": {
+   "title": "Pantaloni reiați MNX Hammer – negri",
+   "handle": "mnx-ribbed-pants-hammer-black",
+   "vendor": "MNX",
+   "productType": "Pantaloni",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-12-7",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Pantalonii reiați MNX Hammer</strong> în varianta neagră sunt pantaloni lungi de sală din material reiat, în amestec de 65% bumbac și 35% poliester. Sunt gândiți pentru antrenament și pentru ținutele de timp liber, cu o croială lejeră. Fondul negru este pus în evidență de logoul MNX masiv, 3D, din cauciuc.</p> <p>Au buzunare laterale, talie elastică cu șnur interior reglabil și ecusoane MNX brodate. Materialul reiat, cu textură striată, este moale și ține de cald la încălzire.</p> <p>Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă mărimea XL. Seria Hammer de pantaloni lungi este diferită de varianta mai nouă <a href=\"/products/mnx-ribbed-pants-hammer-2-0-black\">Hammer 2.0</a>, iar pentru zilele calde există și <a href=\"/products/mnx-ribbed-shorts-hammer-black\">pantalonii scurți MNX Hammer</a>. Toată colecția este în pagina <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Material reiat, cu textură striată, din 65% bumbac și 35% poliester.</li>\n<li>Talie elastică cu șnur interior reglabil.</li>\n<li>Buzunare laterale.</li>\n<li>Logo MNX masiv, 3D, din cauciuc și ecusoane MNX brodate.</li>\n<li>Croială lejeră, pentru sală și timp liber.</li>\n</ul> <h2>Material</h2> <p>65% bumbac, 35% poliester.</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 65% bumbac, 35% poliester, reiat</li>\n<li>Croială: lejeră</li>\n<li>Detalii: buzunare laterale, talie elastică cu șnur interior, logo MNX 3D din cauciuc, ecusoane brodate</li>\n<li>Culoare: negru</li>\n<li>Mărime în stoc: XL (modelul se face în S–3XL)</li>\n<li>Model: 185 cm, 110 kg, poartă mărimea XL</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Pantaloni reiați MNX Hammer negri | Prime Supplements",
+    "description": "Pantaloni lungi reiați MNX Hammer negri, din 65% bumbac și 35% poliester, cu logo MNX 3D din cauciuc, buzunare laterale și talie elastică. Mărime XL. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XL"
+      }
+     ],
+     "sku": "70010104",
+     "price": "200.00",
+     "compareAtPrice": "230.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.5
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-BLACK-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer negri – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-BLACK-5-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer negri – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-BLACK-2-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer negri – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-BLACK-3-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer negri – poza 4"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-BLACK-4-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer negri – poza 5"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pantalonii reiați MNX Hammer\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta neagră sunt pantaloni lungi de sală din material reiat, în amestec de 65% bumbac și 35% poliester. Sunt gândiți pentru antrenament și pentru ținutele de timp liber, cu o croială lejeră. Fondul negru este pus în evidență de logoul MNX masiv, 3D, din cauciuc.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Au buzunare laterale, talie elastică cu șnur interior reglabil și ecusoane MNX brodate. Materialul reiat, cu textură striată, este moale și ține de cald la încălzire.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă mărimea XL. Seria Hammer de pantaloni lungi este diferită de varianta mai nouă \"},{\"type\":\"link\",\"url\":\"/products/mnx-ribbed-pants-hammer-2-0-black\",\"children\":[{\"type\":\"text\",\"value\":\"Hammer 2.0\"}]},{\"type\":\"text\",\"value\":\", iar pentru zilele calde există și \"},{\"type\":\"link\",\"url\":\"/products/mnx-ribbed-shorts-hammer-black\",\"children\":[{\"type\":\"text\",\"value\":\"pantalonii scurți MNX Hammer\"}]},{\"type\":\"text\",\"value\":\". Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material reiat, cu textură striată, din 65% bumbac și 35% poliester.\",\"Talie elastică cu șnur interior reglabil.\",\"Buzunare laterale.\",\"Logo MNX masiv, 3D, din cauciuc și ecusoane MNX brodate.\",\"Croială lejeră, pentru sală și timp liber.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 65% bumbac, 35% poliester, reiat\",\"Croială: lejeră\",\"Detalii: buzunare laterale, talie elastică cu șnur interior, logo MNX 3D din cauciuc, ecusoane brodate\",\"Culoare: negru\",\"Mărime în stoc: XL (modelul se face în S–3XL)\",\"Model: 185 cm, 110 kg, poartă mărimea XL\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"65% bumbac, 35% poliester.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru antrenament, încălzire și timpul liber, când vrei pantaloni lungi din material reiat, cu logo MNX vizibil. Material: 65% bumbac, 35% poliester; mărime în stoc: XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Pantaloni reiați MNX Hammer?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Acum avem în stoc mărimea XL. Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă XL.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"65% bumbac, 35% poliester, țesătură reiată.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542893146487\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-ribbed-pants-hammer-grey",
+  "b2b": "700105000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-grey/",
+  "skus": [
+   "70010504"
+  ],
+  "sizes": [
+   "XL"
+  ],
+  "pret": "200.00",
+  "pretVechi": "230.00",
+  "titlu": "Pantaloni reiați MNX Hammer – gri",
+  "imagini": 5,
+  "input": {
+   "title": "Pantaloni reiați MNX Hammer – gri",
+   "handle": "mnx-ribbed-pants-hammer-grey",
+   "vendor": "MNX",
+   "productType": "Pantaloni",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-12-7",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Pantalonii reiați MNX Hammer</strong> în varianta gri sunt pantaloni lungi de sală din material reiat, în amestec de 65% bumbac și 35% poliester. Sunt gândiți pentru antrenament și pentru ținutele de timp liber, cu o croială lejeră. Varianta gri are dungi negre, care dau pantalonilor un aspect sport.</p> <p>Au buzunare laterale, talie elastică cu șnur interior reglabil și ecusoane MNX brodate. Materialul reiat, cu textură striată, este moale și ține de cald la încălzire.</p> <p>Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă mărimea XL. Seria Hammer de pantaloni lungi este diferită de varianta mai nouă <a href=\"/products/mnx-ribbed-pants-hammer-2-0-black\">Hammer 2.0</a>, iar pentru zilele calde există și <a href=\"/products/mnx-ribbed-shorts-hammer-grey\">pantalonii scurți MNX Hammer</a>. Toată colecția este în pagina <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Material reiat, cu textură striată, din 65% bumbac și 35% poliester.</li>\n<li>Talie elastică cu șnur interior reglabil.</li>\n<li>Buzunare laterale.</li>\n<li>Logo MNX masiv, 3D, din cauciuc și ecusoane MNX brodate.</li>\n<li>Croială lejeră, pentru sală și timp liber.</li>\n</ul> <h2>Material</h2> <p>65% bumbac, 35% poliester.</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 65% bumbac, 35% poliester, reiat</li>\n<li>Croială: lejeră</li>\n<li>Detalii: buzunare laterale, talie elastică cu șnur interior, logo MNX 3D din cauciuc, ecusoane brodate</li>\n<li>Culoare: gri cu dungi negre</li>\n<li>Mărime în stoc: XL (modelul se face în S–3XL)</li>\n<li>Model: 185 cm, 110 kg, poartă mărimea XL</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Pantaloni reiați MNX Hammer gri | Prime Supplements",
+    "description": "Pantaloni lungi reiați MNX Hammer gri, din 65% bumbac și 35% poliester, cu logo MNX 3D din cauciuc, buzunare laterale și talie elastică. Mărime XL. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XL"
+      }
+     ],
+     "sku": "70010504",
+     "price": "200.00",
+     "compareAtPrice": "230.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.5
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-GREY-2.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer gri – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-GREY-3.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer gri – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-GREY.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer gri – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-GREY-4.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer gri – poza 4"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-WHITE-TOP.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer gri – poza 5"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pantalonii reiați MNX Hammer\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta gri sunt pantaloni lungi de sală din material reiat, în amestec de 65% bumbac și 35% poliester. Sunt gândiți pentru antrenament și pentru ținutele de timp liber, cu o croială lejeră. Varianta gri are dungi negre, care dau pantalonilor un aspect sport.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Au buzunare laterale, talie elastică cu șnur interior reglabil și ecusoane MNX brodate. Materialul reiat, cu textură striată, este moale și ține de cald la încălzire.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă mărimea XL. Seria Hammer de pantaloni lungi este diferită de varianta mai nouă \"},{\"type\":\"link\",\"url\":\"/products/mnx-ribbed-pants-hammer-2-0-black\",\"children\":[{\"type\":\"text\",\"value\":\"Hammer 2.0\"}]},{\"type\":\"text\",\"value\":\", iar pentru zilele calde există și \"},{\"type\":\"link\",\"url\":\"/products/mnx-ribbed-shorts-hammer-grey\",\"children\":[{\"type\":\"text\",\"value\":\"pantalonii scurți MNX Hammer\"}]},{\"type\":\"text\",\"value\":\". Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material reiat, cu textură striată, din 65% bumbac și 35% poliester.\",\"Talie elastică cu șnur interior reglabil.\",\"Buzunare laterale.\",\"Logo MNX masiv, 3D, din cauciuc și ecusoane MNX brodate.\",\"Croială lejeră, pentru sală și timp liber.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 65% bumbac, 35% poliester, reiat\",\"Croială: lejeră\",\"Detalii: buzunare laterale, talie elastică cu șnur interior, logo MNX 3D din cauciuc, ecusoane brodate\",\"Culoare: gri cu dungi negre\",\"Mărime în stoc: XL (modelul se face în S–3XL)\",\"Model: 185 cm, 110 kg, poartă mărimea XL\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"65% bumbac, 35% poliester.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru antrenament, încălzire și timpul liber, când vrei pantaloni lungi din material reiat, cu logo MNX vizibil. Material: 65% bumbac, 35% poliester; mărime în stoc: XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Pantaloni reiați MNX Hammer?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Acum avem în stoc mărimea XL. Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă XL.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"65% bumbac, 35% poliester, țesătură reiată.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542893146487\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-ribbed-pants-hammer-red",
+  "b2b": "700102000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-ribbed-pants-hammer-red/",
+  "skus": [
+   "70010202"
+  ],
+  "sizes": [
+   "M"
+  ],
+  "pret": "200.00",
+  "pretVechi": "230.00",
+  "titlu": "Pantaloni reiați MNX Hammer – roșii",
+  "imagini": 5,
+  "input": {
+   "title": "Pantaloni reiați MNX Hammer – roșii",
+   "handle": "mnx-ribbed-pants-hammer-red",
+   "vendor": "MNX",
+   "productType": "Pantaloni",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-12-7",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Pantalonii reiați MNX Hammer</strong> în varianta roșie sunt pantaloni lungi de sală din material reiat, în amestec de 65% bumbac și 35% poliester. Sunt gândiți pentru antrenament și pentru ținutele de timp liber, cu o croială lejeră. Culoarea roșie îi face ușor de remarcat la sală, cu logoul MNX masiv, 3D, din cauciuc.</p> <p>Au buzunare laterale, talie elastică cu șnur interior reglabil și ecusoane MNX brodate. Materialul reiat, cu textură striată, este moale și ține de cald la încălzire.</p> <p>Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă mărimea XL. Seria Hammer de pantaloni lungi este diferită de varianta mai nouă <a href=\"/products/mnx-ribbed-pants-hammer-2-0-black\">Hammer 2.0</a>. Toată colecția este în pagina <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Material reiat, cu textură striată, din 65% bumbac și 35% poliester.</li>\n<li>Talie elastică cu șnur interior reglabil.</li>\n<li>Buzunare laterale.</li>\n<li>Logo MNX masiv, 3D, din cauciuc și ecusoane MNX brodate.</li>\n<li>Croială lejeră, pentru sală și timp liber.</li>\n</ul> <h2>Material</h2> <p>65% bumbac, 35% poliester.</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 65% bumbac, 35% poliester, reiat</li>\n<li>Croială: lejeră</li>\n<li>Detalii: buzunare laterale, talie elastică cu șnur interior, logo MNX 3D din cauciuc, ecusoane brodate</li>\n<li>Culoare: roșu</li>\n<li>Mărime în stoc: M (modelul se face în S–3XL)</li>\n<li>Model: 185 cm, 110 kg, poartă mărimea XL</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Pantaloni reiați MNX Hammer roșii | Prime Supplements",
+    "description": "Pantaloni lungi reiați MNX Hammer roșii, din 65% bumbac și 35% poliester, cu logo MNX 3D din cauciuc, buzunare laterale și talie elastică. Mărime M. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "M"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "M"
+      }
+     ],
+     "sku": "70010202",
+     "price": "200.00",
+     "compareAtPrice": "230.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.5
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-RED-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer roșii – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-RED-4-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer roșii – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-RED-5-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer roșii – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-RED-2-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer roșii – poza 4"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/HAMMER-PANTS-RED-3-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Pantaloni reiați MNX Hammer roșii – poza 5"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pantalonii reiați MNX Hammer\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta roșie sunt pantaloni lungi de sală din material reiat, în amestec de 65% bumbac și 35% poliester. Sunt gândiți pentru antrenament și pentru ținutele de timp liber, cu o croială lejeră. Culoarea roșie îi face ușor de remarcat la sală, cu logoul MNX masiv, 3D, din cauciuc.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Au buzunare laterale, talie elastică cu șnur interior reglabil și ecusoane MNX brodate. Materialul reiat, cu textură striată, este moale și ține de cald la încălzire.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă mărimea XL. Seria Hammer de pantaloni lungi este diferită de varianta mai nouă \"},{\"type\":\"link\",\"url\":\"/products/mnx-ribbed-pants-hammer-2-0-black\",\"children\":[{\"type\":\"text\",\"value\":\"Hammer 2.0\"}]},{\"type\":\"text\",\"value\":\". Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material reiat, cu textură striată, din 65% bumbac și 35% poliester.\",\"Talie elastică cu șnur interior reglabil.\",\"Buzunare laterale.\",\"Logo MNX masiv, 3D, din cauciuc și ecusoane MNX brodate.\",\"Croială lejeră, pentru sală și timp liber.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 65% bumbac, 35% poliester, reiat\",\"Croială: lejeră\",\"Detalii: buzunare laterale, talie elastică cu șnur interior, logo MNX 3D din cauciuc, ecusoane brodate\",\"Culoare: roșu\",\"Mărime în stoc: M (modelul se face în S–3XL)\",\"Model: 185 cm, 110 kg, poartă mărimea XL\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"65% bumbac, 35% poliester.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru antrenament, încălzire și timpul liber, când vrei pantaloni lungi din material reiat, cu logo MNX vizibil. Material: 65% bumbac, 35% poliester; mărime în stoc: M."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Pantaloni reiați MNX Hammer?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Acum avem în stoc mărimea M. Pentru orientare, modelul din fotografii are 185 cm și 110 kg și poartă XL.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"65% bumbac, 35% poliester, țesătură reiată.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542893080951\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-extra-hc-t-shirt-4-0-washed-look-black",
+  "b2b": "100279000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-extra-hc-t-shirt-4-0-washed-look-black/",
+  "skus": [
+   "10027901",
+   "10027903"
+  ],
+  "sizes": [
+   "S/M",
+   "XXL/3XL"
+  ],
+  "pret": "171.00",
+  "pretVechi": "190.00",
+  "titlu": "Tricou MNX Extra HC 4.0 cu aspect prespălat – negru",
+  "imagini": 4,
+  "input": {
+   "title": "Tricou MNX Extra HC 4.0 cu aspect prespălat – negru",
+   "handle": "mnx-extra-hc-t-shirt-4-0-washed-look-black",
+   "vendor": "MNX",
+   "productType": "Tricouri",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-1-2-2",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Tricoul MNX Extra HC 4.0</strong> în varianta neagră este un tricou pentru bărbați cu croială oversized, din 100% bumbac moale. Are aspect prespălat (washed look), care îi dă un aer vintage, potrivit atât la sală, cât și în ținutele de zi cu zi.</p> <p>Pe față are logouri MNX brodate, iar pe spate un logo MNX foarte mare, imprimat. Tivul de jos este rotunjit, iar marginile rupte îi dau un aspect mai dur. Tricoul cântărește aproximativ 320 de grame.</p> <p>Bumbacul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Pentru orientare, modelul din fotografiile de studio are 178 cm și 84 kg și poartă mărimea L. Același model există și în <a href=\"/products/mnx-extra-hc-t-shirt-4-0-washed-look-blue\">albastru</a> și <a href=\"/products/mnx-extra-hc-t-shirt-4-0-washed-look-purple\">mov</a>; restul colecției e în pagina <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>100% bumbac moale, cu aspect prespălat.</li>\n<li>Croială oversized, cu tiv rotunjit și margini rupte.</li>\n<li>Logouri MNX brodate în față și logo MNX mare imprimat pe spate.</li>\n<li>Greutate de aproximativ 320 de grame.</li>\n<li>Mărimi S/M și XXL/3XL în stoc.</li>\n</ul> <h2>Material</h2> <p>100% bumbac (contracție la spălare: 5%).</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 100% bumbac (contracție la spălare: 5%)</li>\n<li>Croială: oversized</li>\n<li>Detalii: aspect prespălat, logouri brodate, logo mare imprimat pe spate, tiv rotunjit, margini rupte</li>\n<li>Culoare: negru, aspect prespălat</li>\n<li>Mărimi în stoc: S/M, XXL/3XL</li>\n<li>Greutate: aprox. 320 g</li>\n<li>Model: 178 cm, 84 kg, poartă mărimea L</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Tricou MNX Extra HC 4.0 washed negru | Prime Supplements",
+    "description": "Tricou oversized MNX Extra HC 4.0 negru, aspect prespălat, 100% bumbac, logo MNX mare pe spate și margini rupte. Mărimi S/M și XXL/3XL. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "S/M"
+      },
+      {
+       "name": "XXL/3XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "S/M"
+      }
+     ],
+     "sku": "10027901",
+     "price": "171.00",
+     "compareAtPrice": "190.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.35
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XXL/3XL"
+      }
+     ],
+     "sku": "10027903",
+     "price": "171.00",
+     "compareAtPrice": "190.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.35
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/08/EXTRA-HC-4.0-TEE-BLACK.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou MNX Extra HC 4.0 negru cu aspect prespălat – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/08/EXTRA-HC-4.0-TEE-BLACK-2.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou MNX Extra HC 4.0 negru cu aspect prespălat – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/08/EXTRA-HC-4.0-TEE-BLACK-1.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou MNX Extra HC 4.0 negru cu aspect prespălat – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/08/DSC05896-scaled-1.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou MNX Extra HC 4.0 negru cu aspect prespălat – poza 4"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Tricoul MNX Extra HC 4.0\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta neagră este un tricou pentru bărbați cu croială oversized, din 100% bumbac moale. Are aspect prespălat (washed look), care îi dă un aer vintage, potrivit atât la sală, cât și în ținutele de zi cu zi.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pe față are logouri MNX brodate, iar pe spate un logo MNX foarte mare, imprimat. Tivul de jos este rotunjit, iar marginile rupte îi dau un aspect mai dur. Tricoul cântărește aproximativ 320 de grame.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bumbacul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Pentru orientare, modelul din fotografiile de studio are 178 cm și 84 kg și poartă mărimea L. Același model există și în \"},{\"type\":\"link\",\"url\":\"/products/mnx-extra-hc-t-shirt-4-0-washed-look-blue\",\"children\":[{\"type\":\"text\",\"value\":\"albastru\"}]},{\"type\":\"text\",\"value\":\" și \"},{\"type\":\"link\",\"url\":\"/products/mnx-extra-hc-t-shirt-4-0-washed-look-purple\",\"children\":[{\"type\":\"text\",\"value\":\"mov\"}]},{\"type\":\"text\",\"value\":\"; restul colecției e în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"100% bumbac moale, cu aspect prespălat.\",\"Croială oversized, cu tiv rotunjit și margini rupte.\",\"Logouri MNX brodate în față și logo MNX mare imprimat pe spate.\",\"Greutate de aproximativ 320 de grame.\",\"Mărimi S/M și XXL/3XL în stoc.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 100% bumbac (contracție la spălare: 5%)\",\"Croială: oversized\",\"Detalii: aspect prespălat, logouri brodate, logo mare imprimat pe spate, tiv rotunjit, margini rupte\",\"Culoare: negru, aspect prespălat\",\"Mărimi în stoc: S/M, XXL/3XL\",\"Greutate: aprox. 320 g\",\"Model: 178 cm, 84 kg, poartă mărimea L\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"100% bumbac (contracție la spălare: 5%).\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru sală și ținutele de zi cu zi, când vrei un tricou larg, cu aspect vintage și logo vizibil. Material: 100% bumbac; mărimi: S/M, XXL/3XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Tricoul MNX Extra HC 4.0?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Avem în stoc mărimile S/M și XXL/3XL. Croiala este oversized; modelul din poze are 178 cm și 84 kg și poartă L. Bumbacul se strânge cu aproximativ 5% la spălare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"100% bumbac, cu o greutate de aproximativ 320 g.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542896685431\",\"gid://shopify/Metaobject/542909530487\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-workout-top-golden-era-yellow",
+  "b2b": "100254000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-workout-top-golden-era-yellow/",
+  "skus": [
+   "10025402",
+   "10025403",
+   "10025404"
+  ],
+  "sizes": [
+   "L/XL",
+   "XXL/3XL",
+   "4XL/5XL"
+  ],
+  "pret": "180.00",
+  "pretVechi": "200.00",
+  "titlu": "Tricou de antrenament MNX Golden Era – galben",
+  "imagini": 5,
+  "input": {
+   "title": "Tricou de antrenament MNX Golden Era – galben",
+   "handle": "mnx-workout-top-golden-era-yellow",
+   "vendor": "MNX",
+   "productType": "Tricouri",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-1-2-2",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Tricoul de antrenament MNX Golden Era</strong> în varianta galbenă este un top de sală cu croială oversized, din 100% bumbac moale și călduros, cu o greutate de aproximativ 450 de grame. Culoarea galbenă îl face ușor de remarcat la antrenament.</p> <p>Are imprimeul original MNX Golden Era, un ecuson brodat și margini rupte la mâneci, în stilul clasic al sălilor de culturism. Croiala largă lasă libertate de mișcare la antrenament.</p> <p>Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Același model există și în <a href=\"/products/mnx-workout-top-golden-era-sky-blue\">albastru deschis</a> și <a href=\"/products/mnx-workout-top-golden-era-deep-purple\">mov închis</a>; restul pieselor sunt în colecția <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>100% bumbac moale și călduros, aproximativ 450 de grame.</li>\n<li>Croială oversized, pentru libertate de mișcare.</li>\n<li>Imprimeu original MNX Golden Era și ecuson brodat.</li>\n<li>Margini rupte la mâneci.</li>\n<li>Mărimi mari în stoc: L/XL, XXL/3XL, 4XL/5XL.</li>\n</ul> <h2>Material</h2> <p>100% bumbac (contracție la spălare: 5%).</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 100% bumbac (contracție la spălare: 5%)</li>\n<li>Croială: oversized</li>\n<li>Detalii: imprimeu MNX Golden Era, ecuson brodat, margini rupte</li>\n<li>Culoare: galben</li>\n<li>Mărimi în stoc: L/XL, XXL/3XL, 4XL/5XL</li>\n<li>Greutate: aprox. 450 g</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Top sport MNX Golden Era galben | Prime Supplements",
+    "description": "Tricou de antrenament MNX Golden Era galben, oversized, din 100% bumbac, cu imprimeu MNX original și margini rupte. Mărimi L/XL–4XL/5XL. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "L/XL"
+      },
+      {
+       "name": "XXL/3XL"
+      },
+      {
+       "name": "4XL/5XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "L/XL"
+      }
+     ],
+     "sku": "10025402",
+     "price": "180.00",
+     "compareAtPrice": "200.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.45
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XXL/3XL"
+      }
+     ],
+     "sku": "10025403",
+     "price": "180.00",
+     "compareAtPrice": "200.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.45
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "4XL/5XL"
+      }
+     ],
+     "sku": "10025404",
+     "price": "180.00",
+     "compareAtPrice": "200.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.45
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/GOLDEN-ERA-WORKOUT-TOP-YELLOW-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou de antrenament MNX Golden Era galben – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/GOLDEN-ERA-WORKOUT-TOP-YELLOW-4.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou de antrenament MNX Golden Era galben – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/GOLDEN-ERA-WORKOUT-TOP-YELLOW-5.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou de antrenament MNX Golden Era galben – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/GOLDEN-ERA-WORKOUT-TOP-YELLOW-3.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou de antrenament MNX Golden Era galben – poza 4"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/GOLDEN-ERA-WORKOUT-TOP-YELLOW-2.avif",
+     "contentType": "IMAGE",
+     "alt": "Tricou de antrenament MNX Golden Era galben – poza 5"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Tricoul de antrenament MNX Golden Era\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta galbenă este un top de sală cu croială oversized, din 100% bumbac moale și călduros, cu o greutate de aproximativ 450 de grame. Culoarea galbenă îl face ușor de remarcat la antrenament.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Are imprimeul original MNX Golden Era, un ecuson brodat și margini rupte la mâneci, în stilul clasic al sălilor de culturism. Croiala largă lasă libertate de mișcare la antrenament.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Același model există și în \"},{\"type\":\"link\",\"url\":\"/products/mnx-workout-top-golden-era-sky-blue\",\"children\":[{\"type\":\"text\",\"value\":\"albastru deschis\"}]},{\"type\":\"text\",\"value\":\" și \"},{\"type\":\"link\",\"url\":\"/products/mnx-workout-top-golden-era-deep-purple\",\"children\":[{\"type\":\"text\",\"value\":\"mov închis\"}]},{\"type\":\"text\",\"value\":\"; restul pieselor sunt în colecția \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"100% bumbac moale și călduros, aproximativ 450 de grame.\",\"Croială oversized, pentru libertate de mișcare.\",\"Imprimeu original MNX Golden Era și ecuson brodat.\",\"Margini rupte la mâneci.\",\"Mărimi mari în stoc: L/XL, XXL/3XL, 4XL/5XL.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 100% bumbac (contracție la spălare: 5%)\",\"Croială: oversized\",\"Detalii: imprimeu MNX Golden Era, ecuson brodat, margini rupte\",\"Culoare: galben\",\"Mărimi în stoc: L/XL, XXL/3XL, 4XL/5XL\",\"Greutate: aprox. 450 g\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"100% bumbac (contracție la spălare: 5%).\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru antrenamentele de sală, când vrei un top larg, din bumbac gros, în stilul Golden Era; bun și pentru sportivii cu gabarit mare. Material: 100% bumbac; mărimi: L/XL, XXL/3XL, 4XL/5XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Tricoul de antrenament MNX Golden Era?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Avem în stoc mărimile L/XL, XXL/3XL și 4XL/5XL. Croiala este oversized, iar bumbacul se strânge cu aproximativ 5% la spălare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"100% bumbac, cu o greutate de aproximativ 450 g.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542896456055\",\"gid://shopify/Metaobject/542909530487\",\"gid://shopify/Metaobject/756590215543\"]"
+    }
+   ]
+  }
+ },
+ {
+  "handle": "mnx-mens-hoodie-oxygen-black",
+  "b2b": "500131000",
+  "b2bUrl": "https://b2b.mnxsportswear.com/product/mnx-mens-hoodie-oxygen-black/",
+  "skus": [
+   "50013102",
+   "50013103"
+  ],
+  "sizes": [
+   "L/XL",
+   "XXL/3XL"
+  ],
+  "pret": "227.00",
+  "pretVechi": "253.00",
+  "titlu": "Hanorac pentru bărbați MNX Oxygen – negru",
+  "imagini": 4,
+  "input": {
+   "title": "Hanorac pentru bărbați MNX Oxygen – negru",
+   "handle": "mnx-mens-hoodie-oxygen-black",
+   "vendor": "MNX",
+   "productType": "Hanorace",
+   "status": "ACTIVE",
+   "tags": [
+    "fara-email-navigare",
+    "Îmbrăcăminte"
+   ],
+   "category": "gid://shopify/TaxonomyCategory/aa-1-1-7-2",
+   "templateSuffix": "",
+   "descriptionHtml": "<p><strong>Hanoracul MNX Oxygen</strong> în varianta neagră este un hanorac pentru bărbați cu aer de streetwear, confecționat din bumbac moale și călduros, în amestec de 80% bumbac și 20% poliester. Cântărește aproximativ 650 de grame, așa că este potrivit pentru drumul spre sală în zilele reci sau pentru încălzire.</p> <p>Are glugă cu șnur, pe care o poți ajusta după nevoie, buzunare laterale și manșete și tiv reiate, care țin hanoracul pe loc. Croiala este comodă, de purtat zilnic.</p> <p>Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Formează un compleu cu <a href=\"/products/mnx-mens-pants-oxygen-black\">pantalonii MNX Oxygen negri</a>; seria există și în <a href=\"/products/mnx-men-s-hoodie-oxygen-beige\">bej</a>. Alte modele găsești în colecția <a href=\"/collections/haine-mnx\">haine MNX</a>. Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.</p> <h2>Beneficii cheie</h2> <ul>\n<li>Bumbac moale și călduros, în amestec de 80% bumbac și 20% poliester.</li>\n<li>Glugă cu șnur reglabil și buzunare laterale.</li>\n<li>Manșete și tiv reiate.</li>\n<li>Greutate de aproximativ 650 de grame.</li>\n<li>Se asortează cu pantalonii MNX Oxygen negri.</li>\n</ul> <h2>Material</h2> <p>80% bumbac, 20% poliester (contracție la spălare: 5%).</p> <h2>Detalii produs</h2> <ul>\n<li>Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)</li>\n<li>Detalii: glugă cu șnur, buzunare laterale, manșete și tiv reiate</li>\n<li>Croială: comodă, de purtat zilnic</li>\n<li>Culoare: negru</li>\n<li>Mărimi în stoc: L/XL, XXL/3XL</li>\n<li>Greutate: aprox. 650 g</li>\n<li>Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător</li>\n<li>Brand: MNX</li>\n</ul>",
+   "seo": {
+    "title": "Hanorac bărbați MNX Oxygen negru | Prime Supplements",
+    "description": "Hanorac bărbați MNX Oxygen negru, din bumbac moale și călduros, cu glugă cu șnur, buzunare și manșete reiate. Asortabil cu pantalonii Oxygen. Comandă online."
+   },
+   "productOptions": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "name": "L/XL"
+      },
+      {
+       "name": "XXL/3XL"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "L/XL"
+      }
+     ],
+     "sku": "50013102",
+     "price": "227.00",
+     "compareAtPrice": "253.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.7
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Size",
+       "name": "XXL/3XL"
+      }
+     ],
+     "sku": "50013103",
+     "price": "227.00",
+     "compareAtPrice": "253.00",
+     "inventoryPolicy": "DENY",
+     "taxable": true,
+     "inventoryItem": {
+      "tracked": true,
+      "requiresShipping": true,
+      "measurement": {
+       "weight": {
+        "unit": "KILOGRAMS",
+        "value": 0.7
+       }
+      }
+     },
+     "inventoryQuantities": [
+      {
+       "locationId": "gid://shopify/Location/106465198455",
+       "name": "available",
+       "quantity": 0
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/OXYGEN-HOODIE-BLACK-jpg.avif",
+     "contentType": "IMAGE",
+     "alt": "Hanorac bărbați MNX Oxygen negru – poza 1"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/OXYGEN-HOODIE-BLACK-3.avif",
+     "contentType": "IMAGE",
+     "alt": "Hanorac bărbați MNX Oxygen negru – poza 2"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/OXYGEN-HOODIE-BLACK-2.avif",
+     "contentType": "IMAGE",
+     "alt": "Hanorac bărbați MNX Oxygen negru – poza 3"
+    },
+    {
+     "originalSource": "https://b2b.mnxsportswear.com/wp-content/uploads/2025/12/OXYGEN-HOODIE-BLACK-4.avif",
+     "contentType": "IMAGE",
+     "alt": "Hanorac bărbați MNX Oxygen negru – poza 4"
+    }
+   ],
+   "metafields": [
+    {
+     "namespace": "custom",
+     "key": "despre_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hanoracul MNX Oxygen\",\"bold\":true},{\"type\":\"text\",\"value\":\" în varianta neagră este un hanorac pentru bărbați cu aer de streetwear, confecționat din bumbac moale și călduros, în amestec de 80% bumbac și 20% poliester. Cântărește aproximativ 650 de grame, așa că este potrivit pentru drumul spre sală în zilele reci sau pentru încălzire.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Are glugă cu șnur, pe care o poți ajusta după nevoie, buzunare laterale și manșete și tiv reiate, care țin hanoracul pe loc. Croiala este comodă, de purtat zilnic.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Materialul are o contracție la spălare de 5%, de care merită să ții cont când alegi mărimea. Formează un compleu cu \"},{\"type\":\"link\",\"url\":\"/products/mnx-mens-pants-oxygen-black\",\"children\":[{\"type\":\"text\",\"value\":\"pantalonii MNX Oxygen negri\"}]},{\"type\":\"text\",\"value\":\"; seria există și în \"},{\"type\":\"link\",\"url\":\"/products/mnx-men-s-hoodie-oxygen-beige\",\"children\":[{\"type\":\"text\",\"value\":\"bej\"}]},{\"type\":\"text\",\"value\":\". Alte modele găsești în colecția \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\". Prime Supplements este distribuitorul oficial MNX în România, așa că primești produsul original, cu etichetele MNX.\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "beneficii_cheie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Bumbac moale și călduros, în amestec de 80% bumbac și 20% poliester.\",\"Glugă cu șnur reglabil și buzunare laterale.\",\"Manșete și tiv reiate.\",\"Greutate de aproximativ 650 de grame.\",\"Se asortează cu pantalonii MNX Oxygen negri.\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "detalii_produs",
+     "type": "list.single_line_text_field",
+     "value": "[\"Material: 80% bumbac, 20% poliester (contracție la spălare: 5%)\",\"Detalii: glugă cu șnur, buzunare laterale, manșete și tiv reiate\",\"Croială: comodă, de purtat zilnic\",\"Culoare: negru\",\"Mărimi în stoc: L/XL, XXL/3XL\",\"Greutate: aprox. 650 g\",\"Îngrijire: spălare la 30 °C, fără înălbitor, fără uscător\",\"Brand: MNX\"]"
+    },
+    {
+     "namespace": "custom",
+     "key": "ingrediente",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester (contracție la spălare: 5%).\"}]}]}"
+    },
+    {
+     "namespace": "custom",
+     "key": "pentru_cine",
+     "type": "multi_line_text_field",
+     "value": "Pentru drumul spre sală, încălzire și zilele reci, când vrei un hanorac gros și moale. Material: 80% bumbac, 20% poliester; mărimi: L/XL, XXL/3XL."
+    },
+    {
+     "namespace": "custom",
+     "key": "faq_produs",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce mărime aleg la Hanoracul MNX Oxygen?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Avem în stoc mărimile L/XL și XXL/3XL. Materialul se strânge cu aproximativ 5% la spălare; dacă ești între două mărimi, alege-o pe cea mai mare.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Din ce material este?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"80% bumbac, 20% poliester, cu o greutate de aproximativ 650 g și contracție la spălare de 5%.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum se spală?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Se spală la 30 °C, fără înălbitor și fără uscător.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Este un produs MNX original?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Prime Supplements este distribuitorul oficial MNX în România, iar produsul vine prin canalul oficial al mărcii, cu etichetele MNX. Toată colecția este în pagina \"},{\"type\":\"link\",\"url\":\"/collections/haine-mnx\",\"children\":[{\"type\":\"text\",\"value\":\"haine MNX\"}]},{\"type\":\"text\",\"value\":\".\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot returna produsul dacă nu îmi vine?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da, ai 14 zile de la primire pentru retur, în condițiile din \"},{\"type\":\"link\",\"url\":\"/pages/politica-de-retur\",\"children\":[{\"type\":\"text\",\"value\":\"politica de retur\"}]},{\"type\":\"text\",\"value\":\". Livrarea se face prin curier în toată România.\"}]}]}"
+    },
+    {
+     "namespace": "mm-google-shopping",
+     "key": "custom_label_0",
+     "type": "single_line_text_field",
+     "value": "exclus"
+    },
+    {
+     "namespace": "shopify",
+     "key": "size",
+     "type": "list.metaobject_reference",
+     "value": "[\"gid://shopify/Metaobject/542896456055\",\"gid://shopify/Metaobject/542909530487\"]"
+    }
+   ]
+  }
+ }
+]

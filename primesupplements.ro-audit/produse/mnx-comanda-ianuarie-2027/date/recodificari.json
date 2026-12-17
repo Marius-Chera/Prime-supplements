@@ -1,0 +1,18 @@
+{
+ "60012601": {
+  "cod_b2b": "60012602",
+  "marime": "S/M",
+  "motiv": "60012601 nu există pe B2B; S/M = 60012602"
+ },
+ "60012602": {
+  "cod_b2b": "60012603",
+  "marime": "L/XL",
+  "motiv": "pe B2B 60012602 = S/M; L/XL = 60012603"
+ },
+ "60012901": {
+  "cod_b2b": "60012902",
+  "marime": "L/XL",
+  "motiv": "pe B2B 60012901 = S/M; L/XL = 60012902"
+ },
+ "_nota": "Coduri de pe site care pe B2B înseamnă altă mărime (17.12.2026). La comandă folosim codul B2B al mărimii vândute de noi. Pe site NU s-au schimbat (depind de codurile din Oblio)."
+}

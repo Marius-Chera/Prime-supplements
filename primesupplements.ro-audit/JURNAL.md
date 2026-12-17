@@ -4359,6 +4359,7 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Test:** 2 carduri de 1 leu emise din admin, cu nota „TEST … se dezactivează după verificare”, trimise pe e-mail la Marius (Yahoo) și la Adelina (Gmail), ora 11:1x.
     - Apar în raportul Total Admin pe decembrie ca „emise de noi” (2 lei).
     - Se dezactivează după ce Marius confirmă e-mailul.
+  - 17.12: Marius a confirmat e-mailul de test („Da, dezactivează-le”). Am **dezactivat** din admin cardurile de test …89fb (Marius) și …fggt (Adelina), definitiv. Sold rămas: 1 leu pe fiecare, nefolosit.
 - 17.12: **Pinterest – verificare rapidă** (Marius: „se postează zilnic?”): da. Pe profil: 15.12 – 11 pinuri, 16.12 – 12, 17.12 până la 10:30 – 5 (programarea din 14.12 are 12/zi, ore 06:00–20:00, până pe 23.12). Golul a fost 10–14.12 (1–2 pe zi: coada programată se terminase, iar rularea din 7.12 nu a mers din cauza contului greșit din Chrome). Profil: 209 pinuri, 0 urmăritori, 287 de vizualizări. Sarcina `pinterest-coada-saptamanala` e pornită, următoarea rulare luni 21.12; în coadă au rămas 92 de pinuri, deci ajunge cam până în primele zile din ianuarie. Rezultate neschimbate față de raportul din 15.12 (0 vizite din Pinterest). Nimic schimbat.
 - 17.12: **Pașii de reclame 2027 programați pe PC** (Marius: „Da, programează”). Sunt 3 sarcini locale, la 9:30, care citesc `PASI-RECLAME-2027.md` și fac pașii din intervalul lor:
   - `reclame-2027-raport-ziua-2` (pe 2: raportul lunii trecute față de ținte și pașii cu data 1–14);

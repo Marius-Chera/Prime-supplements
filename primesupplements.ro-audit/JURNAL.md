@@ -4491,6 +4491,29 @@ Marius a cerut: „fă o analiză foarte exactă pe site la absolut orice produs
   - Generări OpenArt: 57 în total. 13 n-au fost folosite: 12 respinse la verificarea pe zoom (texte greșite sau inventate, plicuri redesenate) și refăcute, plus una eșuată. Soldul OpenArt a ajuns la 10.320 de credite.
   - Toate pozele au alt în română; la 11 poze „-2” din bibliotecă, alt-ul era identic cu cel al pozei „-1” și l-am diferențiat.
   - Raportul pe produs: `seo/audit-produse-2026-12-17/poze/RAPORT-POZE-ADAUGATE-2026-12-17.md`, plus `generari-openart-2026-12-17.json`. Pozele noi sunt trecute și în `pagina-produs-vizuala/poze/POZE-PRODUSE.md` (§ 41).
+- 17.12: **Restul auditului reparat** (Marius: „da repara ce a mai ramas”):
+  - **Descrieri la 16 produse** (Frutilu ×12, Instant Oat Cream, unt de caju, scorțișoară, taurină): au acum între 354 și 442 de cuvinte; înainte aveau 228–299.
+    - Am adăugat la final o secțiune „Pe scurt despre …” cu 4 subtitluri (preparare, zahăr/îndulcitori, când se folosește, alte produse din gamă), scrisă doar din datele deja aflate pe pagină și pe etichetă.
+    - Prima variantă avea întrebări frecvente în descriere. Am observat că toate 16 au deja tabul de întrebări (`custom.faq_produs`), așa că pe pagină apăreau două secțiuni de întrebări. Am refăcut-o fără întrebări.
+    - Am verificat live că toate 16 sunt identice cu fișierele. Backup-ul vechi e în `descrieri-vechi/`, textele noi și generatorul în `descrieri-noi/`.
+  - **FAQPage la 4 produse** (Combat Pro, Combat Pro 2.0, Emperor Mass, Creatine Ready to Go): `snippets/schema-faq-auto.liquid` citește acum întrebările și din tabul produsului (`custom.seo_produs`), inclusiv întrebările scrise ca H4 și răspunsurile de pe același rând cu întrebarea.
+    - S-a urcat în copia **„Prime – FAQ din tab la 4 produse (17.12)” (194695037303)**, duplicată din tema live cu breadcrumb-ul (checksum 26d30459…).
+    - Pe copie: Combat Pro 6 întrebări, Combat Pro 2.0 7, Emperor Mass 6, Creatine RTG 3. Omega-3, Prime Whey, taurina și untul de caju au rămas neschimbate.
+    - **Așteaptă publicarea de către Marius.**
+  - **Meta description la pachetul de imunitate:** 159 de caractere, înainte 108. Titlul SEO a rămas același.
+  - **Categoria Shopify pe 19 pachete + 2 tricouri** (fără categorie, respectiv „Uncategorized”):
+    - Pachetele au primit categoria produsului principal (pre-workout, creatină, cremă de orez, vitamina D/C, omega, magneziu, aminoacizi, multivitamine).
+    - Pachetul de dietă a primit „Vitamins & Supplements”, nu „Weight Loss” (regula fără slăbire).
+    - Tricourile au primit „T-Shirts”.
+    - Water Out a rămas neatins, pentru că așteaptă decizia lui Marius.
+  - **Preț pe unitate pe 51 de produse**, cantitatea netă luată din titlu:
+    - Frutilu: 10 g / 100 g; setul cu 18 plicuri: 180 g.
+    - Pulberi: 500 g, 660 g, 1 kg, raportat la 100 g.
+    - Tincturi, colagen și shoturi: ml, raportat la 100 ml.
+    - Capsule și plicuri Daily Vitamin: preț pe bucată (unitatea ITEM).
+    - Prețul, stocul și statusul nu s-au schimbat.
+    - Nattokinaza a rămas fără, pentru că titlul spune 60 de capsule și adresa 80. De verificat pe ambalaj.
 - 17.12: **contract-cadru de revânzare cu livrare directă la client pentru Medicinas / CyGuru – CIORNĂ** (Marius: „Da, scrie-l”): 11 articole + Anexa 1 (catalogul 17.12) + Anexa 2 (GDPR art. 28: Prime e persoană împuternicită pentru datele clienților lor); comenzi la bucată, plată înainte de expediere, 20 lei/colet, preț de revânzare liber, promoțiile site-ului nu schimbă lista, valabilitate min. 6 luni, retururi sigilate 30 de zile, mențiuni doar autorizate UE, fără furnizori/fabrici, marca OSIM 212389, nedeterminat cu preaviz 30 de zile. `distribuitori/CONTRACT-REVANZARE-MEDICINAS-2026-12-17.md/.pdf`. Așteaptă aprobarea lui Marius și datele firmei.
 - 17.12: Marius a aprobat contractul-cadru Medicinas așa cum e („E bun așa”); se completează cu datele firmei lor când le trimit și se trimite după încă o confirmare.
 - 17.12: **eMAG – 33 de poze AI OpenArt pe 20 de oferte cu puține poze reale** (Marius: „fă cu OpenArt”, după ce creditul Gemini s-a terminat). Nano Banana 2 image2image, 2K, 1:1, din poza de studio a ambalajului (eticheta reală), fără oameni. Folderul OpenArt „eMAG poze produse”. 34 de generări (~1.020 de credite), 33 aprobate, una refăcută din cauza mărcii altei firme pe shaker. Pozele sunt în Shopify Files ca `emag-lifestyle-*.jpg`, cu alt în română; **nu sunt atașate pe produsele din magazin**. Pe eMAG intră prin `prime-emag/catalog/poze-ai-emag.json` (citit de `seo100.mjs`). Cele 20 de oferte au fost retrimise cu `ok true`, iar recitirea arată pozele AI pe toate: 223, 224, 226, 227, 228, 230, 234, 247, 248, 249, 257, 258, 260, 261, 263, 264, 266, 267, 268, 272. Acum au 8–10 poze fiecare, din care 2–4 de prezentare. Restul câmpurilor (titlu, descriere, filtre, preț, stoc) a rămas identic, verificat prin diff. Lista: `pagina-produs-vizuala/poze/POZE-PRODUSE.md` § 42.
+- 17.12: **Marta a răspuns** (Yahoo): glutamina Kyowa® se termină azi la ei; Ajinomoto ~10 €/kg mai scump (+ transport din Italia), ea crede că prețul ar face produsul greu vandabil; ne-a pus în legătură cu Albin Nagy (Sabinsa) pentru TLA-ul Digezyme® (logo pe etichete, apoi aprobarea etichetelor). `furnizori/YAHOO-RASPUNS-MARTA-KYOWA-SABINSA-2026-12-17.md`.

@@ -4377,3 +4377,10 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - **Dr. Manea (CRSP Craiova, 1116/1117) a răspuns azi, 17.12, 10:46**: eticheta de potasiu trimisă pe 13.12 încă are „neurological, muscular function”. Cere modelul final de etichetă în română, semnat, pentru Potassium Complex și Chromium Picolinate. Nu i-am răspuns.
 - Dr. Dinulescu (1086, Magneziu shot): nimic după dovada plății din 13.12.
 - Pro Nutrition: niciun răspuns la mailul nostru din 13.12 (zinc, Nitrox 3D Advanced, Mg/Vit. C). Marta (2.12) încă așteaptă răspunsul nostru despre Ajinomoto. De la Sabinsa nu a venit nimic.
+
+## 2026-12-17 – Prime Afiliați: pragul pentru voucher / plată coborât la 400 lei
+- Cerut de Marius după captura lui Cosmin Silaghi (393,05 lei credit, prag 500): „Da, 400 pentru toți”.
+- Setarea `minPayout` din `app_settings.program` (D1 prime-afiliati) e acum 400 (înainte 500, din 14.11). Rând în `audit_log` („setari”, minPayout 400).
+- Se aplică imediat tuturor: PF își generează voucherul de la 400 lei credit; PFA/SRL pot cere plata de la 400 lei aprobați. Portalul, panoul de admin și e-mailul de bun venit iau suma din setare.
+- Cod: mesajul pentru PF din `portal.ts` avea „500 lei” scris direct, acum folosește setarea. Comentariile din cod au fost actualizate. 60/60 teste, deploy versiunea 2d6022a5. Commit local în prime-afiliati.
+- Rămas: contractele afiliaților (`afiliati/contracte-sportivi/`) scriu încă 500 lei. Un prag mai mic e în favoarea lor, dar textul trebuie actualizat pentru contractele noi.

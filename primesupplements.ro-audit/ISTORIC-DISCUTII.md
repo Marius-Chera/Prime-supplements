@@ -1256,3 +1256,5 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - fără comision de afiliat și fără puncte la cumpărarea cardului;
   - raportul lunar pentru contabilă e în Total Admin.
   Termenii sunt publicați. Produsul pornește după ce Marius activează cardurile cadou în admin.
+
+- **17.12.2026 – prag afiliați 400 lei:** Marius: „Da, 400 pentru toți”. Minimul pentru voucher (PF) și pentru cererea de plată (PFA/SRL) scade de la 500 la 400 lei. Înlocuiește regula din 14.11. Contractele încă scriu 500.

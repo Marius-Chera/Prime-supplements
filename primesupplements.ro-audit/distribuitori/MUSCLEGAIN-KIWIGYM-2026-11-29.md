@@ -50,3 +50,5 @@ Ajută puțin la imagine și la AI, dar acum costă mai mult decât aduce, din c
 5. (Opțional, pentru ei) Canonical între cele două domenii.
 
 Nimic trimis. Mesajul către ei se scrie doar după „da” de la Marius.
+
+**Continuare (17.12.2026):** auditul de infrastructură, cifra de afaceri și planul de încărcare a produselor sunt în `MUSCLEGAIN-KIWIGYM-AUDIT-2026-12-17.md`.

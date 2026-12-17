@@ -4328,3 +4328,9 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - `reclame-2027-bugete-ultima-zi` (rulează pe 28–31, dar lucrează doar dacă mâine e 1: bugetele lunii următoare și pașii din ultima zi și din ziua 1; pe 31.12.2026 verifică și pașii 1–3).
   - Fiecare rulare scrie în `reclame-prime/roas-24-luni/urmarire-2027/`, face commit și îl întreabă pe Marius. Nu schimbă nimic în conturi fără „da”-ul lui scris în acea sesiune. Se opresc singure după 2027 (îi spun lui Marius să le dezactiveze).
   - Sunt salvate în modul Bypass permissions, ca sesiunea care le-a creat.
+
+## 2026-12-17 – Search Console și Clarity: unde suntem (doar citire)
+- Marius: „în google search console și în microsoft clarity cum stăm?”. Raport: `google/GSC-SI-CLARITY-2026-12-17.md`. Nimic modificat.
+- **GSC, 28 de zile față de cele 28 de dinainte:** 1.930 de clicuri (înainte 2.400), 110 K afișări (111 K), CTR 1,8 % (2,2 %), poziția 8,9 (8,1). Afișările sunt stabile, iar scăderea vine din căutările de marcă de după campania Black Friday („prime supplements” 327 → 205). Articolele cresc (scorțișoară, ceai diuretic, B12, vitamina D, Q10). Indexare (14.12): 673 de pagini indexate (605 pe 23.11), 404 = 70 (74), „Discovered” 2 (10).
+- **Clarity, 30 de zile (`z268w804fi`, doar vizitatorii cu acord):** 8.551 de sesiuni, 5.520 de utilizatori, 2,25 pagini pe sesiune, derulare 26 %, quick backs 19,4 %, dead clicks 4,8 %, rage clicks 0,07 %, viteză 88/100 (LCP 1,4 s, INP 180 ms, CLS 0). /search are 1.086 de vizualizări. Cea mai frecventă eroare JS de pe site: `addEventListener` pe null (23 % din erori).
+- Acces: browserul aplicației nu mai e logat la Google, așa că am citit din Chrome (`/u/1/`). Sesiunea Clarity expirase și am reintrat cu „Sign in to Google” → contact@ (doar am ales contul).

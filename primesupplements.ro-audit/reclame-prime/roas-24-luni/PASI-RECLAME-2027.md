@@ -18,7 +18,7 @@ Pașii vin din `PLAN-LUNAR-RECLAME-2027.md`, unde sunt bugetele pe campanii, ți
   - „Reclame 2027 – raportul lunii” pe 2: pașii cu data 1–14;
   - „Reclame 2027 – verificarea din 15” pe 15: pașii de la 15 până în penultima zi;
   - „Reclame 2027 – bugetele lunii următoare” în ultima zi a lunii (prima rulare: 31.12.2026): pașii din ultima zi și din ziua 1.
-  - Fiecare rulare scrie ce a găsit în  și te întreabă în sesiunea ei. Nimic nu se schimbă până nu răspunzi acolo cu „da”.
+  - Fiecare rulare scrie ce a găsit în `urmarire-2027/` și te întreabă în sesiunea ei. Nimic nu se schimbă până nu răspunzi acolo cu „da”.
 - Cifrele de care ne ținem: ROAS real (comenzi din Shopify ÷ cheltuială), nu ce raportează Google sau Meta.
 
 ## Înainte de 1 ianuarie (20–31.12.2026)

@@ -151,6 +151,20 @@ Ordinea propusă: un lot-pilot de 5 fișe (Prime Whey 2 kg, Creapure 500 g, crem
 - **Prețul pe eMAG:** la căutările mari, prețul pe kilogram contează la ordonare și la click. Opțiunea e o regulă de preț separată doar pentru 5–10 produse-țintă, cu marja verificată pe fiecare.
 - **Campaniile eMAG** (de tipul Chillmas sau Black Friday), cu comision redus. Din regula din CLAUDE.md, la noi fără Black Friday.
 
+## 6. Aplicat pe 17.12 (după „Da, lotul-pilot” și cererea lui Marius „fă absolut tot ce e nevoie să faci scor 100/100 AI și SEO pe produsele din eMAG”)
+Toate cele **96 de oferte** au fost rescrise și trimise prin Prime eMAG (lotul-pilot 1, 12, 221, 167, 270, apoi încă 4 loturi; toate cu `isError:false`, recitite: 96/96 aplicate). Scriptul: `prime-emag/catalog/seo100.mjs` (+ `notificari.json` cu 69 de numere de notificare, `poze-biblioteca.json`), trimiterea: `FISE=fise100.json node catalog/trimite.mjs ids:…`.
+
+- **Titlu**: tipul produsului primul, apoi marca, linia, aroma, gramajul și porțiile (ex. `Proteina whey din zer Prime Supplements Prime Whey, caramel sarat, 2 kg, 66 portii`). Lungime 64–127 de caractere.
+- **Poze: 6–12 pe ofertă** (înainte, multe aveau 1–4): poza principală (la EAA 221/222 înlocuită cu borcanul aromei corecte), pozele din Shopify, biblioteca de poze (POZE-PRODUSE.md, aceeași aromă), cadre din ședințele foto (fără bărbați neidentificați, fără sportiva în roșu și cea în alb de la Evo Gym) și **fișe grafice proprii** 2000×2000 (Pe scurt, Cantități declarate, Mod de utilizare, Ingrediente, Detalii produs, Întrebări frecvente – negru/roșu #ec1e24/Poppins, logo PRIME, „Fabricat în Uniunea Europeană”), servite de workerul prime-emag la `/img/fise/` (555 de fișiere, toate verificate 200). Nicio poză generată cu AI: cheia Gemini pentru imagini e doar în cloud.
+- **Filtre**: Proprietăți (9934: fără cofeină/aspartam/coloranți/conservanți/îndulcitori, doar ce reiese din lista de ingrediente), **Număr înregistrare (10979)** unde avem număr (AC/AD/IBA/aliment cu adaos), SGR 0, aromă „Fara” la capsule, greutate netă, ml, număr bucăți, momentul utilizării; restul filtrelor existente au rămas.
+- **Descriere**: textul existent + tabel „Cantități declarate”, „Fișă tehnică” (marcă, cantitate, porții, aromă, notificare, fabricat în UE, distribuitor PRIME SPORT SUPPLEMENTS SRL, EAN) și „Întrebări frecvente”. Fără furnizor/fabrică, fără mențiuni de sănătate noi.
+- **Nu s-au atins**: prețul, stocul, statusul, marca, categoria, familia.
+- **Fiber (270)**: retrimis cu fișa completă și marca „Prime Supplements”; dacă eMAG îl respinge din nou → contestație din Mesagerie („Sistem intern de soluționare a plângerilor”).
+
+**Scor local (aceeași grilă ca la §1): 60,2 → 97,0** (42 de oferte la 100, minim 84). Ce lipsește până la 100 nu se poate completa cinstit din fișă: produse fără număr de notificare (crom, zinc, vitamina C, Combat Pro, Nitrox Passion/Strawberry Lime etc.), filtrul Producător (lista eMAG nu are Prime), ml la pulberi, stocul 0 sau Genius (decise de eMAG), porțiile la tincturi și unturi. Date: `date-seo-2026-12-17/raport-titluri-poze-100.json`, `scoruri-dupa-100.json`.
+
+**Ce n-a putut fi urcat (verificat 17.12):** Cluster Bomb Ananas (58 în stoc) și cutia de batoane caramel sărat (9) – EAN ocupat în eMAG, tichet la Suport catalog; batoane căpșuni și ciocolată-fructe de pădure, Coenzima Q10, BCAA Pear – **stoc 0** în Shopify (se pot urca la reaprovizionare); haine, shakere, prosop, centură – fără EAN real; Frutilu 2,50 lei/plic – sub pragul de 15 lei.
+
 ## Cum se reia
 - Citirea ofertelor: `prime-emag/catalog/citeste.mjs` (scrie `stare.json`).
 - Scorul: `date-seo-2026-12-17/scoruri.json`. Scriptul de scor e descris în tabelul din §1.

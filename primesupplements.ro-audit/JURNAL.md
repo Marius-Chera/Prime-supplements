@@ -4365,6 +4365,18 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Marius: „de aici continuă tu”. Am pus produsul „Card cadou Prime Supplements” pe **Activ** și l-am publicat pe Magazinul online, Shop și Inbox.
   - **Nu** l-am publicat pe Google, Facebook și Pinterest: cardurile cadou nu sunt acceptate în cataloagele de cumpărături, deci ar fi respinse. Nu l-am publicat nici pe Point of Sale, pentru că magazinul fizic folosește Prime Store.
   - Verificat pe site: /products/card-cadou răspunde 200, cu „Cum funcționează” și formularul „Vreau să trimit…”, fără eticheta UE și fără Cargus. Pagina Prime Whey arată neschimbată pe tema nouă (eticheta UE și filele sunt la locul lor).
+- 17.12 (Marius: „Da, fă-le pe toate”): **cardul cadou făcut vizibil pe site**.
+  - **Meniul de telefon** (`main-menu`): am pus „Card cadou” după „Reduceri”. E live.
+  - **Meniul de calculator** (`main-menu-desktop`): l-am adăugat, apoi l-am scos. Cu el, meniul trecea pe două rânduri la lățimi de 1280–1440 px („Contact” cădea dedesubt). Meniul de calculator e acum exact ca înainte.
+  - **Tema nepublicată „Prime – card cadou pe prima pagină (17.12)”** (id 194693300599, fosta „tabel proteine (17.12)”, identică cu cea live, verificat pe sume de control). Nu a trebuit ștearsă nicio temă.
+    - Bara de anunțuri: primul mesaj e „Card cadou Prime Supplements: ajunge pe e-mail în aceeași zi, de la 100 la 1.000 lei”, cu link spre card.
+    - Prima pagină: am pus imediat sub slider un banner „media-with-text”, pe fundal negru, cu poza cardului, titlul „Nu știi ce să-i iei? Dă-i un card cadou” și butonul roșu „Alege valoarea”.
+    - Shopify permite **maximum 25 de secțiuni pe o pagină**, iar prima pagină avea deja 25. Am scos secțiunea de aplicații goală de la final (`1773543102ef58f575`, fără blocuri, nu afișa nimic).
+    - Pagina cardului e pusă și pe tema asta.
+    - Fișierele (original și nou) și pozele previzualizării sunt în `produse/card-cadou-explicat-2026-12-17/tema/vizibilitate/`.
+    - **Marius publică tema.**
+  - Corectură: mesajul „31 Octombrie – 15 Noiembrie” din bara de sus era deja oprit, nu rula pe site.
+  - Pe tema nepublicată au rămas 5 șabloane de pagină de test, goale (`page.t1`–`page.t4`, `page.test-card-cadou`), folosite la depistarea limitei de 25. Conectorul nu are voie să șteargă fișiere de temă; se șterg din editorul de cod. Nu afectează nicio pagină.
 - 17.12: **Pinterest – verificare rapidă** (Marius: „se postează zilnic?”): da. Pe profil: 15.12 – 11 pinuri, 16.12 – 12, 17.12 până la 10:30 – 5 (programarea din 14.12 are 12/zi, ore 06:00–20:00, până pe 23.12). Golul a fost 10–14.12 (1–2 pe zi: coada programată se terminase, iar rularea din 7.12 nu a mers din cauza contului greșit din Chrome). Profil: 209 pinuri, 0 urmăritori, 287 de vizualizări. Sarcina `pinterest-coada-saptamanala` e pornită, următoarea rulare luni 21.12; în coadă au rămas 92 de pinuri, deci ajunge cam până în primele zile din ianuarie. Rezultate neschimbate față de raportul din 15.12 (0 vizite din Pinterest). Nimic schimbat.
 - 17.12: **Pașii de reclame 2027 programați pe PC** (Marius: „Da, programează”). Sunt 3 sarcini locale, la 9:30, care citesc `PASI-RECLAME-2027.md` și fac pașii din intervalul lor:
   - `reclame-2027-raport-ziua-2` (pe 2: raportul lunii trecute față de ținte și pașii cu data 1–14);

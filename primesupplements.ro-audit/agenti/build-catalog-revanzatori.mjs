@@ -32,6 +32,9 @@ for (const p of produse) {
   else if (p.handle === "creatina-creapure") vs = vs.filter(v => !v.title.includes("300"));
   const full = Math.max(...vs.map(v => Math.max(v.price, v.compare_at_price || 0))) / 100;
   p.site = full;
+  p.url = `https://primesupplements.ro/products/${p.handle}`;
+  p.img = j.featured_image ? "https:" + String(j.featured_image).replace(/^https?:/, "") : "";
+  p.avail = vs.some(v => v.available);
 }
 for (const p of produse) if (p.vat == null) lipsa.push(p.name + " (fără TVA)");
 const ordG = (g) => grupuri.findIndex(x => x.name === g);
@@ -39,8 +42,8 @@ const ok = produse.filter(p => p.site && p.vat != null).map((p, i) => ({ ...p, i
 for (const p of ok) { p.prp = +(p.site / (1 + p.vat / 100)).toFixed(2); p.disc = 1 - p.b2b / p.prp; p.b2bTva = +(p.b2b * (1 + p.vat / 100)).toFixed(2); }
 const f = (n) => n.toFixed(2).replace(".", ",");
 // CSV (Excel, ;)
-const csv = ["Categorie;Produs;Coduri EAN (toate aromele);TVA;Preț achiziție fără TVA (lei);Preț achiziție cu TVA (lei);Preț recomandat fără TVA (lei);Preț recomandat cu TVA (lei);Discount față de recomandat"]
-  .concat(ok.map(p => [p.grup, p.name, p.coduri.join(" "), p.vat + "%", f(p.b2b), f(p.b2bTva), f(p.prp), f(p.site), Math.round(p.disc * 100) + "%"].join(";")));
+const csv = ["Categorie;Produs;Coduri EAN (toate aromele);TVA;Preț achiziție fără TVA (lei);Preț achiziție cu TVA (lei);Preț recomandat fără TVA (lei);Preț recomandat cu TVA (lei);Discount față de recomandat;Disponibil acum;Pagina produsului (etichetă, ingrediente);Poză principală (URL)"]
+  .concat(ok.map(p => [p.grup, p.name, p.coduri.join(" "), p.vat + "%", f(p.b2b), f(p.b2bTva), f(p.prp), f(p.site), Math.round(p.disc * 100) + "%", p.avail ? "da" : "nu", p.url, p.img].join(";")));
 writeFileSync(here(`./CATALOG-PRETURI-${slug.toUpperCase()}-${DATA}.csv`), "\ufeff" + csv.join("\r\n"), "utf8");
 // HTML (pentru PDF)
 let rows = "", g0 = "";

@@ -1297,3 +1297,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
     - Fiecare poză AI se verifică pe zoom față de eticheta reală înainte de urcare.
     - OpenArt Plus rulează maximum 8 generări în paralel; un lot mai mare e refuzat parțial, fără cost.
   - Raport: `seo/audit-produse-2026-12-17/poze/RAPORT-POZE-ADAUGATE-2026-12-17.md`.
+- 17.12.2026: contractul-cadru de revânzare cu livrare directă (Medicinas) aprobat de Marius fără modificări („E bun așa”): preț de revânzare liber, preaviz 15 zile la prețuri, valabilitate min. 6 luni, reclamații 5 zile lucrătoare, retururi sigilate 30 de zile, transport retur/nelivrat pe revânzător, fără reclame plătite pe marca noastră, durată nedeterminată, preaviz 30 de zile. Poate servi ca model și pentru alți revânzători online.

@@ -4495,7 +4495,7 @@ Marius a cerut: „fă o analiză foarte exactă pe site la absolut orice produs
   - **Descrieri la 16 produse** (Frutilu ×12, Instant Oat Cream, unt de caju, scorțișoară, taurină): au acum între 354 și 442 de cuvinte; înainte aveau 228–299.
     - Am adăugat la final o secțiune „Pe scurt despre …” cu 4 subtitluri (preparare, zahăr/îndulcitori, când se folosește, alte produse din gamă), scrisă doar din datele deja aflate pe pagină și pe etichetă.
     - Prima variantă avea întrebări frecvente în descriere. Am observat că toate 16 au deja tabul de întrebări (`custom.faq_produs`), așa că pe pagină apăreau două secțiuni de întrebări. Am refăcut-o fără întrebări.
-    - Am verificat live că toate 16 sunt identice cu fișierele. Backup-ul vechi e în `descrieri-vechi/`, textele noi și generatorul în `descrieri-noi/`.
+    - Am verificat live că toate 16 sunt identice cu fișierele. Rescorul oficial dă SEO 100 / AI 100 la toate 16 și la pachetul de imunitate. Backup-ul vechi e în `descrieri-vechi/`, textele noi și generatorul în `descrieri-noi/`.
   - **FAQPage la 4 produse** (Combat Pro, Combat Pro 2.0, Emperor Mass, Creatine Ready to Go): `snippets/schema-faq-auto.liquid` citește acum întrebările și din tabul produsului (`custom.seo_produs`), inclusiv întrebările scrise ca H4 și răspunsurile de pe același rând cu întrebarea.
     - S-a urcat în copia **„Prime – FAQ din tab la 4 produse (17.12)” (194695037303)**, duplicată din tema live cu breadcrumb-ul (checksum 26d30459…).
     - Pe copie: Combat Pro 6 întrebări, Combat Pro 2.0 7, Emperor Mass 6, Creatine RTG 3. Omega-3, Prime Whey, taurina și untul de caju au rămas neschimbate.

@@ -88,7 +88,8 @@ Pagina vizuală are poze în metafield-uri, dar **Google Shopping, Google Images
 
 Sursa: întâi `D:\Prime Supplements` și `POZE-PRODUSE.md`, prin reutilizare, după regulile din 25.11 și 1.12. Ordinea: produsele din reclame (crema de orez, Prime Whey, creatină), apoi top vânzări.
 
-### 5. Preț pe unitate lipsă la 52 de suplimente și alimente
+### 5. ✅ REZOLVAT 17.12: preț pe unitate lipsă la 52 de suplimente și alimente
+> **Făcut 17.12.2026:** setat pe 51 de produse, cu cantitatea netă din titlu: Frutilu 10 g, set 180 g, pulberi 500 g / 660 g / 1 kg (la 100 g), tincturi, colagen și shoturi (la 100 ml), capsule și plicuri pe bucată (ITEM). Prețul, stocul și statusul n-au fost atinse. **Nattokinaza** a rămas fără: titlul spune 60 de capsule, adresa 80, deci trebuie verificat pe ambalaj.
 **Ce am găsit:** câmpul Shopify „preț unitar” (`unitPriceMeasurement`) e gol la 52 de produse: toate Frutilu, vitaminele, mineralele, pre-workout-urile, Omega-3, colagenul, Cardio Calm, Testo Revive. E pus la creatină (29.11), Prime Whey și cremele de orez.
 
 **De ce contează:**
@@ -102,7 +103,8 @@ Sursa: întâi `D:\Prime Supplements` și `POZE-PRODUSE.md`, prin reutilizare, d
 - **Coduri care încep cu 400… pe suplimente:** plicurile Whey Go (7 coduri `40020266000…`), Pure Isolate White Chocolate Raspberry (`4009902541495`) și Water Out 120 capsule (`4005156827835`). La haine 400… e codul nostru intern, iar aici nu se știe. Dacă pe ambalaj e alt EAN, se corectează. Dacă e chiar codul de pe ambalaj, rămâne.
 - **Haine MNX (112 produse) fără cod de bare:** Merchant le acceptă (0 respinse). Dacă etichetele MNX au EAN, adăugarea lor ajută potrivirea în Shopping; dacă nu au, rămân așa.
 
-### 7. FAQPage lipsă pe 4 produse care au întrebări pe pagină
+### 7. ✅ GATA DE PUBLICAT 17.12: FAQPage lipsă pe 4 produse care au întrebări pe pagină
+> **Făcut 17.12.2026:** întrebările nu s-au mutat. `snippets/schema-faq-auto.liquid` le citește acum direct din tabul produsului (`custom.seo_produs`), inclusiv întrebările H4 și răspunsurile de pe același rând. Copia **„Prime – FAQ din tab la 4 produse (17.12)” (194695037303)** a fost verificată: Combat Pro 6 întrebări, Combat Pro 2.0 7, Emperor Mass 6, Creatine RTG 3, iar produsele de control au rămas neschimbate. **O publică Marius.** Fișierul e în `tema/schema-faq-auto.liquid`.
 `combat-pro`, `combat-pro-2-0-660g-30-serv`, `emperor-mass_3000g`, `creatine-ready-to-go-plicuri-prime-supplements`. Aici întrebările sunt scrise în descriere („Întrebări frecvente despre Combat Pro”, H3 + paragrafe), nu în câmpul de întrebări din care tema construiește schema FAQPage.
 
 **Reparația:** mut întrebările în metafield-ul de FAQ folosit la celelalte produse. Textul rămâne același și scorul se verifică după mutare.
@@ -112,13 +114,15 @@ Sursa: întâi `D:\Prime Supplements` și `POZE-PRODUSE.md`, prin reutilizare, d
 - **De ce contează:** e marcajul recomandat de Google pentru variante. Fiecare aromă sau mărime poate apărea separat, cu poza și prețul ei, în rezultatele de cumpărături.
 - **Reparația:** o singură schimbare în snippet-ul de schema al temei (ProductGroup + `variesBy` aromă/mărime/culoare + `validFrom` la ofertele cu preț redus), pe o copie nepublicată, testată în Rich Results Test. Subiectul e deja în planul vechi (`SCHEMA-18`), unde era legat de comasarea culorilor MNX. Partea de schema se poate face separat, fără redirecturi.
 
-### 9. Descrieri sub prag (24 de produse)
+### 9. ✅ REZOLVAT 17.12: descrieri sub prag (24 de produse)
+> **Făcut 17.12.2026:** cele 16 produse sub pragul scorului oficial au acum 354–442 de cuvinte. La final au primit secțiunea „Pe scurt despre …”, cu 4 subtitluri, scrisă doar din datele de pe pagină și de pe etichetă. Nu am pus întrebări, pentru că produsele au deja tabul „Întrebări frecvente”. Cele 7 pachete trec pragul pentru tipul lor (150 de cuvinte). Backup: `descrieri-vechi/`; textele noi: `descrieri-noi/`. **Rescor oficial (17.12, unul câte unul): toate 16 + pachetul de imunitate au SEO 100 / AI 100** (`descrieri-noi/rescor-2026-12-17.txt`).
 Toate cele 13 Frutilu (236–296 de cuvinte), Instant Oat Cream (228), unt de caju (288), scorțișoară (277), taurină (299) și 7 pachete. Descrierea merge și în feed-ul Merchant. Sunt aproape de prag, deci ajung 1–2 paragrafe din datele reale: porție, cum se folosește, întrebări.
 
 ### 10. „Preț vechi” egal cu prețul actual pe 24 de produse
 Prime Whey 1 kg și 2 kg, Daily Vitamin, zinc, vitamina C, taurină, L-carnitină, crom, Thermo Core, Water Out, Nitrox și altele au `compare_at_price` = preț. Pe site nu apare tăiat, iar Google îl ignoră, deci nu strică nimic. E însă un câmp de preț care poate porni din greșeală o „reducere”. Îl golesc doar cu „da”, după Christmas Sale, ca să nu încurce prețurile campaniei.
 
 ### 11. Categorii Shopify (merg în feed ca categorie Google)
+> **Făcut 17.12.2026:** categoria pe cele 19 pachete (cea a produsului principal; pachetul de dietă pe „Vitamins & Supplements”, nu „Weight Loss”) și „T-Shirts” pe cele 2 tricouri. Water Out a rămas neatins, pentru că e decizia ta.
 - 19 pachete fără categorie (vezi 1c).
 - 2 tricouri Prime pe „Uncategorized”: `tricou-gym-supradimensionat-lejer-burgundy-prime`, `…-roz-pastel-prime` → „T-Shirts”.
 - **Water Out 500 ml și 120 capsule:** tip „Arzătoare de grăsimi” și categoria „Weight Loss Supplements”. E un diuretic din plante cu aviz IBA, iar regula din 29.11 spune **fără slăbire**. Le-aș trece pe tipul „Suplimente din plante” și categoria „Herbal Supplements”. Atenție: tipul de produs mută produsul și în colecțiile automate. **De confirmat de tine.**
@@ -126,7 +130,7 @@ Prime Whey 1 kg și 2 kg, Daily Vitamin, zinc, vitamina C, taurină, L-carnitin�
 
 ### 12. Mărunțișuri tehnice
 - 2 tricouri au „ț” în adresă (`tricou-sala-oversized-barbați-prime-galben-pastel`, `…-turcoaz-intense`). Merg, dar adresa devine `barba%C8%9Bi` când e distribuită. Le schimbăm în `barbati` cu redirect 301 automat.
-- 1 pachet cu meta description de 108 caractere (`pachet-imunitate-iarna-vitamina-c-zinc-d3-k2`; ținta 110–170).
+- ✅ (17.12: 159 de caractere) 1 pachet cu meta description de 108 caractere (`pachet-imunitate-iarna-vitamina-c-zinc-d3-k2`; ținta 110–170).
 - 4 poze sub 800 px: câte una la Prime Whey 1 kg, Nitrox, Water Out capsule și maiou stringer alb.
 - **Card cadou (nou):** scor SEO 70 (pentru un card cadou nu se aplică ingrediente sau doză, deci e normal) și neindexat încă. De verificat să nu intre în feed-ul Google Shopping ca produs fizic.
 - Fără stoc (doar raportez, stocul vine din Oblio): Q10, Frutilu Pineapple și Lemon-Lime, unt de caju, batoanele căpșuni și ciocolată-fructe de pădure, pachetul de 9 batoane.
@@ -158,11 +162,11 @@ Prime Whey 1 kg și 2 kg, Daily Vitamin, zinc, vitamina C, taurină, L-carnitin�
 | 2 | ✅ Breadcrumb fără colecțiile sezoniere (publicat de Marius 17.12) | făcut | – |
 | 3 | Cerere de indexare pentru pachete + categoria Shopify pe 19 pachete + 2 tricouri | Claude (date) / contact@ (GSC) | 24 de pagini noi în Google |
 | 4 | Coduri de bare Whey Go (2 cutii) + verificarea codurilor 400… pe ambalaj | Marius citește codurile, Claude le corectează | Merchant curat |
-| 5 | FAQ mutat în metafield la 4 produse | Claude | FAQPage pe 4 pagini |
-| 6 | Preț pe unitate la 52 de produse | Claude | Shopping + conformitate |
+| 5 | ✅ FAQPage din tab la 4 produse: copia 194695037303, **de publicat de Marius** | Claude / Marius publică | FAQPage pe 4 pagini |
+| 6 | ✅ Preț pe unitate la 51 de produse (17.12; nattokinaza de verificat) | făcut | Shopping + conformitate |
 | 7 | Poze noi pe cele 68 de suplimente și alimente (în lucru din 17.12, sesiune separată, cerut de Marius) | Claude | Shopping, Google Images, AI |
 | 8 | ProductGroup + validFrom în schema (temă, copie) | Claude, Marius publică | variante în Shopping |
-| 9 | Descrieri completate la 24 de produse; Water Out recategorisit | Claude, Water Out cu acordul tău | prag atins + conformitate |
+| 9 | ✅ Descrieri la 16 produse + categoria pe 19 pachete și 2 tricouri (17.12); Water Out recategorisit rămâne | Claude, Water Out cu acordul tău | prag atins + conformitate |
 | 10 | Curățenie: preț vechi egal (după 27.12), adrese cu „ț”, cont Merchant în plus | Claude / Marius | ordine |
 
 ## Fișiere

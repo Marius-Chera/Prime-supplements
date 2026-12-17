@@ -1,0 +1,47 @@
+{"start":"12.10.2026","startCe":"auditul SEO complet și tema optimizată; prima intrare din JURNAL.md",
+"intro":"În 9 săptămâni s-a lucrat pe toate părțile care ajung la client: ce găsește Google și AI-ul, cum arată și cum se încarcă paginile, coșul și plata, e-mailurile, recenziile, programele de fidelitate și afiliere, și felul în care cheltuim pe reclame. Mai jos sunt totalurile din jurnal și cronologia pe luni (doar ce vede clientul; contabilitatea, depozitul, B2B și Prime Store sunt lăsate deoparte).",
+"totaluri":[
+["Blog și conținut","121 de articole reparate (13–15.10); 1 articol nou pe zi din 23.10; ~200 de articole rescrise sau aduse la 100 SEO / 100 AI (50 pe 13.11, 15 pe 16.11, ~52 pe 28.11–1.12, 76 pe 10.12); 39 de articole cu afirmații riscante ascunse cu 301; 136 de corecturi de mențiuni de sănătate în 43 de articole; 11 pagini „Ghid complet”; FAQ pe 156 din 167 de articole; 138 de articole programate până pe 11.01.2027."],
+["Produse și pagini","SEO pe top 48 de produse și 10 colecții; ghiduri pentru 17 categorii; pagina de produs „vizuală” la 80 de produse; 140 de poze de produs refăcute; avizele MS/IBA la 26 de produse; preț pe 100 g la 28 de produse; „lei pe porție” la 57; pagina Contact și „Despre noi” refăcute."],
+["Google, Bing și AI","~112 redirecturi 301 noi (1.183 de reguli); sitemap curățat și cereri de indexare; Merchant Center fără produse respinse; Google Business Profile completat; Bing Webmaster și Microsoft Merchant Center; schema de marcă, Wikidata, llms.txt, pagina pentru asistenți AI, ChatGPT Business Hub; Instagram și YouTube legate în Search Console."],
+["Coș, plată, livrare","e-mail obligatoriu la comandă; „Prime Coș” (estimarea livrării, „Merge perfect cu”, completare până la 300 lei, factură pe firmă cu CUI); Shopify Payments cu card, Apple Pay și Google Pay (15.11); stoc sincronizat din Oblio la 30 de minute; ofertă pe cantitate −3 % / −5 % (29.11); comandă minimă 100 lei (14.12); confirmarea pe WhatsApp a comenzilor ramburs (16.12)."],
+["E-mail și SMS","7 automatizări fără rezultat oprite; coș abandonat, bun venit și reaprovizionare refăcute; design comun; campanii: D3+K2, „stoc revenit” la crema de orez, Late Black Friday (2 e-mailuri + 1 SMS), Prime Puncte, creatina în plicuri, NAC + Zinc; Christmas Sale programat (4 e-mailuri + 2 SMS)."],
+["Fidelizare și afiliere","Prime Afiliați (aplicația proprie, în locul UpPromote, 15.11, 84 de afiliați); Prime Puncte (25.11, cu puncte retroactive pentru 874 de clienți); „Recomandă un prieten” (13.12); „Client Prime” din 7.01.2027."],
+["Recenzii","cererea de recenzie Judge.me refăcută; Trustpilot pornit (151 de invitații); răspunsuri la recenziile Google; Judge.me 398 de produs + 123 de magazin (14.12)."],
+["Reclame","agenția scoasă din Meta (18.10); campaniile reorganizate pe comenzi reale (19.11, aplicația Reclame Prime); plafon 4.000 lei pe lună din decembrie; ChatGPT Ads testat și oprit (0 comenzi)."],
+["Aplicații și viteză","9 aplicații dezinstalate (inclusiv UpPromote, Dondy, Delivery Estimator, Ablestar, vechiul Clarity); Google tag-ul nu se mai încarcă de două ori; LCP pe colecții de la 8–12 s la 4–6 s pe mobil în laborator (10.12); viteza reală: toate URL-urile „bune”."],
+["Social","Facebook și Instagram programate prin Zernio; Facebook 14 articole pe săptămână (11.12); Pinterest cu 209 pinuri (încă 0 vizite pe site)."]
+],
+"luni":[
+{"titlu":"Octombrie 2026","randuri":[
+["12–16.10","Audit SEO complet: titluri și descrieri noi la produse, colecții și articole; tema optimizată publicată (date structurate, viteză pe mobil)."],
+["13–15.10","Blogul curățat: 121 de articole reparate, duplicatele redirecționate; „Despre noi”, „Contact”, „Autor”, politicile și meniurile refăcute."],
+["15–18.10","SEO pe top 48 de produse și 10 colecții; 12 pachete cu FAQ; coduri de reducere curățate (43 șterse, plafon 20 %); newsletterul de duminică pornit."],
+["19–21.10","E-mail obligatoriu la comandă; texte noi la bara „livrare gratuită peste 300 lei”; coș abandonat refăcut. <b>Primul rezultat (13–19.10): comenzi +37 % față de media pe 90 de zile.</b>"],
+["22–23.10","Homepage fără duplicate; blog automat (1 articol pe zi); fluxul de reaprovizionare pornit; ghiduri pentru 17 categorii; Bing și Microsoft Merchant Center; banner de cookie-uri nou, Clarity doar după acord."],
+["26.10","31 de redirecturi; Search Console: sitemap curățat, indexare cerută, legături cu Merchant Center, Ads și GA4; site doar RO/RON."],
+["28.10–15.11","theMarketer doar după acord; test ChatGPT Ads (0 comenzi); pachetele Black Friday cu BF10."]]},
+{"titlu":"Noiembrie 2026","randuri":[
+["5–13.11","Poze din ședințele foto pe blog; pagina pentru asistenți AI și ChatGPT Business Hub; 28 de articole riscante ascunse; 50 de articole aduse la 100/100; e-mailuri „stoc revenit” la crema de orez."],
+["14–15.11","Stoc sincronizat din Oblio la 30 de minute; <b>Prime Afiliați</b> în locul UpPromote; <b>Prime Coș</b> (estimarea livrării, recomandări, completare până la 300 lei); <b>Shopify Payments</b> (card, Apple Pay, Google Pay)."],
+["16–17.11","<b>Pagina de produs vizuală</b> la 80 de produse; 140 de poze refăcute; caseta pentru cod de reducere; 15 articole rescrise după Search Console; eMAG cu 88 de oferte; 14 redirecturi pentru 404."],
+["19.11","<b>Reclamele reorganizate</b>: campanii Meta pe public nou, 3 campanii Google Search, PMax redus, ChatGPT Ads oprit."],
+["24.11","Pinterest; schemă BreadcrumbList + FAQ; 19 redirecturi pentru pachete; <b>Trustpilot</b>; <b>Google Business Profile</b> completat; Compari.ro; Google tag-ul nu se mai încarcă dublu."],
+["25–29.11","Factură pe firmă cu CUI în coș; <b>Late Black Friday</b> (−20 %, 25–28.11); <b>Prime Puncte</b>; FAQ pe 156 de articole; 11 „Ghid complet”; curățarea mențiunilor de sănătate; avize MS/IBA pe 26 de produse; <b>ofertă pe cantitate</b> (−3 % / −5 %)."],
+["30.11","Bugetele de reclame tăiate; plafon 4.000 lei pe lună."]]},
+{"titlu":"Decembrie 2026","randuri":[
+["1–7.12","Marca OSIM, Wikidata, llms.txt, Bing Places; Contact refăcut; „Adaugă la preferate în Google”; Instagram și YouTube în Search Console; prima comandă eMAG."],
+["7–10.12","Loturile 5–8 de articole programate (145); 76 de articole reparate la 100/100; pagina „magazin suplimente Sibiu”; temă nouă cu LCP mai mic pe colecții."],
+["11–14.12","Facebook 14 articole pe săptămână; buton „Întreabă despre acest produs”; prețuri noi (D3+K2, Magneziu, Omega-3 la 55 lei); 20 de pachete noi; „lei pe porție” la 57 de produse; „Recomandă un prieten”; Christmas Sale programat (21–27.12); comandă minimă 100 lei; 43 de linkuri interne spre paginile-pilon."],
+["16.12","<b>Confirmarea pe WhatsApp a comenzilor ramburs</b>, live."]]}
+],
+"alti":[
+["Scor Prime (Prime Vizibilitate)","88,2 (17.11)","95,5 (30.11–10.12)","sănătatea SEO a site-ului"],
+["Radar AI (ChatGPT + Gemini)","14,7 (29.11)","19,9 (7.12); share of voice 15,6 % pe ChatGPT (14.12)","cât de des ne recomandă AI-ul"],
+["Clicuri gratuite în Google Shopping (Merchant Center)","–","2.330 în 28 de zile, +94 % (28.11)","listările gratuite de produse"],
+["Comenzi cu 2+ bucăți din același produs","25,9 % (înainte)","42,9–46,7 % (după oferta pe cantitate, 30.11–13.12)","oferta −3 % / −5 %"],
+["Coș mediu la comenzile fără cod","248,60 lei (26.10–22.11)","270–275 lei (30.11–13.12)","oferta pe cantitate și pachetele"],
+["Recenzii Judge.me pe produse","329 (23.10)","398 (14.12)","cererea de recenzie refăcută"],
+["Creatina în Google (căutarea „creatina”)","21 (23.11)","32 (14.12)","<b>scade</b>: Creapure 500 g fără stoc din 29.11; colecțiile de creatină sunt planificate pentru ianuarie"],
+["Pinterest","0","209 pinuri, 0 vizite pe site","verificarea de oprire pe 15.02.2027"]
+]}

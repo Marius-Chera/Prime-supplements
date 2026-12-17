@@ -1,0 +1,74 @@
+[
+ {
+  "nou": false,
+  "ce": "Paginile de pe pozițiile 4–10 cu multe afișări, duse în top 3",
+  "dece": "Cea mai mare rezervă: afișările fără „prime” au crescut, clicurile nu. Lotul 1 (D3+K2, Pudră proteică, Scorțișoară Ceylon) e gata din 7.12 și așteaptă „da” (<i>google/PAS6-LOT1-PROPUNERE-2026-12-07.md</i>); apoi lotul 2: ceai diuretic, taurină, Thermo Core, colecția Cremă de orez. Țintă: clicurile fără „prime” de la ~11 la 30 pe zi până în T3.",
+  "cand": "ianuarie, după încheierea core update-ului · Claude, aprobă Marius"
+ },
+ {
+  "nou": false,
+  "ce": "Coșul mediu înapoi la ~300 lei",
+  "dece": "Coșul a scăzut de la 298–315 lei (toamna 2025) la 256–276 lei. Fiecare +10 lei pe coș la ~550 de comenzi pe lună înseamnă ~5.500 lei pe lună în plus fără un client în plus. Pârghia P2 din <i>analiza-piata-2026-12-13/PLAN-4-MILIOANE-2027.md</i>: pachete pe obiectiv, formate mari, „cumpără 2” (reducerea de cantitate există din 29.11), Prime Puncte.",
+  "cand": "februarie · Claude propune, aprobă Marius"
+ },
+ {
+  "nou": false,
+  "ce": "Creatina: stocul Creapure și colecțiile dedicate",
+  "dece": "Căutarea „creatina” a coborât de pe locul 21 (23.11) pe 32 (14.12), iar vizitele gratuite pe paginile de creatină au scăzut săptămână de săptămână; Creapure 500 g e fără stoc din 29.11. Colecțiile de creatină sunt deja planificate pentru ianuarie (jurnalul, 13.12). Creatina e al treilea produs în regula reclamelor, deci contează și pentru Meta.",
+  "cand": "ianuarie · stocul: Marius; paginile: Claude"
+ },
+ {
+  "nou": true,
+  "ce": "Căutarea de pe site: ce caută oamenii și ce găsesc",
+  "dece": "Pagina de rezultate e a doua cea mai vizitată (1.086 de vizualizări în 30 de zile). Din înregistrările Clarity și din raportul de căutări din Shopify scoatem cuvintele fără rezultate sau cu rezultate proaste (ex. „whey”, „proteina”, „creatina”, greșeli de scriere) și le legăm de produsele potrivite (sinonime, redirecționări de căutare).",
+  "cand": "ianuarie · Claude (doar citire, apoi propunere)"
+ },
+ {
+  "nou": true,
+  "ce": "Mai puține plecări imediate: produsul sus în articole și pe mobil",
+  "dece": "19,4 % dintre vizitatori pleacă în câteva secunde, iar derularea medie e 26 %. Cei veniți din Google pe articole trebuie să vadă în primul ecran produsul potrivit și caseta „Pe scurt”. Măsurăm în Clarity pe 10 articole cu cele mai multe afișări înainte și după. Designul doar cu aprobarea ta.",
+  "cand": "februarie · Claude propune cu poze, aprobă Marius"
+ },
+ {
+  "nou": true,
+  "ce": "Eroarea JavaScript „addEventListener” găsită și reparată",
+  "dece": "23 % din erorile din Clarity vin dintr-un script care caută un element ce nu există pe pagină. Pe pagina unde apare, o funcție (de ex. un buton, un widget) poate să nu meargă. Se găsește din înregistrările Clarity, se repară pe o copie a temei.",
+  "cand": "ianuarie · Claude, publicarea o faci tu"
+ },
+ {
+  "nou": false,
+  "ce": "Igiena SEO și AI din auditul din 9.12",
+  "dece": "12 linkuri prin redirect, llms.txt cu produse și articole, schema magazinului fizic: așteaptă „da” (<i>audit-seo/PLAN-ACTIUNE.md</i>). Sunt pași mici care ajută paginile să urce și să fie citate de AI (261 de clicuri din AI în 28 de zile, 12 % din Google).",
+  "cand": "ianuarie · Claude, aprobă Marius"
+ },
+ {
+  "nou": false,
+  "ce": "Linkuri externe și mențiuni (CSU Sibiu, cluburi, parteneri)",
+  "dece": "Pozițiile 4–10 se urcă mai greu fără linkuri din alte site-uri. 26 de ținte și 9 mesaje sunt gata din 9.12 (<i>seo/LINKURI-TINTE-2026-12-09.md</i>); primele 3 așteaptă „da”.",
+  "cand": "ianuarie–martie · Marius trimite / aprobă"
+ },
+ {
+  "nou": false,
+  "ce": "Clienții noi de acum transformați în clienți care revin",
+  "dece": "Octombrie–noiembrie au adus ~550 de comenzi de la clienți noi, dublu față de 2025. În 2026, clienții care revin au adus ~65 % din vânzări. Fluxurile theMarketer (bun venit, reaprovizionare), Prime Puncte, „Recomandă un prieten” și „Client Prime” (din 7.01) sunt pârghia P1; de urmărit lunar „comenzi de la clienți care revin”.",
+  "cand": "continuu · raportul din ziua 2"
+ },
+ {
+  "nou": false,
+  "ce": "Reclamele: doar campaniile care trec de prag, în plafonul de 4.000 lei",
+  "dece": "Regulile sunt în <i>reclame-prime/STRATEGIE-2027-Q1.md</i> și în raportul din 16.12: verificări pe 15.01, 15.02, 15.03, ROAS real ≥ 3,5 în T1. Datele de aici arată că magazinul crește și cu reclame mai puține.",
+  "cand": "15.01, 15.02, 15.03 · Claude propune, aprobă Marius"
+ },
+ {
+  "nou": true,
+  "ce": "Februarie și decembrie: lunile slabe pregătite din timp",
+  "dece": "Decembrie 2025 a fost cea mai slabă lună (61 mii lei), februarie 2026 a doua (89 mii lei). Pentru februarie 2027: articole și e-mailuri „formă după sărbători” pregătite din ianuarie (în limita a 4 e-mailuri + 2 SMS pe campanie), fără coduri noi de reducere.",
+  "cand": "pregătire în ianuarie · Claude, aprobă Marius"
+ },
+ {
+  "nou": true,
+  "ce": "Istoricul Google păstrat: export Search Console în BigQuery",
+  "dece": "Search Console păstrează doar 16 luni și are date abia din 11.10.2026. Exportul gratuit (decizia G4 din 26.10, încă deschisă) păstrează tot istoricul, ca în decembrie 2027 să putem compara an la an și pe Google, nu doar pe vânzări.",
+  "cand": "când decizi · Marius (setare de cont)"
+ }
+]

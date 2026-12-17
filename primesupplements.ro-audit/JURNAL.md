@@ -4347,3 +4347,14 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - **Clarity, 30 de zile (`z268w804fi`, doar vizitatorii cu acord):** 8.551 de sesiuni, 5.520 de utilizatori, 2,25 pagini pe sesiune, derulare 26 %, quick backs 19,4 %, dead clicks 4,8 %, rage clicks 0,07 %, viteză 88/100 (LCP 1,4 s, INP 180 ms, CLS 0). /search are 1.086 de vizualizări. Cea mai frecventă eroare JS de pe site: `addEventListener` pe null (23 % din erori).
 - Acces: browserul aplicației nu mai e logat la Google, așa că am citit din Chrome (`/u/1/`). Sesiunea Clarity expirase și am reintrat cu „Sign in to Google” → contact@ (doar am ales contul).
 - 17.12 (continuare): programată sarcina **`pinterest-verificare-finala-15-02`** (o singură dată, luni 15.02.2027, 10:00; Marius: „Da, programeaz-o”). Face doar citire: vizitele și comenzile din Pinterest în Shopify, statisticile Pinterest și pinurile publicate pe zile. Aplică regula din 15.12 (sub ~20 de sesiuni pe lună din Pinterest → recomandare de oprire a cozii) și scrie raportul în `social/pinterest/RAPORT-PINTEREST-2027-02-15.md`. Decizia rămâne a lui Marius.
+
+## 2026-12-17 – Raport PDF: evoluția după modificări (oct.–dec. 2026) și estimări 2027 (doar citire)
+- Marius: „da-mi un raport complet despre evolutia din ultimele 2-3 luni dupa ce am inceput noi modifcarile… daca suntem in crestere sau in progres si estimari si sugestii pentru 2027, raport pdf”.
+- Rezultat: `rapoarte/evolutie-2026-12-17/Prime_Supplements_Evolutie_oct-dec_2026_si_2027.pdf` (14 pagini). Rezumatul: `RAPORT-EVOLUTIE-2026-12-17.md`. Scriptul și datele brute sunt în același folder.
+- Concluzia: creștere reală.
+  - Vânzări online față de 2025: +15 % în iul.–sept., +50 % pe 1.10–16.12 (441.724 lei față de 294.429). Comenzi +72 %. Comenzile clienților noi s-au dublat în oct.–nov.
+  - GSC: afișări +27 %, clicuri +26 %, indexate 605 → 673. Clicurile fără „prime” au rămas pe loc.
+  - Probleme: coș mediu mai mic, săptămânile de după 15.11 mai slabe (sezon), plecări imediate 19 %, „creatina” pe locul 32.
+- 2027, doar online: prudent 1,83 mil. / de bază 1,98 mil. (+15 %) / optimist 2,15 mil. lei. Sunt legate de raportul de reclame din 16.12 și de planul de 4 milioane.
+- 12 sugestii (5 noi, 7 deja în planuri). Nimic modificat pe site, în reclame sau în setări.
+- Date noi citite: ShopifyQL (vânzări, comenzi și AOV pe lună și pe săptămână din 2025), GSC zilnic 11.10–16.12 (total și fără „prime”; proprietatea are date doar din 11.10), cronologia din JURNAL făcută de un subagent (`date/cronologie-modificari-din-jurnal.md`).

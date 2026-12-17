@@ -277,7 +277,8 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 ## Deschise din 13.12 (analiza concurenței, runda 2)
 - [ ] **Card cadou (17.12, LIVE):** activat, produsul e Ciornă cu cele 7 valori, poza și SEO. Expirarea e setată la 1 an.
-  - **Marius:** publică tema „Prime – card cadou pe prima pagină (17.12)” (bara de sus + bannerul de pe prima pagină). Apoi se șterg cele 5 șabloane de test `page.t*` din editorul de cod.
+  - Tema „Prime – card cadou pe prima pagină (17.12)” e publicată (bara de sus + bannerul). Rămân de șters, din editorul de cod (Chrome), cele 5 șabloane goale de test: `page.t1`–`page.t4` și `page.test-card-cadou` (nu se văd pe site).
+  - Anunțat pe 17.12: postare FB + IG + story (publicate la 12:12) și e-mail theMarketer la toți abonații, azi la 18:00, test A/B 50/50 pe subiect (campania 6b23b9a11c6feef82c00eb82). De citit raportul a doua zi: ce subiect a câștigat, câte carduri s-au vândut.
   - LIVE din 17.12 (tema publicată, produsul Activ). Rămâne: contabila nouă confirmă din ianuarie tratamentul (419 / 7588), iar la final de lună se trimite CSV-ul din Total Admin → Contabilitate → Carduri cadou. Contabila nouă confirmă din ianuarie. Detalii: `produse/card-cadou-explicat-2026-12-17/produs/PRODUS-CARD-CADOU.md`.
 - [x] **Client Prime:** plicul cadou se termină pe 6.01, reducerea e programată din 7.01, iar sarcina locală pornește tierEnabled pe 7.01 la 00:10.
 - [ ] **Pachetele vechi** (5, stoc 0): „da” pentru arhivare + redirect spre cele noi (`produse/pachete-2026-12-13/PACHETE-REFACUTE-SI-NOI.md`).

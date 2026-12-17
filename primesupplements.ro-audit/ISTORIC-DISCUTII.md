@@ -1311,8 +1311,22 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
   Rămân deschise:
   - Water Out recategorisit (așteaptă decizia lui Marius);
-  - nattokinaza: 60 sau 80 de capsule?;
   - restul din ordinea din raport.
+- 17.12.2026: Marius: nattokinaza are **60 de capsule** („corecteaza apoi peste tot cu 60 capsule”). Adresa devine `enzima-nattokinaza-60-caps`, cu redirect 301.
+- 17.12.2026: Marius: **„fixeaza in continuare tot ce mai e de fixat”** (auditul de produse). Am considerat că acoperă:
+  - adresele cu „ț”;
+  - categoria Google a lui Water Out (doar categoria, nu tipul sau colecțiile);
+  - `validFrom` în schema, pe o copie de temă;
+  - cererile de indexare în GSC;
+  - golirea prețului vechi egal pe 28.12.
+
+  Rămân la Marius:
+  - codurile de bare Whey Go;
+  - tipul de produs al lui Water Out;
+  - contul Merchant 5079310416;
+  - publicarea temei.
+
+  ProductGroup se face doar împreună cu scorul Prime.
 - 17.12.2026: contractul-cadru de revânzare cu livrare directă (Medicinas) aprobat de Marius fără modificări („E bun așa”): preț de revânzare liber, preaviz 15 zile la prețuri, valabilitate min. 6 luni, reclamații 5 zile lucrătoare, retururi sigilate 30 de zile, transport retur/nelivrat pe revânzător, fără reclame plătite pe marca noastră, durată nedeterminată, preaviz 30 de zile. Poate servi ca model și pentru alți revânzători online.
 - 17.12.2026: **Pozele AI pentru eMAG se fac cu OpenArt** (Marius: „fă cu OpenArt”), cât timp creditul Gemini e terminat. Se generează pe ambalajul real și se salvează în folderul OpenArt „eMAG poze produse” și în Shopify Files (`emag-lifestyle-*`). Pe eMAG le aplică `prime-emag/catalog/poze-ai-emag.json`, nu se atașează automat pe produsele din magazin.
 - 17.12.2026: **eMAG – excepție de la EAN doar pentru hainele Prime** (Marius: „Doar hainele Prime”). MNX, prosopul și centura rămân deoparte deocamdată. MNX nu intră în cererea de excepție, pentru că e marca altei firme: ar trebui cerute EAN-urile de la furnizor. Cererea: `emag/CERERE-EXCEPTIE-EAN-HAINE-PRIME-2026-12-17.md`.

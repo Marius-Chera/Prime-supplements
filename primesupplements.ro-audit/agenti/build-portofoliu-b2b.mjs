@@ -112,7 +112,7 @@ const groups = [
       blurb: "Extract de silimarină (armurariu), 80 de capsule." },
     { name: "Spirulină – 80 capsule", handle: "spirulina-80-caps", base: 75, b2b: 43, vat: 21,
       blurb: "Spirulină în capsule, 80 de capsule." },
-    { name: "Nattokinază – 60 capsule", handle: "enzima-nattokinaza-80-caps", base: 60, b2b: 35, vat: 21,
+    { name: "Nattokinază – 60 capsule", handle: "enzima-nattokinaza-60-caps", base: 60, b2b: 35, vat: 21,
       blurb: "Enzimă nattokinază 100 mg, 60 de capsule." },
     { name: "Testo Revive tinctură – 500 ml", handle: "testo-revive-500-ml", base: 73, b2b: 42, vat: 21,
       blurb: "Tinctură din plante (tribulus, maca, ginseng), 500 ml, gama Prime Health." },

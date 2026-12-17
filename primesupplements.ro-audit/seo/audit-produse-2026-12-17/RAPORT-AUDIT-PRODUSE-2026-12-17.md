@@ -50,6 +50,8 @@ Verificările pe fiecare produs:
 
 **De ce contează:** un pachet neindexat nu apare nici în căutare, nici în AI Overviews. Pachetele sunt și singurele pagini fără categorie Shopify (19) și fără colecție în breadcrumb (39).
 
+**17.12:** cele 7 pachete făcute cu aplicația Shopify Bundles (Duo Capsule Thermo Core + Water Out, Trio cremă de orez 3 arome, Rutina zilnică, Mic dejun 2 kg, cele 2 seturi Hammer, Recuperare EAA) sunt doar pe site și Shop. Canalele Google & YouTube și Facebook & Instagram le refuză („does not support variant-fixed bundles”). E o limită Shopify, nu o setare greșită. Merchant Center primește produsele prin Simprosys, nu prin acest canal.
+
 **Reparația:**
 - (a) „Solicită indexarea” în GSC pentru cele 10 pachete cu cele mai multe vânzări (10 pe zi e limita GSC). Eu pot pregăti lista, iar cererea se face din contact@.
 - (b) Linkuri interne spre pachete din paginile produselor componente (secțiunea „Cumpără în pachet”, dacă tema o are) și din colecția Reduceri.
@@ -72,7 +74,7 @@ Verificările pe fiecare produs:
 **De ce contează:** stelele apar în Google și în Shopping și cresc CTR-ul. Recenziile sunt semnalul de încredere cu cea mai mare greutate pentru ChatGPT și Gemini când recomandă un magazin. În scorul de site din Prime Vizibilitate sunt 5 puncte, care nu se pot lua altfel.
 
 **Reparația:**
-- Fluxul de cerere de recenzie **e deja aprobat de pe 16.11** (`recenzii/`, E1 + E2) și așteaptă doar rularea textului pentru extensie (configurare + test la Marius și Adelina). Asta e pasul cu cel mai mare câștig din tot raportul.
+- **Corectură 17.12:** fluxul Judge.me **merge din 24.11** (`recenzii/10-RAPORT-EXTENSIE-JUDGEME-2026-11-24.md`, rularea 3: cerere la 10 zile după expediere, memento la 7 zile, cupon 12 %). De atunci vin 4–15 recenzii pe săptămână (`recenzii/SAPTAMANAL-*.md`). Rămân doar textele din `recenzii/13-TEXT-EXTENSIE-AUDIT-PUNCTUL-1-2026-12-10.md` (3 corecturi de text, 8 răspunsuri). Fraza veche: fluxul de cerere de recenzie **e deja aprobat de pe 16.11** (`recenzii/`, E1 + E2) și așteaptă doar rularea textului pentru extensie (configurare + test la Marius și Adelina). Asta e pasul cu cel mai mare câștig din tot raportul.
 - **Fără recenzii inventate:** regula din 23.10 și Legea 363/2007 rămân valabile.
 
 ### 4. Poze: 69 de suplimente și alimente au doar 1–3 imagini
@@ -89,7 +91,7 @@ Pagina vizuală are poze în metafield-uri, dar **Google Shopping, Google Images
 Sursa: întâi `D:\Prime Supplements` și `POZE-PRODUSE.md`, prin reutilizare, după regulile din 25.11 și 1.12. Ordinea: produsele din reclame (crema de orez, Prime Whey, creatină), apoi top vânzări.
 
 ### 5. ✅ REZOLVAT 17.12: preț pe unitate lipsă la 52 de suplimente și alimente
-> **Făcut 17.12.2026:** setat pe 51 de produse, cu cantitatea netă din titlu: Frutilu 10 g, set 180 g, pulberi 500 g / 660 g / 1 kg (la 100 g), tincturi, colagen și shoturi (la 100 ml), capsule și plicuri pe bucată (ITEM). Prețul, stocul și statusul n-au fost atinse. **Nattokinaza** a rămas fără: titlul spune 60 de capsule, adresa 80, deci trebuie verificat pe ambalaj.
+> **Făcut 17.12.2026:** setat pe 51 de produse, cu cantitatea netă din titlu: Frutilu 10 g, set 180 g, pulberi 500 g / 660 g / 1 kg (la 100 g), tincturi, colagen și shoturi (la 100 ml), capsule și plicuri pe bucată (ITEM). Prețul, stocul și statusul n-au fost atinse. **Nattokinaza:** Marius a confirmat pe 17.12 că are 60 de capsule. Prețul pe unitate e pus (0,80 lei/capsulă), iar adresa paginii e acum `enzima-nattokinaza-60-caps`, cu redirect 301 de la cea veche. Am schimbat și linkurile din cele 3 articole despre nattokinază, nota din pagina vizuală și cheile din eMAG, portofoliul B2B, catalogul Medicinas și calendarul de articole. Scor: SEO 100 / AI 100.
 **Ce am găsit:** câmpul Shopify „preț unitar” (`unitPriceMeasurement`) e gol la 52 de produse: toate Frutilu, vitaminele, mineralele, pre-workout-urile, Omega-3, colagenul, Cardio Calm, Testo Revive. E pus la creatină (29.11), Prime Whey și cremele de orez.
 
 **De ce contează:**
@@ -112,7 +114,9 @@ Sursa: întâi `D:\Prime Supplements` și `POZE-PRODUSE.md`, prin reutilizare, d
 ### 8. Variante fără ProductGroup (143 de produse) + avertismentul „validFrom” din GSC
 - **Ce am găsit:** produsele cu arome, mărimi sau gramaje apar ca un Product cu mai multe oferte, nu ca ProductGroup cu `hasVariant` / `variesBy`. Tot aici, Search Console arată „Missing field validFrom (in offers)” pe toate cele 77 de produse din raportul Merchant listings. E doar avertisment, nu eroare.
 - **De ce contează:** e marcajul recomandat de Google pentru variante. Fiecare aromă sau mărime poate apărea separat, cu poza și prețul ei, în rezultatele de cumpărături.
-- **Reparația:** o singură schimbare în snippet-ul de schema al temei (ProductGroup + `variesBy` aromă/mărime/culoare + `validFrom` la ofertele cu preț redus), pe o copie nepublicată, testată în Rich Results Test. Subiectul e deja în planul vechi (`SCHEMA-18`), unde era legat de comasarea culorilor MNX. Partea de schema se poate face separat, fără redirecturi.
+- **17.12:** `validFrom` adăugat la fiecare ofertă (data publicării produsului) în copia **„Prime – validFrom în schema produselor (17.12)” (194695397751)**, făcută din tema live. JSON-ul e valid pe 6 produse testate, iar FAQ-ul a rămas. **O publică Marius.** Fișier: `tema/schema-product-enhanced.liquid`.
+- **ProductGroup, amânat:** schema Prime (`scripts/scor-produs`) numără fiecare `Product` și marchează „Product ×N” ca dublură. Un ProductGroup cu `hasVariant` ar coborî scorul pe 143 de produse. Se face doar împreună cu modificarea scorului (și în Prime Vizibilitate), cu test în Rich Results.
+- **Reparația propusă inițial:** o singură schimbare în snippet-ul de schema al temei (ProductGroup + `variesBy` aromă/mărime/culoare + `validFrom` la ofertele cu preț redus), pe o copie nepublicată, testată în Rich Results Test. Subiectul e deja în planul vechi (`SCHEMA-18`), unde era legat de comasarea culorilor MNX. Partea de schema se poate face separat, fără redirecturi.
 
 ### 9. ✅ REZOLVAT 17.12: descrieri sub prag (24 de produse)
 > **Făcut 17.12.2026:** cele 16 produse sub pragul scorului oficial au acum 354–442 de cuvinte. La final au primit secțiunea „Pe scurt despre …”, cu 4 subtitluri, scrisă doar din datele de pe pagină și de pe etichetă. Nu am pus întrebări, pentru că produsele au deja tabul „Întrebări frecvente”. Cele 7 pachete trec pragul pentru tipul lor (150 de cuvinte). Backup: `descrieri-vechi/`; textele noi: `descrieri-noi/`. **Rescor oficial (17.12, unul câte unul): toate 16 + pachetul de imunitate au SEO 100 / AI 100** (`descrieri-noi/rescor-2026-12-17.txt`).
@@ -125,11 +129,12 @@ Prime Whey 1 kg și 2 kg, Daily Vitamin, zinc, vitamina C, taurină, L-carnitin�
 > **Făcut 17.12.2026:** categoria pe cele 19 pachete (cea a produsului principal; pachetul de dietă pe „Vitamins & Supplements”, nu „Weight Loss”) și „T-Shirts” pe cele 2 tricouri. Water Out a rămas neatins, pentru că e decizia ta.
 - 19 pachete fără categorie (vezi 1c).
 - 2 tricouri Prime pe „Uncategorized”: `tricou-gym-supradimensionat-lejer-burgundy-prime`, `…-roz-pastel-prime` → „T-Shirts”.
+- ✅ 17.12: **categoria Google a lui Water Out (ambele) e acum „Herbal Supplements”**. Tipul de produs („Arzătoare de grăsimi”, care mută produsul în colecții) a rămas neatins: îl decide Marius.
 - **Water Out 500 ml și 120 capsule:** tip „Arzătoare de grăsimi” și categoria „Weight Loss Supplements”. E un diuretic din plante cu aviz IBA, iar regula din 29.11 spune **fără slăbire**. Le-aș trece pe tipul „Suplimente din plante” și categoria „Herbal Supplements”. Atenție: tipul de produs mută produsul și în colecțiile automate. **De confirmat de tine.**
 - Q10, nattokinaza și NAC au categoria generală „Vitamins & Supplements”. Merge, dar se poate mai exact.
 
 ### 12. Mărunțișuri tehnice
-- 2 tricouri au „ț” în adresă (`tricou-sala-oversized-barbați-prime-galben-pastel`, `…-turcoaz-intense`). Merg, dar adresa devine `barba%C8%9Bi` când e distribuită. Le schimbăm în `barbati` cu redirect 301 automat.
+- ✅ 17.12: adresele schimbate în `barbati`, cu redirect 301 verificat. 2 tricouri aveau „ț” în adresă (`tricou-sala-oversized-barbați-prime-galben-pastel`, `…-turcoaz-intense`). Merg, dar adresa devine `barba%C8%9Bi` când e distribuită. Le schimbăm în `barbati` cu redirect 301 automat.
 - ✅ (17.12: 159 de caractere) 1 pachet cu meta description de 108 caractere (`pachet-imunitate-iarna-vitamina-c-zinc-d3-k2`; ținta 110–170).
 - 4 poze sub 800 px: câte una la Prime Whey 1 kg, Nitrox, Water Out capsule și maiou stringer alb.
 - **Card cadou (nou):** scor SEO 70 (pentru un card cadou nu se aplică ingrediente sau doză, deci e normal) și neindexat încă. De verificat să nu intre în feed-ul Google Shopping ca produs fizic.
@@ -158,16 +163,16 @@ Prime Whey 1 kg și 2 kg, Daily Vitamin, zinc, vitamina C, taurină, L-carnitin�
 ## Ordinea propusă (fiecare doar cu „da”)
 | # | Ce | Cine | Câștig |
 |---|---|---|---|
-| 1 | Pornirea fluxului de cerere de recenzie (aprobat 16.11) | Marius, cu textul pentru extensie | stele + încredere AI pe tot catalogul |
+| 1 | ✅ Fluxul de cerere de recenzie merge din 24.11 (corectat 17.12); rămân textele din `recenzii/13-…` | Marius, cu textul pentru extensie | stele + încredere AI pe tot catalogul |
 | 2 | ✅ Breadcrumb fără colecțiile sezoniere (publicat de Marius 17.12) | făcut | – |
-| 3 | Cerere de indexare pentru pachete + categoria Shopify pe 19 pachete + 2 tricouri | Claude (date) / contact@ (GSC) | 24 de pagini noi în Google |
+| 3 | ✅ Cereri de indexare GSC pentru 10 pachete (17.12) + categoria Shopify pe 19 pachete + 2 tricouri | Claude (date) / contact@ (GSC) | 24 de pagini noi în Google |
 | 4 | Coduri de bare Whey Go (2 cutii) + verificarea codurilor 400… pe ambalaj | Marius citește codurile, Claude le corectează | Merchant curat |
 | 5 | ✅ FAQPage din tab la 4 produse: copia 194695037303, **de publicat de Marius** | Claude / Marius publică | FAQPage pe 4 pagini |
 | 6 | ✅ Preț pe unitate la 51 de produse (17.12; nattokinaza de verificat) | făcut | Shopping + conformitate |
 | 7 | Poze noi pe cele 68 de suplimente și alimente (în lucru din 17.12, sesiune separată, cerut de Marius) | Claude | Shopping, Google Images, AI |
-| 8 | ProductGroup + validFrom în schema (temă, copie) | Claude, Marius publică | variante în Shopping |
+| 8 | ✅ validFrom: tema „Prime – validFrom în schema produselor (17.12)” (194695397751), de publicat de Marius; ProductGroup amânat (vezi §8) | Claude, Marius publică | variante în Shopping |
 | 9 | ✅ Descrieri la 16 produse + categoria pe 19 pachete și 2 tricouri (17.12); Water Out recategorisit rămâne | Claude, Water Out cu acordul tău | prag atins + conformitate |
-| 10 | Curățenie: preț vechi egal (după 27.12), adrese cu „ț”, cont Merchant în plus | Claude / Marius | ordine |
+| 10 | ✅ adrese cu „ț” (17.12); preț vechi egal: sarcină programată pe 28.12, 10:00; cont Merchant în plus rămâne la Marius | Claude / Marius | ordine |
 
 ## Fișiere
 - `ANEXA-PE-PRODUS.md` și `.csv`: fiecare produs cu scorul SEO/AI, recenziile, pozele, numărul de cuvinte și toate problemele lui.

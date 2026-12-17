@@ -1257,4 +1257,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - raportul lunar pentru contabilă e în Total Admin.
   Termenii sunt publicați. Produsul pornește după ce Marius activează cardurile cadou în admin.
 
-- **17.12.2026 – prag afiliați 400 lei:** Marius: „Da, 400 pentru toți”. Minimul pentru voucher (PF) și pentru cererea de plată (PFA/SRL) scade de la 500 la 400 lei. Înlocuiește regula din 14.11. Contractele încă scriu 500.
+- **17.12.2026 – prag afiliați 400 lei, TEMPORAR (doar decembrie):** Marius: „Da, 400 pentru toți”, apoi „din ianuarie revenim la 500 lei”. Minimul pentru voucher (PF) și pentru cererea de plată (PFA/SRL) e 400 lei până la 31.12.2026. Din 1.01.2027 revine la 500 (regula din 14.11), cu memento programat. Contractele rămân la 500.

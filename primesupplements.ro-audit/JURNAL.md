@@ -4383,7 +4383,7 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - Setarea `minPayout` din `app_settings.program` (D1 prime-afiliati) e acum 400 (înainte 500, din 14.11). Rând în `audit_log` („setari”, minPayout 400).
 - Se aplică imediat tuturor: PF își generează voucherul de la 400 lei credit; PFA/SRL pot cere plata de la 400 lei aprobați. Portalul, panoul de admin și e-mailul de bun venit iau suma din setare.
 - Cod: mesajul pentru PF din `portal.ts` avea „500 lei” scris direct, acum folosește setarea. Comentariile din cod au fost actualizate. 60/60 teste, deploy versiunea 2d6022a5. Commit local în prime-afiliati.
-- Rămas: contractele afiliaților (`afiliati/contracte-sportivi/`) scriu încă 500 lei. Un prag mai mic e în favoarea lor, dar textul trebuie actualizat pentru contractele noi.
+- Marius (17.12): pragul de 400 e temporar, „din ianuarie revenim la 500 lei”. Contractele rămân la 500 (nu se modifică). Memento programat: sarcina locală `prime-afiliati-prag-500-ianuarie`, 1.01.2027 la 9:00 (schimbarea doar cu „da”), trecut și în DE-FACUT.
 
 ## 2026-12-17 – Pasul 6, lotul 1: tabelul celor 4 proteine mutat pe tema actuală (Marius: „Da, pornește-l”)
 - Articolele lotului 1 (D3+K2, Scorțișoară Ceylon) erau deja live din 7.12. Rămăsese doar tabelul de pe colecția Pudră proteică, pus atunci pe tema-copie 194588082551. Copia aceea e din 7.12 și NU mai trebuie publicată: i-ar lipsi tot ce s-a schimbat pe temă de atunci (comanda minimă 100 lei, lei pe porție, butonul asistentului etc.).

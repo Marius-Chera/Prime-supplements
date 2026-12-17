@@ -9,15 +9,17 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - **[Reclame 2027, strategia Q1 – `reclame-prime/STRATEGIE-2027-Q1.md` §7]:** ~~~7.12 verificarea reclamelor din decembrie~~ făcută 10.12 (raportul de mai sus); ~20.12 propunerea Search Creatină spre micronizată + textele de ianuarie; 31.12 bugetele de ianuarie + PMax oprit dacă rămâne sub ROAS 1; verificări 15.01, 15.02, 15.03 (cu „da”). ~25.02: audiențele calde și propunerea pentru testul pe public cald din martie (aprobat 1.12, max 5 lei/zi).
 
 ## Deschis
+- [ ] [Marius, în weekend] **Shopify: verificarea în doi pași** pentru contul cu marius.chera@yahoo.com (obligatorie din 16.12, altfel nu mai intră în admin; recomandat passkey) – `email-contact/VERIFICARE-MAILURI-17-12-DUPA-AMIAZA.md`.
+- [ ] **Stay Fit Iride a devenit S.R.L.** (același CUI 41700478): la **prima factură** nouă către ei, denumirea clientului se actualizează în Oblio la STAY FIT IRIDE S.R.L. (decizia lui Marius 17.12: nu în avans, ci la prima factură).
 
 - **Audit produse 17.12 (`seo/audit-produse-2026-12-17/RAPORT-AUDIT-PRODUSE-2026-12-17.md`, § „Ordinea propusă”)**: ~~breadcrumb~~ PUBLICAT 17.12; ~~poze pe 68 de produse~~ FĂCUT 17.12; ~~descrieri la 16 produse, meta pachet imunitate, categoria pe 19 pachete + 2 tricouri, preț pe unitate pe 51 de produse~~ FĂCUTE 17.12. **De publicat de Marius:** tema „Prime – FAQ din tab la 4 produse (17.12)” (194695037303), care pune FAQPage la Combat Pro, Combat Pro 2.0, Emperor Mass și Creatine RTG. Rămân, fiecare doar cu „da”:
-  - (1) fluxul de cerere de recenzie (aprobat 16.11, așteaptă textul pentru extensie);
+  - **De publicat de Marius:** tema „Prime – validFrom în schema produselor (17.12)” (194695397751). Pe pagină nu se schimbă nimic vizibil.
+  - (1) recenzii: fluxul merge din 24.11; rămân textele din `recenzii/13-TEXT-EXTENSIE-AUDIT-PUNCTUL-1-2026-12-10.md`;
   - (3) cererea de indexare a celor 24 de pachete în GSC;
   - (4) codurile Whey Go de 12 cifre și codurile 400…;
-  - nattokinaza: 60 sau 80 de capsule (titlul și adresa se contrazic; după răspuns se pune și prețul pe unitate);
-  - (8) ProductGroup + validFrom;
-  - Water Out recategorisit;
-  - (10) compare_at după 27.12, adresele cu „ț”, contul Merchant 5079310416.
+  - (8) ProductGroup: amânat, pentru că cere și modificarea scorului Prime (validFrom e în tema de publicat);
+  - Water Out: categoria Google e făcută (Herbal Supplements); tipul de produs „Arzătoare de grăsimi” (colecțiile) îl decide Marius;
+  - (10) prețul vechi egal: sarcină programată pe 28.12, 10:00; ~~adresele cu „ț”~~ făcut 17.12; contul Merchant 5079310416 (decizia lui Marius).
 
 - **[ianuarie 2027] Comanda MNX** (`produse/mnx-comanda-ianuarie-2027/`): propunere 130 buc. / 3.882 € (76 buc. / 2.280 € disponibile pe B2B pe 17.12). Marius alege: trimite PDF-ul în engleză patronului MNX sau o pun eu în coșul B2B (el plasează). Înainte: rulez din nou `citeste-b2b-variante.mjs` + `calculeaza-comanda.mjs` + `build-pdf.mjs` cu stocul și vânzările zilei.
 - **MNX – coduri de hotărât (17.12, nu s-au schimbat pe site):** Hanorac Original roșu L are SKU 50014606 (pe B2B = Hanorac Motion negru 3XL; corect 50011903; în tabel 50018003); pantaloni scurți Hammer negri (site S/M 60012601, L/XL 60012602; B2B S/M 60012602, L/XL 60012603) și albi (site L/XL 60012901; B2B 60012901 = S/M, L/XL 60012902); maiou baschet negru cu același SKU 40111001 pe ambele mărimi (L/XL = 40111002); 10023204 (tricou Edge alb crem 4XL/5XL) stă la maioul Edge alb crem – mutarea cere ștergerea variantei, doar cu „da”. Întâi se verifică codurile în Oblio.

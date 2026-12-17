@@ -121,6 +121,8 @@ Avem trei variante, de la cea mai bună la cea mai simplă:
 
 Oricare variantă alegem, **pregătirea e aceeași** (fișierul pe câmpurile lor) și o pot face înainte de întâlnire.
 
+**Gata pe 17.12.2026 („Da, pregătește-l”):** pachetul pentru toate cele trei variante (61 de fișe: 31 noi, 30 de corectat; Excel + JSON + 271 de poze JPEG + câte o fișă text pe produs). Ghidul pentru întâlnire este în `musclegain-incarcare/CUM-INCARCAM.md`, iar pozele și Excelul sunt în `D:\Prime Supplements\MuscleGain-incarcare-2026-12\`.
+
 ## 6. Ce să discuți la întâlnire
 
 1. **Prețul**: la Pure Isolate, Emperor Mass și EAA sunt cu 20–34 % sub noi. Le putem da doar un **preț de vânzare recomandat** (un preț minim impus e interzis: art. 5 din Legea 21/1996, art. 101 TFUE). Întrebă-i deschis de ce au prețul ăsta (discount mai mare? loturi aproape de expirare?).

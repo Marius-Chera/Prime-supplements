@@ -1297,5 +1297,22 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
     - Fiecare poză AI se verifică pe zoom față de eticheta reală înainte de urcare.
     - OpenArt Plus rulează maximum 8 generări în paralel; un lot mai mare e refuzat parțial, fără cost.
   - Raport: `seo/audit-produse-2026-12-17/poze/RAPORT-POZE-ADAUGATE-2026-12-17.md`.
+- 17.12.2026: **„da repara ce a mai ramas”** (Marius, despre produsele sub 100 din audit). Au fost reparate:
+  - descrierile la 16 produse;
+  - FAQPage la 4 produse: tema copie 194695037303, o publică Marius;
+  - meta-ul pachetului de imunitate;
+  - categoria Shopify pe 19 pachete și 2 tricouri;
+  - prețul pe unitate pe 51 de produse.
+
+  Reguli de lucru deduse (nu sunt decizii noi ale lui Marius):
+  - Produsele care au deja tabul „Întrebări frecvente” (`custom.faq_produs`) nu primesc a doua secțiune de întrebări în descriere. Textul în plus se scrie ca „Pe scurt despre …”, cu subtitluri.
+  - Un pachet primește categoria produsului principal din el, niciodată „Weight Loss”.
+  - Pentru capsule, prețul pe unitate se pune pe bucată (ITEM).
+
+  Rămân deschise:
+  - Water Out recategorisit (așteaptă decizia lui Marius);
+  - nattokinaza: 60 sau 80 de capsule?;
+  - restul din ordinea din raport.
 - 17.12.2026: contractul-cadru de revânzare cu livrare directă (Medicinas) aprobat de Marius fără modificări („E bun așa”): preț de revânzare liber, preaviz 15 zile la prețuri, valabilitate min. 6 luni, reclamații 5 zile lucrătoare, retururi sigilate 30 de zile, transport retur/nelivrat pe revânzător, fără reclame plătite pe marca noastră, durată nedeterminată, preaviz 30 de zile. Poate servi ca model și pentru alți revânzători online.
 - 17.12.2026: **Pozele AI pentru eMAG se fac cu OpenArt** (Marius: „fă cu OpenArt”), cât timp creditul Gemini e terminat. Se generează pe ambalajul real și se salvează în folderul OpenArt „eMAG poze produse” și în Shopify Files (`emag-lifestyle-*`). Pe eMAG le aplică `prime-emag/catalog/poze-ai-emag.json`, nu se atașează automat pe produsele din magazin.
+- 17.12.2026: **eMAG – excepție de la EAN doar pentru hainele Prime** (Marius: „Doar hainele Prime”). MNX, prosopul și centura rămân deoparte deocamdată. MNX nu intră în cererea de excepție, pentru că e marca altei firme: ar trebui cerute EAN-urile de la furnizor. Cererea: `emag/CERERE-EXCEPTIE-EAN-HAINE-PRIME-2026-12-17.md`.

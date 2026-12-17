@@ -1,0 +1,1296 @@
+{
+ "_sursa": "calcul-plan-lunar.mjs, 17.12.2026: ipoteze de ROAS real pe campanie (vezi PLAN-LUNAR-RECLAME-2027.md §3); marja 17 %, factor 24 de luni 0,245",
+ "luni": [
+  {
+   "luna": 1,
+   "nume": "Ianuarie",
+   "zile": 31,
+   "plafon": {
+    "meta": 1400,
+    "google": 2300,
+    "openai": 300
+   },
+   "bugetMax": {
+    "meta": 1395,
+    "google": 2300,
+    "openai": 150
+   },
+   "cheltuitEstimat": {
+    "meta": 1395,
+    "google": 2060,
+    "openai": 150,
+    "total": 3605
+   },
+   "vanzariEstimate": 12678,
+   "roas": 3.52,
+   "rezultatPrimaComanda": -1450,
+   "rezultat24Luni": -499,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "25",
+     "max": 775,
+     "folosit": 775,
+     "roas": 5.2,
+     "vanzari": 4030
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "12",
+     "max": 372,
+     "folosit": 372,
+     "roas": 5,
+     "vanzari": 1860
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 248,
+     "folosit": 248,
+     "roas": 2.5,
+     "vanzari": 620
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "15",
+     "max": 465,
+     "folosit": 465,
+     "roas": 3.4,
+     "vanzari": 1581
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 440,
+     "folosit": 200,
+     "roas": 4.8,
+     "vanzari": 960
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "45",
+     "max": 1395,
+     "folosit": 1395,
+     "roas": 2.6,
+     "vanzari": 3627
+    },
+    {
+     "k": "OC",
+     "plat": "openai",
+     "nume": "ChatGPT cremă de orez",
+     "leiZi": "–",
+     "max": 150,
+     "folosit": 150,
+     "roas": 0,
+     "vanzari": 0
+    }
+   ]
+  },
+  {
+   "luna": 2,
+   "nume": "Februarie",
+   "zile": 28,
+   "plafon": {
+    "meta": 1400,
+    "google": 2300,
+    "openai": 300
+   },
+   "bugetMax": {
+    "meta": 1260,
+    "google": 2300,
+    "openai": 150
+   },
+   "cheltuitEstimat": {
+    "meta": 1260,
+    "google": 1856,
+    "openai": 150,
+    "total": 3266
+   },
+   "vanzariEstimate": 12350,
+   "roas": 3.78,
+   "rezultatPrimaComanda": -1166,
+   "rezultat24Luni": -240,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "25",
+     "max": 700,
+     "folosit": 700,
+     "roas": 5.2,
+     "vanzari": 3640
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "12",
+     "max": 336,
+     "folosit": 336,
+     "roas": 5,
+     "vanzari": 1680
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 224,
+     "folosit": 224,
+     "roas": 3,
+     "vanzari": 672
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 196,
+     "folosit": 196,
+     "roas": 4,
+     "vanzari": 784
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 844,
+     "folosit": 400,
+     "roas": 4.8,
+     "vanzari": 1920
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "45",
+     "max": 1260,
+     "folosit": 1260,
+     "roas": 2.9,
+     "vanzari": 3654
+    },
+    {
+     "k": "OC",
+     "plat": "openai",
+     "nume": "ChatGPT cremă de orez",
+     "leiZi": "–",
+     "max": 150,
+     "folosit": 150,
+     "roas": 0,
+     "vanzari": 0
+    }
+   ]
+  },
+  {
+   "luna": 3,
+   "nume": "Martie",
+   "zile": 31,
+   "plafon": {
+    "meta": 1400,
+    "google": 2300,
+    "openai": 300
+   },
+   "bugetMax": {
+    "meta": 1395,
+    "google": 2300,
+    "openai": 150
+   },
+   "cheltuitEstimat": {
+    "meta": 1395,
+    "google": 2160,
+    "openai": 150,
+    "total": 3705
+   },
+   "vanzariEstimate": 15325,
+   "roas": 4.14,
+   "rezultatPrimaComanda": -1100,
+   "rezultat24Luni": 50,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "30",
+     "max": 930,
+     "folosit": 930,
+     "roas": 5,
+     "vanzari": 4650
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "15",
+     "max": 465,
+     "folosit": 465,
+     "roas": 4.9,
+     "vanzari": 2278.5
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 248,
+     "folosit": 248,
+     "roas": 3.5,
+     "vanzari": 868
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 217,
+     "folosit": 217,
+     "roas": 4.2,
+     "vanzari": 911.4000000000001
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 440,
+     "folosit": 300,
+     "roas": 4.8,
+     "vanzari": 1440
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 1240,
+     "folosit": 1240,
+     "roas": 3.3,
+     "vanzari": 4092
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 155,
+     "folosit": 155,
+     "roas": 7,
+     "vanzari": 1085
+    },
+    {
+     "k": "OC",
+     "plat": "openai",
+     "nume": "ChatGPT cremă de orez",
+     "leiZi": "–",
+     "max": 150,
+     "folosit": 150,
+     "roas": 0,
+     "vanzari": 0
+    }
+   ]
+  },
+  {
+   "luna": 4,
+   "nume": "Aprilie",
+   "zile": 30,
+   "plafon": {
+    "meta": 1400,
+    "google": 2300,
+    "openai": 300
+   },
+   "bugetMax": {
+    "meta": 1350,
+    "google": 2300,
+    "openai": 150
+   },
+   "cheltuitEstimat": {
+    "meta": 1350,
+    "google": 2190,
+    "openai": 150,
+    "total": 3690
+   },
+   "vanzariEstimate": 16107,
+   "roas": 4.37,
+   "rezultatPrimaComanda": -952,
+   "rezultat24Luni": 256,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "32",
+     "max": 960,
+     "folosit": 960,
+     "roas": 5.2,
+     "vanzari": 4992
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "16",
+     "max": 480,
+     "folosit": 480,
+     "roas": 5.1,
+     "vanzari": 2448
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 240,
+     "folosit": 240,
+     "roas": 4.5,
+     "vanzari": 1080
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 210,
+     "folosit": 210,
+     "roas": 4.2,
+     "vanzari": 882
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 410,
+     "folosit": 300,
+     "roas": 5,
+     "vanzari": 1500
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 1200,
+     "folosit": 1200,
+     "roas": 3.4,
+     "vanzari": 4080
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 150,
+     "folosit": 150,
+     "roas": 7.5,
+     "vanzari": 1125
+    },
+    {
+     "k": "OC",
+     "plat": "openai",
+     "nume": "ChatGPT cremă de orez",
+     "leiZi": "–",
+     "max": 150,
+     "folosit": 150,
+     "roas": 0,
+     "vanzari": 0
+    }
+   ]
+  },
+  {
+   "luna": 5,
+   "nume": "Mai",
+   "zile": 31,
+   "plafon": {
+    "meta": 1400,
+    "google": 2300,
+    "openai": 300
+   },
+   "bugetMax": {
+    "meta": 1395,
+    "google": 2300,
+    "openai": 150
+   },
+   "cheltuitEstimat": {
+    "meta": 1395,
+    "google": 2253,
+    "openai": 150,
+    "total": 3798
+   },
+   "vanzariEstimate": 16867,
+   "roas": 4.44,
+   "rezultatPrimaComanda": -931,
+   "rezultat24Luni": 334,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "32",
+     "max": 992,
+     "folosit": 992,
+     "roas": 5.3,
+     "vanzari": 5257.599999999999
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "16",
+     "max": 496,
+     "folosit": 496,
+     "roas": 5.2,
+     "vanzari": 2579.2000000000003
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 248,
+     "folosit": 248,
+     "roas": 4.5,
+     "vanzari": 1116
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 217,
+     "folosit": 217,
+     "roas": 4.2,
+     "vanzari": 911.4000000000001
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 347,
+     "folosit": 300,
+     "roas": 5,
+     "vanzari": 1500
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 1240,
+     "folosit": 1240,
+     "roas": 3.5,
+     "vanzari": 4340
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 155,
+     "folosit": 155,
+     "roas": 7.5,
+     "vanzari": 1162.5
+    },
+    {
+     "k": "OC",
+     "plat": "openai",
+     "nume": "ChatGPT cremă de orez",
+     "leiZi": "–",
+     "max": 150,
+     "folosit": 150,
+     "roas": 0,
+     "vanzari": 0
+    }
+   ]
+  },
+  {
+   "luna": 6,
+   "nume": "Iunie",
+   "zile": 30,
+   "plafon": {
+    "meta": 1400,
+    "google": 2300,
+    "openai": 300
+   },
+   "bugetMax": {
+    "meta": 1350,
+    "google": 2300,
+    "openai": 150
+   },
+   "cheltuitEstimat": {
+    "meta": 1350,
+    "google": 2280,
+    "openai": 150,
+    "total": 3780
+   },
+   "vanzariEstimate": 17142,
+   "roas": 4.53,
+   "rezultatPrimaComanda": -866,
+   "rezultat24Luni": 420,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "34",
+     "max": 1020,
+     "folosit": 1020,
+     "roas": 5.4,
+     "vanzari": 5508
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "17",
+     "max": 510,
+     "folosit": 510,
+     "roas": 5.3,
+     "vanzari": 2703
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 240,
+     "folosit": 240,
+     "roas": 4.6,
+     "vanzari": 1104
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 210,
+     "folosit": 210,
+     "roas": 4.2,
+     "vanzari": 882
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 320,
+     "folosit": 300,
+     "roas": 5,
+     "vanzari": 1500
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 1200,
+     "folosit": 1200,
+     "roas": 3.6,
+     "vanzari": 4320
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 150,
+     "folosit": 150,
+     "roas": 7.5,
+     "vanzari": 1125
+    },
+    {
+     "k": "OC",
+     "plat": "openai",
+     "nume": "ChatGPT cremă de orez",
+     "leiZi": "–",
+     "max": 150,
+     "folosit": 150,
+     "roas": 0,
+     "vanzari": 0
+    }
+   ]
+  },
+  {
+   "luna": 7,
+   "nume": "Iulie",
+   "zile": 31,
+   "plafon": {
+    "meta": 1400,
+    "google": 2600,
+    "openai": 0
+   },
+   "bugetMax": {
+    "meta": 1395,
+    "google": 2600,
+    "openai": 0
+   },
+   "cheltuitEstimat": {
+    "meta": 1395,
+    "google": 2501,
+    "openai": 0,
+    "total": 3896
+   },
+   "vanzariEstimate": 18671,
+   "roas": 4.79,
+   "rezultatPrimaComanda": -722,
+   "rezultat24Luni": 678,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "38",
+     "max": 1178,
+     "folosit": 1178,
+     "roas": 5.5,
+     "vanzari": 6479
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "18",
+     "max": 558,
+     "folosit": 558,
+     "roas": 5.4,
+     "vanzari": 3013.2000000000003
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 248,
+     "folosit": 248,
+     "roas": 4.6,
+     "vanzari": 1140.8
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 217,
+     "folosit": 217,
+     "roas": 4.2,
+     "vanzari": 911.4000000000001
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 399,
+     "folosit": 300,
+     "roas": 5,
+     "vanzari": 1500
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 1240,
+     "folosit": 1240,
+     "roas": 3.6,
+     "vanzari": 4464
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 155,
+     "folosit": 155,
+     "roas": 7.5,
+     "vanzari": 1162.5
+    }
+   ]
+  },
+  {
+   "luna": 8,
+   "nume": "August",
+   "zile": 31,
+   "plafon": {
+    "meta": 1400,
+    "google": 2600,
+    "openai": 0
+   },
+   "bugetMax": {
+    "meta": 765,
+    "google": 2600,
+    "openai": 0
+   },
+   "cheltuitEstimat": {
+    "meta": 765,
+    "google": 2301,
+    "openai": 0,
+    "total": 3066
+   },
+   "vanzariEstimate": 15303,
+   "roas": 4.99,
+   "rezultatPrimaComanda": -464,
+   "rezultat24Luni": 683,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "38",
+     "max": 1178,
+     "folosit": 1178,
+     "roas": 5.6,
+     "vanzari": 6596.799999999999
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "18",
+     "max": 558,
+     "folosit": 558,
+     "roas": 5.5,
+     "vanzari": 3069
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 248,
+     "folosit": 248,
+     "roas": 4.6,
+     "vanzari": 1140.8
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 217,
+     "folosit": 217,
+     "roas": 4.2,
+     "vanzari": 911.4000000000001
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 399,
+     "folosit": 100,
+     "roas": 5,
+     "vanzari": 500
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 680,
+     "folosit": 680,
+     "roas": 3.6,
+     "vanzari": 2448
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 85,
+     "folosit": 85,
+     "roas": 7.5,
+     "vanzari": 637.5
+    }
+   ]
+  },
+  {
+   "luna": 9,
+   "nume": "Septembrie",
+   "zile": 30,
+   "plafon": {
+    "meta": 1400,
+    "google": 2600,
+    "openai": 0
+   },
+   "bugetMax": {
+    "meta": 1350,
+    "google": 2600,
+    "openai": 0
+   },
+   "cheltuitEstimat": {
+    "meta": 1350,
+    "google": 2530,
+    "openai": 0,
+    "total": 3880
+   },
+   "vanzariEstimate": 18781,
+   "roas": 4.84,
+   "rezultatPrimaComanda": -687,
+   "rezultat24Luni": 721,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "38",
+     "max": 1140,
+     "folosit": 1140,
+     "roas": 5.8,
+     "vanzari": 6612
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "18",
+     "max": 540,
+     "folosit": 540,
+     "roas": 5.6,
+     "vanzari": 3024
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 240,
+     "folosit": 240,
+     "roas": 4.7,
+     "vanzari": 1128
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 210,
+     "folosit": 210,
+     "roas": 4.2,
+     "vanzari": 882
+    },
+    {
+     "k": "GS",
+     "plat": "google",
+     "nume": "Shopping standard, marjă mare (nou)",
+     "leiZi": "10",
+     "max": 300,
+     "folosit": 300,
+     "roas": 3.5,
+     "vanzari": 1050
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 170,
+     "folosit": 100,
+     "roas": 5.2,
+     "vanzari": 520
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 1200,
+     "folosit": 1200,
+     "roas": 3.7,
+     "vanzari": 4440
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 150,
+     "folosit": 150,
+     "roas": 7.5,
+     "vanzari": 1125
+    }
+   ]
+  },
+  {
+   "luna": 10,
+   "nume": "Octombrie",
+   "zile": 31,
+   "plafon": {
+    "meta": 1400,
+    "google": 2600,
+    "openai": 0
+   },
+   "bugetMax": {
+    "meta": 1395,
+    "google": 2600,
+    "openai": 0
+   },
+   "cheltuitEstimat": {
+    "meta": 1395,
+    "google": 2561,
+    "openai": 0,
+    "total": 3956
+   },
+   "vanzariEstimate": 19700,
+   "roas": 4.98,
+   "rezultatPrimaComanda": -607,
+   "rezultat24Luni": 871,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "38",
+     "max": 1178,
+     "folosit": 1178,
+     "roas": 5.9,
+     "vanzari": 6950.200000000001
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "18",
+     "max": 558,
+     "folosit": 558,
+     "roas": 5.7,
+     "vanzari": 3180.6
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 248,
+     "folosit": 248,
+     "roas": 4.8,
+     "vanzari": 1190.3999999999999
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 217,
+     "folosit": 217,
+     "roas": 4.2,
+     "vanzari": 911.4000000000001
+    },
+    {
+     "k": "GS",
+     "plat": "google",
+     "nume": "Shopping standard, marjă mare (nou)",
+     "leiZi": "10",
+     "max": 310,
+     "folosit": 310,
+     "roas": 4.3,
+     "vanzari": 1333
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 89,
+     "folosit": 50,
+     "roas": 5.2,
+     "vanzari": 260
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 1240,
+     "folosit": 1240,
+     "roas": 3.8,
+     "vanzari": 4712
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 155,
+     "folosit": 155,
+     "roas": 7.5,
+     "vanzari": 1162.5
+    }
+   ]
+  },
+  {
+   "luna": 11,
+   "nume": "Noiembrie",
+   "zile": 30,
+   "plafon": {
+    "meta": 1400,
+    "google": 2600,
+    "openai": 0
+   },
+   "bugetMax": {
+    "meta": 1350,
+    "google": 2600,
+    "openai": 0
+   },
+   "cheltuitEstimat": {
+    "meta": 1350,
+    "google": 2490,
+    "openai": 0,
+    "total": 3840
+   },
+   "vanzariEstimate": 18363,
+   "roas": 4.78,
+   "rezultatPrimaComanda": -718,
+   "rezultat24Luni": 659,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "38",
+     "max": 1140,
+     "folosit": 1140,
+     "roas": 5.6,
+     "vanzari": 6384
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "18",
+     "max": 540,
+     "folosit": 540,
+     "roas": 5.5,
+     "vanzari": 2970
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 240,
+     "folosit": 240,
+     "roas": 4.6,
+     "vanzari": 1104
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 210,
+     "folosit": 210,
+     "roas": 4,
+     "vanzari": 840
+    },
+    {
+     "k": "GS",
+     "plat": "google",
+     "nume": "Shopping standard, marjă mare (nou)",
+     "leiZi": "12",
+     "max": 360,
+     "folosit": 360,
+     "roas": 4.5,
+     "vanzari": 1620
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 110,
+     "folosit": 0,
+     "roas": 5.2,
+     "vanzari": 0
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40",
+     "max": 1200,
+     "folosit": 1200,
+     "roas": 3.6,
+     "vanzari": 4320
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 150,
+     "folosit": 150,
+     "roas": 7.5,
+     "vanzari": 1125
+    }
+   ]
+  },
+  {
+   "luna": 12,
+   "nume": "Decembrie",
+   "zile": 31,
+   "plafon": {
+    "meta": 1400,
+    "google": 2600,
+    "openai": 0
+   },
+   "bugetMax": {
+    "meta": 1175,
+    "google": 2600,
+    "openai": 0
+   },
+   "cheltuitEstimat": {
+    "meta": 1175,
+    "google": 2320,
+    "openai": 0,
+    "total": 3495
+   },
+   "vanzariEstimate": 17754,
+   "roas": 5.08,
+   "rezultatPrimaComanda": -477,
+   "rezultat24Luni": 855,
+   "campanii": [
+    {
+     "k": "GW",
+     "plat": "google",
+     "nume": "Search Prime Whey (1 kg + 2 kg)",
+     "leiZi": "38 (20 z) / 25 (11 z)",
+     "max": 1035,
+     "folosit": 1035,
+     "roas": 6,
+     "vanzari": 6210
+    },
+    {
+     "k": "GC",
+     "plat": "google",
+     "nume": "Search cremă de orez",
+     "leiZi": "18 (20 z) / 12 (11 z)",
+     "max": 492,
+     "folosit": 492,
+     "roas": 5.8,
+     "vanzari": 2853.6
+    },
+    {
+     "k": "GK",
+     "plat": "google",
+     "nume": "Search creatină (spre micronizată)",
+     "leiZi": "8",
+     "max": 248,
+     "folosit": 248,
+     "roas": 4.7,
+     "vanzari": 1165.6000000000001
+    },
+    {
+     "k": "GB",
+     "plat": "google",
+     "nume": "Brand Protect",
+     "leiZi": "7",
+     "max": 217,
+     "folosit": 217,
+     "roas": 4.2,
+     "vanzari": 911.4000000000001
+    },
+    {
+     "k": "GS",
+     "plat": "google",
+     "nume": "Shopping standard, marjă mare (nou)",
+     "leiZi": "12 (20 z) / 8 (11 z)",
+     "max": 328,
+     "folosit": 328,
+     "roas": 4.8,
+     "vanzari": 1574.3999999999999
+    },
+    {
+     "k": "GR",
+     "plat": "google",
+     "nume": "Rezervă (doar campaniilor peste prag)",
+     "leiZi": "–",
+     "max": 280,
+     "folosit": 0,
+     "roas": 5.2,
+     "vanzari": 0
+    },
+    {
+     "k": "MC",
+     "plat": "meta",
+     "nume": "Cremă de orez, public nou (+ postări IG)",
+     "leiZi": "40 (20 z) / 20 (11 z)",
+     "max": 1020,
+     "folosit": 1020,
+     "roas": 3.8,
+     "vanzari": 3876
+    },
+    {
+     "k": "MW",
+     "plat": "meta",
+     "nume": "Public cald (test aprobat, max 5 lei/zi)",
+     "leiZi": "5",
+     "max": 155,
+     "folosit": 155,
+     "roas": 7.5,
+     "vanzari": 1162.5
+    }
+   ]
+  }
+ ],
+ "perioade": [
+  {
+   "de": 1,
+   "pana": 3,
+   "cheltuit": 10576,
+   "vanzari": 40353,
+   "roas": 3.82,
+   "rezultatPrimaComanda": -3716,
+   "rezultat24Luni": -690
+  },
+  {
+   "de": 4,
+   "pana": 6,
+   "cheltuit": 11268,
+   "vanzari": 50116,
+   "roas": 4.45,
+   "rezultatPrimaComanda": -2748,
+   "rezultat24Luni": 1010
+  },
+  {
+   "de": 7,
+   "pana": 9,
+   "cheltuit": 10842,
+   "vanzari": 52755,
+   "roas": 4.87,
+   "rezultatPrimaComanda": -1874,
+   "rezultat24Luni": 2083
+  },
+  {
+   "de": 10,
+   "pana": 12,
+   "cheltuit": 11291,
+   "vanzari": 55817,
+   "roas": 4.94,
+   "rezultatPrimaComanda": -1802,
+   "rezultat24Luni": 2384
+  },
+  {
+   "de": 1,
+   "pana": 12,
+   "cheltuit": 43977,
+   "vanzari": 199041,
+   "roas": 4.53,
+   "rezultatPrimaComanda": -10140,
+   "rezultat24Luni": 4788
+  }
+ ]
+}

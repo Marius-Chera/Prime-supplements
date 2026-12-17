@@ -34,6 +34,31 @@ function graficTraseu() {
 <p class="note">Bara gri = ROAS-ul real din 1–15.12.2026. Barele albastre = ținta pe perioadă. Peste linia verde reclamele sunt rentabile socotit cu clienții care revin; peste linia roșie se plătesc din prima comandă.</p>`;
 }
 
+// Graficul planului lunar 2027: ținta pe lună (bare) și estimarea din calcul-plan-lunar-rezultat.json (puncte).
+function graficLunar() {
+  const tinta = [3.5, 3.8, 4.1, 4.2, 4.3, 4.4, 4.6, 4.7, 4.8, 4.9, 4.8, 5.0];
+  const est = JSON.parse(fs.readFileSync(path.join(here, 'calcul-plan-lunar-rezultat.json'), 'utf8')).luni.map((l) => l.roas);
+  const lab = ['ian.', 'feb.', 'mar.', 'apr.', 'mai', 'iun.', 'iul.', 'aug.', 'sep.', 'oct.', 'nov.', 'dec.'];
+  const W = 720, H = 240, m = { t: 20, b: 30, l: 8, r: 190 }, max = 7, n = 13, bw = (W - m.l - m.r) / n;
+  const y = (v) => (H - m.b) - v / max * (H - m.t - m.b);
+  const fmt = (v) => String(v.toFixed(1)).replace('.', ',');
+  let o = '';
+  [['dec. 26', 3.02, '#9aa1ac'], ...tinta.map((v, i) => [lab[i], v, C_G])].forEach(([l, v, col], i) => {
+    const x = m.l + i * bw + bw * 0.18, w = bw * 0.64, y0 = y(v);
+    o += `<path d="M${x},${H - m.b} V${y0 + 3} Q${x},${y0} ${x + 3},${y0} H${x + w - 3} Q${x + w},${y0} ${x + w},${y0 + 3} V${H - m.b} Z" fill="${col}"/>`;
+    o += `<text class="val" x="${x + w / 2}" y="${y0 + 14}" text-anchor="middle" style="fill:#fff;font-size:9.5px">${i ? fmt(v) : '3,02'}</text>`;
+    o += `<text class="lab" x="${x + w / 2}" y="${H - 10}" text-anchor="middle">${l}</text>`;
+    if (i > 0) o += `<circle cx="${x + w / 2}" cy="${y(est[i - 1])}" r="3.2" fill="${INK}"/>`;
+  });
+  for (const [v, t, c] of [[4.5, 'ținta anului 2027 (4,5)', POS], [5.88, 'se plătește din prima comandă (5,88)', RED]]) {
+    o += `<line x1="${m.l}" x2="${W - m.r + 4}" y1="${y(v)}" y2="${y(v)}" stroke="${c}" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+    o += `<text class="ref" x="${W - m.r + 8}" y="${y(v) + 4}" style="fill:${c}">${t}</text>`;
+  }
+  o += `<line x1="${m.l}" x2="${W - m.r + 4}" y1="${H - m.b}" y2="${H - m.b}" stroke="${GRID}"/>`;
+  return `<div class="cap">ROAS real pe tot contul: decembrie 2026 și ținta pe fiecare lună din 2027</div><svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Ținta lunară de ROAS real în 2027: de la 3,5 în ianuarie la 5,0 în decembrie, față de 3,02 în decembrie 2026">${o}</svg>
+<p class="note">Bara gri = ROAS-ul real din 1–15.12.2026. Barele albastre = ținta pe lună. Punctele negre = estimarea din calcul (buget × ROAS estimat pe campanie). Linia verde = ținta anului; linia roșie = pragul la care reclamele se plătesc din prima comandă.</p>`;
+}
+
 function md2html(md) {
   const L = md.replace(/\r/g, '').split('\n');
   let out = '', i = 0;
@@ -47,6 +72,7 @@ function md2html(md) {
     const s = L[i];
     if (!s.trim()) { flush(); continue; }
     if (s.startsWith('[[GRAFIC:traseu]]')) { flush(); out += graficTraseu(); continue; }
+    if (s.startsWith('[[GRAFIC:lunar]]')) { flush(); out += graficLunar(); continue; }
     if (/^---+$/.test(s.trim())) { flush(); continue; }
     const h = s.match(/^(#{2,3}) (.*)$/);
     if (h) {
@@ -126,8 +152,11 @@ svg .val { font-size: 11px; fill: ${INK}; font-weight: 700; } svg .lab { font-si
 const docs = [
   { md: 'ANALIZA-ROAS-RENTABIL-24-LUNI-2026-12-17.md', out: 'Prime_Supplements_Analiza_ROAS_rentabil_24_luni', k: 'Prime Supplements · analiză internă · 17.12.2026' },
   { md: 'STRATEGIE-RECLAME-2027-2028.md', out: 'Prime_Supplements_Strategie_reclame_2027_2028', k: 'Prime Supplements · strategie internă · 17.12.2026' },
+  { md: 'PLAN-LUNAR-RECLAME-2027.md', out: 'Prime_Supplements_Plan_lunar_reclame_2027', k: 'Prime Supplements · plan intern · 17.12.2026' },
 ];
-for (const d of docs) {
+// node build-pdf.mjs PLAN-LUNAR  → face doar documentele al căror nume conține textul dat
+const doar = process.argv[2];
+for (const d of docs.filter((x) => !doar || x.md.includes(doar))) {
   const { title, sub, body } = md2html(fs.readFileSync(path.join(here, d.md), 'utf8'));
   const html = `<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>${esc(title)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><style>${css}</style></head><body>

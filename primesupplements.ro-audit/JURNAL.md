@@ -4426,3 +4426,7 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - Poze: frutilu.com nu are pagină pentru shaker, doar 3 poze în galerie; negru din poza individuală, albastru și galben decupate din grila cu 6 culori, plus o poză cu cele 3 culori pe care le avem (`produse/shaker-frutilu-600ml/poze.py`). Previzualizarea verificată: poze pe culori, linia „Distribuitor oficial Frutilu în România”, toate tab-urile.
 
 - 17.12: **comanda Pro Nutrition din 16.11** (`furnizori/pronutrition/COMANDA-2026-11-16.md`, figura „netrimisă”) – Marius: „am rezolvat eu”. Închisă în DE-FACUT. Nu mai e nimic de trimis pe furnizori, Craiova sau Headmade; așteptăm răspunsurile.
+
+## 2026-12-17 – WhatsApp: Andrada (Urban Body) despre HP / Bergamonte® (doar citit)
+- Marius: „cauta acum in whats app in conversatia cu Andrada, ce a raspuns legat de cei de la HP sau Citrus bergamot”. Rezumat: `furnizori/WHATSAPP-ANDRADA-BERGAMONTE-2026-12-17.md`.
+- 15.12: mailul nostru ajunsese în spam la Urban Body; Andrada a trimis **TLA-ul Bergamonte® semnat de ambele părți** (PDF „Prime Sport Supplements (Romania) Bergamonte TM 1-2024.pdf”, 4 pagini) și îi scrie direct lui Blake (HP) despre certificat. Nu a răspuns la întrebarea despre achiziția din 2024 / loturi. Nu i-am răspuns. PDF-ul nu a fost deschis (fără descărcări automate din WhatsApp).

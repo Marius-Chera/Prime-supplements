@@ -9,6 +9,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - **[Reclame 2027, strategia Q1 – `reclame-prime/STRATEGIE-2027-Q1.md` §7]:** ~~~7.12 verificarea reclamelor din decembrie~~ făcută 10.12 (raportul de mai sus); ~20.12 propunerea Search Creatină spre micronizată + textele de ianuarie; 31.12 bugetele de ianuarie + PMax oprit dacă rămâne sub ROAS 1; verificări 15.01, 15.02, 15.03 (cu „da”). ~25.02: audiențele calde și propunerea pentru testul pe public cald din martie (aprobat 1.12, max 5 lei/zi).
 
 ## Deschis
+- [ ] [Marius] **Plăți găsite în Outlook (17.12), `email-contact/OUTLOOK-MARIUS-CHERA-ULTIMELE-3-LUNI-2026-12-17.md`:** BT Leasing 5.396,23 lei (factura BTLE 5193507, scadentă 10.12 – depășită); Eurotax până la 21.12: BS 5.245 + CAM 309 + impozit chirii 348 lei; Paydrix sold restant 249,44 lei (Prime) + 905,08 lei (PRAM Playground). De decis: propunerea de sponsorizare SCM Râmnicu Vâlcea (3.11).
 - [ ] [Marius, în weekend] **Shopify: verificarea în doi pași** pentru contul cu marius.chera@yahoo.com (obligatorie din 16.12, altfel nu mai intră în admin; recomandat passkey) – `email-contact/VERIFICARE-MAILURI-17-12-DUPA-AMIAZA.md`.
 - [ ] **Stay Fit Iride a devenit S.R.L.** (același CUI 41700478): la **prima factură** nouă către ei, denumirea clientului se actualizează în Oblio la STAY FIT IRIDE S.R.L. (decizia lui Marius 17.12: nu în avans, ci la prima factură).
 

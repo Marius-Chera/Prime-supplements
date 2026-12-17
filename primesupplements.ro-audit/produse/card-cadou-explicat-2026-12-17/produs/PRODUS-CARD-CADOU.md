@@ -11,7 +11,10 @@
 | Fără puncte, fără Client Prime și fără „prima comandă” la recomandare pentru cumpărarea cardului | Prime Puncte (f89a09b) | LIVE 17.12 |
 | Secțiunea „CARDUL CADOU” în Termeni și condiții, plus cardul cadou la metodele de plată | pagina /pages/termeni-si-conditii | LIVE 17.12 (copia veche în `../site/termeni-inainte-2026-12-17.html`) |
 | Formularul „trimite altcuiva” (e-mail destinatar, nume, data trimiterii, mesaj) | tema live, blocul buy_buttons: `show_gift_card_recipient: true`, textele RO există | era deja activ |
-| Poza produsului | `card-cadou-prime-supplements.png` (1600×1600, sursa: `poza-card.html`) | gata |
+| Poza produsului | `card-cadou-prime-supplements.png` (1600×1600, sursa: `poza-card.html`) | pusă pe produs 17.12 |
+| Produsul „Card cadou Prime Supplements” (id 15635117244791, `/products/card-cadou`), 7 valori, opțiunea „Valoare”, descriere, SEO, scos din „Eligibile coduri reducere (intern)” | Shopify, **Ciornă** | 17.12 |
+| Expirarea cardurilor: 1 an | Setări → Plăți → Expirarea cardului cadou | 17.12 |
+| Total Admin `v6-carduri-cadou` (read_gift_cards) | Dev Dashboard: Release cere passkey-ul lui Marius | așteaptă |
 
 ## Ce face doar Marius (2 clicuri, apoi continui eu)
 1. **Activează cardurile cadou:** admin Shopify → Produse → **Carduri cadou** → „Adaugă produs card cadou” (admin.shopify.com/store/primesupplements1/products/gift_cards). Shopify nu lasă API-ul să facă primul card-produs.

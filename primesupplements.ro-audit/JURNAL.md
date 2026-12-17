@@ -4333,6 +4333,16 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Termeni și condiții:** secțiunea nouă „CARDUL CADOU” (12 luni, mai multe comenzi, fără bani înapoi, fără card cu card, plată și nu reducere, fără factură la cumpărare, fără puncte, renunțare în 14 zile doar dacă e nefolosit, codul pierdut) și cardul la metodele de plată. Restul textului e neschimbat (verificat caracter cu caracter); copia veche e în `site/`.
   - **Formularul „trimite altcuiva”** era deja activ în tema live (`show_gift_card_recipient`, cu textele în română), deci nu s-a schimbat nimic în temă. Poza produsului e în `produs/card-cadou-prime-supplements.png`.
   - **Blocat până face Marius:** activarea cardurilor cadou din admin (API-ul refuză primul produs card cadou), valabilitatea de 1 an din setări și scope-ul `read_gift_cards` pentru Total Admin. După activare fac eu: produsul cu cele 7 valori, șablonul de produs pe o copie a temei, e-mailul „Bine de știut” și testele la Marius și Adelina.
+- 17.12 (continuare, Marius: „fa tu asta din chrome”): pașii din admin, făcuți din Chrome:
+  - **Cardurile cadou sunt activate:** produsul „Card cadou Prime Supplements” (id 15635117244791) e creat ca **Ciornă**, deci nu apare pe site până nu-l pune Marius pe Activ.
+    - Valorile sunt 100 / 150 / 200 / 300 / 500 / 750 / 1.000 lei, cu opțiunea „Valoare”.
+    - Prin API: adresa `/products/card-cadou`, descrierea, SEO (titlu și descriere împreună), tipul „Card cadou” și poza 1600×1600.
+    - Produsul e scos din colecția „Eligibile coduri reducere (intern)” (de la 222 la 221 de produse), ca reducerile să nu scadă prețul cardului.
+    - Shopify l-a pus automat și în colecțiile „Cele mai vândute”, „Lansate recent” și „Toate produsele”.
+  - **Valabilitate:** Setări → Plăți → Expirarea cardului cadou = **1 an** (salvat și verificat).
+  - **Total Admin, read_gift_cards:** am pregătit versiunea `v6-carduri-cadou` în Dev Dashboard (scope-urile v5 + `read_gift_cards`) și am apăsat Release.
+    - Shopify a cerut verificarea contului cu passkey (amprentă/PIN), pe care doar Marius o poate face. Versiunea nu apare încă în listă.
+    - După verificare: Release, apoi Install/Update din admin.
 - 17.12: **Pinterest – verificare rapidă** (Marius: „se postează zilnic?”): da. Pe profil: 15.12 – 11 pinuri, 16.12 – 12, 17.12 până la 10:30 – 5 (programarea din 14.12 are 12/zi, ore 06:00–20:00, până pe 23.12). Golul a fost 10–14.12 (1–2 pe zi: coada programată se terminase, iar rularea din 7.12 nu a mers din cauza contului greșit din Chrome). Profil: 209 pinuri, 0 urmăritori, 287 de vizualizări. Sarcina `pinterest-coada-saptamanala` e pornită, următoarea rulare luni 21.12; în coadă au rămas 92 de pinuri, deci ajunge cam până în primele zile din ianuarie. Rezultate neschimbate față de raportul din 15.12 (0 vizite din Pinterest). Nimic schimbat.
 - 17.12: **Pașii de reclame 2027 programați pe PC** (Marius: „Da, programează”). Sunt 3 sarcini locale, la 9:30, care citesc `PASI-RECLAME-2027.md` și fac pașii din intervalul lor:
   - `reclame-2027-raport-ziua-2` (pe 2: raportul lunii trecute față de ținte și pașii cu data 1–14);
@@ -4358,3 +4368,11 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
 - 2027, doar online: prudent 1,83 mil. / de bază 1,98 mil. (+15 %) / optimist 2,15 mil. lei. Sunt legate de raportul de reclame din 16.12 și de planul de 4 milioane.
 - 12 sugestii (5 noi, 7 deja în planuri). Nimic modificat pe site, în reclame sau în setări.
 - Date noi citite: ShopifyQL (vânzări, comenzi și AOV pe lună și pe săptămână din 2025), GSC zilnic 11.10–16.12 (total și fără „prime”; proprietatea are date doar din 11.10), cronologia din JURNAL făcută de un subagent (`date/cronologie-modificari-din-jurnal.md`).
+
+## 2026-12-17 – Yahoo: Sălăjan, CRSP Craiova, Pro Nutrition (doar citit)
+
+- Marius: „intra pe yahoo … vezi ce a raspuns Alex Salajan, si cei de la craiova despre notificari si … statusul … cu cei de la pronutrition … daca am raspuns sau nu sau daca asteptam raspuns”. Rezumat: `furnizori/YAHOO-STATUS-SALAJAN-CRAIOVA-PRONUTRITION-2026-12-17.md`. Nimic trimis.
+- **Alexandru Sălăjan (Perfect Care) a răspuns pe 15.12, 20:36**: macheta cutiei 20 × 25 ml (PDF atașat), etichetă flacon 60 × 50 până la 65 × 85 mm, LOT/BBD pe cutie 40 × 14 mm într-o zonă nelăcuită, coduri de bare alocate de ei doar pentru cutie, serie 10.000 flacoane/produs, livrare la 90 de zile de la bunul de tipar, cu notificarea gata înainte de grafică. Întreabă dacă flacoanele se vând și separat. Nu i-am răspuns.
+- **Dr. Manea (CRSP Craiova, 1116/1117) a răspuns azi, 17.12, 10:46**: eticheta de potasiu trimisă pe 13.12 încă are „neurological, muscular function”. Cere modelul final de etichetă în română, semnat, pentru Potassium Complex și Chromium Picolinate. Nu i-am răspuns.
+- Dr. Dinulescu (1086, Magneziu shot): nimic după dovada plății din 13.12.
+- Pro Nutrition: niciun răspuns la mailul nostru din 13.12 (zinc, Nitrox 3D Advanced, Mg/Vit. C). Marta (2.12) încă așteaptă răspunsul nostru despre Ajinomoto. De la Sabinsa nu a venit nimic.

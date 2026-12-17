@@ -1,0 +1,210 @@
+{
+ "input": {
+  "title": "Shaker Frutilu 600 ml",
+  "handle": "shaker-frutilu-600-ml",
+  "status": "DRAFT",
+  "vendor": "Frutilu",
+  "productType": "Shakere",
+  "tags": [
+   "Accesorii",
+   "fara-email-navigare",
+   "shaker"
+  ],
+  "category": "gid://shopify/TaxonomyCategory/sg-2-29",
+  "descriptionHtml": "<p><strong>Shakerul Frutilu de 600 ml</strong> este un pahar cu capac pentru shake-uri proteice, creatină și alte suplimente sub formă de pudră, dar și pentru apa de peste zi. Îl găsești în trei culori: negru, albastru și galben.</p> <p>Capacul se înfiletează pe pahar și are o clapetă prin care bei, plus o ureche de prindere, ca să-l porți ușor în mână sau agățat de geantă. Pe pahar apar logoul Frutilu și mesajul «Stay hydrated!».</p> <p>Dacă vrei apă cu gust, fără zahăr adăugat, încearcă și <a href=\"/collections/bauturi\">băuturile instant Frutilu</a>; pentru restul echipamentului vezi <a href=\"/collections/accesorii-sala\">accesoriile de sală</a>. Spală shakerul înainte de prima utilizare și după fiecare folosire.</p> <h2>Beneficii cheie</h2><ul><li>Capacitate de 600 ml, pentru un shake proteic sau apa de la sală.</li><li>Capac înfiletat, cu clapetă prin care bei.</li><li>Ureche de prindere pe capac, ușor de purtat în mână sau pe geantă.</li><li>Trei culori: negru, albastru și galben.</li><li>Logo Frutilu și mesajul «Stay hydrated!» pe pahar.</li></ul> <h2>Detalii produs</h2><ul><li>Capacitate: 600 ml</li><li>Culori: negru (pahar și capac negre), albastru și galben (cu clapetă albă)</li><li>Capac: înfiletat, cu clapetă și ureche de prindere</li><li>Material: plastic</li><li>Îngrijire: se spală înainte de prima utilizare și după fiecare folosire</li><li>Brand: Frutilu</li></ul>",
+  "seo": {
+   "title": "Shaker Frutilu 600 ml – negru, albastru, galben | Prime Supplements",
+   "description": "Shaker Frutilu de 600 ml cu capac înfiletat și clapetă, în negru, albastru sau galben. Pentru shake-uri proteice, creatină și apă. Livrare rapidă în România."
+  },
+  "collections": [
+   "gid://shopify/Collection/699312505207"
+  ],
+  "productOptions": [
+   {
+    "name": "Culoare",
+    "values": [
+     {
+      "name": "Negru"
+     },
+     {
+      "name": "Albastru"
+     },
+     {
+      "name": "Galben"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "originalSource": "https://shopify-staged-uploads.storage.googleapis.com/tmp/91751383415/files/9787dd01-3835-412d-8193-822038cc76ba/shaker-frutilu-600ml-negru.jpg",
+    "alt": "Shaker Frutilu 600 ml negru, cu capac negru cu clapetă și logo Frutilu alb",
+    "contentType": "IMAGE",
+    "filename": "shaker-frutilu-600ml-negru.jpg"
+   },
+   {
+    "originalSource": "https://shopify-staged-uploads.storage.googleapis.com/tmp/91751383415/files/7e22a1ce-bdc4-46ac-b352-35824fddb782/shaker-frutilu-600ml-albastru.jpg",
+    "alt": "Shaker Frutilu 600 ml albastru, cu clapetă albă și mesajul Stay hydrated!",
+    "contentType": "IMAGE",
+    "filename": "shaker-frutilu-600ml-albastru.jpg"
+   },
+   {
+    "originalSource": "https://shopify-staged-uploads.storage.googleapis.com/tmp/91751383415/files/c3f3725f-c04a-4ad3-a515-977698e591d9/shaker-frutilu-600ml-galben.jpg",
+    "alt": "Shaker Frutilu 600 ml galben, cu clapetă albă și mesajul Stay hydrated!",
+    "contentType": "IMAGE",
+    "filename": "shaker-frutilu-600ml-galben.jpg"
+   },
+   {
+    "originalSource": "https://shopify-staged-uploads.storage.googleapis.com/tmp/91751383415/files/f445642a-ef0c-4b78-a694-55626b279ae3/shaker-frutilu-600ml-3-culori.jpg",
+    "alt": "Shakerele Frutilu de 600 ml în cele trei culori: negru, albastru și galben",
+    "contentType": "IMAGE",
+    "filename": "shaker-frutilu-600ml-3-culori.jpg"
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Culoare",
+      "name": "Negru"
+     }
+    ],
+    "sku": "SHAKER-04",
+    "price": "30.00",
+    "taxable": true,
+    "inventoryPolicy": "DENY",
+    "file": {
+     "originalSource": "https://shopify-staged-uploads.storage.googleapis.com/tmp/91751383415/files/9787dd01-3835-412d-8193-822038cc76ba/shaker-frutilu-600ml-negru.jpg",
+     "alt": "Shaker Frutilu 600 ml negru, cu capac negru cu clapetă și logo Frutilu alb",
+     "contentType": "IMAGE",
+     "filename": "shaker-frutilu-600ml-negru.jpg"
+    },
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "cost": "11.75",
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.1
+      }
+     }
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Culoare",
+      "name": "Albastru"
+     }
+    ],
+    "sku": "SHAKER-03",
+    "price": "30.00",
+    "taxable": true,
+    "inventoryPolicy": "DENY",
+    "file": {
+     "originalSource": "https://shopify-staged-uploads.storage.googleapis.com/tmp/91751383415/files/7e22a1ce-bdc4-46ac-b352-35824fddb782/shaker-frutilu-600ml-albastru.jpg",
+     "alt": "Shaker Frutilu 600 ml albastru, cu clapetă albă și mesajul Stay hydrated!",
+     "contentType": "IMAGE",
+     "filename": "shaker-frutilu-600ml-albastru.jpg"
+    },
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "cost": "11.75",
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.1
+      }
+     }
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Culoare",
+      "name": "Galben"
+     }
+    ],
+    "sku": "SHAKER-02",
+    "price": "30.00",
+    "taxable": true,
+    "inventoryPolicy": "DENY",
+    "file": {
+     "originalSource": "https://shopify-staged-uploads.storage.googleapis.com/tmp/91751383415/files/c3f3725f-c04a-4ad3-a515-977698e591d9/shaker-frutilu-600ml-galben.jpg",
+     "alt": "Shaker Frutilu 600 ml galben, cu clapetă albă și mesajul Stay hydrated!",
+     "contentType": "IMAGE",
+     "filename": "shaker-frutilu-600ml-galben.jpg"
+    },
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "cost": "11.75",
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.1
+      }
+     }
+    }
+   }
+  ],
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "despre_produs",
+    "type": "rich_text_field",
+    "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Shakerul Frutilu de 600 ml\",\"bold\":true},{\"type\":\"text\",\"value\":\" este un pahar cu capac pentru shake-uri proteice, creatină și alte suplimente sub formă de pudră, dar și pentru apa de peste zi. Îl găsești în trei culori: negru, albastru și galben.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Capacul se înfiletează pe pahar și are o clapetă prin care bei, plus o ureche de prindere, ca să-l porți ușor în mână sau agățat de geantă. Pe pahar apar logoul Frutilu și mesajul «Stay hydrated!».\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Dacă vrei apă cu gust, fără zahăr adăugat, încearcă și \"},{\"type\":\"link\",\"url\":\"/collections/bauturi\",\"title\":null,\"target\":null,\"children\":[{\"type\":\"text\",\"value\":\"băuturile instant Frutilu\"}]},{\"type\":\"text\",\"value\":\"; pentru restul echipamentului vezi \"},{\"type\":\"link\",\"url\":\"/collections/accesorii-sala\",\"title\":null,\"target\":null,\"children\":[{\"type\":\"text\",\"value\":\"accesoriile de sală\"}]},{\"type\":\"text\",\"value\":\". Spală shakerul înainte de prima utilizare și după fiecare folosire.\"}]}]}"
+   },
+   {
+    "namespace": "custom",
+    "key": "beneficii_cheie",
+    "type": "list.single_line_text_field",
+    "value": "[\"Capacitate de 600 ml, pentru un shake proteic sau apa de la sală.\",\"Capac înfiletat, cu clapetă prin care bei.\",\"Ureche de prindere pe capac, ușor de purtat în mână sau pe geantă.\",\"Trei culori: negru, albastru și galben.\",\"Logo Frutilu și mesajul «Stay hydrated!» pe pahar.\"]"
+   },
+   {
+    "namespace": "custom",
+    "key": "detalii_produs",
+    "type": "list.single_line_text_field",
+    "value": "[\"Capacitate: 600 ml\",\"Culori: negru (pahar și capac negre), albastru și galben (cu clapetă albă)\",\"Capac: înfiletat, cu clapetă și ureche de prindere\",\"Material: plastic\",\"Îngrijire: se spală înainte de prima utilizare și după fiecare folosire\",\"Brand: Frutilu\"]"
+   },
+   {
+    "namespace": "custom",
+    "key": "faq_produs",
+    "type": "rich_text_field",
+    "value": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Întrebări frecvente\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cât lichid încape?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Shakerul are 600 ml, cât pentru un shake proteic făcut cu apă sau lapte ori pentru o porție de apă la antrenament.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pot face în el băutura Frutilu?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Da. Un plic Frutilu de 10 g este gândit pentru cel puțin 1,5 l de apă, așa că în shaker pui doar o parte din plic (cam o pătrime până la o treime) și agiți până se dizolvă.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum fac un shake proteic fără cocoloașe?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pui întâi apa sau laptele, apoi pudra, închizi bine capacul și clapeta și agiți câteva secunde.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce culori sunt disponibile?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Negru, albastru și galben. Alegi culoarea pe pagina produsului, înainte să-l adaugi în coș.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Cum îl spăl?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Clătește-l imediat după folosire și spală-l cu apă caldă și detergent de vase, ca să nu rămână resturi de pudră sau miros.\"}]}]}"
+   },
+   {
+    "namespace": "custom",
+    "key": "pentru_cine",
+    "type": "multi_line_text_field",
+    "value": "Pentru cine își face shake-ul proteic sau creatina la sală și vrea un pahar de 600 ml colorat, ușor de luat în geantă; merge și pentru apă cu Frutilu."
+   },
+   {
+    "namespace": "custom",
+    "key": "short_description",
+    "type": "multi_line_text_field",
+    "value": "Shaker Frutilu de 600 ml cu capac înfiletat și clapetă, în negru, albastru sau galben. Pentru shake-uri proteice, creatină și apă cu gust."
+   },
+   {
+    "namespace": "custom",
+    "key": "ghiduri",
+    "type": "list.article_reference",
+    "value": "[\"gid://shopify/Article/1025286996343\",\"gid://shopify/Article/1023559172471\",\"gid://shopify/Article/1024181141879\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "6497"
+   },
+   {
+    "namespace": "mc-facebook",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "6497"
+   }
+  ]
+ }
+}

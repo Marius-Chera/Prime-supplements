@@ -1264,3 +1264,6 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - **Raluca (Headmade) în CC la Perfect Care:** Marius vrea ca Raluca să fie în CC în discuția cu fabrica, ca toți să vadă aceleași informații. L-am întrebat întâi pe Alexandru Sălăjan dacă e de acord (17.12); o adăugăm doar după ce acceptă.
 - **Ajinomoto:** cerem doar o ofertă orientativă pentru L-glutamină și decidem după ce vedem costul la borcanul de 500 g. Când se termină glutamina Kyowa, „Kyowa®” se scoate din numele produsului.
 - **Etichetele pentru Craiova (1116/1117):** Pro Nutrition le trimite întâi la noi, apoi le trimitem noi dr. Manea, ca să nu se mai piardă documentele cum s-a întâmplat în iulie.
+
+## 17.12.2026 – Shaker Frutilu 600 ml
+- Shakerele Frutilu (galben, albastru, negru, 600 ml) intră pe site ca **un singur produs cu variante de culoare**, legate de codurile Oblio SHAKER-02/03/04 (fără EAN), la 30 lei ca shakerul MNX. Pozele vin de pe frutilu.com. Produsul stă în ciornă până la „da”-ul lui Marius pentru activare.

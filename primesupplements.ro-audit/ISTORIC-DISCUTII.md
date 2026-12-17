@@ -1237,3 +1237,10 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - Marius a trimis cardurile cadou de la bio-market.ro și a întrebat dacă facem și noi. Am găsit decizia din 13.12 („NU facem card cadou, avem deja destule oferte”), dar Marius a spus că nu înțelesese exact propunerea de atunci: „fă altă dată mai exact și include poze să înțeleg ce sugerezi”.
 - Regulă de lucru (cerută de Marius): propunerile se explică exact, cu poze sau machete, nu doar în text.
 - Făcută pagina cu poze: capturi bio-market și GymBeam, macheta cardului Prime, pagina produsului cu căsuțele pentru destinatar, e-mailul primit și plata cu codul, plus TVA și ce trebuie ca să pornească. Fișierul e în `produse/card-cadou-explicat-2026-12-17/index.html`, iar artifactul e privat. Decizia e din nou deschisă: așteaptă „da” sau „nu” de la Marius.
+- 17.12 (continuare): Marius a întrebat cum facem cardul cadou ca să fie legal cu TVA-ul, în Oblio și pe site. Propunerea e în `produse/card-cadou-explicat-2026-12-17/TVA-OBLIO-SITE.md`:
+  - cardul e voucher cu destinație multiplă (avem produse cu TVA 21 % și 11 %);
+  - la vânzare nu se face factură cu TVA, banii sunt un avans;
+  - la folosire se face factură pe toată comanda, cu TVA pe produse, iar încasarea se împarte;
+  - rambursul e doar diferența;
+  - suma rămasă la expirare trece la venituri, fără TVA.
+  Contabila confirmă. **Decis de Marius: cardurile sunt de la 100 la 1.000 de lei** (trepte propuse: 100 / 150 / 200 / 300 / 500 / 750 / 1.000). Pornirea cardului tot nu e decisă.

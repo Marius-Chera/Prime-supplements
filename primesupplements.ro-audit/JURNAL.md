@@ -4313,3 +4313,9 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - TVA-ul la folosire, nu la vânzare;
   - ce trebuie ca să pornească: Marius activează din admin, contabila confirmă TVA-ul, Claude face restul.
 - Nimic schimbat în magazin.
+- 17.12 (continuare): planul pentru TVA, Oblio și site e în `produse/card-cadou-explicat-2026-12-17/TVA-OBLIO-SITE.md`, cu 3 întrebări pentru contabilă. Am găsit în cod ce ar greși la un card cadou:
+  - Total Admin ar factura „Card cadou” cu TVA 21 % (cota implicită);
+  - încasarea „Card” s-ar pune pe toată factura;
+  - rambursul pe AWB = totalul comenzii, nu suma rămasă de plată;
+  - Prime Afiliați și Prime Puncte ar da comision sau puncte și la cumpărarea cardului.
+  Nimic schimbat încă. Pagina cu poze e actualizată: valorile de la 100 la 1.000 de lei (cerute de Marius) și TVA-ul în 4 momente.

@@ -407,3 +407,43 @@ Generate cu OpenArt (Nano Banana 2, image2image din poza reală a ambalajului, 2
 | `testo-revive-500-ml` | `image_1797504552486_633ab731_1797504553210_08a0309c.png` | generată AI 17.12 (OpenArt, din poza reală a ambalajului) | Tinctură din plante Testo Revive Prime Health, 500 ml, în prim-plan lângă o linguriță și un pahar cu apă; în fundal un bărbat citește pe canapea, seara | da (atașată pe produs) |
 | `instant-drink-frutilu-pineapple-10g` | `image_1797504523312_00aebf39_1797504523456_7a6aa7d1.png` | generată AI 17.12 (OpenArt, din poza reală a ambalajului) | Băutură instant Frutilu Pineapple – un plic de 10 g pregătit la 1,5 L de apă: plicul lângă o carafă cu băutura gata făcută și un pahar cu gheață | da (atașată pe produs) |
 | `instant-drink-frutilu-pineapple-10g` | `image_1797504520419_96dcead3_1797504521037_345cca15.png` | generată AI 17.12 (OpenArt, din poza reală a ambalajului) | Băutură instant Frutilu Pineapple, plicul de 10 g în prim-plan; în fundal o sportivă bea băutura dintr-o sticlă, pe o terasă luminoasă | da (atașată pe produs) |
+
+
+## 42. Poze AI pentru eMAG – 33 de cadre pe ambalajul real (17.12.2026)
+Cerut de Marius („fă cu OpenArt”, pentru cele 6 poze pe ofertă la eMAG). OpenArt Plus, Nano Banana 2 image2image, **2K, 1:1**, pornind de la poza de studio a ambalajului, fără oameni. Proiect OpenArt „Personal Project”, folderul **„eMAG poze produse”**. 34 de generări (~1.020 de credite): 33 aprobate, una respinsă (Recovery BCAA în sală, pe shakerul generat apărea marca altei firme), refăcută. JPEG 1600 × 1600 în Shopify Files ca `emag-lifestyle-*.jpg` (alt „<produs> – fotografie de prezentare”), copie în `prime-emag/public/img/ai/`. **Nu sunt atașate pe produsele din magazin**: sunt puse doar pe ofertele eMAG, prin `prime-emag/catalog/poze-ai-emag.json` (cheia e id-ul ofertei eMAG). Se pot refolosi pe site, Pinterest sau Meta.
+
+| Ofertă eMAG | Produs | Fișier | Scenă |
+|---|---|---|---|
+| 223 | Recovery BCAA cireșe | `emag-lifestyle-recovery-bcaa-cirese-bucatarie.jpg` | pe blatul de marmură din bucătărie, cu cireșe și un pahar cu apă |
+| 223 | Recovery BCAA cireșe | `emag-lifestyle-recovery-bcaa-cirese-sala.jpg` | pe podeaua sălii, lângă o ganteră hexagonală și un shaker simplu cu băutură roșie |
+| 224 | Recovery Glutamin fără aromă | `emag-lifestyle-recovery-glutamin-fara-aroma-sala.jpg` | pe o bancă de sală, lângă un prosop negru și un shaker |
+| 226 | Recovery Glutamin afine | `emag-lifestyle-recovery-glutamin-afine-bucatarie.jpg` | pe un blat de lemn, cu afine și un shaker cu băutură mov |
+| 227 | Recovery Glutamin cireșe-lime | `emag-lifestyle-recovery-glutamin-cirese-lime-parc.jpg` | pe o bancă în parc, cu cireșe, lime și o sticlă de apă |
+| 228 | Recovery Glutamin ananas-mango | `emag-lifestyle-recovery-glutamin-ananas-mango-bucatarie.jpg` | pe un blat alb, cu ananas, mango și un shaker cu băutură galbenă |
+| 230 | Taurină 80 capsule | `emag-lifestyle-taurina-vestiar.jpg` | pe o bancă de vestiar, lângă o sticlă de apă și o geantă de sală |
+| 230 | Taurină 80 capsule | `emag-lifestyle-taurina-birou.jpg` | pe un birou luminos, cu un pahar cu apă, câteva capsule și un caiet |
+| 234 | Emperor Mass căpșuni 3 kg | `emag-lifestyle-emperor-mass-capsuni-powerlifting.jpg` | pe platforma de powerlifting, lângă discuri, o bară încărcată și magneziu |
+| 234 | Emperor Mass căpșuni 3 kg | `emag-lifestyle-emperor-mass-capsuni-bucatarie.jpg` | pe blatul din bucătărie, cu căpșuni, ovăz și un milkshake de căpșuni |
+| 247 | Combat Pro mango | `emag-lifestyle-combat-pro-mango-sala.jpg` | pe podeaua unei săli industriale, lângă un kettlebell, mango și un shaker |
+| 248 | Combat Pro mojito | `emag-lifestyle-combat-pro-mojito-sala.jpg` | pe o bordură de beton în sală, cu lime, mentă și un shaker cu băutură verde |
+| 249 | Combat Pro portocale | `emag-lifestyle-combat-pro-portocale-sala.jpg` | pe o bancă de sală în lumina dimineții, cu portocale și un shaker |
+| 257 | Testo Revive 500 ml | `emag-lifestyle-testo-revive-bucatarie.jpg` | pe o masă rustică în bucătărie, cu ierburi proaspete, o linguriță de măsurat și un pahar cu apă |
+| 257 | Testo Revive 500 ml | `emag-lifestyle-testo-revive-sala.jpg` | pe o suprafață de ardezie într-o sală de acasă, lângă mănuși de antrenament și un pahar cu apă |
+| 258 | Cardio Calm 500 ml | `emag-lifestyle-cardio-calm-ceai.jpg` | pe o masă de stejar lângă fereastră, cu o ceașcă de ceai și fructe de păducel |
+| 258 | Cardio Calm 500 ml | `emag-lifestyle-cardio-calm-gradina.jpg` | pe o masă de piatră în grădină, la apus, cu un pahar cu apă și o linguriță |
+| 260 | Picolinat de crom 80 capsule | `emag-lifestyle-picolinat-crom-meal-prep.jpg` | pe blatul din bucătărie, lângă o caserolă cu pui, orez și legume |
+| 260 | Picolinat de crom 80 capsule | `emag-lifestyle-picolinat-crom-sala.jpg` | pe podeaua de cauciuc a sălii, lângă o coardă, un prosop și o sticlă de metal |
+| 261 | Citrat de magneziu 80 capsule | `emag-lifestyle-citrat-magneziu-dormitor.jpg` | pe noptieră, seara, cu un pahar cu apă și o carte |
+| 261 | Citrat de magneziu 80 capsule | `emag-lifestyle-citrat-magneziu-sala.jpg` | pe o bancă de sală după antrenament, lângă un rulou de masaj, un prosop și o sticlă de apă |
+| 263 | Extract de turmeric 80 capsule | `emag-lifestyle-turmeric-radacini.jpg` | pe o masă de lemn închis, cu rădăcini de turmeric, turmeric pudră și piper negru |
+| 263 | Extract de turmeric 80 capsule | `emag-lifestyle-turmeric-golden-latte.jpg` | pe un blat alb, lângă un golden latte și o lămâie |
+| 264 | Citrat de zinc 80 capsule | `emag-lifestyle-citrat-zinc-sala.jpg` | pe un raft întunecat de sală, lângă gantere, un prosop și o sticlă de metal |
+| 264 | Citrat de zinc 80 capsule | `emag-lifestyle-citrat-zinc-seminte.jpg` | pe un blat de marmură, cu semințe de dovleac, migdale și un pahar cu apă |
+| 266 | Spirulină 80 capsule | `emag-lifestyle-spirulina-smoothie.jpg` | pe un blat de lemn, lângă un smoothie verde, spanac și spirulină pudră |
+| 266 | Spirulină 80 capsule | `emag-lifestyle-spirulina-sala.jpg` | pe o bancă de sală, lângă un prosop, o sticlă de metal și câteva capsule |
+| 267 | Silimarină 80 capsule | `emag-lifestyle-silimarina-armurariu.jpg` | pe o masă rustică, cu flori și semințe de armurariu și o cană de ceai |
+| 267 | Silimarină 80 capsule | `emag-lifestyle-silimarina-salata.jpg` | pe un blat alb, lângă o salată, o lămâie și un pahar cu apă |
+| 268 | Nattokinază 60 capsule | `emag-lifestyle-nattokinaza-soia.jpg` | pe o masă de lemn, cu un bol cu boabe de soia și un pahar cu apă |
+| 268 | Nattokinază 60 capsule | `emag-lifestyle-nattokinaza-birou.jpg` | pe un birou lângă fereastră, cu un pahar cu apă, un caiet și o plantă |
+| 272 | Water Out 500 ml | `emag-lifestyle-water-out-masa.jpg` | pe o masă de stejar lângă fereastră, cu un pahar cu apă, o linguriță și ierburi |
+| 272 | Water Out 500 ml | `emag-lifestyle-water-out-sala.jpg` | pe o suprafață de ardezie într-o sală de acasă, lângă un prosop și un pahar cu apă |

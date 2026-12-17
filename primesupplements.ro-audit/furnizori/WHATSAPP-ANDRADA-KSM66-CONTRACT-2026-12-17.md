@@ -25,3 +25,6 @@ Te rog, dacă îl aveți voi, să-mi trimiți:
 Mersi mult! 🙏
 
 **Stare:** TRIMIS 17.12.2026, 11:52 (Marius: „Da, trimite”), mesaj separat în WhatsApp Web (Chrome), livrat (două bife).
+
+## Răspunsul Andradei (17.12, 11:53)
+„Buna” + „Iti trimit si la ksm”. Deocamdată niciun fișier și niciun răspuns la întrebările despre Bergamonte® (factură HP, loturi, CoA, stoc) sau despre CC pe office@. Așteptăm documentul KSM-66.

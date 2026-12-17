@@ -35,3 +35,18 @@ Valorile cerute de Marius (17.12): de la 100 la 1.000 de lei. Propunere de trept
 3. Ce facem cu suma rămasă la expirare: venit fără TVA?
 
 Surse: KPMG România, „Reglementarea tratamentului TVA aplicat cupoanelor valorice” (2019); infotva.manager.ro, „Voucher în scop multiplu – ce documente se emit la vânzarea produselor”.
+
+## Recomandarea lui Claude la cele 3 întrebări (17.12, cerută de Marius; contabila se schimbă din ianuarie)
+Nu e părere de contabil autorizat; noua contabilă o confirmă la preluare. E varianta cea mai simplă care respectă regula voucherelor cu scop multiplu.
+
+1. **La vânzarea cardului: nicio factură în Oblio.** Vânzarea nu e livrare, deci nu există obligația de factură. **Fără „factură de avans”**: în România avansul pentru bunuri se facturează cu TVA, ceea ce aici ar fi greșit. Dovada încasării e comanda Shopify și plata Shopify Payments din extras. În contabilitate suma intră ca datorie față de client (de obicei 419 „Clienți – creditori”), nu ca venit.
+2. **La folosire:** factura normală pe toată comanda, cu TVA pe produse. În Oblio, partea plătită cu cardul bancar e încasare „Card”, iar partea plătită cu cardul cadou e încasare de alt tip, cu mențiunea „Card cadou ••••XXXX, comanda #…”. Tipul exact se verifică în formularul de încasare din Oblio la implementare. Contabila compensează lunar 419 cu clientul. Așa factura nu rămâne „neîncasată” în Oblio și în Total Admin.
+3. **La expirare:** soldul rămas trece la „alte venituri” (de obicei 7588), fără TVA (nu s-a livrat nimic), dar cu impozitul pe venit/profit.
+
+**Ce leagă totul: raportul lunar „Carduri cadou” în Total Admin** (din Shopify), trimis contabilei la închiderea lunii:
+- carduri vândute: data, comanda, suma;
+- carduri folosite: data, comanda, factura Oblio, suma;
+- carduri expirate: soldul rămas;
+- soldul total la final de lună (= soldul contului 419 pentru carduri).
+
+**Atenție dacă pornim în decembrie:** contabila actuală închide decembrie. Fără raport, plățile cu cardul cadou din extras pot fi trecute ca vânzări cu TVA. Deci raportul pe decembrie ajunge la cine închide decembrie.

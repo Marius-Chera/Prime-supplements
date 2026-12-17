@@ -1244,3 +1244,9 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - rambursul e doar diferența;
   - suma rămasă la expirare trece la venituri, fără TVA.
   Contabila confirmă. **Decis de Marius: cardurile sunt de la 100 la 1.000 de lei** (trepte propuse: 100 / 150 / 200 / 300 / 500 / 750 / 1.000). Pornirea cardului tot nu e decisă.
+- 17.12 (continuare): Marius: „contabila o s-o schimbăm din ianuarie, nu știu exact cum trebuie să procedăm” și a cerut recomandarea mea la cele 3 întrebări. Recomandarea e în `TVA-OBLIO-SITE.md`, secțiunea „Recomandarea lui Claude”:
+  - la vânzare nicio factură (nici „de avans”), suma stă în 419;
+  - la folosire factură pe toată comanda, iar partea plătită cu cardul cadou e trecută ca altă încasare, cu mențiune;
+  - la expirare suma trece la venit fără TVA (7588);
+  - raportul lunar „Carduri cadou” din Total Admin merge la contabilă.
+  Noua contabilă confirmă la preluare.

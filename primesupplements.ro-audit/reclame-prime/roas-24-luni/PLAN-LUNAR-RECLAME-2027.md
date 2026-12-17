@@ -2,7 +2,7 @@
 
 Scris pe 17.12.2026, la cererea lui Marius („deschide o nouă sesiune cu strategia pe fiecare lună în 2027 pentru a crește ROAS-ul”).
 Detaliază pe luni strategia 2027–2028 (`STRATEGIE-RECLAME-2027-2028.md`) și păstrează neschimbată strategia Q1 aprobată (`../STRATEGIE-2027-Q1.md`).
-Cifrele lunare vin din `calcul-plan-lunar.mjs` (rezultatul: `calcul-plan-lunar-rezultat.json`). Totul e propunere: nicio campanie și niciun buget nu se schimbă fără „da”-ul tău.
+Pașii, în ordine, cu ce faci tu la fiecare: `PASI-RECLAME-2027.md`. Cifrele lunare vin din `calcul-plan-lunar.mjs` (rezultatul: `calcul-plan-lunar-rezultat.json`). Totul e propunere: nicio campanie și niciun buget nu se schimbă fără „da”-ul tău.
 
 ---
 
@@ -126,7 +126,7 @@ Pe trimestre, în calcul: T1 3,82, T2 4,45, T3 4,87, T4 4,94.
 | Oprire | sub 1 pe 28 de zile, sau cheltuit de 2 ori costul maxim pe comandă fără nicio comandă reală | la fel |
 
 - **Până la „da”-ul tău pe praguri** (decizia 1 de la §18) rămân regulile din Q1: creștere +20 % la ROAS real ≥ 5,88 pe 14 zile, oprire sub 1 pe 28 de zile.
-- O singură schimbare de buget pe campanie la 7 zile și maximum ±20 % o dată, ca să nu repornească învățarea.
+- O singură schimbare de buget pe campanie la 7 zile și maximum ±20 % o dată, ca să nu repornească învățarea. Excepția e trecerea la bugetele din Q1 pe 1.01 (de exemplu Search Prime Whey 15 → 25), aprobată și făcută o singură dată.
 - Nicio campanie nouă fără oprirea celei mai slabe. Plafonul de 4.000 lei e un maximum, nu o sumă de cheltuit (P7).
 - Judecăm doar după comenzile din Shopify, niciodată după cifrele din Google sau Meta.
 - Meta: doar public nou (cremă de orez > Prime Whey > creatină), plus testul pe public cald aprobat pentru martie (max 5 lei/zi). Fără coduri noi, fără Black Friday.

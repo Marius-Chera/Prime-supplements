@@ -153,6 +153,7 @@ const docs = [
   { md: 'ANALIZA-ROAS-RENTABIL-24-LUNI-2026-12-17.md', out: 'Prime_Supplements_Analiza_ROAS_rentabil_24_luni', k: 'Prime Supplements · analiză internă · 17.12.2026' },
   { md: 'STRATEGIE-RECLAME-2027-2028.md', out: 'Prime_Supplements_Strategie_reclame_2027_2028', k: 'Prime Supplements · strategie internă · 17.12.2026' },
   { md: 'PLAN-LUNAR-RECLAME-2027.md', out: 'Prime_Supplements_Plan_lunar_reclame_2027', k: 'Prime Supplements · plan intern · 17.12.2026' },
+  { md: 'PASI-RECLAME-2027.md', out: 'Prime_Supplements_Pasi_reclame_2027', k: 'Prime Supplements · pașii pe 2027 · 17.12.2026' },
 ];
 // node build-pdf.mjs PLAN-LUNAR  → face doar documentele al căror nume conține textul dat
 const doar = process.argv[2];

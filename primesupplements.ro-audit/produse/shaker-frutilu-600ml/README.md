@@ -9,7 +9,7 @@ Cerut de Marius: „să punem shakerele de la Frutilu pe site … legate cu codu
 - Stoc la 17.12: online 28 negru / 27 albastru / 13 galben; magazinul fizic 1 / 2 / 2.
 
 ## În Shopify
-- Produs **gid://shopify/Product/15635208241527**, handle `shaker-frutilu-600-ml`, **DRAFT** (activarea doar cu „da” de la Marius – regula din CLAUDE.md).
+- Produs **gid://shopify/Product/15635208241527**, handle `shaker-frutilu-600-ml`, **ACTIV din 17.12** (cu „da” de la Marius). Etichetă `bauturi` adăugată, ca să apară și în „Băuturi Frutilu”, pe lângă „Accesorii de sală”.
 - Un singur produs cu opțiunea **Culoare** (Negru SHAKER-04, Albastru SHAKER-03, Galben SHAKER-02), după recomandarea din audit să nu mai facem produse separate pe culori.
 - 30,00 lei (ca shakerul MNX), cost 11,75, 0,1 kg, stoc urmărit, fără vânzare peste stoc. **Stocul nu e pus de mână**: îl pune sincronizarea Oblio → Shopify din Total Admin (la 30 min, după SKU; ciornele sunt incluse).
 - Vendor Frutilu, tip Shakere, categoria Shaker Bottles (sg-2-29), taguri `Accesorii`, `fara-email-navigare`, `shaker`; colecția manuală „Eligibile coduri reducere (intern)”; publicat pe aceleași 7 canale ca shakerul MNX.

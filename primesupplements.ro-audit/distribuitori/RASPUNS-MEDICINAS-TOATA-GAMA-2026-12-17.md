@@ -15,7 +15,9 @@ Marius (17.12): „Toată gama” + „si ca dorim si un contract cu ei , cu med
 | Omega-3 | 48,40 | 55,00 (tăiat 69) | 24,43 |
 Variante: (a) B2B nou 31,82 fără TVA = 38,50 cu TVA (30 % sub 55) → profit/buc. fără TVA: D3 16,94, Mg 10,38, Omega 7,39; (b) le scoatem din lista pentru Medicinas; (c) rămân așa (nu le vor putea vinde). În pilotul din 13.12 le propusesem D3+K2 și Magneziu cu „recomandat 80 / 90 lei”.
 
-**Stare:** NETRIMIS – așteaptă decizia pentru cele 3 produse și „da”.
+**Decizia lui Marius (17.12):** „cu d3+k2 si magneziu si omega 3 , totul luam in considerare la pretul initial NU la preturile reduse” → prețurile B2B rămân neschimbate, iar în catalog prețul recomandat al celor 3 este prețul întreg inițial din lista din 9.12: D3+K2 80 lei, Magneziu bisglicinat 90 lei, Omega-3 69 lei (discount 30 %). CSV/HTML/PDF corectate.
+
+**Stare:** NETRIMIS – așteaptă „da”.
 
 ## Text propus
 
@@ -29,7 +31,7 @@ Vă mulțumim pentru răspuns. Suntem de acord să extindem colaborarea la într
 - plata înainte de expediere, după ce încasați comanda clientului;
 - prețurile din lista B2B.
 
-Vă atașăm catalogul actualizat la 17.12 (PDF și Excel/CSV), cu 55 de produse. În fișierul Excel găsiți, pentru fiecare produs: codurile EAN pe fiecare aromă, prețul de achiziție, prețul recomandat, disponibilitatea la zi, linkul paginii produsului (cu eticheta, ingredientele și modul de utilizare) și linkul pozei principale. Puteți folosi pe site pozele și textele de pe paginile produselor noastre, pentru produsele pe care le vindeți de la noi.
+Vă atașăm catalogul actualizat la 17.12 (PDF și Excel/CSV), cu 55 de produse. În fișierul Excel găsiți, pentru fiecare produs: codurile EAN pe fiecare aromă, prețul de achiziție, prețul recomandat, disponibilitatea la zi, linkul paginii produsului (cu eticheta, ingredientele și modul de utilizare) și linkul pozei principale. Prețul recomandat este prețul întreg al produsului; reducerile temporare de pe site-ul nostru nu schimbă nici prețul recomandat, nici prețul de achiziție. Puteți folosi pe site pozele și textele de pe paginile produselor noastre, pentru produsele pe care le vindeți de la noi.
 
 Excepții: în acest moment nu sunt disponibile 5 produse (Creatină Creapure® 500 g, Coenzima Q10 200 mg, batoanele proteice, untul de caju și shakerul); vă anunțăm când revin pe stoc. Stocul vi-l confirmăm la fiecare comandă, în aceeași zi lucrătoare. Dacă preferați un feed XML, ne spuneți formatul de care aveți nevoie.
 

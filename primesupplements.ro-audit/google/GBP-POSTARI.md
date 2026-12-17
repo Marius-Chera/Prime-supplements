@@ -9,6 +9,7 @@ Rutina locală `prime-gbp-postare-saptamanala` rulează joia la 09:00. Pregăte�
 | 26.11.2026 (propusă) | Program 1 Decembrie (marți 1.12, 10–16) | La mulți ani, România! Program special 10–16 | DA – publicată 26.11 (Marius: „da”), fără fraza despre ridicarea comenzilor din magazin (nu e valabilă) |
 | 03.12.2026 (propusă) | Produsul săptămânii: Creatină Creapure® 300 g, 115 lei | Creatină monohidrată Creapure®, 60 de porții, link spre produs | DA – publicată 4.12 (Marius: „Da, publică”), cu poza generată `prime-creatina-creapure-500g-sala-1.jpg` în loc de packshot |
 | 10.12.2026 (propusă) | Sfat scurt: cremă de orez sau ovăz înainte de antrenament | Sub o oră până la sală: cremă de orez; cu 2–3 ore înainte merg amândouă; link spre articolul de pe blog | DA – publicată 10.12 (Marius: „Da, publică”), cu poza reală cu Mihai Diaconu |
+| 17.12.2026 (propusă) | Program de Crăciun (joi 24.12 10–16; 25–26.12 închis) | Program special de sărbători + comenzi online cu livrare prin curier | NU încă – așteaptă „da” de la Marius |
 
 **Regulă (Marius, 4.12):** pe GBP se folosesc poze frumoase generate (ambalaj real în decor), nu packshot simplu; întâi refolosește biblioteca din `pagina-produs-vizuala/poze/POZE-PRODUSE.md`.
 

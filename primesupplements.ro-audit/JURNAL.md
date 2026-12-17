@@ -4295,3 +4295,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - Analiza din aceeași zi are și ea PDF: `Prime_Supplements_Analiza_ROAS_rentabil_24_luni.pdf` (script `build-pdf.mjs`).
 - 17.12, 09:40: **ambele PDF-uri trimise pe e-mail** de pe contact@primesupplements.ro la Marius (Yahoo) și la Ovidiu, cerut de Marius. Verificat în Trimise (2 atașamente); nicio respingere.
 - 17.12: planul de reclame pe fiecare lună din 2027 (cerut de Marius) se face într-o sesiune separată, pornind de la strategia 2027–2028.
+- 17.12: răspunsul cu factura PRS 17459 (comanda 10791) **trimis** din contact@, în firul clientului („Send anyway” apăsat de Marius); verificat în Trimise.

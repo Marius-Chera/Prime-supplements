@@ -4,7 +4,7 @@ Cerut de Marius pe 17.12: „Doar hainele Prime” (fără MNX, fără prosop ș
 
 **De ce e nevoie (verificat în API-ul eMAG, 17.12):** toate categoriile în care ar intra hainele au „EAN obligatoriu” activ: Tricouri sport bărbați 3129, Maiouri bărbați 2286, Hanorace sport bărbați 2349, Pantaloni sport bărbați 2470. Contul are acces la ele (`is_allowed: 1`); lipsește doar EAN-ul. Codurile din Shopify sunt coduri interne (de exemplu `TRICOU-OVERSIZED-PRIME-S/M`). Cele de tipul `0594…` de la tricourile oversized nu sunt EAN-uri înregistrate pe firma noastră, așa că nu le folosim.
 
-**De confirmat de Marius înainte de trimitere:** (1) producătorul hainelor nu a dat coduri EAN pe etichete; (2) avem factura de la producător pe care o putem atașa (sau altă dovadă că sunt făcute pentru noi). Dacă vreuna nu e adevărată, textul se schimbă.
+**Confirmat de Marius pe 17.12:** producătorul n-a pus EAN-uri, doar SKU-uri, cu care lucrăm („nu a pus ean-uri doar SKU, noi cu ele lucram”). Cererea se trimite fără factură atașată; factura o dăm doar dacă eMAG o cere.
 
 ---
 
@@ -44,7 +44,7 @@ contact@primesupplements.ro · 0775 286 584
 
 ---
 
-**Atașamente:** factura de la producătorul hainelor (o dă Marius), 2–3 poze cu eticheta cusută și cu produsul (de pe site: tricoul oversized Hammer, maioul Edge, hanoracul Squad).
+**Atașamente:** 2–3 poze cu eticheta cusută și cu produsul (de pe site: tricoul oversized Hammer, maioul Edge, hanoracul Squad). Factura de la producător doar la cererea eMAG.
 
 **Coduri interne pe mărime (din Shopify, 17.12)** – le trimitem în câmpul „cod produs” dacă eMAG aprobă:
 

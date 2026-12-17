@@ -9,7 +9,7 @@
 4. `CHROMIUM PICOLINATE – 80 capsules_34,2g_[80x205] editabil.pdf` (770,3 KB) – macheta; idem.
 
 **Cum:** Yahoo, **Redirecționare** a mesajului Petronelei din 17.12, 12:59 (cu cele 4 atașamente). **Către:** iuliana.manea@insp.gov.ro · **CC:** secretariat.craiova@insp.gov.ro. Semnătura o pune Yahoo automat.
-**Stare:** PROPUS – așteaptă „da” de la Marius.
+**Stare:** TRIMIS 17.12.2026, 14:03 (Marius: „Da, trimite”) – redirecționarea mesajului Petronelei din 12:59 cu cele 4 atașamente, către iuliana.manea@insp.gov.ro, CC secretariat.craiova@insp.gov.ro. Semnătura Yahoo, cu „Mulțumesc,” schimbat în „Cu stimă,”. Confirmat în fir („mesajul a fost trimis”).
 
 ## Textul
 

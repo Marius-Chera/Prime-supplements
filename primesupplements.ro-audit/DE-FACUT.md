@@ -269,7 +269,6 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 ## Deschise din 13.12 (analiza concurenței, runda 2)
 - [ ] **Card cadou (17.12):** activat, produsul e Ciornă cu cele 7 valori, poza și SEO. Expirarea e setată la 1 an.
-  - **Marius:** verificarea cu passkey din Chrome pentru versiunea Total Admin `v6-carduri-cadou` (read_gift_cards), apoi Install/Update.
   - **Claude:** șablonul `product.card-cadou` pe o copie a temei, e-mailul „Bine de știut” și testele.
   - **Marius:** produsul pe Activ, după test. Contabila nouă confirmă din ianuarie. Detalii: `produse/card-cadou-explicat-2026-12-17/produs/PRODUS-CARD-CADOU.md`.
 - [x] **Client Prime:** plicul cadou se termină pe 6.01, reducerea e programată din 7.01, iar sarcina locală pornește tierEnabled pe 7.01 la 00:10.

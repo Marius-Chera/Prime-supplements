@@ -24,3 +24,7 @@ Cerut de Marius: „să punem shakerele de la Frutilu pe site … legate cu codu
 
 ## Fișiere
 - `build-produs.mjs` → `productSet-variabile.json` (textele și variabilele exacte trimise la `productSet`).
+
+## Actualizare 17.12 (după activare)
+- **Poze în stilul „studio alb”** (luciu + reflexie, ca restul catalogului din 16.11), la cererea lui Marius: `studio-alb.py` (decupaje brute → `studio/in`), decupare AI `analiza-poze-genius/scripts/decupare_ai.py` → `studio/decupat`, `studio-alb.py margini` (marginile albastru/galben întărite, altfel apărea o dungă albă), `studio-alb.py compune` (poza cu 3 culori), apoi `stil_genius.py --imbunatatire 1` → `studio/out` (2000 px). Înlocuite pe loc cu `fileUpdate` (aceleași media ID-uri, text alternativ și legături cu culorile). Pozele simple de la început rămân în `poze/` (pentru revenire).
+- **Titlul SEO** scurtat la 65 de caractere: „Shaker Frutilu 600 ml negru, albastru, galben | Prime Supplements” (trimis împreună cu descrierea). Scor: **SEO 100 / AI 100** cu `scripts/scor-produs/`.

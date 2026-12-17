@@ -1267,3 +1267,4 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 ## 17.12.2026 – Shaker Frutilu 600 ml
 - Shakerele Frutilu (galben, albastru, negru, 600 ml) intră pe site ca **un singur produs cu variante de culoare**, legate de codurile Oblio SHAKER-02/03/04 (fără EAN), la 30 lei ca shakerul MNX. Pozele vin de pe frutilu.com. Produsul stă în ciornă până la „da”-ul lui Marius pentru activare.
+- **Regulă nouă (Marius, 17.12): orice produs nou pus în Shopify are SEO 100/100 și AI 100/100**, măsurat cu `scripts/scor-produs/` (aceleași verificări ca Prime Vizibilitate), și poze în stilul „studio alb” (luciu + reflexie) ca restul catalogului.

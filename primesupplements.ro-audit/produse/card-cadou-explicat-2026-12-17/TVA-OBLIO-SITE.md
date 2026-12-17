@@ -50,3 +50,6 @@ Nu e părere de contabil autorizat; noua contabilă o confirmă la preluare. E v
 - soldul total la final de lună (= soldul contului 419 pentru carduri).
 
 **Atenție dacă pornim în decembrie:** contabila actuală închide decembrie. Fără raport, plățile cu cardul cadou din extras pot fi trecute ca vânzări cu TVA. Deci raportul pe decembrie ajunge la cine închide decembrie.
+
+## Implementat (17.12.2026)
+Ce s-a construit și ce mai rămâne: `produs/PRODUS-CARD-CADOU.md`. Problemele din „Ce trebuie schimbat la noi” sunt rezolvate în Total Admin, Prime Afiliați și Prime Puncte (LIVE). Rămâne o problemă cunoscută: potrivirea automată a rambursului Cargus cu comanda (decontările) folosește totalul comenzii, deci o comandă ramburs plătită parțial cu card cadou s-ar putea să nu se potrivească singură și să trebuiască bifată de mână.

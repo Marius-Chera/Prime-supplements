@@ -1250,3 +1250,9 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
   - la expirare suma trece la venit fără TVA (7588);
   - raportul lunar „Carduri cadou” din Total Admin merge la contabilă.
   Noua contabilă confirmă la preluare.
+- 17.12 (continuare): **Decis de Marius: facem cardul cadou** („ok hai să implementăm tot ce ai scris, inclusiv în Total Admin o secțiune cu carduri cadou și raportul lunar”). Asta înlocuiește decizia din 13.12 („NU facem card cadou”). Regulile aplicate:
+  - valori de la 100 la 1.000 de lei, valabil 12 luni;
+  - nu se emite factură la vânzare; la folosire factura e pe produse, iar partea plătită cu cardul se încasează separat;
+  - fără comision de afiliat și fără puncte la cumpărarea cardului;
+  - raportul lunar pentru contabilă e în Total Admin.
+  Termenii sunt publicați. Produsul pornește după ce Marius activează cardurile cadou în admin.

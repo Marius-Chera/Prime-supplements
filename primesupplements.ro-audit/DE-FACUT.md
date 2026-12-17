@@ -268,6 +268,11 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - **Facebook – ~14 articole de blog pe săptămână (11.12, `social/facebook-articole-saptamanal/README.md`): PORNITĂ 11.12.** Rutina `trig_01H5pJKdwtqco6LDpoxoc69f` rulează duminică la 17:00; săptămâna 14–20.12 e deja programată. **De verificat:** e-mailul rutinei de pe 20.12 (prima săptămână programată de ea, 21–27.12). Facebook rămâne bifat în Prime Vizibilitate (Marius, 11.12: „Lasă cum e”).
 
 ## Deschise din 13.12 (analiza concurenței, runda 2)
+- [ ] **Card cadou (17.12, construit, așteaptă pe Marius):**
+  - activează din Produse → Carduri cadou → „Adaugă produs card cadou”;
+  - Setări → Carduri cadou → expirare 1 an;
+  - Dev Dashboard: scope-ul `read_gift_cards` pentru Total Admin.
+  Apoi Claude face produsul, șablonul pe o copie a temei, e-mailul și testele. Contabila nouă confirmă din ianuarie. Detalii: `produse/card-cadou-explicat-2026-12-17/produs/PRODUS-CARD-CADOU.md`.
 - [x] **Client Prime:** plicul cadou se termină pe 6.01, reducerea e programată din 7.01, iar sarcina locală pornește tierEnabled pe 7.01 la 00:10.
 - [ ] **Pachetele vechi** (5, stoc 0): „da” pentru arhivare + redirect spre cele noi (`produse/pachete-2026-12-13/PACHETE-REFACUTE-SI-NOI.md`).
 - [x] **Comparator lei/porție:** publicat de Marius pe 13.12. Confirmă porțiile la Cardio Calm.

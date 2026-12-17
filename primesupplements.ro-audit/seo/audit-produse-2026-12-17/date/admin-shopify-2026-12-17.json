@@ -1,0 +1,128 @@
+{
+  "sursa": "Shopify Admin API (GraphQL), citit 17.12.2026: 234 de produse active, 26 draft. Doar ce nu se vede pe site.",
+  "faraCategorieShopify": [
+    "pachet-6-arome-crema-de-orez",
+    "pachet-anduranta-cluster-bomb-potassium-complex",
+    "pachet-antrenament-lung-energy-pump-shot-eaa",
+    "pachet-antrenament-seara-nitrox-no-stim-eaa",
+    "pachet-cura-de-iarna-3-vitamina-d3-k2",
+    "pachet-cura-omega-3-3-flacoane",
+    "pachet-daily-fit-fiber-creatina-micronizata",
+    "pachet-dieta-fiber-crom-l-carnitina",
+    "pachet-duo-creatina-micronizata-2x300g",
+    "pachet-duo-magneziu-2-magneziu-bisglicinat-300-mg",
+    "pachet-energie-inainte-de-sala-crema-de-orez-nitrox-3d",
+    "pachet-iarna-complet-vitamina-d3-k2-magneziu-nac",
+    "pachet-imunitate-iarna-vitamina-c-zinc-d3-k2",
+    "pachet-nac-zinc",
+    "pachet-pre-workout-power-nitrox-3d-creatina-micronizata",
+    "pachet-pump-fara-stimulente-nitrox-no-stim-glycerol",
+    "pachet-recuperare-glutamina-kyowa-magneziu",
+    "pachet-sanatate-zilnica-daily-vitamin-omega-3",
+    "pachet-trio-crema-de-orez-caramel-artar-afine"
+  ],
+  "categorieUncategorized": [
+    "tricou-gym-supradimensionat-lejer-burgundy-prime",
+    "tricou-gym-supradimensionat-lejer-roz-pastel-prime"
+  ],
+  "categorieGenerica": {
+    "Vitamins & Supplements (prea general)": [
+      "coenzima-q10-80-caps",
+      "enzima-nattokinaza-80-caps",
+      "nac-80-caps",
+      "pachet-rutina-zilnica-omega-3-magneziu-vitamina-c"
+    ],
+    "Weight Loss Supplements + tip «Arzătoare de grăsimi» la un diuretic cu aviz IBA (regula: fără slăbire)": [
+      "water-out-500-ml",
+      "water-out-120-caps"
+    ],
+    "Trousers/Joggers/Training Pants amestecate la aceeași gamă Hammer": [
+      "mnx-ribbed-pants-hammer-2-0-white",
+      "mnx-ribbed-pants-hammer-2-0-black",
+      "mnx-ribbed-pants-hammer-3-0-light-white",
+      "mnx-ribbed-pants-hammer-3-0-light-black"
+    ]
+  },
+  "nepublicatePeCanalulGoogle": [
+    "pachet-duo-capsule-thermo-core-water-out",
+    "pachet-mic-dejun-proteic-prime-whey-2kg-crema-de-orez",
+    "pachet-recuperare-eaa-glutamina-kyowa",
+    "pachet-rutina-zilnica-omega-3-magneziu-vitamina-c",
+    "pachet-set-antrenament-hammer-maiou-pantaloni-trening",
+    "pachet-set-hammer-3-0-tricou-pantaloni-scurti",
+    "pachet-trio-crema-de-orez-3-arome"
+  ],
+  "faraEticheta_custom_label_0": [
+    "pachete (≈30, fără marja-mare/volum/exclus)",
+    "shaker-frutilu-600-ml"
+  ],
+  "merchantCenter_5540809866": {
+    "citit": "17.12.2026, Chrome, contul de pe authuser=1, doar citire",
+    "produse": "438 aprobate, 0 limitate, 0 neaprobate, 0 în examinare (+7 față de acum 7 zile)",
+    "necesitaAtentie": "nimic",
+    "calitateMagazin": "Excelent; cost de expediere «Bună»; fereastra de retur «Bună»",
+    "clicuri28zile": "2,11 K (−33,1 % față de perioada anterioară, cu Black Friday)",
+    "sugestii": [
+      "1 produs găsit pe site, netrimis în feed",
+      "prețuri reduse sugerate la 13 produse (nu le urmăm fără decizie)",
+      "expediere: concurenții proteinhouse.ro și i-nutrition.ro, 2,5 zile, 11 RON",
+      "Google Pay (deja activ prin Shopify Payments din 15.11; sugestia e veche)",
+      "cheia de acces (passkey) încă cerută în banner"
+    ]
+  },
+  "merchantCenter_5079310416": "al doilea cont «Prime Supplements» pe profilul Chrome implicit: site nerevendicat, 3 produse fără availability și fără livrare. Nu e contul cu feed-ul. De lămurit cine l-a creat; nu s-a atins nimic.",
+  "searchConsole": {
+    "productSnippets": "77 valide, 0 invalide; 30 fără aggregateRating / review",
+    "merchantListings": "77 valide, 0 invalide; 77 cu avertismentul «Missing field validFrom (in offers)»"
+  },
+  "indexareGSC": {
+    "citit": "17.12.2026, GSC Pages → indexate (673 adrese, ultima actualizare GSC 14.12)",
+    "produseIndexate": "207 din 235",
+    "neindexate": {
+      "faraPachete": [
+        "card-cadou (nou, 17.12)",
+        "shaker-frutilu-600-ml (nou, 17.12)",
+        "mnx-golden-era-cotton-shorts-rosewood",
+        "mnx-shorts-golden-era-2-0-red"
+      ],
+      "pachete": "24 din 40 de pachete nu sunt indexate"
+    },
+    "adreseVechiIndexate": [
+      "pachet-daily-fit-fiber-creatina-creapure",
+      "pachet-mix-9-batoane-proteice",
+      "pachet-pre-workout-power-nitrox-3d-creatina-creapure",
+      "pachet-starter-forta-prime-whey-2kg-creatina-creapure",
+      "pachet-starter-incepator-prime-whey-1kg-creapure-shaker"
+    ],
+    "neindexateLista": [
+      "card-cadou",
+      "shaker-frutilu-600-ml",
+      "mnx-golden-era-cotton-shorts-rosewood",
+      "mnx-shorts-golden-era-2-0-red",
+      "pachet-incepator-prime-whey-1kg-creatina-micronizata-whey-go",
+      "pachet-antrenament-seara-nitrox-no-stim-eaa",
+      "pachet-cura-omega-3-3-flacoane",
+      "pachet-sanatate-zilnica-daily-vitamin-omega-3",
+      "pachet-definire-pure-isolate-l-carnitina",
+      "pachet-dieta-fiber-crom-l-carnitina",
+      "pachet-antrenament-lung-energy-pump-shot-eaa",
+      "pachet-anduranta-cluster-bomb-potassium-complex",
+      "pachet-recuperare-glutamina-kyowa-magneziu",
+      "pachet-trio-crema-de-orez-caramel-artar-afine",
+      "pachet-mic-dejun-prime-whey-1kg-crema-de-ovaz",
+      "pachet-masa-plus-emperor-mass-2-creme-de-orez",
+      "pachet-duo-creatina-micronizata-2x300g",
+      "pachet-forta-premium-pure-isolate-creatina-creapure",
+      "pachet-duo-prime-whey-1kg",
+      "pachet-duo-prime-whey-2kg",
+      "pachet-energie-inainte-de-sala-crema-de-orez-nitrox-3d",
+      "pachet-masa-musculara-emperor-mass-3kg-creatina-micronizata",
+      "pachet-mix-9-batoane-proteice-caramel-sarat-cocos",
+      "pachet-daily-fit-fiber-creatina-micronizata",
+      "pachet-pre-workout-power-nitrox-3d-creatina-micronizata",
+      "pachet-starter-forta-prime-whey-2kg-creatina-micronizata",
+      "pachet-nac-zinc",
+      "pachet-duo-capsule-thermo-core-water-out"
+    ]
+  }
+}

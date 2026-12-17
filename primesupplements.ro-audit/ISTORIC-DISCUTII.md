@@ -1285,3 +1285,7 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 - 17.12.2026: Marius vrea **colaborare cu HOSSTILE** (brandul lui Fouad Abiad, SUA), primul brand internațional cu care Prime Supplements s-ar asocia; răspuns de interes trimis 12:20. Înainte de orice comandă: doar formule conforme UE, notificare + etichete în română pentru fiecare produs.
 - 17.12.2026: Revânzători (Medicinas): reducerile temporare de pe site nu schimbă lista B2B și nici prețul recomandat din catalog; se raportează la prețul întreg inițial (Marius, despre D3+K2, Magneziu, Omega-3 la 55 lei).
 - 17.12.2026: Marius a cerut anunțarea cardului cadou pe Meta și pe e-mail la toți abonații. A ales: postarea pe FB + IG + story publicată imediat; e-mailul azi la 18:00, de pe contact@, la toți cei 2.415 abonați, cu test A/B 50/50 pe subiect (fără câștigător), fără retrimitere.
+- 17.12.2026: **Audit pe toate produsele** (`seo/audit-produse-2026-12-17/`). Marius a hotărât:
+  - **breadcrumb-ul** fără colecții sezoniere: publicat;
+  - **pozele** lipsă: întâi cele pe care le avem, apoi generate cu AI (Gemini/OpenArt), fără altă aprobare pe fiecare poză. Nu vrea să mai audă de problema pozelor.
+  Restul ordinii din raport (§ „Ordinea propusă”) se face doar cu „da”: indexarea pachetelor, codurile Whey Go, FAQ în metafield la 4 produse, prețul pe unitate, ProductGroup, descrierile scurte, Water Out recategorisit, golirea compare_at după 27.12, contul Merchant în plus 5079310416.

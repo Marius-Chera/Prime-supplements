@@ -12,10 +12,10 @@
 | Secțiunea „CARDUL CADOU” în Termeni și condiții, plus cardul cadou la metodele de plată | pagina /pages/termeni-si-conditii | LIVE 17.12 (copia veche în `../site/termeni-inainte-2026-12-17.html`) |
 | Formularul „trimite altcuiva” (e-mail destinatar, nume, data trimiterii, mesaj) | tema live, blocul buy_buttons: `show_gift_card_recipient: true`, textele RO există | era deja activ |
 | Poza produsului | `card-cadou-prime-supplements.png` (1600×1600, sursa: `poza-card.html`) | pusă pe produs 17.12 |
-| Produsul „Card cadou Prime Supplements” (id 15635117244791, `/products/card-cadou`), 7 valori, opțiunea „Valoare”, descriere, SEO, scos din „Eligibile coduri reducere (intern)” | Shopify, **Ciornă** | 17.12 |
+| Produsul „Card cadou Prime Supplements” (id 15635117244791, `/products/card-cadou`), 7 valori, opțiunea „Valoare”, descriere, SEO, scos din „Eligibile coduri reducere (intern)” | Shopify, **Activ** (Magazin online, Shop, Inbox; fără Google/Facebook/Pinterest) | LIVE 17.12 |
 | Expirarea cardurilor: 1 an | Setări → Plăți → Expirarea cardului cadou | 17.12 |
 | Total Admin `v6-carduri-cadou` (read_gift_cards) | Dev Dashboard (Activă) + aprobată în admin | 17.12 |
-| Șablonul `product.card-cadou` (fișierul `../tema/product.card-cadou.json`) | copia temei „Prime – pagina card cadou (17.12)”, id 194693628279; **Marius publică** | 17.12 |
+| Șablonul `product.card-cadou` (fișierul `../tema/product.card-cadou.json`) | tema „Prime – pagina card cadou (17.12)”, id 194693628279, publicată de Marius | 17.12 |
 | E-mailurile „New gift card” și „Gift card receipt” în designul Prime (`../email/transforma-new-gift-card.js`) | Setări → Notificări → Clienți | 17.12, test trimis și confirmat; cardurile de test dezactivate |
 
 ## Ce face doar Marius (2 clicuri, apoi continui eu)

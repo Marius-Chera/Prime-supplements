@@ -4301,3 +4301,15 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **Țintele de ROAS real:** ian. 3,5 · feb. 3,8 · mar. 4,1 · apr. 4,2 · mai 4,3 · iun. 4,4 · iul. 4,6 · aug. 4,7 · sep. 4,8 · oct. 4,9 · nov. 4,8 · dec. 5,0; anul 4,5. Calculul dă T1 3,82, T2 4,45, T3 4,87, T4 4,94, anul 4,53, cu ~44.000 lei cheltuiți (în lunile slabe banii sub prag rămân necheltuiți): ~199.000 lei vânzări din reclame, −10.100 lei pe prima comandă, +4.800 lei cu clienții care revin (24 de luni).
   - **Constatare din Shopify:** ianuarie și februarie au fost cele mai slabe luni din 2026 (3.755 și 3.168 lei/zi față de media de 4.826), deci în ianuarie rezerva se dă abia după verificarea din 15.01. Cel mai slab punct rămâne Meta (crema de orez pe public rece, 2,6 → 3,8 în calcul): dacă pachetul de început nu ridică coșul, anul iese ~4,2.
   - **Așteaptă deciziile lui Marius** (§18, cu termen): pragurile 4,5 / 7,5 (15.01), citirea conversiilor Google Ads și conversia unică (4.01 / ~20.01), pachetul de început (25.01), oprirea PMax (31.12; ROAS real 1,8 în decembrie, peste regula „sub 1” din Q1), Cargus (30.04), mutarea a 400 lei din plafonul Meta în Google dacă Meta rămâne sub 3 (15.04), ChatGPT și plafonul lui (30.06), testul de pauză Meta 2–15.08 (25.07), Shopping standard din 1.09 (25.08), Crăciun 2027 (31.10), bugetul 2028 (20.12).
+
+## 2026-12-17 – Card cadou: propunerea explicată cu poze
+- Marius a întrebat de cardurile cadou de la bio-market.ro (`/350-carduri-cadou`: 100–500 lei, trimise pe e-mail la data aleasă, cu mesaj, valabile 12 luni). Pe 13.12 cardul fusese respins, dar Marius n-a înțeles atunci propunerea.
+- Făcută pagina explicativă `produse/card-cadou-explicat-2026-12-17/index.html` (artifact privat):
+  - capturile de la bio-market și GymBeam din 17.12;
+  - macheta cardului Prime (negru, roșu, logo alb);
+  - pagina produsului cu valorile 100 / 150 / 200 / 300 / 500 și căsuțele pentru destinatar;
+  - e-mailul destinatarului în designul „Bine de știut”;
+  - plata cu codul (cardul e plată, nu reducere);
+  - TVA-ul la folosire, nu la vânzare;
+  - ce trebuie ca să pornească: Marius activează din admin, contabila confirmă TVA-ul, Claude face restul.
+- Nimic schimbat în magazin.

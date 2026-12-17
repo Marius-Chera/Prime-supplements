@@ -1232,3 +1232,8 @@ Marius: contul de Reddit e pe numele mărcii, creat pe 29.11: u/PrimeSupplements
 
 ## 17.12.2026 – Factura pe e-mail la clienți
 - Marius credea că clienții primesc factura pe e-mail. Verificat: din 17.11, de când facturează Total Admin, nu au mai primit-o. Shopify și theMarketer nu au trimis-o niciodată; aplicația veche, probabil prin Oblio. Decizie (Marius: „Da, fă 1 și 3”): Total Admin cere la fiecare factură reală ca Oblio să o trimită pe e-mail clientului (`sendEmail: 1`); clientului de la comanda 10791 i se trimite factura PRS 17459 de pe contact@. Retrimiterea facturilor din 17.11–17.12: nedecisă.
+
+## 17.12.2026 – Cardul cadou, reluat cu poze
+- Marius a trimis cardurile cadou de la bio-market.ro și a întrebat dacă facem și noi. Am găsit decizia din 13.12 („NU facem card cadou, avem deja destule oferte”), dar Marius a spus că nu înțelesese exact propunerea de atunci: „fă altă dată mai exact și include poze să înțeleg ce sugerezi”.
+- Regulă de lucru (cerută de Marius): propunerile se explică exact, cu poze sau machete, nu doar în text.
+- Făcută pagina cu poze: capturi bio-market și GymBeam, macheta cardului Prime, pagina produsului cu căsuțele pentru destinatar, e-mailul primit și plata cu codul, plus TVA și ce trebuie ca să pornească. Fișierul e în `produse/card-cadou-explicat-2026-12-17/index.html`, iar artifactul e privat. Decizia e din nou deschisă: așteaptă „da” sau „nu” de la Marius.

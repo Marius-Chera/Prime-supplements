@@ -4267,3 +4267,4 @@ Cerut de Marius: „sunt prea multe detalii, fură din concentrarea ochiului”;
   - **De urmărit:** clienții noi pe zi au scăzut în decembrie (4,7 față de 5,7), iar Meta pe Whey și creatină nu vinde.
   - Fișiere: `reclame-prime/RAPORT-ANUAL-RECLAME-2026-CLEVERLY-VS-DUPA-2026-12-16.md` și `reclame-prime/raport-anual-2026/` (PDF, HTML, script, date).
   - **Trimis pe e-mail 17.12.2026, 9:04:** de pe contact@primesupplements.ro pe adresa de Yahoo a lui Marius, cu PDF-ul atașat (496 KB). Verificat în Trimise; nicio respingere (mailer-daemon).
+- 17.12: GBP – rutina săptămânală (`prime-gbp-postare-saptamanala`) a pregătit postarea cu **programul de Crăciun** (24.12 10–16; 25–26.12 închis), buton „Sună”, poza generată `prime-whey-2kg-toffee-chocolate-bucatarie-1.jpg`. **Nepublicată:** așteaptă „da” de la Marius (rularea a fost automată, fără Marius de față). Text și detalii: `google/GBP-POSTARI.md`.

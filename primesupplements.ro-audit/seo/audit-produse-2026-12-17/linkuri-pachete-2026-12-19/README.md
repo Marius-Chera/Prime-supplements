@@ -1,6 +1,8 @@
 # Linkuri interne spre pachete – propunere (raport §1b), 19.12.2026
 
-**Stare: propunere, nimic aplicat.** Așteaptă alegerea lui Marius (A sau B + Reduceri pe o pagină). Designul se schimbă doar cu „da”; lucrul se face pe o copie a temei, iar tema o publică Marius.
+**Stare (19.12, seara): Marius a ales „B + Reduceri pe o pagină”. Aplicat pe copia de temă 194713485687 (nepublicată), câmpul prime.pachete scris pe 41 de produse, Reduceri are șablonul `pachete`. Tema o publică Marius.** Detalii despre ce s-a schimbat: `theme-fixes/linkuri-pachete-2026-12-19/README.md`. Capturi de pe copie: `poze/07-copie-tema-glutamina-mobil.jpeg`, `poze/08-copie-tema-creatina-desktop.jpeg`, `poze/09-copie-tema-reduceri-o-pagina.jpeg`.
+
+_Textul de mai jos e propunerea inițială._
 
 Artefactul cu capturi și machete: https://claude.ai/artifact/W4sMPe6wqNcibxQa6sjYQD (sursa: `index.html` + `poze/`).
 
@@ -17,6 +19,7 @@ Artefactul cu capturi și machete: https://claude.ai/artifact/W4sMPe6wqNcibxQa6s
 - Fără texte despre coduri; pachetele rămân fără coduri și fără comision; nimic pentru afiliați; prețurile și Christmas Sale (21–27.12) nu se ating.
 
 ## Fișiere
+- `componente-id-2026-12-19.json`, `construieste-metafielduri.mjs`, `metafielduri-loturi.json`: id-urile produselor și pachetelor (Admin API, 19.12), scriptul care construiește câmpul prime.pachete (verifică transcrierea față de `pachete-live-2026-12-19.json`) și loturile trimise cu metafieldsSet.
 - `pachete-live-2026-12-19.json`: cele 39 de pachete active (handle, nume, preț, preț tăiat, poză, componente), din Admin API.
 - `acoperire.mjs` (`node acoperire.mjs 3`): câte pachete are fiecare produs și ce pachete rămân fără link dacă se arată maximum N; `componente-pachete-max3.json` = rezultatul.
 - `macheta-date.json`: datele folosite în machete. Machetele au fost puse doar în browserul de test (Chrome DevTools, context izolat), pe paginile live; site-ul nu a fost modificat.

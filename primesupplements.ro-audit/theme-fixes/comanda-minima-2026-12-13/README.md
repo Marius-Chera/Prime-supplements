@@ -33,5 +33,21 @@ Cererea lui Marius (13.12.2026): „aș vrea comanda minimă de 100 lei pe site 
 
 Coșul a fost golit după test, iar codurile au fost scoase din coș. Nu s-a intrat în checkout.
 
+## Completare 19.12.2026 – fereastra „Adăugat în coș!”
+Marius (19.12): „nu am stabilit că setăm pe site comanda minimă de 100 lei? de ce mai sunt comenzi sub 100 lei?”
+
+**Ce am găsit:** regula era în tema live (sertar + pagina coșului, fișiere identice cu cele de aici), dar tema are un **al treilea buton „Finalizează comanda”**, în fereastra „Adăugat în coș!” care apare imediat după „Adaugă în coș” (`sections/variant-added.liquid`, tipul de coș „popover”). Butonul acela nu fusese acoperit pe 13.12 și ducea direct la finalizare. Testele din 13–14.12 au verificat doar sertarul și pagina coșului.
+
+**Comenzi sub 100 lei de produse în 14–19.12 (fără voucher):** 7 din 99 – Nr.10801, 10807, 10818, 10822, 10859, 10881, 10884 (65–85 lei de produse; 3 veneau din reclamele Meta, pe telefon). Alte două comenzi (Nr.10820, 10874) au exact 100 lei de produse și 90 lei după codul de 10 %: sunt în regulă, pragul se calculează înainte de reduceri. Trei comenzi cu voucher cu sumă fixă (subtotal 0–14 lei) sunt excepția cerută.
+
+**Reparația** (tema-copie **194712928631** „Prime – comanda minimă și la „Adăugat în coș” (19.12)”, copie a temei live 194695397751, nepublicată):
+- `variant-added.liquid` → `sections/variant-added.liquid`: sub prag apare același mesaj roșu, iar butonul „Finalizează comanda” e inactiv (scos din server: `type="button"`, `disabled`, fără `name="checkout"`); „Vezi coșul” rămâne.
+- `prime-comanda-minima.liquid` → `snippets/prime-comanda-minima.liquid`: mod nou `adaugat`.
+- `*.original.liquid` = variantele de dinainte. Fișierele urcate au același MD5 cu cele de aici.
+
+**Test 19.12 (preview, telefon):** creatină 69 lei → mesaj „Mai adaugă produse de 31,00 lei”, buton inactiv; 2 × creatină (138 lei) → buton activ, fără mesaj. Coșul a fost golit, preview-ul scos. Nu s-a intrat în checkout.
+
+**Marius publică tema.**
+
 ## Limita
 E o regulă din temă. Pe planul Grow, validarea direct în checkout cu o aplicație proprie (Shopify Functions) nu e permisă: merge doar pe Plus. Cine deschide direct linkul de checkout poate ocoli regula. Varianta fără ocoliri e o aplicație din App Store, cu cost lunar.

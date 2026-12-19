@@ -1,6 +1,6 @@
 # Răspuns către Raluca Fundeanu (Headmade) – finisaje la cutia și etichetele shot-urilor (19.12.2026)
 
-**Stare: CIORNĂ – așteaptă decizia și „da” de la Marius. Netrimis.**
+**Stare: TRIMIS 19.12.2026, 13:46, din Yahoo (Marius: „Da, trimite”), varianta cu tipar standard, „Răspuns” doar către raluca@headmadeadvertising.ro. Verificat în fir (mesajul 10 din 10).**
 
 ## Mesajul Ralucăi (18.12.2026, 14:27, Yahoo, firul „RE: Shot-uri Magneziu bisglicinat și Colagen 12 000 mg + Glucozamină”) – rezumat
 - a primit detaliile de la fabrică; pentru etichetele de flacon așteaptă detaliile finale, apoi trimite variantele;

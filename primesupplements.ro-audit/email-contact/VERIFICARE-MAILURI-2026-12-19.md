@@ -29,3 +29,14 @@ Cerut de Marius: „reverifica si azi mailurile de pe contact@ si de pe yahoo”
 - Marta (glutamină), dr. Manea / Craiova (dosarele 1116, 1117, 1086), Andrada: niciun mesaj nou.
 - Judge.me: o recenzie de 5★ la Prime Whey 2 kg (17.12). Google Ads, Google Analytics, Compari, Conexa, ProfiPacking, Zeff: reclame/rapoarte automate.
 - Spam contact@: un mail fals „MetaSupportTeam – Third-Party Trademark Compliance Review” (trimis de pe o adresă @psu.palawan.edu.ph) = phishing, nu se deschide; oferte de domenii și reclame.
+
+## Completare (19.12, ~13:50) – mesaj de la Perfect Care scăpat la prima citire
+La întrebarea lui Marius („pentru cei de la perfect care nu trebuie sa raspundem la niciun email ?”) am deschis tot firul cu shot-urile. Între mesajele strânse era unul necitit de mine dimineață (citisem doar ultimul, al Ralucăi):
+
+6. **Mariana Radu (Perfect Care, R&D) – 18.12, 08:57, către Marius, CC Alexandru Sălăjan:** flacoanele **nu se pot vinde separat**. Notificarea s-a făcut doar pentru vânzarea pe cutii, fiindcă la pregătirea dosarului nu am cerut altceva. Pentru vânzarea la bucată trebuie o notificare separată, iar toate informațiile de pe cutie ar trebui să apară și pe flacon, lucru imposibil pe un flacon de 25 ml.
+   - Contrazice ce am scris noi pe 17.12 la punctul 4 („flacoanele se vor vinde și separat”) și decizia lui Marius din 28.11.
+   - Urmări: cod de bare doar pe cutie (cum spusese Sălăjan pe 15.12); eticheta de flacon nu mai trebuie să poarte toate mențiunile obligatorii și codul de bare; Raluca trebuie anunțată.
+   - Fără răspuns încă la: dimensiunea exactă a etichetei de 65 × 85 mm, ștanța etichetei cu zona de lot, Raluca în CC.
+   - Cere decizia lui Marius și un răspuns.
+
+Trimis între timp: răspunsul către Raluca despre finisaje (13:46, tipar standard), `brand/EMAIL-HEADMADE-RASPUNS-FINISAJE-2026-12-19.md`.

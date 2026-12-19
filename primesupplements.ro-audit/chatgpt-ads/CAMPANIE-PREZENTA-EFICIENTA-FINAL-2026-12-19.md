@@ -21,4 +21,4 @@ Sursa cifrelor: Reclame Prime (`/claude/campaigns`, `/claude/chatgpt-strategy`, 
 Fără prelungire: campania se încheie singură pe 20.12, fără niciun cost. Prelungirea nu ar schimba nimic cât timp anunțurile sunt blocate.
 Dacă păstrăm prezența plătită din planul pe 2027: întâi cererea de reîncadrare a celor două anunțuri (din Ads Manager, cu contul contact@), apoi o campanie nouă de cel mult 150 lei, odată cu bugetele de ianuarie (31.12). Pornirea doar cu „da”.
 
-**Stare: așteaptă decizia lui Marius.**
+**Stare: HOTĂRÂT 19.12.2026 – Marius: „Da, fără prelungire”. Campania se încheie singură pe 20.12; nimic de făcut în Ads Manager. Reîncadrarea și o eventuală campanie nouă rămân de discutat la bugetele de ianuarie (31.12).**

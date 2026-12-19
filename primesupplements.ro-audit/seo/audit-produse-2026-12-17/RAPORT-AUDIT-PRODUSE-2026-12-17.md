@@ -52,6 +52,12 @@ Verificările pe fiecare produs:
 
 **17.12:** cele 7 pachete făcute cu aplicația Shopify Bundles (Duo Capsule Thermo Core + Water Out, Trio cremă de orez 3 arome, Rutina zilnică, Mic dejun 2 kg, cele 2 seturi Hammer, Recuperare EAA) sunt doar pe site și Shop. Canalele Google & YouTube și Facebook & Instagram le refuză („does not support variant-fixed bundles”). E o limită Shopify, nu o setare greșită. Merchant Center primește produsele prin Simprosys, nu prin acest canal.
 
+**Cereri de indexare GSC (17 și 19.12, contact@):**
+- **17.12, cerute:** Duo Prime Whey 1 kg, Duo Prime Whey 2 kg, Începător, Starter forță, Masă musculară, Pre-workout power, Duo creatină 2×300 g, Energie înainte de sală, Masă plus, Sănătate zilnică.
+- **19.12, cerute:** Mic dejun cu cremă de ovăz, Daily Fit, Definire, Cura Omega-3, Antrenament de seară, Trio cremă de orez caramel/arțar/afine, Recuperare glutamină, Antrenament lung, Anduranță, Dietă.
+- **Deja indexate:** Mix 9 batoane, Forță premium.
+- **Rămase 9, pe 20.12, sarcina programată `prime-gsc-cereri-indexare-20-12`:** NAC + Zinc, Duo capsule, card cadou, shaker Frutilu, cele 2 MNX, nattokinaza 60, cele 2 tricouri. Cota zilnică e de ~10 cereri.
+
 **Reparația:**
 - (a) „Solicită indexarea” în GSC pentru cele 10 pachete cu cele mai multe vânzări (10 pe zi e limita GSC). Eu pot pregăti lista, iar cererea se face din contact@.
 - (b) Linkuri interne spre pachete din paginile produselor componente (secțiunea „Cumpără în pachet”, dacă tema o are) și din colecția Reduceri.
@@ -144,6 +150,7 @@ Prime Whey 1 kg și 2 kg, Daily Vitamin, zinc, vitamina C, taurină, L-carnitin�
 - **Cheia de acces (passkey):** banner-ul e tot acolo, deci o creează titularul contului.
 - **„1 produs găsit pe site, netrimis în feed”:** probabil unul dintre cele noi de azi; Simprosys îl preia la sincronizare.
 - **Calitatea magazinului:** costul de expediere și fereastra de retur au calificativul „Bună”, nu „Excelent”. Google compară cu proteinhouse.ro și i-nutrition.ro: 11 lei, 2,5 zile. Pragul de livrare gratuită de 300 lei e decizia ta din 25.11, deci nu propun schimbarea lui.
+- **19.12, verificat (doar citire):** contul 5079310416 are un singur utilizator, primesupplementsro@gmail.com (Admin). 3 produse „Limited”, site neverificat, 18 clicuri gratuite în ultimele 28 de zile. **Servicii legate:** WooCommerce (vechiul site, deci contul e de dinainte de Shopify, de la cine a făcut site-ul vechi), **Google Ads 124-481-7180** (un cont vechi, NU cel activ, 819-012-5727), profilul de firmă „Magazin Suplimente - PrimeStore” și Google Analytics 401252334. Marius a spus pe 17.12 (în sesiunea de poze) că l-au făcut probabil Cleverly sau Benjamin. **Nu l-am închis:** închiderea taie și legăturile cu profilul de firmă și cu Analytics, deci o face Marius după ce verifică (Settings → Account → Close account). Merchant-ul cu feed-ul (5540809866) nu e atins.
 - **Cont Merchant în plus:** pe profilul Chrome implicit există al doilea cont „Prime Supplements” (**5079310416**), cu site nerevendicat și 3 produse incomplete. Nu e contul cu feed-ul și nu l-am atins. De lămurit cine l-a creat (Shopify Google & YouTube? reclame?), apoi închis, ca să nu încurce.
 - **Clicuri în 28 de zile:** 2,11 K, −33 % față de perioada cu Black Friday. Aceeași scădere apare în GSC, pe căutările după marcă (`google/GSC-SI-CLARITY-2026-12-17.md`).
 

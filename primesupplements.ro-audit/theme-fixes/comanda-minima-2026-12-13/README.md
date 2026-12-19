@@ -47,7 +47,7 @@ Marius (19.12): „nu am stabilit că setăm pe site comanda minimă de 100 lei?
 
 **Test 19.12 (preview, telefon):** creatină 69 lei → mesaj „Mai adaugă produse de 31,00 lei”, buton inactiv; 2 × creatină (138 lei) → buton activ, fără mesaj. Coșul a fost golit, preview-ul scos. Nu s-a intrat în checkout.
 
-**Marius publică tema.**
+**Publicată de Marius pe 19.12.2026** (tema MAIN = 194712928631). Verificat pe site-ul live, pe telefon, fără preview: creatină 69 lei → mesaj + buton inactiv în fereastra „Adăugat în coș!”, niciun buton de finalizare activ pe pagină; 2 × creatină (138 lei) → buton activ. Coșul a fost golit; nu s-a intrat în checkout.
 
 ## Limita
 E o regulă din temă. Pe planul Grow, validarea direct în checkout cu o aplicație proprie (Shopify Functions) nu e permisă: merge doar pe Plus. Cine deschide direct linkul de checkout poate ocoli regula. Varianta fără ocoliri e o aplicație din App Store, cu cost lunar.

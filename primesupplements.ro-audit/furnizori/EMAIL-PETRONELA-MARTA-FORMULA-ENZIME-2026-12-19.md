@@ -13,7 +13,7 @@ Context:
 
 - Către: petronelarosca@pronutrition.ro · CC: nagymarta@pronutrition.ro
 - De trimis din: Yahoo (ca la mailurile anterioare către Pro Nutrition)
-- Stare: **CIORNĂ. Netrimis.** Se trimite doar cu „da, trimite” de la Marius.
+- Stare: **TRIMIS 19.12.2026, 13:56**, din Yahoo, după „Da, trimite” de la Marius. Verificat în Trimise (Către: Petronela, Cc: Marta).
 
 ## Subiect
 Formulă pentru enzimele digestive cu DigeZyme® și GlycoPump® pentru Booty Pump

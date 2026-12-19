@@ -88,3 +88,6 @@ Porția rămâne ~26–27 g → 500 g ≈ 18–19 porții. Pe etichetă, căsuț
 Rămâne **glicerol monostearat** (ca în NitroX/Combat) și se adaugă **betaină 1,5 g/porție** (comunicat fabricii). Beta-alanină nu.
 - La 1,5 g/zi se poate folosi mențiunea UE autorizată: „Betaina contribuie la metabolismul normal al homocisteinei” – cu informarea obligatorie că efectul se obține la 1,5 g/zi și că un aport zilnic de peste 4 g poate crește semnificativ colesterolul din sânge.
 - De refăcut pe etichetă când vine fișa tehnică: căsuța „3 g GLYCEROL 65%” → glicerol monostearat (doza de la fabrică) + „1,5 g BETAINE”, tabelul și textele RO/EN.
+
+## 19.12.2026 – revenire la glicerolul pulbere 65 %: GlycoPump®
+Marius vrea să întrebăm fabrica dacă poate aduce **GlycoPump®** (pulbere standardizată la 65 % glicerol, BMP Pharma Trading AG / BMP Group, Germania, glycopump.de), ca să înlocuiască glicerolul monostearat cu 3 g pe porție, cum era în formula inițială. Întrebarea e în ciorna `furnizori/EMAIL-PETRONELA-MARTA-FORMULA-ENZIME-2026-12-19.md` (netrimisă). Nimic schimbat în rețetă până nu răspunde fabrica. Dacă se face: căsuța „3 g GLYCEROL 65%” din machetă rămâne valabilă; de hotărât dacă betaina de 1,5 g rămâne.

@@ -29,6 +29,19 @@ Aceste reguli vin de la proprietar și se aplică în fiecare sesiune și în fi
 - Orice îmbunătățire făcută se trece în JURNAL.md (pentru raportul lunar din ziua 2).
 - **Când ceva nu se poate face din aplicația de pe calculator** (orice are nevoie de chei sau unelte care lipsesc pe PC; pozele AI se pot face și de pe PC din 17.12.2026: Gemini cu `gemini/genereaza-imagine.ps1` și cheia plătită `GEMINI_API_KEY_IMAGINI`, plus OpenArt Plus, vezi `gemini/README.md`), spune-i proprietarului din prima și dă-i textul gata de lipit pentru browser (claude.ai / extensie), în loc să încerci ocolișuri care pierd timp. Regulă cerută de proprietar pe 23.10.2026.
 
+## E-mailuri de corespondență (regulă cerută de proprietar pe 19.12.2026)
+- Orice răspuns la un e-mail și orice mail de corespondență scris în numele lui Marius (fabrici, furnizori, agenție, parteneri, clienți; din contact@, Yahoo sau Outlook) se scrie **fără diacritice**, pe un **ton natural, ca și cum l-ar scrie Marius de la tastatură**. Nu trebuie să pară scris de AI.
+- Ce înseamnă asta în text:
+  - fără ă, â, î, ș, ț și fără semne pe care nu le tastezi: ghilimele „ ” (se folosesc cele simple, " "), linii lungi (– —; se folosește liniuța scurtă), săgeți, emoji, ® și ™ (acestea doar unde contează juridic, de ex. într-un contract);
+  - fără formatare: fără bold, titluri, tabele; listă numerotată simplă (1., 2.) doar când sunt mai multe întrebări la care trebuie răspuns;
+  - scurt și direct: prima frază spune despre ce e vorba; fără introduceri și încheieri de umplutură („Sper că acest mesaj vă găsește bine”, „Vă mulțumesc anticipat pentru înțelegere”, „Nu ezitați să mă contactați”) și fără rezumat la final;
+  - cuvinte obișnuite, propoziții scurte, persoana întâi; salutul și adresarea (tu / dumneavoastră) ca în firul respectiv; semnătură simplă: „Multumesc, Marius”;
+  - nicio mențiune despre AI, Claude sau „asistent”.
+- Citatele din legi sau din documente rămân exact ca în sursă.
+- Ciorna salvată în repo conține textul mailului exact în forma în care se trimite (fără diacritice); notele din jurul ei se scriu normal.
+- Nu se aplică la newslettere și fluxuri din theMarketer, la textele site-ului și la articole: acolo rămân diacriticele și designul Prime.
+- Exemplu de ton: „Buna ziua, am vazut mesajul. Pentru noi e ok varianta cu anexa la notificare, ne asumam noi vanzarea la bucata. Imi puteti spune cine depune cererea si cat dureaza? Multumesc, Marius”
+
 ## Meta Ads (regulă cerută de proprietar pe 19.11.2026)
 - Maximum **3.000 lei/lună** cheltuiți pe Meta Ads. Produse, în ordine: **cremă de orez, Prime Whey, creatină**. Reclamele merg **doar la public nou** (fără vizitatori, cumpărători sau urmăritori), cu poze frumoase generate (ambalajul real, decorul generat). Detalii și împărțirea bugetului: `meta-ads/REGULI-META-ADS.md`. Orice pornire, oprire sau schimbare de buget se face doar cu „da”. **Excepție aprobată de Marius pe 1.12.2026:** din martie 2027, un test pe public cald (vizitatori ai site-ului, coșuri abandonate), maximum 5 lei/zi, în plafonul Meta de 1.400 lei/lună (`reclame-prime/STRATEGIE-2027-Q1.md` §4); pornirea tot cu „da”.
 

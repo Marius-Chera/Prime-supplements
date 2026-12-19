@@ -1,0 +1,1442 @@
+[
+ {
+  "grup": "baza",
+  "q": "creatina",
+  "pub": 28,
+  "prog": 4,
+  "lot9": 1,
+  "ex": "cand-se-ia-creatina-inainte-sau-dupa-antrenament"
+ },
+ {
+  "grup": "baza",
+  "q": "creapure",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "creapure-vs-creatina-monohidrata-obisnuita"
+ },
+ {
+  "grup": "baza",
+  "q": "proteina whey",
+  "pub": 12,
+  "prog": 1,
+  "lot9": 1,
+  "ex": "cat-costa-proteina-din-zer-romania"
+ },
+ {
+  "grup": "baza",
+  "q": "izolat proteic",
+  "pub": 7,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "cel-mai-bun-izolat-proteic"
+ },
+ {
+  "grup": "baza",
+  "q": "gainer",
+  "pub": 11,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "cel-mai-bun-gainer"
+ },
+ {
+  "grup": "baza",
+  "q": "bcaa",
+  "pub": 5,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "bcaa-ce-sunt-si-beneficii"
+ },
+ {
+  "grup": "baza",
+  "q": "eaa aminoacizi esentiali",
+  "pub": 8,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "aminoacizi-esentiali-ce-sunt"
+ },
+ {
+  "grup": "baza",
+  "q": "glutamina",
+  "pub": 6,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "cand-se-ia-glutamina"
+ },
+ {
+  "grup": "baza",
+  "q": "pre workout",
+  "pub": 6,
+  "prog": 3,
+  "lot9": 0,
+  "ex": "ce-este-un-pre-workout-fara-cofeina"
+ },
+ {
+  "grup": "baza",
+  "q": "crema de orez",
+  "pub": 13,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "5-idei-de-deserturi-delicioase-cu-crema-de-orez"
+ },
+ {
+  "grup": "baza",
+  "q": "l carnitina",
+  "pub": 3,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "cum-se-ia-l-carnitina"
+ },
+ {
+  "grup": "baza",
+  "q": "arzatoare de grasimi",
+  "pub": 3,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "cum-se-ia-arzatorul-de-grasimi"
+ },
+ {
+  "grup": "baza",
+  "q": "taurina",
+  "pub": 3,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "taurina-doza-si-cand-se-ia"
+ },
+ {
+  "grup": "baza",
+  "q": "magneziu",
+  "pub": 10,
+  "prog": 5,
+  "lot9": 1,
+  "ex": "ashwagandha-sau-magneziu-bisglicinat"
+ },
+ {
+  "grup": "baza",
+  "q": "zinc",
+  "pub": 3,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "zinc-cand-se-ia-dimineata-sau-seara"
+ },
+ {
+  "grup": "baza",
+  "q": "vitamina c",
+  "pub": 5,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "vitamina-c-colagenul-rolul-piele-articulatii"
+ },
+ {
+  "grup": "baza",
+  "q": "vitamina d",
+  "pub": 7,
+  "prog": 1,
+  "lot9": 1,
+  "ex": "cand-se-ia-vitamina-d3-k2"
+ },
+ {
+  "grup": "baza",
+  "q": "omega 3",
+  "pub": 5,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "cand-se-ia-omega-3-masa-dimineata-seara"
+ },
+ {
+  "grup": "baza",
+  "q": "colagen",
+  "pub": 5,
+  "prog": 3,
+  "lot9": 1,
+  "ex": "colagen-bovin-sau-marin-diferenta"
+ },
+ {
+  "grup": "baza",
+  "q": "ashwagandha",
+  "pub": 5,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "ashwagandha-cand-se-ia-dimineata-sau-seara"
+ },
+ {
+  "grup": "baza",
+  "q": "nac",
+  "pub": 3,
+  "prog": 3,
+  "lot9": 0,
+  "ex": "nac-600-mg-cum-sa-combini-n-acetilcisteina"
+ },
+ {
+  "grup": "baza",
+  "q": "turmeric",
+  "pub": 4,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "turmeric-cand-se-ia-capsule-sau-pudra"
+ },
+ {
+  "grup": "baza",
+  "q": "silimarina",
+  "pub": 3,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "silimarina-cand-se-ia-dimineata-sau-seara"
+ },
+ {
+  "grup": "baza",
+  "q": "nattokinaza",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "nattokinaza-ce-este-cum-se-ia"
+ },
+ {
+  "grup": "baza",
+  "q": "scortisoara ceylon",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "scortisoara-ceylon-cata-pe-zi-contraindicatii"
+ },
+ {
+  "grup": "baza",
+  "q": "bergamota",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "bergamota-este-se-foloseste-suplimente"
+ },
+ {
+  "grup": "baza",
+  "q": "batoane proteice",
+  "pub": 8,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "batoane-proteice-cum-alegi"
+ },
+ {
+  "grup": "baza",
+  "q": "unt de arahide",
+  "pub": 3,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "cel-mai-bun-unt-de-arahide"
+ },
+ {
+  "grup": "baza",
+  "q": "unt de migdale",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "unt-arahide-migdale-caju-comparatie-nutritionala"
+ },
+ {
+  "grup": "baza",
+  "q": "potasiu",
+  "pub": 1,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "potasiu-si-retentia-de-apa"
+ },
+ {
+  "grup": "baza",
+  "q": "intra workout",
+  "pub": 4,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "apa-de-cocos-intra-workout"
+ },
+ {
+  "grup": "baza",
+  "q": "retentie de apa",
+  "pub": 7,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "ceai-diuretic-sfatul-medicului-cauze-retentie-apa"
+ },
+ {
+  "grup": "baza",
+  "q": "hibiscus",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "paducel-si-hibiscus-ce-sunt"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente pentru sala incepatori",
+  "pub": 1,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "suplimente-pentru-sala-ce-iti-trebuie-la-inceput"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente masa musculara",
+  "pub": 3,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "gainer-pentru-masa-musculara"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente recuperare",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "suplimente-recuperare-dupa-antrenament"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente articulatii",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "suplimente-pentru-articulatii-la-sala"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente imunitate",
+  "pub": 2,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "vitamina-d-imunitate-ce-spune-ue"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente alergare",
+  "pub": 2,
+  "prog": 6,
+  "lot9": 0,
+  "ex": "glutamina-alergare-sporturi-anduranta"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente ciclism",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "suplimente-pentru-ciclism"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente fotbal",
+  "pub": 1,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "suplimente-pentru-fotbalisti"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente crossfit",
+  "pub": 1,
+  "prog": 3,
+  "lot9": 0,
+  "ex": "suplimente-pentru-crossfit"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente box sporturi de lupta",
+  "pub": 1,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "suplimente-pentru-box-si-sporturi-de-lupta"
+ },
+ {
+  "grup": "baza",
+  "q": "centura culturism",
+  "pub": 1,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "centura-de-culturism-cand-si-cum-se-foloseste"
+ },
+ {
+  "grup": "baza",
+  "q": "suplimente adolescenti",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "suplimente-pentru-adolescenti-sportivi"
+ },
+ {
+  "grup": "baza",
+  "q": "dieta keto suplimente",
+  "pub": 0,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "suplimente-in-dieta-keto"
+ },
+ {
+  "grup": "baza",
+  "q": "shake proteic",
+  "pub": 2,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "retete-cu-gainer-shake-uri-si-bol-de-ovaz-masa-musculara"
+ },
+ {
+  "grup": "baza",
+  "q": "ce mananci inainte de antrenament",
+  "pub": 3,
+  "prog": 3,
+  "lot9": 0,
+  "ex": "baton-proteic-inainte-antrenament-idee-buna"
+ },
+ {
+  "grup": "supliment",
+  "q": "cazeina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "cazeina-sau-whey-diferenta"
+ },
+ {
+  "grup": "supliment",
+  "q": "proteina vegana",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "creatina-vegetarieni-vegani-conteaza"
+ },
+ {
+  "grup": "supliment",
+  "q": "proteina din soia",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "proteina din ou",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "beta alanina",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "beta-alanina-cum-sa-citesti-eticheta-suplimente"
+ },
+ {
+  "grup": "supliment",
+  "q": "citrulina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "citrulina-malat-ce-este-cum-se-ia"
+ },
+ {
+  "grup": "supliment",
+  "q": "arginina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "arginina-ce-este-cand-se-ia"
+ },
+ {
+  "grup": "supliment",
+  "q": "leucina",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "leucina-aminoacidul-cheie-muschi"
+ },
+ {
+  "grup": "supliment",
+  "q": "hmb",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "cafeina",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "citicolina-ghid-pre-workout-fara-cafeina"
+ },
+ {
+  "grup": "supliment",
+  "q": "cla",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "betaina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "glicerol",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "glicerol-culturism-pompare-musculara"
+ },
+ {
+  "grup": "supliment",
+  "q": "dextrina",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "dextrina-ciclica-vs-maltodextrina"
+ },
+ {
+  "grup": "supliment",
+  "q": "vitamina b12",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "vitamine-b12-90-zile-vitamina-d3-k2"
+ },
+ {
+  "grup": "supliment",
+  "q": "complex b",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "vitamine-b12-90-zile-vitamina-d3-k2"
+ },
+ {
+  "grup": "supliment",
+  "q": "fier",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "fier-pentru-sportivi-cand-se-ia"
+ },
+ {
+  "grup": "supliment",
+  "q": "calciu",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "calciu-si-vitamina-d-sportivi"
+ },
+ {
+  "grup": "supliment",
+  "q": "seleniu",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "seleniu-ce-este-cat-pe-zi"
+ },
+ {
+  "grup": "supliment",
+  "q": "iod",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "iod-ce-este-surse-cat-pe-zi"
+ },
+ {
+  "grup": "supliment",
+  "q": "multivitamine",
+  "pub": 2,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "multivitamine-efecte-secundare"
+ },
+ {
+  "grup": "supliment",
+  "q": "probiotice",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "psyllium",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "psyllium-sau-inulina-fibre"
+ },
+ {
+  "grup": "supliment",
+  "q": "fibre alimentare",
+  "pub": 3,
+  "prog": 1,
+  "lot9": 1,
+  "ex": "digestie-suplimente-fibre-alimentatie-rezultate-maxime"
+ },
+ {
+  "grup": "supliment",
+  "q": "inulina",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "fibre-inulina-acacia-ce-sunt"
+ },
+ {
+  "grup": "supliment",
+  "q": "rhodiola",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "maca",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "tribulus",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "ginseng",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "ginseng-ce-este-tipuri"
+ },
+ {
+  "grup": "supliment",
+  "q": "ginkgo biloba",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "melatonina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "melatonina-sau-magneziu-seara"
+ },
+ {
+  "grup": "supliment",
+  "q": "gaba",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "5 htp",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "l teanina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "glucozamina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "glucozamina-sau-colagen-articulatii"
+ },
+ {
+  "grup": "supliment",
+  "q": "condroitina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "msm",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "acid hialuronic",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "coenzima q10",
+  "pub": 4,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "cand-se-ia-coenzima-q10-dimineata-masa-grasimi"
+ },
+ {
+  "grup": "supliment",
+  "q": "spirulina",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "adevarul-despre-spirulina-90-zile-spirulina-evaluare-studii"
+ },
+ {
+  "grup": "supliment",
+  "q": "chlorella",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "moringa",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "ghimbir",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "echinacea",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "propolis",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "reishi",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "lions mane",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "cordyceps",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "shilajit",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "berberina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "crom picolinat",
+  "pub": 4,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "crom-picolinat-beneficii"
+ },
+ {
+  "grup": "supliment",
+  "q": "otet de mere capsule",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "extract de ceai verde",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "extractul-ceai-verde-suplimente-este-egcg"
+ },
+ {
+  "grup": "supliment",
+  "q": "glucomanan",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "zma",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "zinc-magneziu-seara-combinatia-zma-explicata"
+ },
+ {
+  "grup": "supliment",
+  "q": "acid d aspartic",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "schinduf",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "bor supliment",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "resveratrol",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "quercetina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "alpha gpc",
+  "pub": 3,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "citicolina-ghid-pre-workout-fara-cafeina"
+ },
+ {
+  "grup": "supliment",
+  "q": "nootropice",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "oxid nitric",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "electroliti",
+  "pub": 0,
+  "prog": 3,
+  "lot9": 0,
+  "ex": "electroliti-ce-sunt-cand-se-iau"
+ },
+ {
+  "grup": "supliment",
+  "q": "cetone exogene",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "vitamina e",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "vitamina-e-ce-face-cat-pe-zi"
+ },
+ {
+  "grup": "supliment",
+  "q": "vitamina a",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "vitamina-a-ce-face-cat-pe-zi"
+ },
+ {
+  "grup": "supliment",
+  "q": "vitamina k2",
+  "pub": 3,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "cand-se-ia-vitamina-d3-k2"
+ },
+ {
+  "grup": "supliment",
+  "q": "acid folic",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "acid-folic-ce-este-cand-se-ia"
+ },
+ {
+  "grup": "supliment",
+  "q": "lecitina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "supliment",
+  "q": "creatina gummies",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 1,
+  "ex": "creatina-jeleuri-sau-pudra"
+ },
+ {
+  "grup": "supliment",
+  "q": "apa proteica",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "creatina chelie",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "creatina acnee",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "proteina whey acnee",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "proteine rinichi",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "alcool si sala",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "cafea inainte de sala",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "creatina-cafeaua-poti-lua-impreuna"
+ },
+ {
+  "grup": "mit",
+  "q": "suplimente ozempic masa musculara",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "suplimente menopauza",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "steroizi efecte",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "proteine sarcina",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "mit",
+  "q": "creatina femei",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "creatina-femei-beneficii-doza-mituri"
+ },
+ {
+  "grup": "mit",
+  "q": "suplimente dupa 60 de ani",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "cate proteine pe zi",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "cata-proteina-trebuie-zi-calcul-greutate-obiectiv"
+ },
+ {
+  "grup": "nutritie",
+  "q": "deficit caloric",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "semne-deficit-magneziu-sa-urmaresti"
+ },
+ {
+  "grup": "nutritie",
+  "q": "calculator calorii",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "macronutrienti",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "tdee",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "post intermitent",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "eaa-post-intermitent-rupe-postul-nu"
+ },
+ {
+  "grup": "nutritie",
+  "q": "recompozitie corporala",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "bulk si cut",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "mic dejun proteic",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "retete proteice",
+  "pub": 3,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "retete-crema-orez-6-idei-dulci-proteice"
+ },
+ {
+  "grup": "nutritie",
+  "q": "clatite proteice",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "inghetata proteica",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "ovaz",
+  "pub": 5,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "crema-de-orez-vs-ovaz-instant"
+ },
+ {
+  "grup": "nutritie",
+  "q": "orez basmati sala",
+  "pub": 13,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "5-idei-de-deserturi-delicioase-cu-crema-de-orez"
+ },
+ {
+  "grup": "nutritie",
+  "q": "alimente bogate in proteine",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "meal prep",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "dieta vegana sala",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "creatina-vegetarieni-vegani-conteaza"
+ },
+ {
+  "grup": "nutritie",
+  "q": "fara lactoza proteina",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "izolat-proteic-intoleranta-lactoza-trebuie-sa-stii"
+ },
+ {
+  "grup": "nutritie",
+  "q": "fara gluten",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "crema-orez-gluten-ce-scrie-pe-eticheta"
+ },
+ {
+  "grup": "nutritie",
+  "q": "indice glicemic",
+  "pub": 1,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "crema-orez-glicemia-inseamna-indicele-glicemic"
+ },
+ {
+  "grup": "nutritie",
+  "q": "carbohidrati inainte de antrenament",
+  "pub": 4,
+  "prog": 2,
+  "lot9": 0,
+  "ex": "antrenamente-peste-90-minute-carbohidrati-hidratare"
+ },
+ {
+  "grup": "nutritie",
+  "q": "hidratare cata apa pe zi",
+  "pub": 1,
+  "prog": 4,
+  "lot9": 0,
+  "ex": "antrenamente-peste-90-minute-carbohidrati-hidratare"
+ },
+ {
+  "grup": "nutritie",
+  "q": "procent grasime corporala",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "nutritie",
+  "q": "imc calculator",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "plan antrenament sala incepatori",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "push pull legs",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "full body",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "antrenament acasa",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "hipertrofie",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "cardio dimineata pe stomacul gol",
+  "pub": 1,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "cluster-insulin-bomb-zilele-cardio-forta"
+ },
+ {
+  "grup": "antrenament",
+  "q": "zona 2 cardio",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "stretching",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "mobilitate",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "febra musculara",
+  "pub": 0,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "suplimente-pentru-febra-musculara"
+ },
+ {
+  "grup": "antrenament",
+  "q": "supraantrenament",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "somn masa musculara",
+  "pub": 2,
+  "prog": 0,
+  "lot9": 0,
+  "ex": "magneziu-seara-somn-il-iei-doza"
+ },
+ {
+  "grup": "antrenament",
+  "q": "genuflexiuni",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "deadlift",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "tractiuni",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "flotari",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "exercitii abdomen",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "antrenament femei sala",
+  "pub": 2,
+  "prog": 1,
+  "lot9": 0,
+  "ex": "creatina-femei-beneficii-doza-mituri"
+ },
+ {
+  "grup": "antrenament",
+  "q": "dureri de genunchi sala",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "tendinita",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "incalzire inainte de antrenament",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "cate seturi si repetari",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "progresie",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ },
+ {
+  "grup": "antrenament",
+  "q": "deload",
+  "pub": 0,
+  "prog": 0,
+  "lot9": 0,
+  "ex": ""
+ }
+]

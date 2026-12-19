@@ -24,7 +24,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
     - ~~(a) tabelul vechi din galeria Prime Whey 1 kg~~ SCOS 19.12 (Marius: „Da, scoate-l”); fișierul rămâne în Files.
     - (b) pachetul Duo Thermo Core + Water Out: etichetele spun să nu fie luate în aceeași zi. Textul e corectat; păstrarea pachetului e decizia lui Marius.
     Făcute pe 19.12: Water Out scos din textele colecției de arzătoare, ingredientele pachetului Duo, 3 tabele refăcute la rezoluție mare, categoria NAC.
-  - **Linkuri interne spre pachete** (raport §1b): ține de design. Propunerea se face cu imagini și se aplică doar cu „da”. Nefăcută.
+  - **Linkuri interne spre pachete** (raport §1b): **propunerea cu imagini e gata (19.12), așteaptă alegerea lui Marius**: varianta A (carduri) sau B (listă discretă, recomandată) „Îl găsești și în pachet” sub „Merge perfect cu”, plus Reduceri pe o singură pagină (azi 15 pachete sunt doar pe pagina 2). Artefact: https://claude.ai/artifact/W4sMPe6wqNcibxQa6sjYQD, detalii în `seo/audit-produse-2026-12-17/linkuri-pachete-2026-12-19/README.md`. După „da”: copie de temă + câmpul `prime.pachete`, iar Marius publică. Tot acolo se repară și „Ia pachetul” din coș, care încă are pachetele Black Friday (301) și nu mai apare.
   - (3) cererea de indexare a celor 24 de pachete în GSC;
   - (4) codurile Whey Go de 12 cifre și codurile 400…;
   - (8) ProductGroup: amânat, pentru că cere și modificarea scorului Prime: `scripts/scor-produs` și Prime Vizibilitate numără „Product ×N” ca dublură. Se face **după Christmas Sale (după 27.12)**, pe o copie de temă, cu test în Rich Results; nu înainte de campanie, ca să nu se schimbe schema produselor în timpul reducerilor. validFrom e LIVE;

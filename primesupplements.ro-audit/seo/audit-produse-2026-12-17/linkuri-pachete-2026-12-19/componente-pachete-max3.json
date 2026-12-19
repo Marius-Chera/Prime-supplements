@@ -1,0 +1,600 @@
+{
+ "prime-whey-2000g": [
+  {
+   "h": "pachet-duo-prime-whey-2kg",
+   "t": "Pachet Duo Prime Whey 2 kg",
+   "p": 624,
+   "eco": 156
+  },
+  {
+   "h": "pachet-mic-dejun-proteic-prime-whey-2kg-crema-de-orez",
+   "t": "Pachet Mic Dejun Proteic",
+   "p": 445,
+   "eco": 80
+  },
+  {
+   "h": "pachet-starter-forta-prime-whey-2kg-creatina-micronizata",
+   "t": "Pachet Starter Forță",
+   "p": 409,
+   "eco": 50
+  }
+ ],
+ "pure-isolate-2000g": [
+  {
+   "h": "pachet-forta-premium-pure-isolate-creatina-creapure",
+   "t": "Pachet Forță Premium",
+   "p": 529,
+   "eco": 96
+  },
+  {
+   "h": "pachet-definire-pure-isolate-l-carnitina",
+   "t": "Pachet Definire",
+   "p": 519,
+   "eco": 91
+  }
+ ],
+ "creatina-creapure": [
+  {
+   "h": "pachet-forta-premium-pure-isolate-creatina-creapure",
+   "t": "Pachet Forță Premium",
+   "p": 529,
+   "eco": 96
+  }
+ ],
+ "l-carnitine-1000-80-caps": [
+  {
+   "h": "pachet-definire-pure-isolate-l-carnitina",
+   "t": "Pachet Definire",
+   "p": 519,
+   "eco": 91
+  },
+  {
+   "h": "pachet-dieta-fiber-crom-l-carnitina",
+   "t": "Pachet Dietă",
+   "p": 232,
+   "eco": 58
+  }
+ ],
+ "crema-de-orez-tort-de-ciocolata": [
+  {
+   "h": "pachet-mic-dejun-proteic-prime-whey-2kg-crema-de-orez",
+   "t": "Pachet Mic Dejun Proteic",
+   "p": 445,
+   "eco": 80
+  },
+  {
+   "h": "pachet-6-arome-crema-de-orez",
+   "t": "Pachet 6 arome de Cremă de orez",
+   "p": 329,
+   "eco": 71
+  },
+  {
+   "h": "pachet-gustari-proteice-prime-whey-go-crema-de-orez",
+   "t": "Pachet Gustări proteice",
+   "p": 172,
+   "eco": 43
+  },
+  {
+   "h": "pachet-trio-crema-de-orez-3-arome",
+   "t": "Pachet Trio Cremă de orez (3 arome preferate)",
+   "p": 168,
+   "eco": 32
+  }
+ ],
+ "crema-de-orez-plactina-cu-cocos": [
+  {
+   "h": "pachet-mic-dejun-proteic-prime-whey-2kg-crema-de-orez",
+   "t": "Pachet Mic Dejun Proteic",
+   "p": 445,
+   "eco": 80
+  },
+  {
+   "h": "pachet-6-arome-crema-de-orez",
+   "t": "Pachet 6 arome de Cremă de orez",
+   "p": 329,
+   "eco": 71
+  },
+  {
+   "h": "pachet-trio-crema-de-orez-3-arome",
+   "t": "Pachet Trio Cremă de orez (3 arome preferate)",
+   "p": 168,
+   "eco": 32
+  }
+ ],
+ "emperor-mass_3000g": [
+  {
+   "h": "pachet-masa-plus-emperor-mass-2-creme-de-orez",
+   "t": "Pachet Masă Plus",
+   "p": 419,
+   "eco": 101
+  },
+  {
+   "h": "pachet-masa-musculara-emperor-mass-3kg-creatina-micronizata",
+   "t": "Pachet Masă Musculară",
+   "p": 409,
+   "eco": 50
+  }
+ ],
+ "crema-de-orez-caramel-sarat": [
+  {
+   "h": "pachet-masa-plus-emperor-mass-2-creme-de-orez",
+   "t": "Pachet Masă Plus",
+   "p": 419,
+   "eco": 101
+  },
+  {
+   "h": "pachet-6-arome-crema-de-orez",
+   "t": "Pachet 6 arome de Cremă de orez",
+   "p": 329,
+   "eco": 71
+  },
+  {
+   "h": "pachet-trio-crema-de-orez-caramel-artar-afine",
+   "t": "Pachet Trio Cremă de orez (caramel, arțar, afine)",
+   "p": 160,
+   "eco": 40
+  }
+ ],
+ "crema-de-orez-sirop-de-artar": [
+  {
+   "h": "pachet-masa-plus-emperor-mass-2-creme-de-orez",
+   "t": "Pachet Masă Plus",
+   "p": 419,
+   "eco": 101
+  },
+  {
+   "h": "pachet-6-arome-crema-de-orez",
+   "t": "Pachet 6 arome de Cremă de orez",
+   "p": 329,
+   "eco": 71
+  },
+  {
+   "h": "pachet-trio-crema-de-orez-caramel-artar-afine",
+   "t": "Pachet Trio Cremă de orez (caramel, arțar, afine)",
+   "p": 160,
+   "eco": 40
+  }
+ ],
+ "creatina-monohidrat-micronized-300g-fara-aroma": [
+  {
+   "h": "pachet-masa-musculara-emperor-mass-3kg-creatina-micronizata",
+   "t": "Pachet Masă Musculară",
+   "p": 409,
+   "eco": 50
+  },
+  {
+   "h": "pachet-starter-forta-prime-whey-2kg-creatina-micronizata",
+   "t": "Pachet Starter Forță",
+   "p": 409,
+   "eco": 50
+  },
+  {
+   "h": "pachet-incepator-prime-whey-1kg-creatina-micronizata-whey-go",
+   "t": "Pachet Începător",
+   "p": 299,
+   "eco": 35
+  },
+  {
+   "h": "pachet-pre-workout-power-nitrox-3d-creatina-micronizata",
+   "t": "Pachet Pre-Workout Power",
+   "p": 229,
+   "eco": 30
+  },
+  {
+   "h": "pachet-duo-creatina-micronizata-2x300g",
+   "t": "Pachet Duo Creatină micronizată",
+   "p": 111,
+   "eco": 27
+  },
+  {
+   "h": "pachet-daily-fit-fiber-creatina-micronizata",
+   "t": "Pachet Daily Fit",
+   "p": 179,
+   "eco": 20
+  }
+ ],
+ "prime-whey-1000g": [
+  {
+   "h": "pachet-duo-prime-whey-1kg",
+   "t": "Pachet Duo Prime Whey 1 kg",
+   "p": 344,
+   "eco": 86
+  },
+  {
+   "h": "pachet-femei-active-prime-whey-1kg-zinc-vitamina-c",
+   "t": "Pachet Femei Active",
+   "p": 264,
+   "eco": 65
+  },
+  {
+   "h": "pachet-inceput-usor-prime-whey-1kg-creatina-ready-to-go",
+   "t": "Pachet Început ușor",
+   "p": 260,
+   "eco": 65
+  },
+  {
+   "h": "pachet-mic-dejun-prime-whey-1kg-crema-de-ovaz",
+   "t": "Pachet Mic Dejun cu ovăz",
+   "p": 224,
+   "eco": 56
+  },
+  {
+   "h": "pachet-incepator-prime-whey-1kg-creatina-micronizata-whey-go",
+   "t": "Pachet Începător",
+   "p": 299,
+   "eco": 35
+  }
+ ],
+ "eaa-aminoacizi-esentiali": [
+  {
+   "h": "pachet-antrenament-lung-energy-pump-shot-eaa",
+   "t": "Pachet Antrenament Lung",
+   "p": 276,
+   "eco": 69
+  },
+  {
+   "h": "pachet-recuperare-eaa-glutamina-kyowa",
+   "t": "Pachet Recuperare EAA + glutamină",
+   "p": 285,
+   "eco": 55
+  },
+  {
+   "h": "pachet-antrenament-seara-nitrox-no-stim-eaa",
+   "t": "Pachet Antrenament Seara",
+   "p": 339,
+   "eco": 41
+  }
+ ],
+ "nitrox-no-stim": [
+  {
+   "h": "pachet-pump-fara-stimulente-nitrox-no-stim-glycerol",
+   "t": "Pachet Pump fără stimulente",
+   "p": 232,
+   "eco": 58
+  },
+  {
+   "h": "pachet-antrenament-seara-nitrox-no-stim-eaa",
+   "t": "Pachet Antrenament Seara",
+   "p": 339,
+   "eco": 41
+  }
+ ],
+ "crema-de-orez-biscuiti-cu-crema": [
+  {
+   "h": "pachet-6-arome-crema-de-orez",
+   "t": "Pachet 6 arome de Cremă de orez",
+   "p": 329,
+   "eco": 71
+  },
+  {
+   "h": "pachet-trio-crema-de-orez-3-arome",
+   "t": "Pachet Trio Cremă de orez (3 arome preferate)",
+   "p": 168,
+   "eco": 32
+  }
+ ],
+ "crema-de-orez-blueberry-muffin": [
+  {
+   "h": "pachet-6-arome-crema-de-orez",
+   "t": "Pachet 6 arome de Cremă de orez",
+   "p": 329,
+   "eco": 71
+  },
+  {
+   "h": "pachet-trio-crema-de-orez-caramel-artar-afine",
+   "t": "Pachet Trio Cremă de orez (caramel, arțar, afine)",
+   "p": 160,
+   "eco": 40
+  },
+  {
+   "h": "pachet-energie-inainte-de-sala-crema-de-orez-nitrox-3d",
+   "t": "Pachet Energie înainte de sală",
+   "p": 229,
+   "eco": 31
+  }
+ ],
+ "prime-whey-go": [
+  {
+   "h": "pachet-gustari-proteice-prime-whey-go-crema-de-orez",
+   "t": "Pachet Gustări proteice",
+   "p": 172,
+   "eco": 43
+  },
+  {
+   "h": "pachet-incepator-prime-whey-1kg-creatina-micronizata-whey-go",
+   "t": "Pachet Începător",
+   "p": 299,
+   "eco": 35
+  }
+ ],
+ "recovery-glutamin": [
+  {
+   "h": "pachet-recuperare-eaa-glutamina-kyowa",
+   "t": "Pachet Recuperare EAA + glutamină",
+   "p": 285,
+   "eco": 55
+  },
+  {
+   "h": "pachet-recuperare-glutamina-kyowa-magneziu",
+   "t": "Pachet Recuperare glutamină + magneziu",
+   "p": 176,
+   "eco": 44
+  }
+ ],
+ "energy-pump": [
+  {
+   "h": "pachet-antrenament-lung-energy-pump-shot-eaa",
+   "t": "Pachet Antrenament Lung",
+   "p": 276,
+   "eco": 69
+  }
+ ],
+ "maieu-fitness-barbati-edge-prime-negru": [
+  {
+   "h": "pachet-set-antrenament-hammer-maiou-pantaloni-trening",
+   "t": "Pachet Set Antrenament Hammer",
+   "p": 265,
+   "eco": 15
+  }
+ ],
+ "pantaloni-trening-barbati-hammer-3-0-prime-negri": [
+  {
+   "h": "pachet-set-antrenament-hammer-maiou-pantaloni-trening",
+   "t": "Pachet Set Antrenament Hammer",
+   "p": 265,
+   "eco": 15
+  }
+ ],
+ "zinc-citrate-80-caps": [
+  {
+   "h": "pachet-femei-active-prime-whey-1kg-zinc-vitamina-c",
+   "t": "Pachet Femei Active",
+   "p": 264,
+   "eco": 65
+  },
+  {
+   "h": "pachet-nac-zinc",
+   "t": "Pachet NAC + Zinc",
+   "p": 69,
+   "eco": 45
+  },
+  {
+   "h": "pachet-imunitate-iarna-vitamina-c-zinc-d3-k2",
+   "t": "Pachet Imunitate de iarnă",
+   "p": 136,
+   "eco": 33
+  }
+ ],
+ "vitamin-c-1000-80-caps": [
+  {
+   "h": "pachet-femei-active-prime-whey-1kg-zinc-vitamina-c",
+   "t": "Pachet Femei Active",
+   "p": 264,
+   "eco": 65
+  },
+  {
+   "h": "pachet-imunitate-iarna-vitamina-c-zinc-d3-k2",
+   "t": "Pachet Imunitate de iarnă",
+   "p": 136,
+   "eco": 33
+  },
+  {
+   "h": "pachet-rutina-zilnica-omega-3-magneziu-vitamina-c",
+   "t": "Pachet Rutina Zilnică",
+   "p": 152,
+   "eco": 17
+  }
+ ],
+ "creatine-ready-to-go-plicuri-prime-supplements": [
+  {
+   "h": "pachet-inceput-usor-prime-whey-1kg-creatina-ready-to-go",
+   "t": "Pachet Început ușor",
+   "p": 260,
+   "eco": 65
+  }
+ ],
+ "tricou-oversized-barbati-hammer-3-0-prime-negru": [
+  {
+   "h": "pachet-set-hammer-3-0-tricou-pantaloni-scurti",
+   "t": "Pachet Set Hammer 3.0",
+   "p": 259,
+   "eco": 31
+  }
+ ],
+ "pantaloni-scurti-waffle-barbati-hammer-3-0-prime-negri": [
+  {
+   "h": "pachet-set-hammer-3-0-tricou-pantaloni-scurti",
+   "t": "Pachet Set Hammer 3.0",
+   "p": 259,
+   "eco": 31
+  }
+ ],
+ "glycerol-max-pump-500g-125-serv": [
+  {
+   "h": "pachet-pump-fara-stimulente-nitrox-no-stim-glycerol",
+   "t": "Pachet Pump fără stimulente",
+   "p": 232,
+   "eco": 58
+  }
+ ],
+ "fiber-blood-orange": [
+  {
+   "h": "pachet-dieta-fiber-crom-l-carnitina",
+   "t": "Pachet Dietă",
+   "p": 232,
+   "eco": 58
+  },
+  {
+   "h": "pachet-daily-fit-fiber-creatina-micronizata",
+   "t": "Pachet Daily Fit",
+   "p": 179,
+   "eco": 20
+  }
+ ],
+ "supliment-alimentar-chromium-picolinate-80-caps": [
+  {
+   "h": "pachet-dieta-fiber-crom-l-carnitina",
+   "t": "Pachet Dietă",
+   "p": 232,
+   "eco": 58
+  }
+ ],
+ "cluster-bomb-1000g": [
+  {
+   "h": "pachet-anduranta-cluster-bomb-potassium-complex",
+   "t": "Pachet Anduranță",
+   "p": 231,
+   "eco": 56
+  }
+ ],
+ "potassium-complex-80-caps": [
+  {
+   "h": "pachet-anduranta-cluster-bomb-potassium-complex",
+   "t": "Pachet Anduranță",
+   "p": 231,
+   "eco": 56
+  }
+ ],
+ "nitrox": [
+  {
+   "h": "pachet-energie-inainte-de-sala-crema-de-orez-nitrox-3d",
+   "t": "Pachet Energie înainte de sală",
+   "p": 229,
+   "eco": 31
+  },
+  {
+   "h": "pachet-pre-workout-power-nitrox-3d-creatina-micronizata",
+   "t": "Pachet Pre-Workout Power",
+   "p": 229,
+   "eco": 30
+  }
+ ],
+ "instant-oat-cream-800g-25-serv": [
+  {
+   "h": "pachet-mic-dejun-prime-whey-1kg-crema-de-ovaz",
+   "t": "Pachet Mic Dejun cu ovăz",
+   "p": 224,
+   "eco": 56
+  }
+ ],
+ "thermo-core-120-caps": [
+  {
+   "h": "pachet-duo-capsule-thermo-core-water-out",
+   "t": "Pachet Duo Capsule",
+   "p": 195,
+   "eco": 35
+  }
+ ],
+ "water-out-120-caps": [
+  {
+   "h": "pachet-duo-capsule-thermo-core-water-out",
+   "t": "Pachet Duo Capsule",
+   "p": 195,
+   "eco": 35
+  }
+ ],
+ "magneziu-bisglicinat-80-caps": [
+  {
+   "h": "pachet-recuperare-glutamina-kyowa-magneziu",
+   "t": "Pachet Recuperare glutamină + magneziu",
+   "p": 176,
+   "eco": 44
+  },
+  {
+   "h": "pachet-iarna-complet-vitamina-d3-k2-magneziu-nac",
+   "t": "Pachet Iarnă Complet",
+   "p": 152,
+   "eco": 17
+  },
+  {
+   "h": "pachet-rutina-zilnica-omega-3-magneziu-vitamina-c",
+   "t": "Pachet Rutina Zilnică",
+   "p": 152,
+   "eco": 17
+  },
+  {
+   "h": "pachet-duo-magneziu-2-magneziu-bisglicinat-300-mg",
+   "t": "Pachet Duo Magneziu",
+   "p": 99,
+   "eco": 11
+  }
+ ],
+ "daily-vitamin-formula": [
+  {
+   "h": "pachet-sanatate-zilnica-daily-vitamin-omega-3",
+   "t": "Pachet Sănătate Zilnică",
+   "p": 172,
+   "eco": 43
+  }
+ ],
+ "omega-3": [
+  {
+   "h": "pachet-sanatate-zilnica-daily-vitamin-omega-3",
+   "t": "Pachet Sănătate Zilnică",
+   "p": 172,
+   "eco": 43
+  },
+  {
+   "h": "pachet-cura-omega-3-3-flacoane",
+   "t": "Pachet Cura Omega-3",
+   "p": 132,
+   "eco": 33
+  },
+  {
+   "h": "pachet-rutina-zilnica-omega-3-magneziu-vitamina-c",
+   "t": "Pachet Rutina Zilnică",
+   "p": 152,
+   "eco": 17
+  }
+ ],
+ "vitamina-d3-k2": [
+  {
+   "h": "pachet-imunitate-iarna-vitamina-c-zinc-d3-k2",
+   "t": "Pachet Imunitate de iarnă",
+   "p": 136,
+   "eco": 33
+  },
+  {
+   "h": "pachet-iarna-complet-vitamina-d3-k2-magneziu-nac",
+   "t": "Pachet Iarnă Complet",
+   "p": 152,
+   "eco": 17
+  },
+  {
+   "h": "pachet-cura-de-iarna-3-vitamina-d3-k2",
+   "t": "Pachet Cura de Iarnă D3 + K2",
+   "p": 149,
+   "eco": 16
+  }
+ ],
+ "nac-80-caps": [
+  {
+   "h": "pachet-nac-zinc",
+   "t": "Pachet NAC + Zinc",
+   "p": 69,
+   "eco": 45
+  },
+  {
+   "h": "pachet-iarna-complet-vitamina-d3-k2-magneziu-nac",
+   "t": "Pachet Iarnă Complet",
+   "p": 152,
+   "eco": 17
+  }
+ ],
+ "baton-proteic-caramel-sarat": [
+  {
+   "h": "pachet-mix-9-batoane-proteice-caramel-sarat-cocos",
+   "t": "Pachet Mix 9 batoane proteice",
+   "p": 68,
+   "eco": 8.5
+  }
+ ],
+ "baton-proteic-cocos-si-caramel": [
+  {
+   "h": "pachet-mix-9-batoane-proteice-caramel-sarat-cocos",
+   "t": "Pachet Mix 9 batoane proteice",
+   "p": 68,
+   "eco": 8.5
+  }
+ ]
+}

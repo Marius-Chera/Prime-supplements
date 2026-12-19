@@ -2,7 +2,7 @@
 
 Sursa: mailul lui Albin Nagy (Sabinsa Europe GmbH) din 18.12.2026, 08:06, pe Yahoo, firul „trade mark” (CC Marta Nagy și Petronela, Pro Nutrition). Atașamente: `DigeZyme TLA Template Europe.pdf` (6 pagini, 522 KB) și `Logos Guidelines_DigeZyme.pdf` (1,5 MB). Contractul a fost citit integral în previzualizarea din Yahoo; fișierele NU sunt descărcate și nu sunt în repo.
 
-**Stare: necompletat, nesemnat. Nimic trimis.**
+**Stare (19.12, după „Da, descarcă-l”): contractul descărcat din Yahoo (a ajuns pe Desktop: `DigeZyme TLA Template Europe.pdf`) și completat pe o copie cu partea noastră: `D:\Proiecte Claude\Prime Supplements\documente-de-semnat\DigeZyme-TLA-Prime-completat-2026-12-19.pdf` (în afara repo-ului). Completate: firma care vinde (pag. 1 și 4), lista de produse, numele și funcția semnatarului. Goale: partea fabricii, semnătura și data. Nesemnat, netrimis.**
 
 ## Ce a cerut Albin
 - contractul completat și semnat;

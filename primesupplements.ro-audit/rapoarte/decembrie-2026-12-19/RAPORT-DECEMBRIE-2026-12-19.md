@@ -24,7 +24,7 @@ Datele brute: `date-decembrie-2026-12-19.json`. Raportul de evoluție din 17.12 
 1. **Față de anul trecut stăm mult mai bine:** aproape dublu la vânzări și la comenzi, iar clienții noi s-au dublat.
 2. **Față de octombrie și noiembrie, decembrie e mai slab**, cum e în fiecare an: 4.161 lei pe zi, față de 6.078 în noiembrie. Căderea e însă mai mică decât anul trecut (−44 % față de −58 %).
 3. **În Google suntem la fel de vizibili ca în noiembrie** (afișări −4 %), dar cu mai puține clicuri (−28 %). Cea mai mare parte a scăderii vine din căutările cu numele magazinului, care au fost umflate în noiembrie de Black Friday.
-4. **Semnal de urmărit:** paginile de colecție au coborât în Google în decembrie (Pudră proteică de pe locul 3,9 pe 9,2). Google rulează un core update din 2.12 până pe ~23.12, deci pozițiile se judecă după ce se termină.
+4. **Colecțiile (corectat în aceeași zi):** poziția medie a colecțiilor arată mai slab (Pudră proteică 3,9 → 9,2), dar la Pudră proteică, Creatină și Aminoacizi nu e o cădere reală, ci un efect de calcul: mai puține afișări ca sitelink sub numele magazinului după Black Friday. Cădere reală e doar la Pre-workout (de pe ~12 pe ~21 la „pre workout”, din 2.12). Diagnoza: `seo/COLECTII-POZITII-DIAGNOZA-2026-12-19.md`.
 
 ## 1. Vânzări
 
@@ -163,7 +163,7 @@ Scăderea din decembrie 2026 (114 → 70 pe zi) e mai mare decât cea din Search
 | Creatină | 13,3 | 5,9 | 170 | 339 |
 | Aminoacizi | 12,5 | 4,2 | 79 | 281 |
 
-  O parte e zgomot: Pudră proteică apărea în noiembrie la căutarea „prime” (băutura, fără legătură cu noi), care a scăzut de la 2.228 la 1.488 de afișări. Restul coincide cu core update-ul Google (pornit pe 2.12, se încheie pe ~23.12); cauza nu e dovedită.
+  **Corectat după verificarea pe căutări (aceeași zi):** tabelul de mai sus induce în eroare. Colecțiile primesc cele mai multe afișări ca sitelinkuri la căutările cu numele magazinului (poziția 1), iar acestea au scăzut după Black Friday; pe cuvintele generice pozițiile lor (25–40) nu s-au schimbat. În plus, 1–9.11 a fost vârful de Black Friday (1.087 de afișări pe zi pe colecții, față de 484 în 20–30.11 și ~440 în decembrie). Singura cădere reală: colecția Pre-workout la „pre workout”, de pe ~12 pe ~21, din 2.12. Detalii și propuneri: `seo/COLECTII-POZITII-DIAGNOZA-2026-12-19.md`.
 
 ### 3.4 Cuvintele mari (1–17.12 față de 1–17.11)
 
@@ -205,6 +205,6 @@ Scăderea din decembrie 2026 (114 → 70 pe zi) e mai mare decât cea din Search
 1. Creșterea față de 2025 e reală și vine din comenzi, nu din coș: de două ori mai multe comenzi de la clienți noi, iar căutările aduc de peste două ori mai multe comenzi.
 2. Decembrie e luna slabă a anului. Scăderea față de noiembrie e normală și mai mică decât anul trecut.
 3. Vizibilitatea în Google s-a păstrat (afișări), dar clicurile depind încă mult de numele magazinului. Clicurile fără marcă stau pe loc, la ~12 pe zi, din octombrie.
-4. De verificat după 23.12, când se încheie core update-ul: pozițiile colecțiilor (Pudră proteică, Pre-workout, Creatină, Aminoacizi) și ale cuvintelor scurte. Comparația cu captura din 7.12 e deja în plan (`google/PLAN-NOUTATI-GOOGLE-AI-2026-12-06.md`, pasul 7).
+4. De verificat în jur de 30.12, după core update: colecția Pre-workout la „pre workout” și pozițiile colecțiilor doar pe căutările fără numele magazinului (`seo/COLECTII-POZITII-DIAGNOZA-2026-12-19.md`). Comparația cu captura din 7.12 e deja în plan (`google/PLAN-NOUTATI-GOOGLE-AI-2026-12-06.md`, pasul 7).
 5. Tabelul de proteine de pe colecția Pudră proteică e live din 17.12; efectul lui se compară în jur de 14.01.2027.
 6. Următoarea rundă Radar AI: luni, 21.12. Gemini rulează doar dacă se încarcă creditul în AI Studio.

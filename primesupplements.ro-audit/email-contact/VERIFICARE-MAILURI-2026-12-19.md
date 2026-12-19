@@ -40,3 +40,18 @@ La întrebarea lui Marius („pentru cei de la perfect care nu trebuie sa raspun
    - Cere decizia lui Marius și un răspuns.
 
 Trimis între timp: răspunsul către Raluca despre finisaje (13:46, tipar standard), `brand/EMAIL-HEADMADE-RASPUNS-FINISAJE-2026-12-19.md`.
+
+## A doua citire (19.12, ~14:30) – la întrebarea lui Marius „la alte mailuri mai avem de raspuns ?”
+Recitit Yahoo (primite + Spam) și contact@ (primite + Spam). În Yahoo am deschis și desfăcut fiecare fir cu mai multe mesaje din 15–19.12 și am listat expeditorul și data fiecărui mesaj.
+
+**Nou, cere răspuns:**
+- **Mariana Radu (Perfect Care), 19.12, 14:06** (la mailul nostru de la 14:01; CC Sălăjan + Ovidiu): fabrica nu își asumă răspunderea pentru vânzarea la bucată; notificarea e doar pentru cutia de 20 de flacoane. Pentru vânzarea la bucată trebuie o **cerere de anexă la notificare**, în care se solicită vânzarea la bucată și se depun din nou informațiile pentru flacon; toate informațiile de pe cutie trebuie să fie și pe flacon. Nu a răspuns la: dimensiunea etichetei de 65 × 85 mm, ștanța etichetei, Raluca în CC.
+  - Marius (19.12): așteaptă informațiile din sesiunea separată despre notificări și vânzarea shot-urilor, apoi un mail nou pentru Mariana, arătat înainte de trimitere.
+
+**Fără răspuns nou (ultimul mesaj din fir e al nostru sau e deja rezolvat):** Albin/Sabinsa (18.12, rezolvat azi prin mailul către Marta), Marta – glutamina Kyowa (ultimul: noi, 17.12), dr. Manea – Craiova 1116/1117 (ultimul: noi, 17.12), Medicinas (ultimul: noi, 17.12; nimic nici pe contact@), Piețe Sibiu (extras redirecționat Adelinei), HOSSTILE (în Spam pe ambele căsuțe e doar răspunsul nostru de azi, 13:10; Trevor nu a răspuns încă).
+
+**contact@, doar de știut:**
+- Cargus (17.12): cererea de reluare a livrării pentru un AWB a fost preluată și trimisă coordonatorului. Fără răspuns de dat.
+- Pandectes „Action required: Add Pandectes to your new theme” (19.12, 13:02; mail automat, repetat la câteva zile din 4.12): verificat pe site – scriptul și blocul bannerului Pandectes sunt în pagina publicată, deci bannerul e pornit (ca la verificarea din 13.12). Nimic de făcut.
+- Spam: încă un „MetaSupportTeam – Third-Party Trademark Compliance Review” fals (12:24), nedeschis.
+- theMarketer (13:06 și 13:08, pe Yahoo): două confirmări „campaign scheduled” (campaniile de Crăciun programate).

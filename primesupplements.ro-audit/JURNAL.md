@@ -4571,3 +4571,4 @@ Marius a cerut: „fă o analiză foarte exactă pe site la absolut orice produs
   - Sursa: `christmas-sale-2026/emailuri/build.mjs` (o singură linie), HTML-urile regenerate; celelalte 4 e-mailuri au ieșit identice.
   - theMarketer: conținutul celor 3 campanii a fost înlocuit; au rămas „Scheduled” la aceleași ore, același public (2.414), fără alte schimbări. SMS-urile sunt neatinse.
   - Testele au plecat la Marius și Adelina (3 e-mailuri × 2 adrese, toate „sent”).
+- 19.12: **al treilea răspuns către HOSSTILE TRIMIS** (contact@, cu Yahoo în copie; Marius: „Da, trimite”): scuze pentru întârziere, apel propus pe 21, 22 sau 23.12 la 16:00 ora României (9:00 Eastern), altfel în ianuarie; întrebat pe ce platformă. Așteptăm ziua aleasă de Trevor. Mesajul lui din 17.12 a rămas în Spam (nemutat).

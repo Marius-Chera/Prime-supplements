@@ -1,6 +1,6 @@
 # HOSSTILE – al treilea răspuns către Trevor Fyfe (19.12.2026)
 
-**Stare: CIORNĂ – așteaptă „da” de la Marius. Netrimis.**
+**Stare: TRIMIS 19.12.2026, la prânz (Marius: „Da, trimite”), de pe contact@, Reply all la mesajul lui Trevor din Spam; destinatari: Trevor Fyfe + marius.chera@yahoo.com. Confirmat: „Message sent” și mesajul în Trimise.**
 
 Context: Trevor a răspuns pe 17.12 la 14:33 (mailul a ajuns în Spam pe contact@ și pe Yahoo, găsit pe 19.12). E de acord cu varianta prin Olanda și a propus un apel pe 17 sau 18.12 la 9:00 Eastern (16:00 ora României); ambele date au trecut. Vezi `email-contact/VERIFICARE-MAILURI-2026-12-19.md`.
 

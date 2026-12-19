@@ -1,13 +1,13 @@
 # Răspuns personal către Mariana Radu (Perfect Care), după remarca „textul scris cu AI” (19.12.2026)
 
-**Stare: CIORNĂ – așteaptă „da” de la Marius. Netrimis.**
+**Stare: TRIMIS 19.12.2026, 14:42, din Yahoo (Marius: „Cu amândoi în CC”, „si cu ovidiu in CC”). „Răspuns la toți” la mesajul Marianei de la 14:33. Către: Mariana Radu · CC: Alexandru Sălăjan + Ovidiu (verificat pe ecran). Fără semnătura automată; textul din Yahoo comparat cu ciorna (identic); mesajul apare ultimul în fir.**
 
 Cerut de Marius (19.12): „Explica ca nu am cunostinte de inginer si nu am cum sa ma descur fara AI, in conditiile in care m-am simtit prost suficient ca dupa atatea luni noi nu putem face un produs pentru ca nu "am precizat" ca vrem sa il videm la bucata ce pentru noi era logic, o sa treaca deja 1 an si noi inca nu avem deja produsul si nu putem sa il producem, fa ciorna te rog si scrie ca si cum ar fi text scris de mine”.
 
 Răspunde la mesajul Marianei din 19.12, 14:33 (`email-contact/VERIFICARE-MAILURI-2026-12-19.md`). Scris după regula din `CLAUDE.md` „E-mailuri de corespondență” (fără diacritice, ton natural, scurt).
 
 - Din: Yahoo (marius.chera@), răspuns la mesajul Marianei de la 14:33
-- Către: mariana.radu@perfectcare.ro · CC: de hotărât de Marius (în fir sunt Alexandru Sălăjan și Ovidiu)
+- Către: mariana.radu@perfectcare.ro · CC: Alexandru Sălăjan și Ovidiu (hotărât de Marius)
 - Semnătura: „Multumesc, Marius” din text; semnătura automată din Yahoo se șterge din acest răspuns, ca să nu apară de două ori
 - De verificat de Marius: „in curand se face un an” (în Yahoo, primul mail de la Mariana pe care l-am văzut e din aprilie 2026)
 

@@ -4582,3 +4582,10 @@ Marius a cerut: „fă o analiză foarte exactă pe site la absolut orice produs
 - **Semnal:** colecțiile au coborât în decembrie (Pudră proteică 3,9 → 9,2, Pre-workout 4,8 → 6,6, Creatină 5,9 → 13,3, Aminoacizi 4,2 → 12,5; afișările colecțiilor 14.574 → 7.468). Coincide cu core update-ul (2.12 – ~23.12); de reverificat după încheiere (trecut în DE-FACUT).
 - **Prime Vizibilitate (14.12):** scor SEO 97,1, indice de rezultat 36,4, Radar AI 18,9 (doar ChatGPT; fără marcă 14,8; cota de mențiuni 15,6 %, la egalitate cu GymBeam). Gemini nu a rulat (credit terminat).
 - Tehnic: browserul aplicației era delogat din Google; GSC citit din Chrome (`/u/1/`). Filtrul de dată și comparația merg din URL (`start_date`, `end_date`, `compare_start_date`, `compare_end_date`), iar toate rândurile tabelului sunt în pagină (se citesc toate elementele `tr`, nu doar cele vizibile).
+
+## 2026-12-19 – Comanda minimă de 100 lei: scăparea din fereastra „Adăugat în coș!”
+- Marius a întrebat de ce mai intră comenzi sub 100 lei. Regula era în tema live (sertar + pagina coșului), dar fereastra „Adăugat în coș!” (`sections/variant-added.liquid`) are propriul buton „Finalizează comanda”, neacoperit pe 13.12. Reprodus pe site-ul live, pe telefon: creatină 69 lei → butonul din fereastră era activ.
+- **Comenzi sub 100 lei de produse, fără voucher, în 14–19.12:** 7 din 99 (Nr.10801, 10807, 10818, 10822, 10859, 10881, 10884), toate ramburs; 3 din reclamele Meta. Comenzile cu 100 lei de produse și 90 lei după cod (10820, 10874) și cele 3 cu voucher sunt conforme cu regula.
+- **Reparat pe tema-copie 194712928631** „Prime – comanda minimă și la „Adăugat în coș” (19.12)” (copie a temei live 194695397751): mesajul roșu apare și în fereastră, iar butonul de finalizare e inactiv sub prag. Testat în preview: 69 lei blocat, 138 lei merge. **Așteaptă publicarea de către Marius.**
+- Limita rămasă (aceeași din 13.12): regula e în temă, nu în checkout. Linkurile directe de checkout (asistentul Chat, e-mailurile de coș abandonat) nu trec prin ea.
+- Detalii: `theme-fixes/comanda-minima-2026-12-13/README.md`, „Completare 19.12”.

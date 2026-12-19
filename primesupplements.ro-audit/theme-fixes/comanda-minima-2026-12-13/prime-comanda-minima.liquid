@@ -3,8 +3,9 @@
   Regula: valoarea produselor din coș, înainte de orice reducere (cart.original_total_price), trebuie să fie de minimum 100 lei.
   Excepție: comenzile cu un VOUCHER (cod de reducere cu sumă fixă, de exemplu voucherele sportivilor sau AF- de comision).
   Nu sunt vouchere: codurile Prime Puncte (PP-), cupoanele Judge.me (RECENZIE-) și codurile procentuale (afiliați 10 %, WELCOME5, CHRISTMAS10).
-  Sub prag și fără voucher: mesaj + butoanele de finalizare și plată rapidă dezactivate (în sertarul coșului și în pagina coșului).
-  Parametru: mod = 'sertar' (sertarul coșului) sau 'cos' (pagina /cart, unde e caseta de cod).
+  Sub prag și fără voucher: mesaj + butoanele de finalizare și plată rapidă dezactivate (în sertarul coșului, în pagina coșului și în fereastra „Adăugat în coș!”).
+  Parametru: mod = 'sertar' (sertarul coșului), 'cos' (pagina /cart, unde e caseta de cod) sau 'adaugat' (fereastra „Adăugat în coș!”, sections/variant-added.liquid; adăugat pe 19.12.2026).
+  În modul 'adaugat', butonul e scos din server (variant-added.liquid caută data-prime-min-blocat în ce întoarce acest snippet); scriptul nu se pune, pentru că fereastra e inserată prin JS și scripturile nu rulează acolo.
 {%- endcomment -%}
 {%- liquid
   assign prag = 10000
@@ -29,7 +30,7 @@
   <div class="prime-min" role="status" data-prime-min-blocat>
     <p class="prime-min__titlu">Comanda minimă pe site este de 100 lei.</p>
     <p class="prime-min__text">Mai adaugă produse de <strong>{{ lipsa | money }}</strong> ca să poți finaliza comanda.</p>
-    {%- if mod == 'sertar' -%}
+    {%- if mod == 'sertar' or mod == 'adaugat' -%}
       <p class="prime-min__text">Ai un voucher? <a href="{{ routes.cart_url }}" class="prime-min__link" data-no-instant>Aplică-l în coș</a> și comanda merge fără minim.</p>
     {%- else -%}
       <p class="prime-min__text">Ai un voucher? Scrie-l mai sus, la „Ai un cod de reducere?”, și comanda merge fără minim.</p>
@@ -43,11 +44,15 @@
     .prime-min__link{color:#c4161c;text-decoration:underline;font-weight:700}
     {%- if mod == 'sertar' -%}
     #cart-drawer button[name="checkout"]{opacity:.45;pointer-events:none;cursor:not-allowed}
+    {%- elsif mod == 'adaugat' -%}
+    cart-notification-drawer button[name="checkout"]{opacity:.45;pointer-events:none;cursor:not-allowed}
+    cart-notification-drawer .prime-min{text-align:start}
     {%- else -%}
     .shopify-section--main-cart button[name="checkout"]{opacity:.45;pointer-events:none;cursor:not-allowed}
     .shopify-section--main-cart .additional-checkout-buttons{display:none}
     {%- endif -%}
   </style>
+  {%- unless mod == 'adaugat' -%}
   <script>
     (function () {
       function blocheaza() {
@@ -66,4 +71,5 @@
       if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', blocheaza);
     })();
   </script>
+  {%- endunless -%}
 {%- endif -%}

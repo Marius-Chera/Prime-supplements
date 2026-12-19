@@ -106,3 +106,8 @@ Textele, FAQ-urile și schema sunt deja făcute (11–12.12). Analiza din 13.12 
 
 ## Cum se citește corect de acum
 Poziția medie a unei colecții nu se mai compară între perioade fără filtrul „Query nu conține prime”. Altfel, orice schimbare în numărul de căutări de marcă arată ca o cădere sau ca o urcare de poziții.
+
+## Ce s-a făcut pe 19.12 (după „Da, fă-le”)
+- Punctul 1: întrebările frecvente (6) și schema FAQPage sunt live pe colecția Pre-workout. Fișiere: `seo/pre-workout-2026-12-19/`.
+- Punctul 2: articolul nou e salvat ca ciornă pe adresa veche (scor 100/100/100), nepublicat; redirecționarea 301 e neatinsă. Fișiere: `blog-automation/pre-workout-ce-este-cum-se-ia-2026-12-19/`.
+- Rămâne: verificarea din ~30.12 și decizia de publicare.

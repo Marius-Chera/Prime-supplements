@@ -22,7 +22,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
   - (3) cererea de indexare a celor 24 de pachete în GSC;
   - (4) codurile Whey Go de 12 cifre și codurile 400…;
   - (8) ProductGroup: amânat, pentru că cere și modificarea scorului Prime (validFrom e în tema de publicat);
-  - Water Out: categoria Google e făcută (Herbal Supplements); tipul de produs „Arzătoare de grăsimi” (colecțiile) îl decide Marius;
+  - ~~Water Out: tipul de produs~~ FĂCUT 19.12: „Suplimente din plante” la ambele + eticheta „Arzătoare de grăsimi” scoasă de pe capsule (iese din colecția de arzătoare); validFrom PUBLICAT 19.12, verificat live;
   - (10) prețul vechi egal: sarcină programată pe 28.12, 10:00; ~~adresele cu „ț”~~ făcut 17.12; contul Merchant 5079310416: verificat 19.12, e contul vechiului site WooCommerce, legat de Ads vechi 124-481-7180, GBP și GA 401252334; închiderea o face Marius (raport §10).
 
 - **[ianuarie 2027] Comanda MNX** (`produse/mnx-comanda-ianuarie-2027/`): propunere 130 buc. / 3.882 € (76 buc. / 2.280 € disponibile pe B2B pe 17.12). Marius alege: trimite PDF-ul în engleză patronului MNX sau o pun eu în coșul B2B (el plasează). Înainte: rulez din nou `citeste-b2b-variante.mjs` + `calculeaza-comanda.mjs` + `build-pdf.mjs` cu stocul și vânzările zilei.

@@ -41,7 +41,7 @@ La întrebarea lui Marius („pentru cei de la perfect care nu trebuie sa raspun
 
 Trimis între timp: răspunsul către Raluca despre finisaje (13:46, tipar standard), `brand/EMAIL-HEADMADE-RASPUNS-FINISAJE-2026-12-19.md`.
 
-## A doua citire (19.12, ~14:30) – la întrebarea lui Marius „la alte mailuri mai avem de raspuns ?”
+## A doua citire (19.12, după 14:06) – la întrebarea lui Marius „la alte mailuri mai avem de raspuns ?”
 Recitit Yahoo (primite + Spam) și contact@ (primite + Spam). În Yahoo am deschis și desfăcut fiecare fir cu mai multe mesaje din 15–19.12 și am listat expeditorul și data fiecărui mesaj.
 
 **Nou, cere răspuns:**

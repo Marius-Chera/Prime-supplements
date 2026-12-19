@@ -1,6 +1,6 @@
 # Mail către Mariana Radu (Perfect Care) – anexă la notificare pentru vânzarea la bucată (19.12.2026)
 
-**Stare: CIORNĂ, varianta 2 (completă, cu paragrafele de lege) – așteaptă „da” de la Marius. Netrimis.**
+**Stare: TRIMIS 19.12.2026, 14:25, din Yahoo – varianta 2 (completă, cu paragrafele de lege). Marius: „trimite mail si cu ovidiu si alex salajan in CC”. „Răspuns la toți” la mesajul Marianei de la 14:06. Către: Mariana Radu · CC: Alexandru Sălăjan + Ovidiu (verificat pe ecran înainte de trimitere). Textul tastat a fost comparat cu ciorna prin sumă de control (identic); mesajul apare ultimul în fir.**
 
 Cerut de Marius (19.12): „asteapta ca sesiunea cu notificari si vanzare shoturi sa afle informatiile si apoi programeaza un nou mail pentru mariana si arata-mi inainte”, apoi: „formuleaza o ciorna noua cu toate informatiile preluate si din sesiunea notificari si vanzare shoturi, si pune paragrafe din lege unde este nevoie”. Varianta 1 (scurtă, fără citate) e în istoricul git al acestui fișier.
 

@@ -1,6 +1,6 @@
 # E-mail către Marta Nagy (Pro Nutrition) – contractul DigeZyme® de completat și semnat (19.12.2026)
 
-**Stare: CIORNĂ (varianta 2) – așteaptă „da” de la Marius. Netrimis.**
+**Stare: TRIMIS 19.12.2026, 13:35, din Yahoo (Marius: „Da, trimite”), varianta 2, către Marta Nagy, CC Petronela Roșca, cu `DigeZyme-TLA-Prime-completat-2026-12-19.pdf` atașat (510 KB). Verificat în Trimise.**
 
 Schimbare cerută de Marius pe 19.12: „elimina «confirmarea produselor»” → scos punctul 1 (întrebarea dacă cele 4 produse folosesc DigeZyme® de la Sabinsa) și din subiect. Lista de produse rămâne în contract așa cum e completată.
 

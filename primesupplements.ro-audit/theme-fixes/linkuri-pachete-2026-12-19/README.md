@@ -3,7 +3,7 @@
 Aprobat de Marius pe 19.12.2026: „B + Reduceri pe o pagină” (propunerea cu imagini: `seo/audit-produse-2026-12-17/linkuri-pachete-2026-12-19/`, artefact https://claude.ai/artifact/W4sMPe6wqNcibxQa6sjYQD). Scop: raportul audit produse §1b, indexarea pachetelor.
 
 ## Unde e
-- **Copie de temă:** `Prime – linkuri spre pachete + Reduceri 48 (19.12)`, id **194713485687**, făcută cu themeDuplicate din tema live 194712928631 (cea publicată la 19.12, ~11:17). **Nepublicată; o publică Marius.**
+- **Copie de temă:** `Prime – linkuri spre pachete + Reduceri 48 (19.12)`, id **194713485687**, făcută cu themeDuplicate din tema live 194712928631 (cea publicată la 19.12, ~11:17). **Publicată de Marius pe 19.12.2026 (seara), verificată live.**
 - Previzualizare: https://primesupplements.ro/products/creatina-monohidrat-micronized-300g-fara-aroma?preview_theme_id=194713485687 și https://primesupplements.ro/collections/reduceri?preview_theme_id=194713485687
 
 ## Ce s-a schimbat în copie (3 fișiere)

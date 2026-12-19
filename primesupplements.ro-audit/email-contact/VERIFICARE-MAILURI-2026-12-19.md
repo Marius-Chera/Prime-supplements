@@ -55,3 +55,15 @@ Recitit Yahoo (primite + Spam) și contact@ (primite + Spam). În Yahoo am desch
 - Pandectes „Action required: Add Pandectes to your new theme” (19.12, 13:02; mail automat, repetat la câteva zile din 4.12): verificat pe site – scriptul și blocul bannerului Pandectes sunt în pagina publicată, deci bannerul e pornit (ca la verificarea din 13.12). Nimic de făcut.
 - Spam: încă un „MetaSupportTeam – Third-Party Trademark Compliance Review” fals (12:24), nedeschis.
 - theMarketer (13:06 și 13:08, pe Yahoo): două confirmări „campaign scheduled” (campaniile de Crăciun programate).
+
+## Răspunsul Marianei Radu la mailul de la 14:25 (citit la cererea lui Marius: „a raspuns mariana ?”)
+**Mariana Radu (Perfect Care), 19.12, 14:33** (CC Sălăjan + Ovidiu):
+- „Iti multumesc pentru textul scris cu AI.”
+- Confirmă: se depune o anexă la notificare, nu se reia notificarea.
+- Confirmă: pe etichetă se pun mai puține informații decât pe cutie; a vrut doar să fie explicită că produsul nu se poate vinde la bucată cu informațiile puse acum pe flacon.
+- Luni (21.12) vorbește cu Alex Sălăjan despre ce măsuri iau.
+- Cererea pentru anexă o depun ei, începând cu 11 ianuarie 2027.
+- Revine săptămâna viitoare cu completările.
+
+De reținut: mailul nostru a fost recunoscut ca scris de AI. Regula nouă din `CLAUDE.md` (19.12, „E-mailuri de corespondență”): fără diacritice, ton natural, scurt, semnătură „Multumesc, Marius”. Se aplică de la următorul mail.
+Fără răspuns încă la: ștanța etichetei de 65 × 85 mm, codurile de bare pe flacon, dosarul Magneziu (completare acum sau anexă după emitere).

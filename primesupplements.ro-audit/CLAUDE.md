@@ -35,7 +35,7 @@ Aceste reguli vin de la proprietar și se aplică în fiecare sesiune și în fi
   - fără ă, â, î, ș, ț și fără semne pe care nu le tastezi: ghilimele „ ” (se folosesc cele simple, " "), linii lungi (– —; se folosește liniuța scurtă), săgeți, emoji, ® și ™ (acestea doar unde contează juridic, de ex. într-un contract);
   - fără formatare: fără bold, titluri, tabele; listă numerotată simplă (1., 2.) doar când sunt mai multe întrebări la care trebuie răspuns;
   - scurt și direct: prima frază spune despre ce e vorba; fără introduceri și încheieri de umplutură („Sper că acest mesaj vă găsește bine”, „Vă mulțumesc anticipat pentru înțelegere”, „Nu ezitați să mă contactați”) și fără rezumat la final;
-  - cuvinte obișnuite, propoziții scurte, persoana întâi; salutul și adresarea (tu / dumneavoastră) ca în firul respectiv; semnătură simplă: „Multumesc, Marius”;
+  - cuvinte obișnuite, propoziții scurte, persoana întâi; salutul și adresarea (tu / dumneavoastră) ca în firul respectiv; semnătura: rămâne cea automată a contului (în Yahoo: „Multumesc, Marius Chera, CEO, Prime Sport Supplements, Tel”), nu se șterge și nu se mai adaugă alta deasupra (Marius, 19.12: „semnatura poti sa o lasi ca era ok”); doar unde contul nu pune singur semnătură se scrie „Multumesc, Marius”;
   - nicio mențiune despre AI, Claude sau „asistent”.
 - Citatele din legi sau din documente rămân exact ca în sursă.
 - Ciorna salvată în repo conține textul mailului exact în forma în care se trimite (fără diacritice); notele din jurul ei se scriu normal.

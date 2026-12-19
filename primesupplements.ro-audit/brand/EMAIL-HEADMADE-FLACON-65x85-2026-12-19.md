@@ -1,6 +1,6 @@
 # Către Raluca Fundeanu (Headmade) – completare despre eticheta de flacon (19.12.2026)
 
-**Stare: CIORNĂ – așteaptă „da” de la Marius. Netrimis.**
+**Stare: TRIMIS 19.12.2026, 14:49, din Yahoo (Marius: „Da, trimite”), „Răspuns” la mesajul nostru de la 13:46, doar către raluca@headmadeadvertising.ro. Cu semnătura automată. Textul din Yahoo comparat cu ciorna (identic); mesajul apare în fir.**
 
 Cerut de Marius: „ok urmatorul”. După răspunsul Marianei Radu (Perfect Care, 19.12, 14:33) nu mai așteptăm nimic ca s-o anunțăm pe Raluca: vânzarea la bucată rămâne, anexa la notificare se depune din 11.01.2027. Raluca intră în vacanță pe 23.12 (până pe 11.01) și are deja textele scurte de flacon din 28.11 și indicația din 17.12 să nu finalizeze eticheta de flacon până la dimensiunea confirmată.
 

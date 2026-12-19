@@ -4,7 +4,7 @@ Cerut de Marius pe 19.12.2026: „fa un research pe pubmed si top 20 firme mondi
 
 Continuă `PROPUNERE-FORMULA-ENZIME-DIGESTIVE-80-CAPS-2026-12-19.md` (prima formulă, de dimineață). Mailul către fabrică: `EMAIL-PETRONELA-MARTA-FORMULA-ENZIME-2026-12-19.md`.
 
-**Stare: variante propuse, nimic decis, nimic trimis.**
+**Stare: Marius a ales Varianta 3 – Esențial (19.12.2026: „as vrea sa propunem varianta 3”). Mailul către fabrică propune doar această variantă; netrimis.**
 
 ## 1. Etichetele concurenței (citite pe 19.12.2026)
 

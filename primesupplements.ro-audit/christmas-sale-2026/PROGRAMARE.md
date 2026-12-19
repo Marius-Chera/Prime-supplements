@@ -43,3 +43,6 @@ FB are linkul cu UTM `christmas-sale-2026`; IG are „Linkul e în bio” și ha
 - Colecția `/collections/christmas-sale` (700539699575), 40 de produse, publicată.
 - Pagina `/pages/kit-sportivi-craciun` (705167262071), se publică singură pe 19.12 la 09:00.
 - Prețurile: sarcinile locale `prime-christmas-sale-preturi-start-21-12` și `prime-christmas-sale-preturi-final-28-12` (aplicația trebuie să fie deschisă).
+
+## 19.12 – Creapure® 500 g → 300 g în e-mailurile 2, 3 și 4
+Creapure® 500 g e fără stoc din 29.11. În Lansare, Reamintire și Ultimele 48 de ore apare acum Creapure® 300 g (92 lei, tăiat 115), cu link direct pe variantă. Campaniile au rămas programate la aceleași ore; testele au plecat din nou la Marius și Adelina.

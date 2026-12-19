@@ -4,7 +4,8 @@ const CDN='https://cdn.shopify.com/s/files/1/0917/5138/3415/files/';
 const HDR=m=>`${CDN}craciun-feed-${m}-negru.jpg?v=1797184974`;
 const COL='https://primesupplements.ro/collections/christmas-sale', SITE='https://primesupplements.ro', KIT='https://primesupplements.ro/pages/kit-sportivi-craciun';
 const P={
- creapure:['Creatină Creapure® 500 g','creatina-creapure','01_PRIME_CREATINE_Creapure_500g_front_508a0239-fe0e-4167-9d15-12bc1a93fc8c.jpg?v=1794828862',144,180],
+ // 19.12: 500 g e fără stoc din 29.11 → 300 g (92/115), cu linkul direct pe varianta de 300 g; poza e cea folosită și pe site la varianta de 300 g
+ creapure:['Creatină Creapure® 300 g','creatina-creapure?variant=56938509336951','01_PRIME_CREATINE_Creapure_500g_front_508a0239-fe0e-4167-9d15-12bc1a93fc8c.jpg?v=1794828862',92,115],
  eaa:['EAA 500 g','eaa-aminoacizi-esentiali','01_PRIME_EAA_Blueberry_500g_front_69ace7f5-a663-4032-97c8-c94138efaa5a.jpg?v=1794828862',140,175],
  nitrox:['Nitrox 3D 500 g','nitrox','01_PRIME_NITROX3D_Cherry_500g_front.jpg?v=1794828862',152,190],
  combat:['Combat Pro 500 g','combat-pro','01_PRIME_COMBATPRO_ForestFruit_500g_front.jpg?v=1794828909',112,140],

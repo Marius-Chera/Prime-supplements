@@ -4,6 +4,8 @@ Cerut de Marius pe 19.12.2026: „un produs cel mai bun din lume legat de enzyme
 
 **Stare: propunere. Nimic trimis fabricii, nimic decis.**
 
+**Actualizare (19.12, mai târziu):** după cercetarea pe 22 de etichete și pe PubMed, formula de mai jos a devenit „Varianta 1” cu ținte mai mari (130.000 HUT, 28.000 DU), iar lângă ea sunt alte două variante. Vezi `CERCETARE-ENZIME-DIGESTIVE-TOP-20-SI-PUBMED-2026-12-19.md` și ciorna de mail `EMAIL-PETRONELA-MARTA-FORMULA-ENZIME-2026-12-19.md`. Studiul Majeed 2018 e verificat acolo pe PubMed.
+
 Context din repo: produsul a fost cerut fabricii pe 1.12 (`EMAIL-PETRONELA-MARTA-KYOWA-DIGEZYME-2026-12-01.md`, flacon de 80 de capsule, țintă martie 2027); fabrica nu a trimis nicio formulă. Contractul de marcă DigeZyme® (TLA) e primit de la Sabinsa și necompletat (`SABINSA-DIGEZYME-TLA-FISA-COMPLETARE-2026-12-19.md`).
 
 ## Ce are concurența (citit pe 19.12.2026)

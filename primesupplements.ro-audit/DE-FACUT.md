@@ -19,10 +19,15 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 
 - **Audit produse 17.12 (`seo/audit-produse-2026-12-17/RAPORT-AUDIT-PRODUSE-2026-12-17.md`, § „Ordinea propusă”)**: ~~breadcrumb~~ PUBLICAT 17.12; ~~poze pe 68 de produse~~ FĂCUT 17.12; ~~descrieri la 16 produse, meta pachet imunitate, categoria pe 19 pachete + 2 tricouri, preț pe unitate pe 51 de produse~~ FĂCUTE 17.12. **De publicat de Marius:** tema „Prime – FAQ din tab la 4 produse (17.12)” (194695037303), care pune FAQPage la Combat Pro, Combat Pro 2.0, Emperor Mass și Creatine RTG. Rămân, fiecare doar cu „da”:
   - ~~validFrom~~ LIVE (verificat 19.12 pe tema publicată 194712928631: JSON valid, FAQ și validFrom pe Combat Pro, Prime Whey 1 kg, nattokinază).
-  - (1) recenzii: fluxul merge din 24.11; rămân textele din `recenzii/13-TEXT-EXTENSIE-AUDIT-PUNCTUL-1-2026-12-10.md`;
+  - (1) recenzii: fluxul merge din 24.11. **Pe 19.12 niciun răspuns nu era publicat.** Textele actualizate pentru extensie (3 corecturi + 9 răspunsuri) sunt în `recenzii/14-TEXT-EXTENSIE-RECENZII-2026-12-19.md` și le rulează Marius cu extensia. Tot la el rămâne decizia despre recenziile neverificate din 4–5.12 și 13.12.
+  - **19.12, rămase la decizia lui Marius** (`seo/audit-produse-2026-12-17/continuare-2026-12-19/README.md`):
+    - (a) scoatem din galeria Prime Whey 1 kg tabelul vechi (`prime_whey.jpg`, „15 porții”, tăiat la leucină)? Eticheta reală e deja fotografiată.
+    - (b) pachetul Duo Thermo Core + Water Out: etichetele spun să nu fie luate în aceeași zi. Textul e corectat; păstrarea pachetului e decizia lui Marius.
+    Făcute pe 19.12: Water Out scos din textele colecției de arzătoare, ingredientele pachetului Duo, 3 tabele refăcute la rezoluție mare, categoria NAC.
+  - **Linkuri interne spre pachete** (raport §1b): ține de design. Propunerea se face cu imagini și se aplică doar cu „da”. Nefăcută.
   - (3) cererea de indexare a celor 24 de pachete în GSC;
   - (4) codurile Whey Go de 12 cifre și codurile 400…;
-  - (8) ProductGroup: amânat, pentru că cere și modificarea scorului Prime (validFrom e în tema de publicat);
+  - (8) ProductGroup: amânat, pentru că cere și modificarea scorului Prime: `scripts/scor-produs` și Prime Vizibilitate numără „Product ×N” ca dublură. Se face **după Christmas Sale (după 27.12)**, pe o copie de temă, cu test în Rich Results; nu înainte de campanie, ca să nu se schimbe schema produselor în timpul reducerilor. validFrom e LIVE;
   - ~~Water Out: tipul de produs~~ FĂCUT 19.12: „Suplimente din plante” la ambele + eticheta „Arzătoare de grăsimi” scoasă de pe capsule (iese din colecția de arzătoare); validFrom PUBLICAT 19.12, verificat live;
   - (10) prețul vechi egal: sarcină programată pe 28.12, 10:00; ~~adresele cu „ț”~~ făcut 17.12; ~~contul Merchant 5079310416~~ ÎNCHIS 19.12 (Marius: „Da, închide-l”).
 

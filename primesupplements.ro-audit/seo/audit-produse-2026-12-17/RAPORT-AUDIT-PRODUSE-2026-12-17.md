@@ -82,6 +82,7 @@ Verificările pe fiecare produs:
 **Reparația:**
 - **Corectură 17.12:** fluxul Judge.me **merge din 24.11** (`recenzii/10-RAPORT-EXTENSIE-JUDGEME-2026-11-24.md`, rularea 3: cerere la 10 zile după expediere, memento la 7 zile, cupon 12 %). De atunci vin 4–15 recenzii pe săptămână (`recenzii/SAPTAMANAL-*.md`). Rămân doar textele din `recenzii/13-TEXT-EXTENSIE-AUDIT-PUNCTUL-1-2026-12-10.md` (3 corecturi de text, 8 răspunsuri). Fraza veche: fluxul de cerere de recenzie **e deja aprobat de pe 16.11** (`recenzii/`, E1 + E2) și așteaptă doar rularea textului pentru extensie (configurare + test la Marius și Adelina). Asta e pasul cu cel mai mare câștig din tot raportul.
 - **Fără recenzii inventate:** regula din 23.10 și Legea 363/2007 rămân valabile.
+- **19.12:** am verificat pe fluxul public Judge.me. Niciun răspuns nu e publicat încă. Textele pentru extensie au fost actualizate (3 corecturi + 9 răspunsuri) în `recenzii/14-TEXT-EXTENSIE-RECENZII-2026-12-19.md`.
 
 ### 4. Poze: 69 de suplimente și alimente au doar 1–3 imagini
 > **În lucru din 17.12:** Marius a cerut ca pozele să fie completate. Unde avem, se folosesc pozele noastre, iar unde nu, se generează (OpenArt / Gemini). Lucrul se face într-o sesiune separată, pe lista din `PRODUSE-FARA-POZE-SUFICIENTE.md`: 68 de suplimente și alimente; card-cadou nu intră.
@@ -138,11 +139,14 @@ Prime Whey 1 kg și 2 kg, Daily Vitamin, zinc, vitamina C, taurină, L-carnitin�
 - ✅ 17.12: **categoria Google a lui Water Out (ambele) e acum „Herbal Supplements”**. Tipul de produs („Arzătoare de grăsimi”, care mută produsul în colecții) a rămas neatins: îl decide Marius.
 - **Water Out 500 ml și 120 capsule:** tip „Arzătoare de grăsimi” și categoria „Weight Loss Supplements”. E un diuretic din plante cu aviz IBA, iar regula din 29.11 spune **fără slăbire**. Le-aș trece pe tipul „Suplimente din plante” și categoria „Herbal Supplements”. Atenție: tipul de produs mută produsul și în colecțiile automate. **De confirmat de tine.**
 - Q10, nattokinaza și NAC au categoria generală „Vitamins & Supplements”. Merge, dar se poate mai exact.
+  - ✅ 19.12: NAC are acum „Amino Acids > Single Amino Acid Supplements”. Pentru Q10 și nattokinază Shopify nu are o categorie mai exactă, deci rămân pe cea generală.
+  - ✅ 19.12, legat de decizia despre Water Out: colecția „Arzătoare de grăsimi” nu-l mai prezintă pe Water Out în descriere, în textul-ghid, în titlu sau în meta. Descrierea Water Out nu mai trimite spre arzătoare. În pachetul Duo am corectat ingredientele greșite (urzică, capsaicină) și răspunsul la „în aceeași zi?”, după etichete. Vezi `continuare-2026-12-19/README.md`.
 
 ### 12. Mărunțișuri tehnice
 - ✅ 17.12: adresele schimbate în `barbati`, cu redirect 301 verificat. 2 tricouri aveau „ț” în adresă (`tricou-sala-oversized-barbați-prime-galben-pastel`, `…-turcoaz-intense`). Merg, dar adresa devine `barba%C8%9Bi` când e distribuită. Le schimbăm în `barbati` cu redirect 301 automat.
 - ✅ (17.12: 159 de caractere) 1 pachet cu meta description de 108 caractere (`pachet-imunitate-iarna-vitamina-c-zinc-d3-k2`; ținta 110–170).
 - 4 poze sub 800 px: câte una la Prime Whey 1 kg, Nitrox, Water Out capsule și maiou stringer alb.
+  - ✅ 19.12: 3 din 4 au fost refăcute la rezoluție dublă și înlocuite pe loc. Tabelul Water Out are acum 974×1861, tabelul Nitrox 1466×1833 („Cianocobalamină” corectat), iar ghidul de mărimi al maioului 2184×850 (fără asteriscurile vizibile). A rămas tabelul Prime Whey 1 kg: scrie „15 porții” și e tăiat la leucină. Propunerea e să fie scos din galerie, pentru că eticheta reală e deja fotografiată la 2000 px; se face doar cu „da”. Detalii: `continuare-2026-12-19/README.md`.
 - **Card cadou (nou):** scor SEO 70 (pentru un card cadou nu se aplică ingrediente sau doză, deci e normal) și neindexat încă. De verificat să nu intre în feed-ul Google Shopping ca produs fizic.
 - Fără stoc (doar raportez, stocul vine din Oblio): Q10, Frutilu Pineapple și Lemon-Lime, unt de caju, batoanele căpșuni și ciocolată-fructe de pădure, pachetul de 9 batoane.
 

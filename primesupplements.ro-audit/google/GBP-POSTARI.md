@@ -9,7 +9,7 @@ Rutina locală `prime-gbp-postare-saptamanala` rulează joia la 09:00. Pregăte�
 | 26.11.2026 (propusă) | Program 1 Decembrie (marți 1.12, 10–16) | La mulți ani, România! Program special 10–16 | DA – publicată 26.11 (Marius: „da”), fără fraza despre ridicarea comenzilor din magazin (nu e valabilă) |
 | 03.12.2026 (propusă) | Produsul săptămânii: Creatină Creapure® 300 g, 115 lei | Creatină monohidrată Creapure®, 60 de porții, link spre produs | DA – publicată 4.12 (Marius: „Da, publică”), cu poza generată `prime-creatina-creapure-500g-sala-1.jpg` în loc de packshot |
 | 10.12.2026 (propusă) | Sfat scurt: cremă de orez sau ovăz înainte de antrenament | Sub o oră până la sală: cremă de orez; cu 2–3 ore înainte merg amândouă; link spre articolul de pe blog | DA – publicată 10.12 (Marius: „Da, publică”), cu poza reală cu Mihai Diaconu |
-| 17.12.2026 (propusă) | Program de Crăciun (joi 24.12 10–16; 25–26.12 închis) | Program special de sărbători + comenzi online cu livrare prin curier | NU încă – așteaptă „da” de la Marius |
+| 17.12.2026 (propusă) | Program de Crăciun (joi 24.12 10–16; 25–26.12 închis) | Program special de sărbători + comenzi online cu livrare prin curier | DA – trimisă 19.12 (Marius: „Da, publică”), cu poza generată `prime-whey-2kg-toffee-chocolate-bucatarie-1.jpg` și butonul „Sună” |
 
 **Regulă (Marius, 4.12):** pe GBP se folosesc poze frumoase generate (ambalaj real în decor), nu packshot simplu; întâi refolosește biblioteca din `pagina-produs-vizuala/poze/POZE-PRODUSE.md`.
 
@@ -55,7 +55,7 @@ Rutina locală `prime-gbp-postare-saptamanala` rulează joia la 09:00. Pregăte�
 
 - **Rotația mai departe:** 17.12 programul de Crăciun (24.12 10–16; 25–26.12 închis); 24.12 programul de Anul Nou (31.12 10–16; 1–2.01 închis); 31.12 produsul săptămânii.
 
-## Postarea din 17.12.2026 (PROPUSĂ, nepublicată – așteaptă „da” de la Marius)
+## Postarea din 17.12.2026 (TRIMISĂ 19.12, tip Noutate, buton „Sună”, poza generată Prime Whey în bucătărie)
 
 - **Tip:** Noutate (update) · **Buton:** Sună (numărul din profil)
 - **Poza:** `prime-whey-2kg-toffee-chocolate-bucatarie-1.jpg` (generată din ambalajul real, în Shopify Files; copie locală: `google/gbp-postari/2026-12-17-program-craciun-prime-whey-bucatarie.jpg`). În Shopify Files nu există o poză de Crăciun fără text de reducere: sunt doar graficele Christmas Sale (`craciun-feed-*`), care nu se potrivesc unei postări cu programul. În poză nu apar oameni, pentru că biblioteca nu are poze generate cu bărbați. Am ales varianta 1, pentru că la varianta 2 textul „HARDCORE SPORTS NUTRITION” de sub logo e deformat. La varianta 1, rândul mic de sub „WHEY” de pe etichetă e aproximat de AI și se vede doar la zoom. Dacă Marius vrea o poză cu decor de Crăciun, se poate genera în OpenArt (~30 de credite), numai cu acordul lui.
@@ -72,3 +72,4 @@ Rutina locală `prime-gbp-postare-saptamanala` rulează joia la 09:00. Pregăte�
 
 - **Fără Christmas Sale (21–27.12):** nu e clar dacă prețurile reduse se aplică și în magazinul fizic. Dacă se aplică, Marius poate cere să adăugăm o frază.
 - **Dacă nu e aprobată până pe 24.12, nu se mai publică**, pentru că nu mai e de actualitate. Rotația continuă: pe 24.12, programul de Anul Nou (31.12 10–16; 1–2.01 închis); pe 31.12, produsul săptămânii.
+- **Publicare (19.12, ~15:10):** trimisă din Chrome (contul magazinului), cu textul de mai sus neschimbat (495 de caractere), poza urcată din copia locală cu `file_upload` pe `input[type=file]` (merge și așa, fără fetch + DataTransfer) și butonul „Call now” cu numărul din profil. Imediat după trimitere, în lista „All posts” apare cu starea **„Pending”** (verificarea Google), nu încă „Published”. De reverificat.

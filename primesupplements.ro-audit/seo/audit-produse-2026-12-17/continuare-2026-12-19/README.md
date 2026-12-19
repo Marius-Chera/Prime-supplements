@@ -26,7 +26,7 @@ Marius: „fixam ce mai e de fixat”. Tot ce e aici e live și verificat pe sit
   - scrie „Porții pe flacon: 15”, deși tubul are 33;
   - valorile sunt generale (81,5 g proteine, față de 81,3 g pe eticheta Blueberry Vanilla);
   - profilul de aminoacizi se oprește la leucină.
-  Produsul are deja fotografiile etichetei reale la 2000 px (lateral cu valori și aminoacizi, spate). **Propunere: scoatem tabelul din galerie.** Fișierul rămâne în Files. E o ștergere de pe produs, deci se face doar cu „da”.
+  Produsul are deja fotografiile etichetei reale la 2000 px (lateral cu valori și aminoacizi, spate). **Scos din galerie pe 19.12** (Marius: „Da, scoate-l”), cu `fileUpdate` + `referencesToRemove`. Fișierul rămâne în Files, iar copia e în `D:\Prime Supplements\backup-poze-magazin-2026-12-19\prime_whey.jpg`. Verificat live; scor 100/100.
 - **Pachetul Duo Thermo Core + Water Out** e acum corect, dar ideea lui (două produse care nu se iau în aceeași zi) rămâne la decizia ta: îl păstrezi așa sau îl scoți după Christmas Sale.
 
 ## Copii de siguranță

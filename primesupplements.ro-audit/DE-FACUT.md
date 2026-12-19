@@ -21,7 +21,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
   - ~~validFrom~~ LIVE (verificat 19.12 pe tema publicată 194712928631: JSON valid, FAQ și validFrom pe Combat Pro, Prime Whey 1 kg, nattokinază).
   - (1) recenzii: fluxul merge din 24.11. **Pe 19.12 niciun răspuns nu era publicat.** Textele actualizate pentru extensie (3 corecturi + 9 răspunsuri) sunt în `recenzii/14-TEXT-EXTENSIE-RECENZII-2026-12-19.md` și le rulează Marius cu extensia. Tot la el rămâne decizia despre recenziile neverificate din 4–5.12 și 13.12.
   - **19.12, rămase la decizia lui Marius** (`seo/audit-produse-2026-12-17/continuare-2026-12-19/README.md`):
-    - (a) scoatem din galeria Prime Whey 1 kg tabelul vechi (`prime_whey.jpg`, „15 porții”, tăiat la leucină)? Eticheta reală e deja fotografiată.
+    - ~~(a) tabelul vechi din galeria Prime Whey 1 kg~~ SCOS 19.12 (Marius: „Da, scoate-l”); fișierul rămâne în Files.
     - (b) pachetul Duo Thermo Core + Water Out: etichetele spun să nu fie luate în aceeași zi. Textul e corectat; păstrarea pachetului e decizia lui Marius.
     Făcute pe 19.12: Water Out scos din textele colecției de arzătoare, ingredientele pachetului Duo, 3 tabele refăcute la rezoluție mare, categoria NAC.
   - **Linkuri interne spre pachete** (raport §1b): ține de design. Propunerea se face cu imagini și se aplică doar cu „da”. Nefăcută.

@@ -1,6 +1,6 @@
 # Răspuns către Mariana Radu (Perfect Care) – shot-urile se vând și la bucată (19.12.2026)
 
-**Stare: CIORNĂ – așteaptă „da” de la Marius. Netrimis.**
+**Stare: TRIMIS 19.12.2026, 14:01, din Yahoo (Marius: „trimite si adauga si pe Ovidiu in CC”), „Răspuns la toți” la mesajul Marianei din 18.12. Către: Mariana Radu · CC: Alexandru Sălăjan + Ovidiu (adăugat la cererea lui Marius). Verificat în fir (mesajul 11 din 11).**
 
 ## Mesajul la care răspundem
 Mariana Radu, 18.12.2026, 08:57 (Yahoo, firul „Shot-uri Magneziu bisglicinat și Colagen 12 000 mg + Glucozamină”, CC Alexandru Sălăjan): flacoanele nu se pot vinde separat; notificarea s-a făcut doar pentru cutii, fiindcă nu am cerut altceva la dosar; la bucată ar trebui notificare separată și toate informațiile de pe cutie pe flacon, imposibil pe 25 ml.

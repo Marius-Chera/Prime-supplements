@@ -17,7 +17,7 @@ Regulile permanente sunt în CLAUDE.md; tot ce s-a făcut e în JURNAL.md.
 - [ ] **Stay Fit Iride a devenit S.R.L.** (același CUI 41700478): la **prima factură** nouă către ei, denumirea clientului se actualizează în Oblio la STAY FIT IRIDE S.R.L. (decizia lui Marius 17.12: nu în avans, ci la prima factură).
 
 - **Audit produse 17.12 (`seo/audit-produse-2026-12-17/RAPORT-AUDIT-PRODUSE-2026-12-17.md`, § „Ordinea propusă”)**: ~~breadcrumb~~ PUBLICAT 17.12; ~~poze pe 68 de produse~~ FĂCUT 17.12; ~~descrieri la 16 produse, meta pachet imunitate, categoria pe 19 pachete + 2 tricouri, preț pe unitate pe 51 de produse~~ FĂCUTE 17.12. **De publicat de Marius:** tema „Prime – FAQ din tab la 4 produse (17.12)” (194695037303), care pune FAQPage la Combat Pro, Combat Pro 2.0, Emperor Mass și Creatine RTG. Rămân, fiecare doar cu „da”:
-  - **De publicat de Marius:** tema „Prime – validFrom în schema produselor (17.12)” (194695397751). Pe pagină nu se schimbă nimic vizibil.
+  - ~~validFrom~~ LIVE (verificat 19.12 pe tema publicată 194712928631: JSON valid, FAQ și validFrom pe Combat Pro, Prime Whey 1 kg, nattokinază).
   - (1) recenzii: fluxul merge din 24.11; rămân textele din `recenzii/13-TEXT-EXTENSIE-AUDIT-PUNCTUL-1-2026-12-10.md`;
   - (3) cererea de indexare a celor 24 de pachete în GSC;
   - (4) codurile Whey Go de 12 cifre și codurile 400…;
